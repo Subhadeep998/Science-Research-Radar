@@ -1,6 +1,6 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-28
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)

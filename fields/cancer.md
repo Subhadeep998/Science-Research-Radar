@@ -1,6 +1,6 @@
 # 🎯 Cancer Research
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-11-28
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-11-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -11,11 +11,11 @@
 | 2026-11-28 | [Chemotherapy reprograms the breast cancer pericyte secretome from growth-promoting to pro-inflammatory](https://www.biorxiv.org/content/10.64898/2026.11.25.769223v1) | Munoz Forti, K. et al. |
 | 2026-11-28 | [Lactylation-related genes prognostic model for triple-negative breast cancer and validation of a lactate-PFKP lactylation-glycolysis positive feedback loop that promotes malignant phenotypes](https://www.biorxiv.org/content/10.64898/2026.11.20.768100v1) | Wang, S. et al. |
 | 2026-11-28 | [Cell-free DNA from ascites is a suitable source for the identification of driver mutations and aligns well with functional chemoresistance testing in late-stage ovarian cancer patients](https://www.biorxiv.org/content/10.64898/2026.11.22.768385v1) | Holthaus, D. et al. |
-| 2026-11-27 | [Large pan-cancer cell screen coupled to (phospho-)proteomics underscores high-dose vitamin C as a potent anti-cancer agent](https://www.biorxiv.org/content/10.1101/2023.12.19.572293v2) | Valles Marti, A. et al. |
-| 2026-11-27 | [Multimodal profiling resolves the functional and spatial organization of colorectal cancer liver metastases](https://www.biorxiv.org/content/10.64898/2026.11.18.767576v1) | Picard, M. et al. |
-| 2026-11-27 | [Single-cell transcriptomics reveals conserved embryonic-like cell populations in different human cancers](https://www.biorxiv.org/content/10.64898/2025.12.11.693590v3) | Khozyainova, A. et al. |
-| 2026-11-27 | [A BMP-to-GREM1 cancer-associated fibroblast switch at the colorectal cancer invasive front, revealed by histology-anchored spatial transcriptomics](https://www.biorxiv.org/content/10.64898/2026.11.25.769142v1) | Niwase, S. et al. |
-| 2026-11-27 | [Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer](https://www.biorxiv.org/content/10.64898/2026.11.25.769294v1) | Suleimenov, A. et al. |
-| 2026-11-27 | [Deciphering the synthetic route and apoptotic mechanisms of oxime ester (UAH-4): A potent ursolic acid derivative targeting colorectal cancer](https://www.biorxiv.org/content/10.64898/2026.11.25.769152v1) | Nehra, E. et al. |
-| 2026-11-27 | [Stromal mitochondrial reprogramming and transfer reveal a chemotherapy-associated tumor state in ovarian cancer](https://www.biorxiv.org/content/10.64898/2026.11.19.767697v1) | Baruwal, R. et al. |
-| 2026-11-27 | [Germ-cell restricted antigens are presented on HLA-I in premalignant colorectal lesions](https://www.biorxiv.org/content/10.64898/2026.11.25.768254v1) | Gupta, S. et al. |
+| 2026-11-28 | [ImmunoCAR Atlas: a pan-immune single-cell resource for dissecting CAR-T therapy response across patient cohorts](https://www.biorxiv.org/content/10.64898/2026.11.23.768526v1) | Jain, K. et al. |
+| 2026-11-28 | [Combined 2-deoxy-D-glucose and metformin selectively depletes glioblastoma cells earlier than primary human astrocytes](https://www.biorxiv.org/content/10.64898/2026.11.23.768727v1) | Jewett, B. et al. |
+| 2026-11-28 | [QARS spermylation directs glutamine allocation to selective translation in cancer](https://www.biorxiv.org/content/10.64898/2026.11.20.767968v1) | Hu, L.-P. et al. |
+| 2026-11-28 | [INJURED TUMOR CELLS INACTIVATE ADJACENT CYTOTOXIC T LYMPHOCYTES BY ANTIGEN-INDEPENDENT BLAPTOTROGOCYTOSIS](https://www.biorxiv.org/content/10.64898/2026.11.20.768116v1) | Dhamdhere, M. R. et al. |
+| 2026-11-28 | [Search-software choice shapes the discoverable androgen receptor proximal interactome in DIA proteomics](https://www.biorxiv.org/content/10.64898/2026.11.15.766752v1) | Radoshevich, L. et al. |
+| 2026-11-28 | [Resistance to Pharmacological Ascorbate, Thioredoxin Reductase Inhibition, and Radiation in KEAP1 Mutant Lung Cancer Cells is Mediated by NRF2](https://www.biorxiv.org/content/10.64898/2026.11.17.767416v1) | Sho, S. et al. |
+| 2026-11-28 | [A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)](https://www.biorxiv.org/content/10.64898/2026.11.20.768241v1) | Mallannagari, S. et al. |
+| 2026-11-28 | [When Does Treatment Memory Promote Glioma Growth? Feedback Placement and Schedule-Dependent Dormancy](https://www.biorxiv.org/content/10.64898/2026.11.23.768612v1) | Feumi-Jantou, G. et al. |

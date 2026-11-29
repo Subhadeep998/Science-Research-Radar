@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 28 November 2026
+# 🛰️ Research digest — 29 November 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -8,16 +8,15 @@
 
 - **Nature** · [Transcription from megabase-scale heterochromatin generates neural barcodes](https://doi.org/10.1038/s41586-026-11311-y) — _Buckley A et al._
 - **Nature** · [Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST](https://doi.org/10.1038/s41586-026-11287-9) — _Fatma S et al._
-- **Science** · [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) — _Rowland-Schaefer EG et al._
 - **Science** · [An engineered cohesion system reduces errors in aged mammalian eggs](https://doi.org/10.1126/science.aei5852) — _Webster A et al._
+- **Science** · [Counter-ion confinement reverses ion selectivity in subnanometer channels](https://doi.org/10.1126/science.aef1323) — _Sheng F et al._
 - **Cell** · [A shared interbacterial membrane underlies mycobacterial cording](https://doi.org/10.1016/j.cell.2026.11.002) — _Petersen M et al._
-- **Cell** · [Fate patterns self-organize through the coupling of structures across cell and supracellular levels of organization](https://doi.org/10.1016/j.cell.2026.11.003) — _Ko CS et al._
-- **The New England Journal of Medicine** · [From Cold War Politics to Hot Domestic Politics - The Epidemic Intelligence Service at 75](https://doi.org/10.1056/nejmp2606018) — _Fairchild AL et al._
-- **The New England Journal of Medicine** · [Declining Fertility Rates - The Role of Assisted Reproductive Technology](https://doi.org/10.1056/nejmp2611049) — _Dahdouh EM et al._
+- **Cell** · [Cardiomyocyte-derived circulating extracellular vesicles enable a non-invasive liquid biopsy of human myocardium](https://doi.org/10.1016/j.cell.2026.10.050) — _Gokulnath P et al._
+- **The New England Journal of Medicine** · [Dual-Target Adaptive Deep Brain Stimulation for Tourette Syndrome](https://europepmc.org/article/PMC/PMC13814373) — _Okun M et al._
+- **The Lancet** · [The CAMS-Lancet Commission on reducing the burden of stroke in China: preventing stroke and reducing disability](https://doi.org/10.1016/s0140-6736(26)02258-0) — _Xu W et al._
 - **The Lancet** · [Treatment selection in mHSPC: lessons from the STOPCAP meta-analysis](https://doi.org/10.1016/s0140-6736(26)01702-2) — _McKenzie J et al._
-- **The Lancet** · [Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data](https://doi.org/10.1016/s0140-6736(26)01483-2) — _Fisher DJ et al._
+- **Nature Medicine** · [Wastewater sequencing enables scalable measles surveillance](https://doi.org/10.1038/s41591-026-04761-4) — _—_
 - **Nature Medicine** · [Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period](https://doi.org/10.1038/s41591-026-04530-3) — _Hahn NV et al._
-- **Nature Medicine** · [Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission](https://doi.org/10.1038/s41591-026-04754-3) — _Gwala S et al._
 - **Nature Biotechnology** · [Modular mRNA-encoded helper proteins enhance DNA delivery](https://doi.org/10.1038/s41587-026-03351-6) — _Patel MN et al._
 - **Nature Biotechnology** · [A unified framework for scalable differential testing for spatial omics](https://doi.org/10.1038/s41587-026-03284-0) — _Mason K et al._
 - **PNAS** · [A sweeping twist defect as a topological flagellum that enhances colloid translation](https://doi.org/10.1073/pnas.2618414123) — _Zhang QX et al._
@@ -125,9 +124,9 @@
 ## 🔬 Cell & Molecular Biology
 
 - 2026-11-28 · [First in, first folded: evolution of vectorial substrate folding by metazoan Hsp60/10](https://www.biorxiv.org/content/10.64898/2026.11.23.768786v1)
-- 2026-11-27 · [Emergent particle collection by cyanobacteria through gliding motility and filament buckling](https://www.biorxiv.org/content/10.64898/2026.04.28.721293v4)
-- 2026-11-27 · [NAD(P)H-FLIM reveals spatial and temporal epithelial metabolic heterogeneity in live intestinal organoids](https://www.biorxiv.org/content/10.64898/2026.11.25.769250v1)
-- 2026-11-27 · [A long-lived human gastric tissue model defines regulators of lineage maturation](https://www.biorxiv.org/content/10.64898/2026.11.25.769210v1)
+- 2026-11-28 · [TNF inhibition reveals a reversible component of age-associated sinoatrial node dysfunction](https://www.biorxiv.org/content/10.64898/2026.11.24.768532v1)
+- 2026-11-28 · [Conformal Quadrature RF Coils with a Semi-open Architecture for 9.4 T Brain MRI from Mice to Macaques](https://www.biorxiv.org/content/10.64898/2026.11.26.769368v1)
+- 2026-11-28 · [Maillard reaction-derived furan aldehydes act as positive allosteric modulators of the calcium-sensing receptor CaSR](https://www.biorxiv.org/content/10.64898/2026.11.25.768246v2)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
@@ -135,8 +134,8 @@
 
 - 2026-11-28 · [HIV-1 VPR TARGETS BCOR FOR DEGRADATION TO COUNTER POLYCOMB-DEPENDENT PROVIRAL SILENCING](https://www.biorxiv.org/content/10.64898/2026.11.26.769605v1)
 - 2026-11-28 · [Defining and Characterizing the Accessory Genome of the Virulent Vibriophage ICP1](https://www.biorxiv.org/content/10.64898/2026.11.26.769439v1)
-- 2026-11-27 · [Fecal virome-enriched fractions are associated with increased biofilm biomass and distinct bacterial responses in biofilm and planktonic communities in an in vitro colon model](https://www.biorxiv.org/content/10.64898/2026.09.20.747267v3)
-- 2026-11-27 · [Giant bacteria in gut microbiomes](https://www.biorxiv.org/content/10.64898/2026.09.30.750856v2)
+- 2026-11-28 · [Canine Leishmania infection in communities with notified human visceral leishmaniasis cases in Albania](https://www.biorxiv.org/content/10.64898/2026.11.25.769359v1)
+- 2026-11-28 · [Systems Immunology in Obesity: Uncovering Hub Gene Networks in Macrophage-Specific Drivers of Chronic Inflammation](https://www.biorxiv.org/content/10.64898/2026.11.26.769525v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
@@ -154,25 +153,25 @@
 - 2026-11-28 · [Microstructural Analysis of Language Pathways Development in Term Neonates](https://www.biorxiv.org/content/10.64898/2026.11.23.767641v1)
 - 2026-11-28 · [Age and Visual Contrast Affect Walking Stability on Winding Paths](https://www.biorxiv.org/content/10.64898/2026.11.17.767409v1)
 - 2026-11-28 · [Evaluation of an Instrumented Helmet for Measurement of Orthosis-Head Interface Forces in Pediatric Craniosynostosis](https://www.biorxiv.org/content/10.64898/2026.11.20.767636v1)
-- 2026-11-27 · [A One-Year In Vivo Study of a Braided Pure Molybdenum Stent: Favorable Biocompatibility and the Critical Challenge of Vascular Biomechanics](https://www.biorxiv.org/content/10.64898/2026.11.22.766907v3)
+- 2026-11-28 · [Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders](https://www.biorxiv.org/content/10.64898/2026.11.22.768393v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
 - 2026-11-28 · [The fate of social dilemmas under randomly fluctuating growth rates](https://www.biorxiv.org/content/10.64898/2026.11.26.769452v1)
-- 2026-11-27 · [Haplotype-resolved genome assemblies and population resequencing reveal no evidence for genetic sex determination in the dioecious conifer Taxus baccata](https://www.biorxiv.org/content/10.64898/2026.02.27.708407v3)
-- 2026-11-27 · [Heatwaves rescue a mosquito host from parasitism across a large geographic gradient](https://www.biorxiv.org/content/10.64898/2026.06.26.734620v2)
-- 2026-11-27 · [Spatiotemporally regulated transcriptional networks control the plasticity of chickpea root exodermis](https://www.biorxiv.org/content/10.1101/2025.01.03.631192v3)
+- 2026-11-28 · [Arabinogalactans provide the molecular basis of ice nucleation by plant pollen and spores](https://www.biorxiv.org/content/10.64898/2026.11.25.769183v1)
+- 2026-11-28 · [Diverse ecological pressures govern microbial heterogeneity across dark ocean ecosystems](https://www.biorxiv.org/content/10.64898/2026.11.22.767178v1)
+- 2026-11-28 · [Recovering the Impacts of Landscape Changes through the Demographic History of a Western Ghats Endemic Bird](https://www.biorxiv.org/content/10.64898/2026.11.24.768910v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
-- 2026-11-27 · [Incidence and outcome of intracerebral hemorrhage in a prospective cohort and healthcare data.](https://www.medrxiv.org/content/10.64898/2026.11.24.26368917v1)
-- 2026-11-27 · [Final Days with Advanced Heart Failure: Facility Variation in Home Time and Hospice Enrollment](https://www.medrxiv.org/content/10.64898/2026.11.24.26368915v1)
-- 2026-11-27 · [PBMC transcriptional and plasma chemokine profiles show differential associations with the presence and burden of coronary artery calcification](https://www.medrxiv.org/content/10.64898/2026.11.24.26368918v1)
-- 2026-11-27 · [Comparing 5-year survival between surgeons within pathological stage after gastric cancer resection: a single-center cohort study (the SAH framework)](https://www.medrxiv.org/content/10.64898/2026.06.02.26354716v3)
+- 2026-11-28 · [Durable Tumor Volume Plateau Characterizes Long-Term Responders to Ivosidenib in IDH-Mutant Glioma](https://www.medrxiv.org/content/10.64898/2026.11.26.26368351v2)
+- 2026-11-28 · [Duodenal microbiota and associated environmental enteric dysfunction in undernourished Bangladeshi women and gnotobiotic mice](https://www.medrxiv.org/content/10.64898/2026.08.14.26360472v3)
+- 2026-11-28 · [Smaller Targets and a Shorter Warning: Changes in the Cyberthreat to US Health Care Providers Before and After Generative AI](https://www.medrxiv.org/content/10.64898/2026.11.17.26368300v3)
+- 2026-11-28 · [Automating postmarketing pharmacovigilance with large language model agents](https://www.medrxiv.org/content/10.64898/2026.11.10.26367711v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

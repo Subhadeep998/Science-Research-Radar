@@ -1,6 +1,6 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-11-28
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-11-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -9,13 +9,13 @@
 |:--|:--|:--|
 | 2026-11-28 | [HIV-1 VPR TARGETS BCOR FOR DEGRADATION TO COUNTER POLYCOMB-DEPENDENT PROVIRAL SILENCING](https://www.biorxiv.org/content/10.64898/2026.11.26.769605v1) | Romero-Medina, M. C. et al. |
 | 2026-11-28 | [Defining and Characterizing the Accessory Genome of the Virulent Vibriophage ICP1](https://www.biorxiv.org/content/10.64898/2026.11.26.769439v1) | Camilli, A. et al. |
-| 2026-11-27 | [Fecal virome-enriched fractions are associated with increased biofilm biomass and distinct bacterial responses in biofilm and planktonic communities in an in vitro colon model](https://www.biorxiv.org/content/10.64898/2026.09.20.747267v3) | Mortensen, A. S. et al. |
-| 2026-11-27 | [Giant bacteria in gut microbiomes](https://www.biorxiv.org/content/10.64898/2026.09.30.750856v2) | Lyu, Y. et al. |
-| 2026-11-27 | [The IFN-γ Paradox: Mechanistic Modeling Uncouples Cytokine Abundance from Influenza Pathogenesis](https://www.biorxiv.org/content/10.64898/2026.11.23.768736v1) | Jeynes-Smith, C. et al. |
-| 2026-11-27 | [Modeling natural HIV-1 infection and immunopathogenesis in a lymphoid organ-chip](https://www.biorxiv.org/content/10.64898/2026.11.27.769475v1) | Rashid, A. et al. |
-| 2026-11-27 | [Human hematopoietic development during the first year of life and its remodeling by neonatal Bacillus Calmette-Guerin vaccination](https://www.biorxiv.org/content/10.64898/2026.11.25.768768v1) | Paddockl, L. et al. |
-| 2026-11-27 | [Retron-Eco9 ADP-ribosylates release factors to disrupt translation during phage infection](https://www.biorxiv.org/content/10.64898/2026.11.25.769155v1) | Beck, C. R. et al. |
-| 2026-11-27 | [Colibactin-induced DNA damage activates cGAS-STING signaling that is amplified by mitochondrial DNA release](https://www.biorxiv.org/content/10.64898/2026.11.25.769242v1) | Xie, S. et al. |
-| 2026-11-27 | [NUP62 acts as T cell activation-dependent switch to regulate post nuclear import steps of HIV-1 replication in primary CD4 T cells](https://www.biorxiv.org/content/10.64898/2026.11.26.768590v1) | Ananth, S. et al. |
-| 2026-11-27 | [Neutrophil lectin-like oxidized low-density lipoprotein receptor (LOX-1) limits inflammatory injury during bacterial pneumonia.](https://www.biorxiv.org/content/10.64898/2026.11.25.767411v1) | Korkmaz, F. et al. |
-| 2026-11-27 | [Stk11 deficiency promotes tumor CXCL16 secretion and a CXCL16-dependent expansion of Aregpos CXCR6pos Vγ6 γδT17 in lung cancer](https://www.biorxiv.org/content/10.64898/2026.11.25.769235v1) | Horrigan, K. J. et al. |
+| 2026-11-28 | [Canine Leishmania infection in communities with notified human visceral leishmaniasis cases in Albania](https://www.biorxiv.org/content/10.64898/2026.11.25.769359v1) | Myrseli, T. et al. |
+| 2026-11-28 | [Systems Immunology in Obesity: Uncovering Hub Gene Networks in Macrophage-Specific Drivers of Chronic Inflammation](https://www.biorxiv.org/content/10.64898/2026.11.26.769525v1) | Caixeta, F. et al. |
+| 2026-11-28 | [Beyond antigen delivery: tailoring the Coated Bacterial Vaccine platform with a Lentilactobacillus kefiri S-layer protein to modulate vaccine-induced immunity](https://www.biorxiv.org/content/10.64898/2026.11.24.768567v1) | Harguindeguy, I. et al. |
+| 2026-11-28 | [Spatial Confinement Promotes Hyphal Morphogenesis and Growth Advantage in Candida albicans](https://www.biorxiv.org/content/10.64898/2026.11.26.769434v1) | Albert, L. et al. |
+| 2026-11-28 | [Choanoflagellates discriminate among Pseudomonas aeruginosa alkylquinolones during pathogen response](https://www.biorxiv.org/content/10.64898/2026.11.26.768673v1) | Gabriel, J. P. et al. |
+| 2026-11-28 | [Dietary fibre hierarchical structure determines gut microbiota responses to apple (poly)phenols through metabolite-associated microbial guilds](https://www.biorxiv.org/content/10.64898/2026.11.25.769217v1) | Lopez-Rodulfo, I. M. et al. |
+| 2026-11-28 | [Witnessing others' suffering is associated with divergent mitochondrial transcriptonal programs in human monocytes](https://www.biorxiv.org/content/10.64898/2026.11.23.762555v1) | Lux, B. K. et al. |
+| 2026-11-28 | [Integrative Transcriptomic and Experimental Analysis Reveals Stage-Associated Molecular Changes and Context-Dependent Expression Responses of CDKN1A and c-MYC in NAFLD Progression](https://www.biorxiv.org/content/10.64898/2026.11.26.769377v1) | Azarpira, N. et al. |
+| 2026-11-28 | [UBR5 sustains effector regulatory T cell fitness by restraining the p53 checkpoint](https://www.biorxiv.org/content/10.64898/2026.11.25.769189v1) | Xu, A. et al. |
+| 2026-11-28 | [Parasitoid wasp response to infection with a reproductive manipulator symbiont reveals subtle changes in host proteome in life-long symbiosis](https://www.biorxiv.org/content/10.64898/2026.11.24.768972v1) | Mathieson, O. L. et al. |
