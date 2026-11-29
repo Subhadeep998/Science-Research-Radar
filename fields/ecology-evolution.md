@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-11-29 | [Vulnerability segmentation across the fine root-to-leaf hydraulic pathway: Contrasting embolism resistance and dehydration dynamics in eight temperate tree species](https://www.biorxiv.org/content/10.64898/2026.11.27.769719v1) | Geuchen, F. et al. |
 | 2026-11-28 | [The fate of social dilemmas under randomly fluctuating growth rates](https://www.biorxiv.org/content/10.64898/2026.11.26.769452v1) | Babajanyan, S. et al. |
 | 2026-11-28 | [Arabinogalactans provide the molecular basis of ice nucleation by plant pollen and spores](https://www.biorxiv.org/content/10.64898/2026.11.25.769183v1) | Kinney, N. L. H. et al. |
 | 2026-11-28 | [Diverse ecological pressures govern microbial heterogeneity across dark ocean ecosystems](https://www.biorxiv.org/content/10.64898/2026.11.22.767178v1) | Klier, K. M. et al. |
@@ -17,5 +18,4 @@
 | 2026-11-28 | [A Method to Correct Internal Standard Normalization Errors in Sequencing Data](https://www.biorxiv.org/content/10.64898/2026.11.23.768725v1) | Graham, R. et al. |
 | 2026-11-28 | [How Reliable Are Reconstructions of Complex Polyploid Histories? A Benchmark of Phylogenetic Inference Methods](https://www.biorxiv.org/content/10.64898/2026.11.26.769415v1) | Ulanovski, T. et al. |
 | 2026-11-28 | [Non-collagenous and collagenous peptide markers for distinguishing between closely-related species using LC-MS/MS: A case study in baleen whales](https://www.biorxiv.org/content/10.64898/2026.11.18.767015v1) | Mohammadi Bazargani, M. et al. |
-| 2026-11-27 | [Haplotype-resolved genome assemblies and population resequencing reveal no evidence for genetic sex determination in the dioecious conifer Taxus baccata](https://www.biorxiv.org/content/10.64898/2026.02.27.708407v3) | Bross, D. et al. |
-| 2026-11-27 | [Heatwaves rescue a mosquito host from parasitism across a large geographic gradient](https://www.biorxiv.org/content/10.64898/2026.06.26.734620v2) | Farner, J. E. et al. |
+| 2026-11-28 | [Predicting optimal pollinator visitation rates to crops using simple mechanistic models](https://www.biorxiv.org/content/10.64898/2026.11.28.769547v1) | Bartomeus, I. et al. |

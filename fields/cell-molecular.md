@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-11-29 | [Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency](https://www.biorxiv.org/content/10.64898/2026.11.27.769669v1) | Delgado, A. et al. |
 | 2026-11-28 | [First in, first folded: evolution of vectorial substrate folding by metazoan Hsp60/10](https://www.biorxiv.org/content/10.64898/2026.11.23.768786v1) | Kochar, M. et al. |
 | 2026-11-28 | [TNF inhibition reveals a reversible component of age-associated sinoatrial node dysfunction](https://www.biorxiv.org/content/10.64898/2026.11.24.768532v1) | Moore, S. L. et al. |
 | 2026-11-28 | [Conformal Quadrature RF Coils with a Semi-open Architecture for 9.4 T Brain MRI from Mice to Macaques](https://www.biorxiv.org/content/10.64898/2026.11.26.769368v1) | Yang, H. et al. |
@@ -18,4 +19,3 @@
 | 2026-11-28 | [NRP1 enhances endothelial barrier function via PDZ-mediated proximity to junction-related proteins](https://www.biorxiv.org/content/10.64898/2026.11.27.769453v1) | Mitchell, T. P. et al. |
 | 2026-11-28 | [Reductive stress contributes to neuronal injury in ischemic stroke: fructose protection via the reverse TCA cycle](https://www.biorxiv.org/content/10.64898/2026.11.26.769592v1) | Ren, T. et al. |
 | 2026-11-27 | [Emergent particle collection by cyanobacteria through gliding motility and filament buckling](https://www.biorxiv.org/content/10.64898/2026.04.28.721293v4) | Poon, R. et al. |
-| 2026-11-27 | [NAD(P)H-FLIM reveals spatial and temporal epithelial metabolic heterogeneity in live intestinal organoids](https://www.biorxiv.org/content/10.64898/2026.11.25.769250v1) | Zhou, H. et al. |

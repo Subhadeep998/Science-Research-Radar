@@ -29,7 +29,7 @@
 | Journal | Paper | Published |
 |:--|:--|:--|
 | **Nature** | [Transcription from megabase-scale heterochromatin generates neural barcodes](https://doi.org/10.1038/s41586-026-11311-y) | 2026-11-25 |
-| **Science** | [An engineered cohesion system reduces errors in aged mammalian eggs](https://doi.org/10.1126/science.aei5852) | 2026-11-26 |
+| **Science** | [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) | 2026-11-26 |
 | **Cell** | [A shared interbacterial membrane underlies mycobacterial cording](https://doi.org/10.1016/j.cell.2026.11.002) | 2026-11-24 |
 | **The New England Journal of Medicine** | [Dual-Target Adaptive Deep Brain Stimulation for Tourette Syndrome](https://europepmc.org/article/PMC/PMC13814373) | 2026-11-26 |
 | **The Lancet** | [The CAMS-Lancet Commission on reducing the burden of stroke in China: preventing stroke and reducing disability](https://doi.org/10.1016/s0140-6736(26)02258-0) | 2026-11-27 |

@@ -8,8 +8,8 @@
 
 - **Nature** · [Transcription from megabase-scale heterochromatin generates neural barcodes](https://doi.org/10.1038/s41586-026-11311-y) — _Buckley A et al._
 - **Nature** · [Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST](https://doi.org/10.1038/s41586-026-11287-9) — _Fatma S et al._
+- **Science** · [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) — _Rowland-Schaefer EG et al._
 - **Science** · [An engineered cohesion system reduces errors in aged mammalian eggs](https://doi.org/10.1126/science.aei5852) — _Webster A et al._
-- **Science** · [Counter-ion confinement reverses ion selectivity in subnanometer channels](https://doi.org/10.1126/science.aef1323) — _Sheng F et al._
 - **Cell** · [A shared interbacterial membrane underlies mycobacterial cording](https://doi.org/10.1016/j.cell.2026.11.002) — _Petersen M et al._
 - **Cell** · [Cardiomyocyte-derived circulating extracellular vesicles enable a non-invasive liquid biopsy of human myocardium](https://doi.org/10.1016/j.cell.2026.10.050) — _Gokulnath P et al._
 - **The New England Journal of Medicine** · [Dual-Target Adaptive Deep Brain Stimulation for Tourette Syndrome](https://europepmc.org/article/PMC/PMC13814373) — _Okun M et al._
@@ -123,10 +123,10 @@
 
 ## 🔬 Cell & Molecular Biology
 
+- 2026-11-29 · [Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency](https://www.biorxiv.org/content/10.64898/2026.11.27.769669v1)
 - 2026-11-28 · [First in, first folded: evolution of vectorial substrate folding by metazoan Hsp60/10](https://www.biorxiv.org/content/10.64898/2026.11.23.768786v1)
 - 2026-11-28 · [TNF inhibition reveals a reversible component of age-associated sinoatrial node dysfunction](https://www.biorxiv.org/content/10.64898/2026.11.24.768532v1)
 - 2026-11-28 · [Conformal Quadrature RF Coils with a Semi-open Architecture for 9.4 T Brain MRI from Mice to Macaques](https://www.biorxiv.org/content/10.64898/2026.11.26.769368v1)
-- 2026-11-28 · [Maillard reaction-derived furan aldehydes act as positive allosteric modulators of the calcium-sensing receptor CaSR](https://www.biorxiv.org/content/10.64898/2026.11.25.768246v2)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
@@ -159,10 +159,10 @@
 
 ## 🌿 Ecology & Evolution
 
+- 2026-11-29 · [Vulnerability segmentation across the fine root-to-leaf hydraulic pathway: Contrasting embolism resistance and dehydration dynamics in eight temperate tree species](https://www.biorxiv.org/content/10.64898/2026.11.27.769719v1)
 - 2026-11-28 · [The fate of social dilemmas under randomly fluctuating growth rates](https://www.biorxiv.org/content/10.64898/2026.11.26.769452v1)
 - 2026-11-28 · [Arabinogalactans provide the molecular basis of ice nucleation by plant pollen and spores](https://www.biorxiv.org/content/10.64898/2026.11.25.769183v1)
 - 2026-11-28 · [Diverse ecological pressures govern microbial heterogeneity across dark ocean ecosystems](https://www.biorxiv.org/content/10.64898/2026.11.22.767178v1)
-- 2026-11-28 · [Recovering the Impacts of Landscape Changes through the Demographic History of a Western Ghats Endemic Bird](https://www.biorxiv.org/content/10.64898/2026.11.24.768910v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 

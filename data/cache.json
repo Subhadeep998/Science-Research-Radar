@@ -53,6 +53,12 @@
   "Science": [
    {
     "date": "2026-11-26",
+    "title": "Advancing undergraduates' skills for communicating science with the public",
+    "link": "https://doi.org/10.1126/science.aee9867",
+    "who": "Rowland-Schaefer EG et al."
+   },
+   {
+    "date": "2026-11-26",
     "title": "An engineered cohesion system reduces errors in aged mammalian eggs",
     "link": "https://doi.org/10.1126/science.aei5852",
     "who": "Webster A et al."
@@ -68,12 +74,6 @@
     "title": "AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer",
     "link": "https://doi.org/10.1126/science.aei6252",
     "who": "Zhang H et al."
-   },
-   {
-    "date": "2026-11-26",
-    "title": "Advancing undergraduates' skills for communicating science with the public",
-    "link": "https://doi.org/10.1126/science.aee9867",
-    "who": "Rowland-Schaefer EG et al."
    },
    {
     "date": "2026-11-26",
@@ -1098,6 +1098,12 @@
   ],
   "cell-molecular": [
    {
+    "date": "2026-11-29",
+    "title": "Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.11.27.769669v1",
+    "who": "Delgado, A. et al."
+   },
+   {
     "date": "2026-11-28",
     "title": "First in, first folded: evolution of vectorial substrate folding by metazoan Hsp60/10",
     "link": "https://www.biorxiv.org/content/10.64898/2026.11.23.768786v1",
@@ -1162,12 +1168,6 @@
     "title": "Emergent particle collection by cyanobacteria through gliding motility and filament buckling",
     "link": "https://www.biorxiv.org/content/10.64898/2026.04.28.721293v4",
     "who": "Poon, R. et al."
-   },
-   {
-    "date": "2026-11-27",
-    "title": "NAD(P)H-FLIM reveals spatial and temporal epithelial metabolic heterogeneity in live intestinal organoids",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.11.25.769250v1",
-    "who": "Zhou, H. et al."
    }
   ],
   "microbes-immunity": [
@@ -1394,6 +1394,12 @@
   ],
   "ecology-evolution": [
    {
+    "date": "2026-11-29",
+    "title": "Vulnerability segmentation across the fine root-to-leaf hydraulic pathway: Contrasting embolism resistance and dehydration dynamics in eight temperate tree species",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.11.27.769719v1",
+    "who": "Geuchen, F. et al."
+   },
+   {
     "date": "2026-11-28",
     "title": "The fate of social dilemmas under randomly fluctuating growth rates",
     "link": "https://www.biorxiv.org/content/10.64898/2026.11.26.769452v1",
@@ -1454,16 +1460,10 @@
     "who": "Mohammadi Bazargani, M. et al."
    },
    {
-    "date": "2026-11-27",
-    "title": "Haplotype-resolved genome assemblies and population resequencing reveal no evidence for genetic sex determination in the dioecious conifer Taxus baccata",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.02.27.708407v3",
-    "who": "Bross, D. et al."
-   },
-   {
-    "date": "2026-11-27",
-    "title": "Heatwaves rescue a mosquito host from parasitism across a large geographic gradient",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.06.26.734620v2",
-    "who": "Farner, J. E. et al."
+    "date": "2026-11-28",
+    "title": "Predicting optimal pollinator visitation rates to crops using simple mechanistic models",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.11.28.769547v1",
+    "who": "Bartomeus, I. et al."
    }
   ],
   "medicine": [

@@ -21,10 +21,10 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-11-26 | [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) | Rowland-Schaefer EG et al. |
 | 2026-11-26 | [An engineered cohesion system reduces errors in aged mammalian eggs](https://doi.org/10.1126/science.aei5852) | Webster A et al. |
 | 2026-11-26 | [Counter-ion confinement reverses ion selectivity in subnanometer channels](https://doi.org/10.1126/science.aef1323) | Sheng F et al. |
 | 2026-11-26 | [AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer](https://doi.org/10.1126/science.aei6252) | Zhang H et al. |
-| 2026-11-26 | [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) | Rowland-Schaefer EG et al. |
 | 2026-11-26 | [The original researchers would like a wordResearch: A Manifesto Peter N. Miller Princeton University Press, 2026. 256 pp](https://doi.org/10.1126/science.aej2312) | Hyde B. |
 | 2026-11-26 | [Priming of AGO2 by type I interferons balances inflammation and antiviral immunity](https://doi.org/10.1126/science.adx9551) | Ren Y et al. |
 | 2026-11-26 | [Mechanisms of nucleosome disruption shape epigenetic inheritance pathway choice](https://doi.org/10.1126/science.aek0813) | Willhoft O et al. |
