@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-26 | [ForSCF: Portable Multicore and Multi-GPU Fock Builds for Electronic Structure Calculations](https://arxiv.org/abs/2611.36062v1) | Miguel Alonso Mediavilla et al. |
-| 2026-11-26 | [Beyond the Well-Mixed Smoluchowski Kinetics: Patterns Set Cluster Size in Mixtures of Attracting Particles](https://arxiv.org/abs/2611.35946v1) | Manuel Dedola et al. |
-| 2026-11-26 | [The Biophysics of Cancer-Microbe Interfaces: Current Understanding and Open Frontiers](https://arxiv.org/abs/2611.35935v1) | Juan Pablo Carmona-Almazán et al. |
-| 2026-11-26 | [Overlap-induced orbital polarization and its effect on NaHe excimer dipole moment](https://arxiv.org/abs/2611.35902v1) | Ilya O. Glebov et al. |
-| 2026-11-26 | [Beyond optical-field calculations: Experimental calibration of excitation density in microcavities](https://arxiv.org/abs/2611.35880v1) | Yanmei He et al. |
-| 2026-11-26 | [Pattern formation in superconductive vortex systems: two-phase gas-crystal region](https://arxiv.org/abs/2611.35748v1) | Yu. D. Fomin et al. |
-| 2026-11-26 | [Nanoscale two-component structural relaxation in the fragile metallic glass Pd$_{42.5}$Ni$_{7.5}$Cu$_{30}$P$_{20}$ revealed by five-dimensional scanning transmission electron microscopy](https://arxiv.org/abs/2611.35661v1) | Katsuaki Nakazawa et al. |
-| 2026-11-26 | [A Solid-Solid Phase Transition Reverses Carrier Selectivity in the Molecular Crystal Electrolyte (Adpn)$_2$LiI](https://arxiv.org/abs/2611.35418v1) | Shujit Chandra Paul et al. |
-| 2026-11-25 | [Breaking the symmetry of collective enhancements in ensembles of emitters](https://arxiv.org/abs/2611.35329v1) | Francesco Campaioli et al. |
-| 2026-11-25 | [Exponent parameter and intrinsic wave-vector cutoff in the ideal time-convolutionless mode-coupling theory of hard spheres](https://arxiv.org/abs/2611.35322v1) | Yuto Kimura |
-| 2026-11-25 | [Stealthy Hyperuniform Collagen Arrays Impart Structural Color to Bird Skin](https://arxiv.org/abs/2611.35255v1) | Allison Culbert et al. |
-| 2026-11-25 | [Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations](https://arxiv.org/abs/2611.35224v1) | Christian Venturella et al. |
+| 2026-11-27 | [El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes](https://arxiv.org/abs/2611.37922v1) | Ignacio Gustin et al. |
+| 2026-11-27 | [Fimbriation alters bacterial colony morphogenesis in polymeric environments](https://arxiv.org/abs/2611.37872v1) | Udayanidhi Ramesh Kumar et al. |
+| 2026-11-27 | [Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes](https://arxiv.org/abs/2611.37847v1) | Abibat Adekoya-Olowofela et al. |
+| 2026-11-27 | [Embedding nuclear Hamiltonians and molecules on quantum annealers](https://arxiv.org/abs/2611.37815v1) | Emanuele Costa et al. |
+| 2026-11-27 | [Frequency-Controlled Penetration and Scattering of Driven Particles at Obstacle Lattices](https://arxiv.org/abs/2611.37791v1) | Galor Geva et al. |
+| 2026-11-27 | [Local conditional information in anomalous diffusion beyond second-order statistics: A masked generative measurement](https://arxiv.org/abs/2611.37503v1) | Yu Zhang et al. |
+| 2026-11-27 | [Network Formation in Dairy Gels Revealed with Time-Resolved Very Small-Angle Neutron Scattering](https://arxiv.org/abs/2611.37482v1) | Tianhao Ge et al. |
+| 2026-11-27 | [Shape Asymmetry Turns Curved Flows and Orienting Fields into Versatile Tools for Microswimmer Sorting, Trapping, and Phase Control](https://arxiv.org/abs/2611.37456v1) | Derek C. Gomes et al. |
+| 2026-11-27 | [Molecular Anisotropy and Electron-Momentum Distributions from Randomly Oriented Molecules](https://arxiv.org/abs/2611.37393v1) | Hiroyuki Yamase |
+| 2026-11-27 | [Potential energy curves and transition dipole moments of I$_2$, I$_2^+$ and I$_2^-$: visible absorption spectroscopy](https://arxiv.org/abs/2611.37372v1) | Sylvain Badin et al. |
+| 2026-11-27 | [Thermocontrolled drug uptake and release by a microgel via mesoscale simulations](https://arxiv.org/abs/2611.37310v1) | Ostap Kalyuzhnyi et al. |
+| 2026-11-27 | [The effect of the microgel internal structure on its adsorbing abilities: the DPD simulation study](https://arxiv.org/abs/2611.37212v1) | Ostap Kalyuzhnyi et al. |

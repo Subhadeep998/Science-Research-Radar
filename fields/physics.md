@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-26 | [Accretion onto BNG stars](https://arxiv.org/abs/2611.36093v1) | Florin Manea et al. |
-| 2026-11-26 | [Configurational entropy, thermodynamic instability and phase transitions in holographic QCD](https://arxiv.org/abs/2611.36083v1) | Octavio C. Junqueira et al. |
-| 2026-11-26 | [An unchanged null ray with anisotropic tidal dynamics in Lorentz-violating Schwarzschild optics](https://arxiv.org/abs/2611.36082v1) | Edilberto O. Silva et al. |
-| 2026-11-26 | [Trilepton signatures of heavy neutrinos in left-right symmetric models with inverse seesaw](https://arxiv.org/abs/2611.36065v1) | Tanumoy Mandal et al. |
-| 2026-11-26 | [The multi-wavelength evolution of the Luminous Red Nova AT2021aess](https://arxiv.org/abs/2611.36057v1) | F. Guidolin et al. |
-| 2026-11-26 | [So Happy Together: Einstein Telescope and Cosmic Explorer can search for both compact binary and stochastic background signals](https://arxiv.org/abs/2611.36046v1) | Michael Ebersold et al. |
-| 2026-11-26 | [Warm Inflation with Environmental Backreaction from Schwinger--Keldysh Effective Field Theory](https://arxiv.org/abs/2611.35959v1) | Kanji Nishii et al. |
-| 2026-11-26 | [Joint Inference of Strongly Lensed Gravitational Waves and Electromagnetic Strong-Lensing Systems](https://arxiv.org/abs/2611.35893v1) | Qiyuan Yang et al. |
-| 2026-11-26 | [Instanton versus Renormalon Dominance in the Large-Order Behavior of $O(N)$-Symmetric $φ^4$ Theory](https://arxiv.org/abs/2611.35873v1) | Abouzeid M. Shalaby |
-| 2026-11-26 | [Fermionic anomalies in 1+1 dimensions from a categorical point of view](https://arxiv.org/abs/2611.35862v1) | Kotaro Kawasumi et al. |
-| 2026-11-26 | [Gravitational form factors of pions in V-QCD](https://arxiv.org/abs/2611.35855v1) | Antti Hippeläinen et al. |
-| 2026-11-26 | [CMB Circular Polarization from Photon-Dark Photon Scattering](https://arxiv.org/abs/2611.35843v1) | Fatemeh Masoumi Jahromi et al. |
+| 2026-11-27 | [New Axion-Induced Effects in Mechanical Quantum Sensors](https://arxiv.org/abs/2611.37959v1) | Louis Hamaide et al. |
+| 2026-11-27 | [Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope](https://arxiv.org/abs/2611.37949v1) | Giovanni Antinozzi et al. |
+| 2026-11-27 | [Entanglement oscillations from flavour coherence](https://arxiv.org/abs/2611.37937v1) | J. A. Aguilar-Saavedra et al. |
+| 2026-11-27 | [A Quantum Duality for Grokking Transformers](https://arxiv.org/abs/2611.37934v1) | Yu-An Chen et al. |
+| 2026-11-27 | [A muon matter potential tightens nucleosynthesis bounds on lepton flavor asymmetries](https://arxiv.org/abs/2611.37933v1) | Van Que Tran |
+| 2026-11-27 | [Jacobi flavor symmetry from the Siegel boundary](https://arxiv.org/abs/2611.37924v1) | Xiang-Gan Liu |
+| 2026-11-27 | [Explicit bounds in elliptic Calabi-Yau threefolds: dialogues between physics and geometry](https://arxiv.org/abs/2611.37923v1) | Seung-Joo Lee |
+| 2026-11-27 | [Non-planar quark loops lower the odderon branch point of Bartels, Lipatov and Vacca at next-to-leading order and fixed coupling](https://arxiv.org/abs/2611.37918v1) | Alex Prygarin et al. |
+| 2026-11-27 | [How the nonequilibrium initial stages influence medium-induced radiation](https://arxiv.org/abs/2611.37902v1) | Florian Lindenbauer |
+| 2026-11-27 | [Bayesian reconstruction of pixelated generalized parton distributions](https://arxiv.org/abs/2611.37868v1) | Zhite Yu et al. |
+| 2026-11-27 | [W-symmetries, anomalies and heterotic backgrounds with $G_2$ holonomy](https://arxiv.org/abs/2611.37865v1) | Loukas Grimanellis |
+| 2026-11-27 | [From A to B: Amplitudes for Bound Observables](https://arxiv.org/abs/2611.37852v1) | Majed Khalaf et al. |

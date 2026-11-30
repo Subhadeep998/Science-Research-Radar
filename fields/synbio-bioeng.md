@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-11-30 | [An RNA-guided genome editing tool for mammalian cells and embryos: Universal CRNA-guided GE AssemblY (UCAY) system](https://www.biorxiv.org/content/10.64898/2026.11.26.769381v1) | Nguyen, S. T. et al. |
+| 2026-11-30 | [Steric bulk at one position of a tight junction modulator switches the kinetic step governing angulin paralog selectivity](https://www.biorxiv.org/content/10.64898/2026.11.26.769419v1) | Kuzu, T. et al. |
+| 2026-11-30 | [Development of a 3D-printed Polymeric Heart Valve Structures: From Material Screening to Valve Prototype Evaluation](https://www.biorxiv.org/content/10.64898/2026.11.23.768508v1) | Saadi, M. et al. |
+| 2026-11-30 | [Comparative Transcriptomic Analysis of a Kluyveromyces marxianus Chassis Expressing Heterologous Proteins with Different Expression Efficiencies](https://www.biorxiv.org/content/10.64898/2026.11.26.769105v1) | zhao, w. et al. |
+| 2026-11-30 | [Integration with a toehold switch expands the dynamic range of a transcription factor-based whole-cell pyruvate biosensor](https://www.biorxiv.org/content/10.64898/2026.11.26.769166v1) | Gao, Z. et al. |
+| 2026-11-30 | [Hydrogel chemistry modulates mesenchymal stromal cell outgrowth and cytokine secretion profile](https://www.biorxiv.org/content/10.64898/2026.11.26.769272v1) | Chen, W. et al. |
+| 2026-11-30 | [Language Model Exploration and Survival Behavior Under Offline Replay of Organoid Neural Signals: A Paired Controlled Study Using Matched Seeds](https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1) | Chen, H. et al. |
+| 2026-11-30 | [Electrical stimulation enhances carbon tetrachloride removal in a simulated wetland and groundwater interaction zone](https://www.biorxiv.org/content/10.64898/2026.11.26.768792v1) | Chen, X. et al. |
+| 2026-11-30 | [A Pilot Study: Light-Based Estimation of Dim-Light Melatonin Onset Using a Wrist-Worn Illuminance Sensor](https://www.biorxiv.org/content/10.64898/2026.11.26.769519v1) | Shimura, A. et al. |
+| 2026-11-30 | [Interpretable Machine Learning-Assisted Analysis of Spatial and Temporal Drug Responses in a Multilayer Paper-Supported 3D Tumor Model](https://www.biorxiv.org/content/10.64898/2026.11.27.769630v1) | Kumar, A. et al. |
+| 2026-11-30 | [Mucin methacryloyl (MuMA) based hydrogels: tunable features for tissue engineering and drug release control](https://www.biorxiv.org/content/10.64898/2026.11.22.768418v1) | Khalil, E. et al. |
 | 2026-11-29 | [Rapid Validation of AI-designed Drugs via 384-channel Parallel Kinetic Analysis in an Autonomous Laboratory](https://www.biorxiv.org/content/10.64898/2026.11.28.769932v1) | Huang, L. et al. |
-| 2026-11-28 | [Microstructural Analysis of Language Pathways Development in Term Neonates](https://www.biorxiv.org/content/10.64898/2026.11.23.767641v1) | Kazemi, A. et al. |
-| 2026-11-28 | [Age and Visual Contrast Affect Walking Stability on Winding Paths](https://www.biorxiv.org/content/10.64898/2026.11.17.767409v1) | Dingwell, J. B. et al. |
-| 2026-11-28 | [Evaluation of an Instrumented Helmet for Measurement of Orthosis-Head Interface Forces in Pediatric Craniosynostosis](https://www.biorxiv.org/content/10.64898/2026.11.20.767636v1) | Colakoglu, A. A. et al. |
-| 2026-11-28 | [Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders](https://www.biorxiv.org/content/10.64898/2026.11.22.768393v1) | Bandi, C. K. et al. |
-| 2026-11-28 | [Subcellular multiomic profiling with SPACE-immune reveals divergent immune activation states and intracellular signaling of PBMCs](https://www.biorxiv.org/content/10.64898/2026.11.25.769295v1) | Cui, Y. et al. |
-| 2026-11-28 | [Mucin-laden PLGA nanoparticles inhibit neutrophil extracellular trap formation](https://www.biorxiv.org/content/10.64898/2026.11.20.766221v1) | Boboltz, A. et al. |
-| 2026-11-28 | [How Healthy Older Adults Walk on Winding Paths with Different Visual Contrasts](https://www.biorxiv.org/content/10.64898/2026.11.13.765168v1) | Overby, S. E. et al. |
-| 2026-11-28 | [Advancing bronchial tissue engineering: 3D Bioprinting of a Human Bronchial Model Integrating Stromal and Airway Epithelial Compartments](https://www.biorxiv.org/content/10.64898/2026.11.27.768368v1) | carre, a. et al. |
-| 2026-11-27 | [A One-Year In Vivo Study of a Braided Pure Molybdenum Stent: Favorable Biocompatibility and the Critical Challenge of Vascular Biomechanics](https://www.biorxiv.org/content/10.64898/2026.11.22.766907v3) | Zhang, F. et al. |
-| 2026-11-27 | [Scalable direct mapping of signal-transduction dynamics using protein-assembly recorders](https://www.biorxiv.org/content/10.64898/2026.11.25.769157v1) | Song, C. W. et al. |
-| 2026-11-27 | [Transient mRNA-LNP Delivery of the Tardigrade Protein Dsup Protects Airway Epithelium from Bleomycin-Induced Injury](https://www.biorxiv.org/content/10.64898/2026.11.25.769277v1) | Sutton, I. C. et al. |

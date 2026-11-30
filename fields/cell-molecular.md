@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-29 | [Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency](https://www.biorxiv.org/content/10.64898/2026.11.27.769669v1) | Delgado, A. et al. |
-| 2026-11-29 | [A Substrate-Responsive Catalytic Gate for Peptide Ligation](https://www.biorxiv.org/content/10.64898/2026.11.29.769881v1) | Qi, S. et al. |
-| 2026-11-29 | [Advancement of a Small Molecule Assembly Modulator Chemical Series as a Novel Cancer Chemotherapeutic](https://www.biorxiv.org/content/10.1101/2025.02.28.640839v4) | Lingappa, A. F. et al. |
-| 2026-11-29 | [piRNAs from Y chromosomal protein coding, noncoding and endogenous retrovirus homologous repeat families regulate autosomal gene expression in mouse testis](https://www.biorxiv.org/content/10.64898/2026.06.23.733120v2) | Jesudasan, R. A. et al. |
-| 2026-11-28 | [First in, first folded: evolution of vectorial substrate folding by metazoan Hsp60/10](https://www.biorxiv.org/content/10.64898/2026.11.23.768786v1) | Kochar, M. et al. |
-| 2026-11-28 | [TNF inhibition reveals a reversible component of age-associated sinoatrial node dysfunction](https://www.biorxiv.org/content/10.64898/2026.11.24.768532v1) | Moore, S. L. et al. |
-| 2026-11-28 | [Conformal Quadrature RF Coils with a Semi-open Architecture for 9.4 T Brain MRI from Mice to Macaques](https://www.biorxiv.org/content/10.64898/2026.11.26.769368v1) | Yang, H. et al. |
-| 2026-11-28 | [Maillard reaction-derived furan aldehydes act as positive allosteric modulators of the calcium-sensing receptor CaSR](https://www.biorxiv.org/content/10.64898/2026.11.25.768246v2) | Koizumi, H. et al. |
-| 2026-11-28 | [Selenoprotein biosynthesis couples ferroptosis defense to disulfidptosis tolerance](https://www.biorxiv.org/content/10.64898/2026.11.17.766756v1) | Moorthy, H. et al. |
-| 2026-11-28 | [Large oligomeric STOML3 rings scaffold mechanosensitive ion channels](https://www.biorxiv.org/content/10.64898/2026.11.23.768286v1) | Huang, A. T.-L. et al. |
-| 2026-11-28 | [Sample-derived cDNA guides broad host RNA depletion for in vivo pathogen transcriptomics](https://www.biorxiv.org/content/10.64898/2026.03.12.711445v2) | Doruk, T. et al. |
-| 2026-11-28 | [An RNA relay to signal mitochondrial defects across tissues at the cost of healthy aging](https://www.biorxiv.org/content/10.64898/2026.11.26.769611v1) | Ramos, C. et al. |
+| 2026-11-30 | [Engineered Peptides for Preventing Spy0128 Pilus Folding from Streptococcus pyogenes](https://www.biorxiv.org/content/10.64898/2026.11.26.769537v1) | Rivas Pardo, J. A. et al. |
+| 2026-11-30 | [Streptococcal nucleases and host-complement interactions](https://www.biorxiv.org/content/10.64898/2026.11.26.769382v1) | Andersson Bennig, I. et al. |
+| 2026-11-30 | [SERBP1 licenses activation of the integrated stress response at collided ribosomes](https://www.biorxiv.org/content/10.64898/2026.11.26.769417v1) | Ye, Z. et al. |
+| 2026-11-30 | [Dynamic regulation of MBNL1 dosage through a stress-responsive intronic polyadenylation pathway.](https://www.biorxiv.org/content/10.64898/2026.11.26.769111v1) | Taylor, K. et al. |
+| 2026-11-30 | [Zinc- and redox-dependent allosteric regulation of the Helicobacter pylori CemR transcription factor](https://www.biorxiv.org/content/10.64898/2026.11.26.769429v1) | Muraszko, J. et al. |
+| 2026-11-30 | [Targeting the XBP1 splice substrate redirects IRE1-mediated RNA processing without direct inhibition of IRE1](https://www.biorxiv.org/content/10.64898/2026.11.26.769414v1) | Wiech-Walow, a. et al. |
+| 2026-11-30 | [Determinants of accurate virus assembly: in vitro assembly of a complex icosahedral viral capsid](https://www.biorxiv.org/content/10.64898/2026.11.26.769398v1) | Glas, F. et al. |
+| 2026-11-30 | [Human intestinal organoids from spondyloarthritis, Crohns disease and healthy controls: an integrated workflow for expansion, biobanking, differentiation, and characterization](https://www.biorxiv.org/content/10.64898/2026.11.23.768531v1) | Natalello, G. et al. |
+| 2026-11-30 | [mTORC1 promotes P-body assembly to support selective translation of CDS-m6A mRNAs](https://www.biorxiv.org/content/10.64898/2026.11.26.769392v1) | Nakatsumi, H. et al. |
+| 2026-11-30 | [Orthogonal phenotyping from multiplex imaging across scales](https://www.biorxiv.org/content/10.64898/2026.11.26.767862v1) | Can, A. O. et al. |
+| 2026-11-30 | [Generalizable strategy for designing helical binders rigidly fused to large protein cages with disulfide bonds](https://www.biorxiv.org/content/10.64898/2026.11.26.769080v1) | Aguirre, R. et al. |
+| 2026-11-30 | [RNA-seq Analysis Identifies Host Pathways Linked to Polyphosphate-Mediated Macrophage Dysfunction](https://www.biorxiv.org/content/10.64898/2026.11.25.769283v1) | Tennakoon, A. et al. |

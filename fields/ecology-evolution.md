@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-29 | [Vulnerability segmentation across the fine root-to-leaf hydraulic pathway: Contrasting embolism resistance and dehydration dynamics in eight temperate tree species](https://www.biorxiv.org/content/10.64898/2026.11.27.769719v1) | Geuchen, F. et al. |
-| 2026-11-29 | [Seeding paradise: germination ecophysiology of Xyris paradisiaca Wand. (Xyridaceae), an endangered endemic species from Central Brazil](https://www.biorxiv.org/content/10.64898/2026.09.24.754203v3) | Ordonez-Parra, C. A. et al. |
-| 2026-11-29 | [Divergence of TOR and AMPK regulators across 210 eukaryotes predicts a dispensable TOR in *Toxoplasma gondii*](https://www.biorxiv.org/content/10.64898/2026.09.26.754375v2) | Patwardhan, A. et al. |
-| 2026-11-28 | [The fate of social dilemmas under randomly fluctuating growth rates](https://www.biorxiv.org/content/10.64898/2026.11.26.769452v1) | Babajanyan, S. et al. |
-| 2026-11-28 | [Arabinogalactans provide the molecular basis of ice nucleation by plant pollen and spores](https://www.biorxiv.org/content/10.64898/2026.11.25.769183v1) | Kinney, N. L. H. et al. |
-| 2026-11-28 | [Diverse ecological pressures govern microbial heterogeneity across dark ocean ecosystems](https://www.biorxiv.org/content/10.64898/2026.11.22.767178v1) | Klier, K. M. et al. |
-| 2026-11-28 | [Recovering the Impacts of Landscape Changes through the Demographic History of a Western Ghats Endemic Bird](https://www.biorxiv.org/content/10.64898/2026.11.24.768910v1) | Rayis, T. R. et al. |
-| 2026-11-28 | [PhyloRender: an interactive and agent-ready package for reproducible phylogenetic visualization](https://www.biorxiv.org/content/10.64898/2026.11.25.769218v1) | He, J. et al. |
-| 2026-11-28 | [Drivers of intraspecies mitochondrial genome evolution revealed by deep population sequencing of a major fungal wheat pathogen](https://www.biorxiv.org/content/10.64898/2026.11.27.769689v1) | Skakov, I. et al. |
-| 2026-11-28 | [Comparative Chloroplast Genomics of Henbit (Lamium amplexicaule) Reveals Diagnostic Plastid Markers in Lamium.](https://www.biorxiv.org/content/10.64898/2026.11.25.769096v1) | Wheeler, R. M. et al. |
-| 2026-11-28 | [A Method to Correct Internal Standard Normalization Errors in Sequencing Data](https://www.biorxiv.org/content/10.64898/2026.11.23.768725v1) | Graham, R. et al. |
-| 2026-11-28 | [How Reliable Are Reconstructions of Complex Polyploid Histories? A Benchmark of Phylogenetic Inference Methods](https://www.biorxiv.org/content/10.64898/2026.11.26.769415v1) | Ulanovski, T. et al. |
+| 2026-11-30 | [Integrated transcriptome-metabolome analysis reveals genotype-dependent temporal molecular signatures associated with grapevine susceptibility to Botrytis cinerea](https://www.biorxiv.org/content/10.64898/2026.11.26.766433v1) | Cuello, C. et al. |
+| 2026-11-30 | [Molecular basis of AvrRvi6 recognition and escape from Rvi6-mediated immunity](https://www.biorxiv.org/content/10.64898/2026.11.26.769449v1) | Benmamar, S. et al. |
+| 2026-11-30 | [EMS mutagenesis in Ulva compressa for rapid identification of candidate genes associated with ammonium uptake](https://www.biorxiv.org/content/10.64898/2026.11.26.769187v1) | Rosignoli, S. et al. |
+| 2026-11-30 | [Rapid, replicated field tissue collection for population-scale plant omics](https://www.biorxiv.org/content/10.64898/2026.11.28.769293v1) | Turkus, J. et al. |
+| 2026-11-30 | [Metatranscriptomic reanalysis reveals common and specific photosynthetic acclimation of cyanobacteria across diverse natural environments](https://www.biorxiv.org/content/10.64898/2026.11.26.769348v1) | Ogawa, T. et al. |
+| 2026-11-30 | [Toward urban dark earths: Biochar-compost improves soil chemistry and reshapes dispersal and selection in community assembly](https://www.biorxiv.org/content/10.64898/2026.11.26.769284v1) | Medina, N. et al. |
+| 2026-11-30 | [Resistance to Predation is Not Constrained by Growth-Defense Trade-Offs in Freshwater Bacterial Communities](https://www.biorxiv.org/content/10.64898/2026.11.26.769432v1) | Dahal, N. et al. |
+| 2026-11-30 | [Agricultural intensification alters bee community composition and functional diversity across tropical heterogeneous landscapes](https://www.biorxiv.org/content/10.64898/2026.11.26.769391v1) | Roy, D. et al. |
+| 2026-11-30 | [Tabular foundation models outperform Random Forests in predicting environmental variables from metabarcoding data.](https://www.biorxiv.org/content/10.64898/2026.11.26.769410v1) | Schröder, H. et al. |
+| 2026-11-30 | [Enzymatic stoichiometry is uncoupled with soil nutrient stoichiometry in highly-weathered Ferralsols across subtropical forests in China](https://www.biorxiv.org/content/10.64898/2026.11.23.768509v1) | Zhang, M. et al. |
+| 2026-11-30 | [Linking species coexistence mechanisms to biodiversity effects on productivity in multispecies communities under environmental variation](https://www.biorxiv.org/content/10.64898/2026.11.26.768821v1) | Liu, X. et al. |
+| 2026-11-30 | [Vertical in-flight wind selectivity enables substantial energy savings in a migratory bird](https://www.biorxiv.org/content/10.64898/2026.11.26.769459v1) | Priedniece, A. et al. |

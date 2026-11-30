@@ -21,10 +21,10 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-26 | [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) | Rowland-Schaefer EG et al. |
 | 2026-11-26 | [An engineered cohesion system reduces errors in aged mammalian eggs](https://doi.org/10.1126/science.aei5852) | Webster A et al. |
 | 2026-11-26 | [Counter-ion confinement reverses ion selectivity in subnanometer channels](https://doi.org/10.1126/science.aef1323) | Sheng F et al. |
 | 2026-11-26 | [AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer](https://doi.org/10.1126/science.aei6252) | Zhang H et al. |
+| 2026-11-26 | [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) | Rowland-Schaefer EG et al. |
 | 2026-11-26 | [The original researchers would like a wordResearch: A Manifesto Peter N. Miller Princeton University Press, 2026. 256 pp](https://doi.org/10.1126/science.aej2312) | Hyde B. |
 | 2026-11-26 | [Priming of AGO2 by type I interferons balances inflammation and antiviral immunity](https://doi.org/10.1126/science.adx9551) | Ren Y et al. |
 | 2026-11-26 | [Mechanisms of nucleosome disruption shape epigenetic inheritance pathway choice](https://doi.org/10.1126/science.aek0813) | Willhoft O et al. |
@@ -84,4 +84,4 @@ _The feed fills on the next daily run._
 | 2026-11-25 | [Design of ionic self-assembled monolayers suppressing proton release to mitigate proton-based degradation of perovskite solar cells](https://doi.org/10.1073/pnas.2622549123) | Tian S et al. |
 | 2026-11-25 | [Modulating chain conformations and hydrogen-bond dynamics at silica-rubber interfaces for enhanced energy dissipation in composites](https://doi.org/10.1073/pnas.2619821123) | Huang L et al. |
 | 2026-11-25 | [Temperature-dependent kinetic isotope effects in methane reactions with OH and Cl reshape atmospheric sink fractionation](https://doi.org/10.1073/pnas.2520978123) | Mikkelsen MK et al. |
-| 2026-11-25 | [Reply to Tasistro-Hart et al.: Snowball limit cycles are common in carbon cycle models and a viable explanation for the Sturtian](https://doi.org/10.1073/pnas.2636029123) | Minsky C et al. |
+| 2026-11-25 | [Reply to Hashimoto: Target of ketamine remains the NMDA receptor](https://doi.org/10.1073/pnas.2630325123) | Malinow R. |

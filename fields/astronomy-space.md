@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-26 | [The multi-wavelength evolution of the Luminous Red Nova AT2021aess](https://arxiv.org/abs/2611.36057v1) | F. Guidolin et al. |
-| 2026-11-26 | [So Happy Together: Einstein Telescope and Cosmic Explorer can search for both compact binary and stochastic background signals](https://arxiv.org/abs/2611.36046v1) | Michael Ebersold et al. |
-| 2026-11-26 | [Euclid: Data Release 1 (DR1) -- A deep near-infrared search for low-mass and substellar companions to white dwarfs](https://arxiv.org/abs/2611.36036v1) | X. Pérez-Couto et al. |
-| 2026-11-26 | [Can integrated photometry and large-scale environment constrain the formation of polar rings in galaxies?](https://arxiv.org/abs/2611.36005v1) | O. V. Kompaniiets et al. |
-| 2026-11-26 | [ALOHA IRDCs molecular line follow-up: II. Multi-tracer infall profile parameters](https://arxiv.org/abs/2611.36002v1) | Jinjin Xie et al. |
-| 2026-11-26 | [Global Disc Simulations of the Magnetorotational Instability using Smoothed Particle Magnetohydrodynamics](https://arxiv.org/abs/2611.35984v1) | Jacksen Narvaez Coral et al. |
-| 2026-11-26 | [Gas accretion onto giant planets in gravitationally unstable protoplanetary discs: The importance of radiative feedback](https://arxiv.org/abs/2611.35980v1) | Hans Lee et al. |
-| 2026-11-26 | [StiXpert: AI-assisted knowledge discovery and data analysis for solar physics](https://arxiv.org/abs/2611.35960v1) | Hualin Xiao |
-| 2026-11-26 | [Warm Inflation with Environmental Backreaction from Schwinger--Keldysh Effective Field Theory](https://arxiv.org/abs/2611.35959v1) | Kanji Nishii et al. |
-| 2026-11-26 | [Helicity fluctuations in the mean-field dynamo model](https://arxiv.org/abs/2611.35957v1) | E. V. Yushkov et al. |
-| 2026-11-26 | [Radiative GRMHD simulations of super-Eddington accretion on neutron stars, ultra-compact stars, and black holes](https://arxiv.org/abs/2611.35953v1) | Fatemeh Kayanikhoo et al. |
-| 2026-11-26 | [The Complex Star-Forming Disk of M83: Mass Assembly and Chemical Evolution](https://arxiv.org/abs/2611.35940v1) | Xiaoyu Kang et al. |
+| 2026-11-27 | [Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope](https://arxiv.org/abs/2611.37949v1) | Giovanni Antinozzi et al. |
+| 2026-11-27 | [Normalized Polarization Gradients and Other Measures of the Rotation Measure Spectrum](https://arxiv.org/abs/2611.37944v1) | Aliaksandr Melnichenka et al. |
+| 2026-11-27 | [Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations](https://arxiv.org/abs/2611.37940v1) | Leena Iwamoto et al. |
+| 2026-11-27 | [Simulation-based forward modelling of the ACT thermal Sunyaev-Zel'dovich profile around DESI luminous red galaxies](https://arxiv.org/abs/2611.37935v1) | Alicja Brzezowska et al. |
+| 2026-11-27 | [Constraining the end of reionization with high-order Lyman-series absorption](https://arxiv.org/abs/2611.37928v1) | Seyedazim Hashemi et al. |
+| 2026-11-27 | [Polarization Directions in Turbulence with Coincident Emission and Faraday Rotation](https://arxiv.org/abs/2611.37925v1) | Aliaksandr Melnichenka et al. |
+| 2026-11-27 | [DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas](https://arxiv.org/abs/2611.37914v1) | Fan Zou et al. |
+| 2026-11-27 | [Heartbeat binary catalog identified via convolutional neural networks](https://arxiv.org/abs/2611.37910v1) | Georgia Kalapotharakou et al. |
+| 2026-11-27 | [From Dense Cores to Young Stars: The Ages, Velocities, and Dynamics of $ρ$ Ophiuchi](https://arxiv.org/abs/2611.37900v1) | Sharone E. Abhilash et al. |
+| 2026-11-27 | [The tightest binary post-AGB star](https://arxiv.org/abs/2611.37897v1) | Ricardo Salinas et al. |
+| 2026-11-27 | [Multimessenger probes of the galactic to extragalactic cosmic-ray transition](https://arxiv.org/abs/2611.37878v1) | Clément Prévotat et al. |
+| 2026-11-27 | [Distance-based classification of samples of unequal sensitivity can recover the signal-to-noise ratio instead of the physics](https://arxiv.org/abs/2611.37873v1) | D. Vohl |

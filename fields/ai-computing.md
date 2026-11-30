@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-26 | [Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)](https://arxiv.org/abs/2611.35556v1) | Edward Eichhorn et al. |
-| 2026-11-26 | [Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning](https://arxiv.org/abs/2611.35555v1) | Akash Das et al. |
-| 2026-11-26 | [Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs](https://arxiv.org/abs/2611.35551v1) | Feng Wang et al. |
-| 2026-11-26 | [Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies](https://arxiv.org/abs/2611.35547v1) | Akash Das et al. |
-| 2026-11-26 | [EnzDecomp: Disentangling background reactivity from active-site selectivity in enzyme screens](https://arxiv.org/abs/2611.35545v1) | Maohua Xu et al. |
-| 2026-11-26 | [Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability](https://arxiv.org/abs/2611.35539v1) | Shun Yoshizawa et al. |
-| 2026-11-26 | [SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches](https://arxiv.org/abs/2611.35534v1) | Minsub Kim et al. |
-| 2026-11-26 | [Endogenous Forgetting in RL Post-Training](https://arxiv.org/abs/2611.35529v1) | Jingyan Shen et al. |
-| 2026-11-26 | [Pessimistic-Behavior / Greedy-Target Q-Learning against Adversarial State Perturbations](https://arxiv.org/abs/2611.35520v1) | Adithya Venkatesh et al. |
-| 2026-11-26 | [MapSelect: Mapping Preservation and Adapter Selection for Continual Multimodal Instruction Tuning](https://arxiv.org/abs/2611.35519v1) | Qian Feng et al. |
-| 2026-11-26 | [Universal scaling law](https://arxiv.org/abs/2611.35517v1) | Zhiqi Bu et al. |
-| 2026-11-26 | [Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies](https://arxiv.org/abs/2611.35515v1) | Rasmus Torp et al. |
+| 2026-11-27 | [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://arxiv.org/abs/2611.37957v1) | Sohee Yang et al. |
+| 2026-11-27 | [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](https://arxiv.org/abs/2611.37955v1) | Anqi Li et al. |
+| 2026-11-27 | [Local Matters: Calibration Requirements in Online Conformal Forecasting](https://arxiv.org/abs/2611.37953v1) | Manush Sanchela et al. |
+| 2026-11-27 | [Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952v1) | Lei Zhu et al. |
+| 2026-11-27 | [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](https://arxiv.org/abs/2611.37948v1) | Yaobo Liang et al. |
+| 2026-11-27 | [Agnostic Online Learning with Reliable Abstention](https://arxiv.org/abs/2611.37947v1) | Omar Montasser |
+| 2026-11-27 | [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://arxiv.org/abs/2611.37942v1) | Stephen Chung et al. |
+| 2026-11-27 | [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941v1) | Xiaoshen Han et al. |
+| 2026-11-27 | [What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?](https://arxiv.org/abs/2611.37938v1) | Nickolay Karlov et al. |
+| 2026-11-27 | [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936v1) | Robin Faro et al. |
+| 2026-11-27 | [A Quantum Duality for Grokking Transformers](https://arxiv.org/abs/2611.37934v1) | Yu-An Chen et al. |
+| 2026-11-27 | [Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image](https://arxiv.org/abs/2611.37929v1) | Congyi Fan et al. |

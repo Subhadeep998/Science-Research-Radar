@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-26 | [ForSCF: Portable Multicore and Multi-GPU Fock Builds for Electronic Structure Calculations](https://arxiv.org/abs/2611.36062v1) | Miguel Alonso Mediavilla et al. |
-| 2026-11-26 | [Violation of Bell Inequality with Time-Energy Entangled Photons over a 10.2 km Free-Space Link](https://arxiv.org/abs/2611.36053v1) | Lukas Bulla et al. |
-| 2026-11-26 | [Fermionization and Floquet dynamics of a voltage-biased Josephson junction coupled to a high-impedance transmission line](https://arxiv.org/abs/2611.36049v1) | Jérôme Estève |
-| 2026-11-26 | [Topological metamaterial platform for bosonic qubits](https://arxiv.org/abs/2611.36029v1) | D. O. Oriekhov et al. |
-| 2026-11-26 | [qSink: Hiding QEC Decoder Latency through Conditional-Correction Sinking](https://arxiv.org/abs/2611.36028v1) | Alessio Cicero et al. |
-| 2026-11-26 | [Emergent Dynamical Scale Invariance in Long-Range Quantum Spin Chains](https://arxiv.org/abs/2611.36025v1) | Xuhui Yao et al. |
-| 2026-11-26 | [Efficient maximization of the heralding probability of non-Gaussian state preparation](https://arxiv.org/abs/2611.36011v1) | Vojtěch Kuchař et al. |
-| 2026-11-26 | [Sample based Krylov diagonalization of the nuclear shell model on a superconducting quantum computer](https://arxiv.org/abs/2611.35955v1) | Andrey Kardashin et al. |
-| 2026-11-26 | [Solving Virtual Backbone Problems with Digitized Cyclic Annealing on Near-Term Quantum Computers](https://arxiv.org/abs/2611.35930v1) | Maxence Grandadam et al. |
-| 2026-11-26 | [Dynamical quantum phase transitions from relative negativity of Wigner function](https://arxiv.org/abs/2611.35918v1) | Daniel J. Nader et al. |
-| 2026-11-26 | [Steering toward $\mathbb{Z}_2$-symmetric states in monitored Clifford circuits with two-qubit feedback](https://arxiv.org/abs/2611.35879v1) | Yunsu Kim et al. |
-| 2026-11-26 | [Measurement-Induced Integer-to-Half-Integer Entanglement Criticality in Non-Interacting Fermions with Random Long-Range Hopping](https://arxiv.org/abs/2611.35878v1) | Can Yin |
+| 2026-11-27 | [Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers](https://arxiv.org/abs/2611.37950v1) | Thomas Barthel |
+| 2026-11-27 | [Entanglement oscillations from flavour coherence](https://arxiv.org/abs/2611.37937v1) | J. A. Aguilar-Saavedra et al. |
+| 2026-11-27 | [A Quantum Duality for Grokking Transformers](https://arxiv.org/abs/2611.37934v1) | Yu-An Chen et al. |
+| 2026-11-27 | [Weight-$6$ Generalized Bicycle Codes with Growing Dimension and Minimum Distance](https://arxiv.org/abs/2611.37930v1) | Thamadathil Aswanth et al. |
+| 2026-11-27 | [Facets and detection efficiency of prepare-and-measure correlations](https://arxiv.org/abs/2611.37926v1) | Emmanuel Zambrini Cruzeiro |
+| 2026-11-27 | [El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes](https://arxiv.org/abs/2611.37922v1) | Ignacio Gustin et al. |
+| 2026-11-27 | [Hybrid Entanglement Based Long Distance Quantum Communication using Thin Film Lithium Niobate Photonic Chip](https://arxiv.org/abs/2611.37921v1) | Sungeun Oh et al. |
+| 2026-11-27 | [Secret key cannot be repeated through jointly undistillable states](https://arxiv.org/abs/2611.37916v1) | Vjosa Blakaj et al. |
+| 2026-11-27 | [Generative Ising Models on a Quantum Annealer](https://arxiv.org/abs/2611.37899v1) | Nicolas Armando Cabrera Carpio et al. |
+| 2026-11-27 | [What a chaotic Floquet system remembers: Universal Krylov spread and an endpoint transition](https://arxiv.org/abs/2611.37895v1) | E. Medina-Guerra et al. |
+| 2026-11-27 | [How many settings can a tight Bell inequality require?](https://arxiv.org/abs/2611.37893v1) | Emmanuel Zambrini Cruzeiro et al. |
+| 2026-11-27 | [Product Formulae with Exponentially Improved Overhead](https://arxiv.org/abs/2611.37887v1) | Keisuke Murota et al. |

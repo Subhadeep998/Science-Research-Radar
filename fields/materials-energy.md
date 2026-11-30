@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-26 | [Magnetic phase evolution and Hall effect modulation in Cr-doped stoichiometric Mn$_{3}$Sn](https://arxiv.org/abs/2611.36015v1) | Padraig Maderson et al. |
-| 2026-11-26 | [High-Throughput First-Principles Screening of Unexplored $β$-MPnX Monolayers for Photocatalysis and Carrier Transport](https://arxiv.org/abs/2611.35976v1) | Md. Tanvir Ahmed et al. |
-| 2026-11-26 | [Reconstructing Non-Markovian Forces in Atomic Force Microscopy](https://arxiv.org/abs/2611.35974v1) | Sergio Santos |
-| 2026-11-26 | [Defect-induced topological interface states in rhombohedral graphite](https://arxiv.org/abs/2611.35971v1) | Matteo Moioli et al. |
-| 2026-11-26 | [High-Temperature Interfacial Antiferromagnetism in Graphene-Confined EuO/Co Heterostructures](https://arxiv.org/abs/2611.35967v1) | Matteo Jugovac et al. |
-| 2026-11-26 | [Band edges and d levels approaching GW accuracy at semilocal cost](https://arxiv.org/abs/2611.35958v1) | Ryo Nagai et al. |
-| 2026-11-26 | [Beyond the Well-Mixed Smoluchowski Kinetics: Patterns Set Cluster Size in Mixtures of Attracting Particles](https://arxiv.org/abs/2611.35946v1) | Manuel Dedola et al. |
-| 2026-11-26 | [Discovery of $5d$ transition metal ferromagnet $\mathrm{EuTaO}_3$ epitaxial films](https://arxiv.org/abs/2611.35924v1) | Hikaru Okuma et al. |
-| 2026-11-26 | [Inverse Design of Topological Interface and Corner States in Two-Dimensional Phononic Crystals via Deep Learning](https://arxiv.org/abs/2611.35784v1) | Xue-Qian Zhang et al. |
-| 2026-11-26 | [Sliding-Ferroelectric Switching of Valley Polarization and Layer-Locked Anomalous Valley Hall Effect](https://arxiv.org/abs/2611.35756v1) | Xue-Bing Peng et al. |
-| 2026-11-26 | [Coarse-to-Fine MOF Generation with Periodic U-DiT and Verifier-Guided Linker Editing](https://arxiv.org/abs/2611.35743v1) | Yuhan Li et al. |
-| 2026-11-26 | [Chiral Casimir-Polder Force from Chiral Anomaly in Weyl semimetals](https://arxiv.org/abs/2611.35739v1) | Liang Chen et al. |
+| 2026-11-27 | [Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes](https://arxiv.org/abs/2611.37847v1) | Abibat Adekoya-Olowofela et al. |
+| 2026-11-27 | [Na/Vacancy Ordering and Its Interplay with Phase Stability, Redox Chemistry, and Local Structure in Na$_x$V$_2$(PO$_4$)$_3$](https://arxiv.org/abs/2611.37776v1) | Stefan Schären et al. |
+| 2026-11-27 | [Electrostatics of homogeneous anisotropic dielectrics: Green's function, metric-adapted multipoles, and consequences for buried charges, surface probes and inclusions](https://arxiv.org/abs/2611.37739v1) | Joao Elias F. S. Rodrigues |
+| 2026-11-27 | [Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning](https://arxiv.org/abs/2611.37684v1) | Zhenhao Zhou et al. |
+| 2026-11-27 | [Magneto-optical spectroscopy of (In)GaSb/AlGaSb quantum dots](https://arxiv.org/abs/2611.37677v1) | Giulio Barbieri et al. |
+| 2026-11-27 | [Tracking exciton diffusion across distance and time in rubrene microcrystals](https://arxiv.org/abs/2611.37672v1) | Moha Naeimi et al. |
+| 2026-11-27 | [Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming](https://arxiv.org/abs/2611.37665v1) | Xiaoyun Yu et al. |
+| 2026-11-27 | [GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration](https://arxiv.org/abs/2611.37630v1) | Chengrui Xu et al. |
+| 2026-11-27 | [Nonlinear translational-gauge dynamics of acoustic Goldstone modes in crystals](https://arxiv.org/abs/2611.37537v1) | Marco Vallone |
+| 2026-11-27 | [Porous Silicon Microcavities Coupling Resonant Raman Enhancement with Light-Driven Biomolecular Redox Control](https://arxiv.org/abs/2611.37504v1) | Irina S. Kriukova et al. |
+| 2026-11-27 | [Roton-Based Unified Origin of Low-Temperature Anomalies in SrTiO$_3$](https://arxiv.org/abs/2611.37494v1) | Fernando Gómez-Ortiz et al. |
+| 2026-11-27 | [Interplay of Electronic Correlations and Magnetism in Two-Dimensional Lanthanides](https://arxiv.org/abs/2611.37449v1) | Alireza Shabani et al. |
