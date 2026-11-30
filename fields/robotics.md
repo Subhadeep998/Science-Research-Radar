@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-29
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-30
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-25 | [DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses](https://arxiv.org/abs/2611.34936v1) | Meenal Parakh et al. |
-| 2026-11-25 | [MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References](https://arxiv.org/abs/2611.34932v1) | Michael Baumgartner et al. |
-| 2026-11-25 | [One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](https://arxiv.org/abs/2611.34925v1) | Shuaijun Liu et al. |
-| 2026-11-25 | [Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation](https://arxiv.org/abs/2611.34915v1) | Sumukh Shrote et al. |
-| 2026-11-25 | [Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs](https://arxiv.org/abs/2611.34914v1) | Agelos Kratimenos et al. |
-| 2026-11-25 | [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884v1) | Yujia Zeng et al. |
-| 2026-11-25 | [RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies](https://arxiv.org/abs/2611.34864v1) | Insup Lee et al. |
-| 2026-11-25 | [BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding](https://arxiv.org/abs/2611.34862v1) | Tomas Hodan et al. |
-| 2026-11-25 | [Real2SimLab: A Unified Platform for Real-to-Simulation Transfer](https://arxiv.org/abs/2611.34849v1) | Yongchang Zhang et al. |
-| 2026-11-25 | [HOG-WAM: Improving Visual Robustness through Future Gradient Prediction](https://arxiv.org/abs/2611.34811v1) | Boxuan Dong et al. |
-| 2026-11-25 | [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778v1) | Yuxiang Lai et al. |
-| 2026-11-25 | [Anytime-Valid Sequential Verification for Sensing-Efficient Robot Navigation under Perception Uncertainty](https://arxiv.org/abs/2611.34764v1) | Saad Korchi et al. |
+| 2026-11-26 | [TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics](https://arxiv.org/abs/2611.36064v1) | Haibo Hu et al. |
+| 2026-11-26 | [GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation](https://arxiv.org/abs/2611.36051v1) | Changyu Liu et al. |
+| 2026-11-26 | [Speculative Action Generation for World Action Models](https://arxiv.org/abs/2611.36009v1) | Lingkun Xiu et al. |
+| 2026-11-26 | [Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981v1) | Yuchen Sun et al. |
+| 2026-11-26 | [NibbleFlow: Sign-Exponent-Mantissa Refinement for 4-Bit Optical Flow](https://arxiv.org/abs/2611.35978v1) | Xiao'ao Song et al. |
+| 2026-11-26 | [DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction](https://arxiv.org/abs/2611.35954v1) | Zhenyu Wei et al. |
+| 2026-11-26 | [EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934v1) | Hongwei Fan et al. |
+| 2026-11-26 | [Models Matter: Physical Interaction Effects Reveal the Necessary Model Structure for Reliable Contact-Rich Manipulation Learning](https://arxiv.org/abs/2611.35929v1) | Flroian Voigt et al. |
+| 2026-11-26 | [Scene-aware Navigation with Spatial Memory](https://arxiv.org/abs/2611.35914v1) | Huanhang Hu et al. |
+| 2026-11-26 | [Synchronize or Reveal: Planning for Ambiguous LiDAR Localization](https://arxiv.org/abs/2611.35907v1) | Vincent Katter et al. |
+| 2026-11-26 | [GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867v1) | Xiangyang Liu et al. |
+| 2026-11-26 | [Color Equivariant Representations Enable Illumination Robust Diffusion Policies](https://arxiv.org/abs/2611.35860v1) | Yulong Yang et al. |

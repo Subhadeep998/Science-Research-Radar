@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-11-29
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-11-30
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -35,16 +35,14 @@
 | Date | Paper | First author |
 |:--|:--|:--|
 | 2026-11-24 | [A shared interbacterial membrane underlies mycobacterial cording](https://doi.org/10.1016/j.cell.2026.11.002) | Petersen M et al. |
-| 2026-11-23 | [Cardiomyocyte-derived circulating extracellular vesicles enable a non-invasive liquid biopsy of human myocardium](https://doi.org/10.1016/j.cell.2026.10.050) | Gokulnath P et al. |
 | 2026-11-23 | [Fate patterns self-organize through the coupling of structures across cell and supracellular levels of organization](https://doi.org/10.1016/j.cell.2026.11.003) | Ko CS et al. |
+| 2026-11-23 | [Cardiomyocyte-derived circulating extracellular vesicles enable a non-invasive liquid biopsy of human myocardium](https://doi.org/10.1016/j.cell.2026.10.050) | Gokulnath P et al. |
 | 2026-11-23 | [Autoantibody origins in lupus and upon recurrence post CAR-T therapy](https://doi.org/10.1016/j.cell.2026.10.045) | Grenov A et al. |
 | 2026-11-23 | [Neural correlates of facial recognition in a social wasp](https://doi.org/10.1016/j.cell.2026.10.052) | Jernigan CM et al. |
 
 ## The New England Journal of Medicine
 
-| Date | Paper | First author |
-|:--|:--|:--|
-| 2026-11-26 | [Dual-Target Adaptive Deep Brain Stimulation for Tourette Syndrome](https://europepmc.org/article/PMC/PMC13814373) | Okun M et al. |
+_The feed fills on the next daily run._
 
 ## The Lancet
 

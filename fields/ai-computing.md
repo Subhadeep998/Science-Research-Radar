@@ -1,21 +1,21 @@
 # 🤖 AI & Computing
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-29
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-30
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-25 | [Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](https://arxiv.org/abs/2611.34942v1) | Yalin E. Sagduyu et al. |
-| 2026-11-25 | [Tokenisation is not in APX](https://arxiv.org/abs/2611.34938v1) | Violeta Kastreva et al. |
-| 2026-11-25 | [Can image generation help visual reasoning? An empirical study](https://arxiv.org/abs/2611.34935v1) | Xueyang Yu et al. |
-| 2026-11-25 | [Attack Policy Selection can Mislead Monitor Evaluators](https://arxiv.org/abs/2611.34934v1) | Charlie Griffin et al. |
-| 2026-11-25 | [A gene informed benchmark for BioScoring of pathology foundation models](https://arxiv.org/abs/2611.34930v1) | Paul Vilars et al. |
-| 2026-11-25 | [Diverse Alternative Reasoning Traces for Hard Math Problems](https://arxiv.org/abs/2611.34928v1) | Lukas Aichberger et al. |
-| 2026-11-25 | [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923v1) | Lianghui Zhu et al. |
-| 2026-11-25 | [$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents](https://arxiv.org/abs/2611.34920v1) | Qihao Lin et al. |
-| 2026-11-25 | [Enhancing Maritime Domain Awareness using Latent Space Representations](https://arxiv.org/abs/2611.34899v1) | Rikard Vinge et al. |
-| 2026-11-25 | [What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video](https://arxiv.org/abs/2611.34894v1) | Ziyue Peng et al. |
-| 2026-11-25 | [Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits](https://arxiv.org/abs/2611.34887v1) | Cristiano Landi et al. |
-| 2026-11-25 | [Stranger Things: When Objects Appear Without Their Typical Neighbors](https://arxiv.org/abs/2611.34881v1) | Siddhartha Gairola et al. |
+| 2026-11-26 | [Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)](https://arxiv.org/abs/2611.35556v1) | Edward Eichhorn et al. |
+| 2026-11-26 | [Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning](https://arxiv.org/abs/2611.35555v1) | Akash Das et al. |
+| 2026-11-26 | [Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs](https://arxiv.org/abs/2611.35551v1) | Feng Wang et al. |
+| 2026-11-26 | [Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies](https://arxiv.org/abs/2611.35547v1) | Akash Das et al. |
+| 2026-11-26 | [EnzDecomp: Disentangling background reactivity from active-site selectivity in enzyme screens](https://arxiv.org/abs/2611.35545v1) | Maohua Xu et al. |
+| 2026-11-26 | [Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability](https://arxiv.org/abs/2611.35539v1) | Shun Yoshizawa et al. |
+| 2026-11-26 | [SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches](https://arxiv.org/abs/2611.35534v1) | Minsub Kim et al. |
+| 2026-11-26 | [Endogenous Forgetting in RL Post-Training](https://arxiv.org/abs/2611.35529v1) | Jingyan Shen et al. |
+| 2026-11-26 | [Pessimistic-Behavior / Greedy-Target Q-Learning against Adversarial State Perturbations](https://arxiv.org/abs/2611.35520v1) | Adithya Venkatesh et al. |
+| 2026-11-26 | [MapSelect: Mapping Preservation and Adapter Selection for Continual Multimodal Instruction Tuning](https://arxiv.org/abs/2611.35519v1) | Qian Feng et al. |
+| 2026-11-26 | [Universal scaling law](https://arxiv.org/abs/2611.35517v1) | Zhiqi Bu et al. |
+| 2026-11-26 | [Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies](https://arxiv.org/abs/2611.35515v1) | Rasmus Torp et al. |
