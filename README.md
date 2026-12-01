@@ -30,9 +30,10 @@
 |:--|:--|:--|
 | **Nature** | [Transcription from megabase-scale heterochromatin generates neural barcodes](https://doi.org/10.1038/s41586-026-11311-y) | 2026-11-25 |
 | **Science** | [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) | 2026-11-26 |
-| **Cell** | [A shared interbacterial membrane underlies mycobacterial cording](https://doi.org/10.1016/j.cell.2026.11.002) | 2026-11-24 |
+| **Cell** | [An engineered probiotic synthesizes stercobilinogen for MASH therapy](https://doi.org/10.1016/j.cell.2026.11.007) | 2026-11-30 |
+| **The New England Journal of Medicine** | [The "Food Is Medicine" Movement - Historical Roots and Current Approaches](https://doi.org/10.1056/nejmp2612982) | 2026-11-28 |
 | **The Lancet** | [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) | 2026-12-01 |
-| **Nature Medicine** | [Wastewater sequencing enables scalable measles surveillance](https://doi.org/10.1038/s41591-026-04761-4) | 2026-11-27 |
+| **Nature Medicine** | [Preparing health systems for the next El Niño](https://doi.org/10.1038/s41591-026-04805-9) | 2026-11-30 |
 | **Nature Biotechnology** | [Modular mRNA-encoded helper proteins enhance DNA delivery](https://doi.org/10.1038/s41587-026-03351-6) | 2026-11-24 |
 | **PNAS** | [A sweeping twist defect as a topological flagellum that enhances colloid translation](https://doi.org/10.1073/pnas.2618414123) | 2026-11-25 |
 

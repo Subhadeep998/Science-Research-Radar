@@ -10,11 +10,14 @@
 - **Nature** · [Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST](https://doi.org/10.1038/s41586-026-11287-9) — _Fatma S et al._
 - **Science** · [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) — _Rowland-Schaefer EG et al._
 - **Science** · [An engineered cohesion system reduces errors in aged mammalian eggs](https://doi.org/10.1126/science.aei5852) — _Webster A et al._
-- **Cell** · [A shared interbacterial membrane underlies mycobacterial cording](https://doi.org/10.1016/j.cell.2026.11.002) — _Petersen M et al._
+- **Cell** · [An engineered probiotic synthesizes stercobilinogen for MASH therapy](https://doi.org/10.1016/j.cell.2026.11.007) — _Zhuo Y et al._
+- **Cell** · [Gut microbial enzyme activity reveals MASH-protective metabolites](https://doi.org/10.1016/j.cell.2026.11.008) — _Zhang Z et al._
+- **The New England Journal of Medicine** · [The "Food Is Medicine" Movement - Historical Roots and Current Approaches](https://doi.org/10.1056/nejmp2612982) — _Posner H et al._
+- **The New England Journal of Medicine** · [Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions](https://doi.org/10.1056/nejmp2612255) — _Shuey B et al._
 - **The Lancet** · [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) — _Chow EW et al._
-- **The Lancet** · [The CAMS-Lancet Commission on reducing the burden of stroke in China: preventing stroke and reducing disability](https://doi.org/10.1016/s0140-6736(26)02258-0) — _Xu W et al._
-- **Nature Medicine** · [Wastewater sequencing enables scalable measles surveillance](https://doi.org/10.1038/s41591-026-04761-4) — _—_
-- **Nature Medicine** · [Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period](https://doi.org/10.1038/s41591-026-04530-3) — _Hahn NV et al._
+- **The Lancet** · [AI-based supplemental MRI for risk-based breast cancer screening](https://doi.org/10.1016/s0140-6736(26)02037-4) — _Pinker K._
+- **Nature Medicine** · [Preparing health systems for the next El Niño](https://doi.org/10.1038/s41591-026-04805-9) — _Rojas-Rueda D._
+- **Nature Medicine** · [New technologies for One Health surveillance](https://doi.org/10.1038/s41591-026-04773-0) — _Rocklöv J et al._
 - **Nature Biotechnology** · [Modular mRNA-encoded helper proteins enhance DNA delivery](https://doi.org/10.1038/s41587-026-03351-6) — _Patel MN et al._
 - **PNAS** · [A sweeping twist defect as a topological flagellum that enhances colloid translation](https://doi.org/10.1073/pnas.2618414123) — _Zhang QX et al._
 - **PNAS** · [Strategic coexistence theory for evolutionary games](https://doi.org/10.1073/pnas.2623502123) — _Park SW._
@@ -140,17 +143,17 @@
 
 - 2026-12-01 · [ACTIVE SUPER-ENHANCERS RELATED GENES PROFILING FOR THE IDENTIFICATION OF KEY ACTORS OF OSTEOSARCOMA METASTATIC DISSEMINATION](https://www.biorxiv.org/content/10.64898/2026.11.25.769090v1)
 - 2026-12-01 · [Targeting the mitotic checkpoint evokes antitumor innate immune responses in Ewing sarcoma](https://www.biorxiv.org/content/10.64898/2026.11.28.769878v1)
-- 2026-11-30 · [UNC5D Promotes Retinoblastoma Progression Through Association with NTN1 and Activation of PI3K/AKT Signaling](https://www.biorxiv.org/content/10.64898/2026.11.23.768624v1)
-- 2026-11-30 · [Therapy-driven clonal selection links genomic heterogeneity to transcriptional cell-state adaptation in small cell lung cancer.](https://www.biorxiv.org/content/10.64898/2026.11.26.769450v1)
+- 2026-12-01 · [Spatial mapping of colorectal cancer reveals conserved epithelial programs and immune niche architecture](https://www.biorxiv.org/content/10.64898/2026.11.29.769901v1)
+- 2026-12-01 · [Long-term osimertinib treatment gives rise to a heterogeneous ΔNp63-high state in lung adenocarcinoma](https://www.biorxiv.org/content/10.64898/2026.11.29.770028v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
 - 2026-12-01 · [Fibroblasts dynamically regulate lymphatic barrier function by modulating cell-cell junctions](https://www.biorxiv.org/content/10.1101/2025.04.17.649442v5)
+- 2026-12-01 · [RhoBAST-ID enables proximity labeling using a genetically encoded light-up aptamer](https://www.biorxiv.org/content/10.64898/2026.11.29.770059v1)
 - 2026-11-30 · [An RNA-guided genome editing tool for mammalian cells and embryos: Universal CRNA-guided GE AssemblY (UCAY) system](https://www.biorxiv.org/content/10.64898/2026.11.26.769381v1)
 - 2026-11-30 · [Steric bulk at one position of a tight junction modulator switches the kinetic step governing angulin paralog selectivity](https://www.biorxiv.org/content/10.64898/2026.11.26.769419v1)
-- 2026-11-30 · [Development of a 3D-printed Polymeric Heart Valve Structures: From Material Screening to Valve Prototype Evaluation](https://www.biorxiv.org/content/10.64898/2026.11.23.768508v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
@@ -167,8 +170,8 @@
 
 - 2026-12-01 · [Factors influencing outbreak and routine vaccination in Nigeria: a qualitative comparative study of adult COVID-19 and childhood measles and malaria programs](https://www.medrxiv.org/content/10.64898/2026.11.27.26369149v1)
 - 2026-12-01 · [Developing and validating predictive models for emergency department mortality in critically ill patients](https://www.medrxiv.org/content/10.64898/2026.11.26.26369107v1)
-- 2026-11-30 · [Prevalence, co-occurrence, and associated factors of post-dengue depressive, anxiety, and stress symptoms among adults in Bangladesh: a cross-sectional study](https://www.medrxiv.org/content/10.64898/2026.11.26.26369032v1)
-- 2026-11-30 · [The Overlooked Burden: Prevalence, Risk Factors, and Neonatal Outcomes of Fetal Macrosomia from a Prospective Pregnancy Cohort in Sub-Saharan Africa](https://www.medrxiv.org/content/10.64898/2026.11.26.26369058v1)
+- 2026-12-01 · [Human milk feeding, fortification initiation, and clinical outcomes in neonates with critical congenital heart disease: A multi-institutional study](https://www.medrxiv.org/content/10.64898/2026.08.20.26360934v2)
+- 2026-12-01 · [Sleep and Overnight Cardiovascular Outcomes During the First Week on a Temperature-Controlled Sleep Surface: Stratified by Baseline Performance](https://www.medrxiv.org/content/10.64898/2026.08.31.26361834v3)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

@@ -17,5 +17,5 @@
 | 2026-12-01 | [ROSAC: A Web-Based Tool for Ontogenetic Sequence Analysis and Visualization](https://www.biorxiv.org/content/10.64898/2026.11.29.770048v1) | Zhang, Y. et al. |
 | 2026-12-01 | [Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs](https://www.biorxiv.org/content/10.64898/2026.11.28.769910v1) | Dyer et al. |
 | 2026-12-01 | [Functional redundancy of spatially segregated plant V-ATPase isoforms is enabled by trafficking between the TGN/EE and tonoplast](https://www.biorxiv.org/content/10.64898/2026.11.28.769861v1) | Lupanga, U. et al. |
-| 2026-11-30 | [Integrated transcriptome-metabolome analysis reveals genotype-dependent temporal molecular signatures associated with grapevine susceptibility to Botrytis cinerea](https://www.biorxiv.org/content/10.64898/2026.11.26.766433v1) | Cuello, C. et al. |
-| 2026-11-30 | [Molecular basis of AvrRvi6 recognition and escape from Rvi6-mediated immunity](https://www.biorxiv.org/content/10.64898/2026.11.26.769449v1) | Benmamar, S. et al. |
+| 2026-12-01 | [Environmental DNA reveals biotic homogenization alongside elevated native and non-native species richness in marinas, supporting an ecological portuarization syndrome](https://www.biorxiv.org/content/10.1101/2025.10.27.684730v4) | Lilli, G. et al. |
+| 2026-12-01 | [Disentangling the eco-evolutionary drivers of host-associated microbiota at the scale of an arthropod meta-community](https://www.biorxiv.org/content/10.64898/2026.11.24.768847v1) | Fromm, E. et al. |

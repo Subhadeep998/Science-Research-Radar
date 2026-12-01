@@ -16,6 +16,6 @@
 | 2026-12-01 | [ProFORGE: a composable sequence structure dynamics workflow validated by mechanoprotein design](https://www.biorxiv.org/content/10.64898/2026.11.25.769315v2) | Huang, Y. et al. |
 | 2026-12-01 | [Modelling the push and pull of bidirectional cell-matrix mechanics in confined cell migration](https://www.biorxiv.org/content/10.64898/2026.11.29.770023v1) | Shakibi, S. et al. |
 | 2026-12-01 | [AppA Q63E challenges the paradigm of light-state mimicry in BLUF photoreceptors](https://www.biorxiv.org/content/10.64898/2026.11.29.769969v1) | Kirtania, P. et al. |
-| 2026-11-30 | [Engineered Peptides for Preventing Spy0128 Pilus Folding from Streptococcus pyogenes](https://www.biorxiv.org/content/10.64898/2026.11.26.769537v1) | Rivas Pardo, J. A. et al. |
-| 2026-11-30 | [Streptococcal nucleases and host-complement interactions](https://www.biorxiv.org/content/10.64898/2026.11.26.769382v1) | Andersson Bennig, I. et al. |
-| 2026-11-30 | [SERBP1 licenses activation of the integrated stress response at collided ribosomes](https://www.biorxiv.org/content/10.64898/2026.11.26.769417v1) | Ye, Z. et al. |
+| 2026-12-01 | [Core non-homologous end joining factors recruit and regulate the activity of MRN at double-strand breaks](https://www.biorxiv.org/content/10.64898/2026.11.26.769575v1) | Barnes, H. K. et al. |
+| 2026-12-01 | [Photoreductive triggering of saccharide binding to a Lytic Polysaccharide Monooxygenase](https://www.biorxiv.org/content/10.64898/2026.11.29.769958v1) | Kosinas, C. et al. |
+| 2026-12-01 | [Computational Redesign of VEGF-A-Binding Miniproteins Enhances Their Stability and Inhibitory Potency](https://www.biorxiv.org/content/10.64898/2026.11.29.770027v1) | Useini, A. et al. |
