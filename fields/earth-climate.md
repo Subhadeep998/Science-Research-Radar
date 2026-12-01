@@ -1,21 +1,21 @@
 # 🌍 Earth & Climate
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-30
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-27 | [Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions](https://arxiv.org/abs/2611.37369v1) | Lewis Blunn et al. |
-| 2026-11-27 | [How fault interactions change large-earthquake probability during the seismic cycle](https://arxiv.org/abs/2611.37052v1) | Davide Zaccagnino et al. |
-| 2026-11-27 | [A Cubic Cramér-Rao Path-Length Law for Scalar-Map Localisation](https://arxiv.org/abs/2611.36872v1) | Joseph O'Leary et al. |
-| 2026-11-27 | [WRF-AeroMELD: Advecting a Learned Representation of Particle-Resolved Aerosol](https://arxiv.org/abs/2611.36744v1) | Jeffrey H. Curtis et al. |
-| 2026-11-26 | [Geotechnical Property Characterization during Microtunneling: A Bayesian Sequential Inference Approach](https://arxiv.org/abs/2611.36659v1) | Honglai Peng et al. |
-| 2026-11-26 | [AIFS--TCSAT: Causal Forecast Corrections from Intermittent Satellite Observations](https://arxiv.org/abs/2611.36626v1) | Pritthijit Nath |
-| 2026-11-26 | [Multi-Site Astronomical, Meteorological, and Geological Comparative Study across Italian Localities (1990-2014): The NGICS Synthesis](https://arxiv.org/abs/2611.36373v1) | Diego Tasselli et al. |
-| 2026-11-26 | [Distributed Acoustic Sensing Links Millisecond Lightning-Pulse Charge Transfer to Thunder-Induced Ground Motion](https://arxiv.org/abs/2611.36280v1) | Heting Hong et al. |
-| 2026-11-26 | [Fracture and creep as a single constitutive problem: strength-based phase-field modelling of nucleation, propagation and creep relaxation](https://arxiv.org/abs/2611.36140v1) | Tim Hageman |
-| 2026-11-26 | [Imposed mesoscale moisture heterogeneity enhances shortwave cloud radiative effects in large-eddy simulations of trade cumuli](https://arxiv.org/abs/2611.36102v1) | M. van Driel et al. |
-| 2026-11-26 | [Denoising Low-Latitude Ionograms Without Losing Spread-F Echoes](https://arxiv.org/abs/2611.35451v1) | Mert Can Turkmen et al. |
-| 2026-11-26 | [Breaking Waves Illuminate the Tidally Modulated Intertidal Zone through Fiber-Optic Seismology](https://arxiv.org/abs/2611.35349v1) | Haipeng Li et al. |
+| 2026-11-30 | [VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble](https://arxiv.org/abs/2611.41660v1) | Zhewen Hou et al. |
+| 2026-11-30 | [Wave Decomposition and Power-Law Scaling of Vertical Momentum Fluxes on the Sphere: Application to the QBO](https://arxiv.org/abs/2611.41628v1) | Valentino Neduhal et al. |
+| 2026-11-30 | [Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?](https://arxiv.org/abs/2611.41592v1) | Mert Can Turkmen et al. |
+| 2026-11-30 | [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428v1) | Dmitrii Pantiukhin et al. |
+| 2026-11-30 | [Earthquake magnitude dependence: Scale invariance through local broken scaling](https://arxiv.org/abs/2611.41350v1) | Didier Sornette et al. |
+| 2026-11-30 | [Validation of Physics-Informed Neural Networks in a One-Dimensional Magnetohydrodynamic Inverse Problem](https://arxiv.org/abs/2611.41340v1) | T. D. Sandnes et al. |
+| 2026-11-30 | [Post-processing probabilities of exceeding historical heat records](https://arxiv.org/abs/2611.40734v1) | Yucan Wang et al. |
+| 2026-11-30 | [Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges](https://arxiv.org/abs/2611.40450v1) | Neelesh Rampal et al. |
+| 2026-11-30 | [Joint Controls of Stem Water Storage, Root Conductance, and Rhizosphere Radial Flow on Hydraulic Redistribution](https://arxiv.org/abs/2611.40281v1) | Mahmoud Mbarak et al. |
+| 2026-11-30 | [A kinematic rupture generator for multi-segment fault geometries](https://arxiv.org/abs/2611.40280v1) | B. A. Bradley et al. |
+| 2026-11-30 | [Nowcasting earthquakes with QuakeGPT off Hokkaido and Tohoku, Japan](https://arxiv.org/abs/2611.40228v1) | K. Z. Nanjo et al. |
+| 2026-11-29 | [Generative Model-Based Parameterization and Geometry-Aware Surrogate Model for Fracture Network Inversion](https://arxiv.org/abs/2611.40168v1) | Weiquan Ouyang et al. |

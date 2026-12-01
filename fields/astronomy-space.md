@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-30
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-27 | [Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope](https://arxiv.org/abs/2611.37949v1) | Giovanni Antinozzi et al. |
-| 2026-11-27 | [Normalized Polarization Gradients and Other Measures of the Rotation Measure Spectrum](https://arxiv.org/abs/2611.37944v1) | Aliaksandr Melnichenka et al. |
-| 2026-11-27 | [Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations](https://arxiv.org/abs/2611.37940v1) | Leena Iwamoto et al. |
-| 2026-11-27 | [Simulation-based forward modelling of the ACT thermal Sunyaev-Zel'dovich profile around DESI luminous red galaxies](https://arxiv.org/abs/2611.37935v1) | Alicja Brzezowska et al. |
-| 2026-11-27 | [Constraining the end of reionization with high-order Lyman-series absorption](https://arxiv.org/abs/2611.37928v1) | Seyedazim Hashemi et al. |
-| 2026-11-27 | [Polarization Directions in Turbulence with Coincident Emission and Faraday Rotation](https://arxiv.org/abs/2611.37925v1) | Aliaksandr Melnichenka et al. |
-| 2026-11-27 | [DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas](https://arxiv.org/abs/2611.37914v1) | Fan Zou et al. |
-| 2026-11-27 | [Heartbeat binary catalog identified via convolutional neural networks](https://arxiv.org/abs/2611.37910v1) | Georgia Kalapotharakou et al. |
-| 2026-11-27 | [From Dense Cores to Young Stars: The Ages, Velocities, and Dynamics of $ρ$ Ophiuchi](https://arxiv.org/abs/2611.37900v1) | Sharone E. Abhilash et al. |
-| 2026-11-27 | [The tightest binary post-AGB star](https://arxiv.org/abs/2611.37897v1) | Ricardo Salinas et al. |
-| 2026-11-27 | [Multimessenger probes of the galactic to extragalactic cosmic-ray transition](https://arxiv.org/abs/2611.37878v1) | Clément Prévotat et al. |
-| 2026-11-27 | [Distance-based classification of samples of unequal sensitivity can recover the signal-to-noise ratio instead of the physics](https://arxiv.org/abs/2611.37873v1) | D. Vohl |
+| 2026-11-30 | [JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b](https://arxiv.org/abs/2611.41912v1) | Måns Holmberg et al. |
+| 2026-11-30 | [A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection](https://arxiv.org/abs/2611.41895v1) | Andy H. Y. Chen et al. |
+| 2026-11-30 | [Dynamical Confirmation of the Astrometric Microlensing Mass of the White Dwarf Stein 2051 B](https://arxiv.org/abs/2611.41878v1) | Mark R. Giovinazzi et al. |
+| 2026-11-30 | [Epoch Astrometry and Radial Velocities Jointly Resolve the Resoeccentric Degeneracy in Gaia-4: A Case Study and Forecast for Gaia DR4](https://arxiv.org/abs/2611.41873v1) | Daniel A. Yahalomi et al. |
+| 2026-11-30 | [Revisiting discrete mappings for the orbital evolution of closely spaced planets](https://arxiv.org/abs/2611.41872v1) | Supawich Trongdee et al. |
+| 2026-11-30 | [Confirmation of 11 brown-dwarf companions to low-mass stars and an estimate of their intrinsic occurrence](https://arxiv.org/abs/2611.41859v1) | Kamil K. Kalinowski et al. |
+| 2026-11-30 | [New Methods of Cosmic Chronometer Identification Using Anomaly Detection](https://arxiv.org/abs/2611.41847v1) | Laura J. Hunt et al. |
+| 2026-11-30 | [Phantom crossing and cosmological constraints in a Hu-Sawicki-inspired f(Q) model](https://arxiv.org/abs/2611.41832v1) | Giovanni Tuccio et al. |
+| 2026-11-30 | [Gaia in Technicolor. II. Overlooked Post-Common-Envelope Hot Subdwarf Binary Candidates Identified from Their Variability-Encoded CMD Trajectories](https://arxiv.org/abs/2611.41828v1) | Bennett C. Kirby et al. |
+| 2026-11-30 | [Evolution of Cosmological Magnetic Fields from Ultralight Dark Matter](https://arxiv.org/abs/2611.41800v1) | Abdias Aires |
+| 2026-11-30 | [Reheating effects on inflationary dark photon dark matter](https://arxiv.org/abs/2611.41796v1) | Mar Bastero-Gil et al. |
+| 2026-11-30 | [Gravitational-wave detection of LISA massive black hole hierarchical triples via line-of-sight acceleration](https://arxiv.org/abs/2611.41749v1) | Zheng Wu et al. |

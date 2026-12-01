@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-30
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-27 | [Discrepancy and numerical integration for the worst measure](https://arxiv.org/abs/2611.37951v1) | Mario Ullrich |
-| 2026-11-27 | [Localisation/delocalisation of random height functions on (random) trees](https://arxiv.org/abs/2611.37939v1) | Juhan Aru et al. |
-| 2026-11-27 | [Hecke Saturations, Component Groups, and Level Lowering](https://arxiv.org/abs/2611.37931v1) | Mohammad Masih Hamidi |
-| 2026-11-27 | [Explicit bounds in elliptic Calabi-Yau threefolds: dialogues between physics and geometry](https://arxiv.org/abs/2611.37923v1) | Seung-Joo Lee |
-| 2026-11-27 | [The maximum number of intersections of two pseudolinear polygons](https://arxiv.org/abs/2611.37919v1) | Egor Bakaev |
-| 2026-11-27 | [Non-existence of quintic surfaces with 20 cusps and of canonical maps of degree 9 in Beauville's second case](https://arxiv.org/abs/2611.37911v1) | Lev Borisov et al. |
-| 2026-11-27 | [A counterexample to the conjecture on single-chain Newton polytopes of Postnikov-Stanley polynomials](https://arxiv.org/abs/2611.37903v1) | Kian C. Shah |
-| 2026-11-27 | [An evaluation of spectral zeta functions of metric graphs at any integer argument](https://arxiv.org/abs/2611.37890v1) | Jay Jorgenson et al. |
-| 2026-11-27 | [Complete characterization of cyclic polynomials on polyballs](https://arxiv.org/abs/2611.37886v1) | Jeet Sampat |
-| 2026-11-27 | [The fate of universal tightness for critical Gaussian free field clusters](https://arxiv.org/abs/2611.37885v1) | Wen Zhang |
-| 2026-11-27 | [Universality of $L$-functions in the Hyperelliptic Ensemble](https://arxiv.org/abs/2611.37883v1) | Debanshu Ghosh |
-| 2026-11-27 | [Solution to a problem on sequences of clique isolation numbers](https://arxiv.org/abs/2611.37864v1) | Peter Borg et al. |
+| 2026-11-30 | [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902v1) | Hao Chen et al. |
+| 2026-11-30 | [A six-functor formalism for potent D-modules](https://arxiv.org/abs/2611.41899v1) | Jacob Erlikhman et al. |
+| 2026-11-30 | [Asymptotic estimates for sifted sums involving the Möbius function and the number of prime factors](https://arxiv.org/abs/2611.41891v1) | Yazan Alamoudi et al. |
+| 2026-11-30 | [Finite-Order Independence: Stability, Lifting, and Strong Convergence](https://arxiv.org/abs/2611.41877v1) | Ethan Davis |
+| 2026-11-30 | [Invariant subsets and invariable generation of Ewens random permutations and cyclations](https://arxiv.org/abs/2611.41875v1) | Charles Burnette |
+| 2026-11-30 | [Proper edge-weightings of bipartite multigraphs](https://arxiv.org/abs/2611.41853v1) | Péter Madarasi et al. |
+| 2026-11-30 | [Fixed-point-free involution factorizations (and the permutations that admit them)](https://arxiv.org/abs/2611.41850v1) | Charles Burnette |
+| 2026-11-30 | [Persistence of a first-class particle in the two-species PushASEP](https://arxiv.org/abs/2611.41824v1) | Alikhan Aliaidar et al. |
+| 2026-11-30 | [Higher-order Yurinskii coupling](https://arxiv.org/abs/2611.41795v1) | Matias D. Cattaneo et al. |
+| 2026-11-30 | [Divisible additive codes](https://arxiv.org/abs/2611.41770v1) | Sascha Kurz |
+| 2026-11-30 | [Ramsey sets which are not canonically Ramsey](https://arxiv.org/abs/2611.41764v1) | Ayush Basu et al. |
+| 2026-11-30 | [Small cap decoupling, exponential sums and lattice points](https://arxiv.org/abs/2611.41762v1) | Xiangyu Wang |

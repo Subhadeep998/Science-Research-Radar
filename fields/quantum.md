@@ -1,21 +1,21 @@
 # 🌀 Quantum Science
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-11-30
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-27 | [Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers](https://arxiv.org/abs/2611.37950v1) | Thomas Barthel |
-| 2026-11-27 | [Entanglement oscillations from flavour coherence](https://arxiv.org/abs/2611.37937v1) | J. A. Aguilar-Saavedra et al. |
-| 2026-11-27 | [A Quantum Duality for Grokking Transformers](https://arxiv.org/abs/2611.37934v1) | Yu-An Chen et al. |
-| 2026-11-27 | [Weight-$6$ Generalized Bicycle Codes with Growing Dimension and Minimum Distance](https://arxiv.org/abs/2611.37930v1) | Thamadathil Aswanth et al. |
-| 2026-11-27 | [Facets and detection efficiency of prepare-and-measure correlations](https://arxiv.org/abs/2611.37926v1) | Emmanuel Zambrini Cruzeiro |
-| 2026-11-27 | [El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes](https://arxiv.org/abs/2611.37922v1) | Ignacio Gustin et al. |
-| 2026-11-27 | [Hybrid Entanglement Based Long Distance Quantum Communication using Thin Film Lithium Niobate Photonic Chip](https://arxiv.org/abs/2611.37921v1) | Sungeun Oh et al. |
-| 2026-11-27 | [Secret key cannot be repeated through jointly undistillable states](https://arxiv.org/abs/2611.37916v1) | Vjosa Blakaj et al. |
-| 2026-11-27 | [Generative Ising Models on a Quantum Annealer](https://arxiv.org/abs/2611.37899v1) | Nicolas Armando Cabrera Carpio et al. |
-| 2026-11-27 | [What a chaotic Floquet system remembers: Universal Krylov spread and an endpoint transition](https://arxiv.org/abs/2611.37895v1) | E. Medina-Guerra et al. |
-| 2026-11-27 | [How many settings can a tight Bell inequality require?](https://arxiv.org/abs/2611.37893v1) | Emmanuel Zambrini Cruzeiro et al. |
-| 2026-11-27 | [Product Formulae with Exponentially Improved Overhead](https://arxiv.org/abs/2611.37887v1) | Keisuke Murota et al. |
+| 2026-11-30 | [Quantum limits of adiabatic drift filtering](https://arxiv.org/abs/2611.41911v1) | Wonyong Chung |
+| 2026-11-30 | [Dicke superradiance without entanglement: an exact spin-coherent-state diffusion](https://arxiv.org/abs/2611.41890v1) | Darius Bostan |
+| 2026-11-30 | [Communication Bandwidth Limits of Rydberg-Atom Receivers](https://arxiv.org/abs/2611.41889v1) | Rajavardhan Talashila et al. |
+| 2026-11-30 | [Encoding Gravitational Waves on Quantum Computers](https://arxiv.org/abs/2611.41854v1) | Hong Qi |
+| 2026-11-30 | [A Microscopic Approach to Gravitationally Induced Entanglement of Quantum Clocks](https://arxiv.org/abs/2611.41848v1) | Moslem Zarei |
+| 2026-11-30 | [exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs](https://arxiv.org/abs/2611.41837v1) | Fabian Langkabel et al. |
+| 2026-11-30 | [Observation of Curvature-Controlled Spatial Phase Separation in a Momentum-State Lattice](https://arxiv.org/abs/2611.41835v1) | Chen Chen et al. |
+| 2026-11-30 | [Dynamic range extension of an inverse weak value tiltmeter](https://arxiv.org/abs/2611.41834v1) | Benjamin A. Baldwin et al. |
+| 2026-11-30 | [Symmetry, circulant structure, and local unitary equivalence of chiral $W$ states](https://arxiv.org/abs/2611.41831v1) | Vladimir M. Stojanovic |
+| 2026-11-30 | [A quantum store-and-forward switch achieving order-of-magnitude throughput gains from combining logical ebits on atom-cavity arrays](https://arxiv.org/abs/2611.41826v1) | Willers Yang et al. |
+| 2026-11-30 | [Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States](https://arxiv.org/abs/2611.41818v1) | Igor Gaidai et al. |
+| 2026-11-30 | [Product Formulas for Hamiltonian Simulation: A Survey of Optimization Techniques](https://arxiv.org/abs/2611.41812v1) | Anna Matsekh et al. |

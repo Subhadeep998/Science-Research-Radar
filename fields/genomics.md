@@ -1,21 +1,21 @@
 # 🧬 Genomics & Genetics
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-11-30
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [Structural and functional signatures distinguish gain- and loss-of-function cancer mutations across diverse protein families.](https://www.biorxiv.org/content/10.64898/2026.11.26.769491v1) | Haile, B. T. et al. |
-| 2026-11-30 | [Longitudinal network analysis links multi-omics data with clinical outcomes in Parkinsons disease](https://www.biorxiv.org/content/10.64898/2026.11.17.767355v1) | Vargas-Fernandez, M. et al. |
-| 2026-11-30 | [General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known](https://www.biorxiv.org/content/10.64898/2026.11.27.769702v1) | Brunn, N. et al. |
-| 2026-11-30 | [Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation](https://www.biorxiv.org/content/10.64898/2026.11.28.769850v1) | Zhang, D. et al. |
-| 2026-11-30 | [DuckSeg: rapid, low-intervention assessment of protein recruitment after laser micro irradiation](https://www.biorxiv.org/content/10.64898/2026.11.27.769642v1) | Kato, I. et al. |
-| 2026-11-30 | [Artefact or ecology? Integrating bacteria-phage defence and mobilome signatures to distinguish human-associated MAGs from probable contaminants in low biomass cancer metagenomes](https://www.biorxiv.org/content/10.64898/2026.11.27.769564v1) | Muthuraman, V. et al. |
-| 2026-11-30 | [Paired scTCR-seq as a Complementary Reference for RNA-Based Doublet Detection](https://www.biorxiv.org/content/10.64898/2026.11.27.769697v1) | Weng, Y.-T. et al. |
-| 2026-11-30 | [Azoospermia and meiotic defects in class I crossover-deficient mice are not rescued by increasing an alternate crossover pathway](https://www.biorxiv.org/content/10.64898/2026.11.23.768476v1) | Novakovic, S. et al. |
-| 2026-11-30 | [Machine learning applications to predict functional non-coding regions in non-model species](https://www.biorxiv.org/content/10.64898/2026.11.27.767885v1) | Peers, J. A. et al. |
-| 2026-11-30 | [FlexBench: In Silico and In Vitro Benchmarking of Structure-Based AI for Small Molecule Drug Design](https://www.biorxiv.org/content/10.64898/2026.11.24.769037v1) | Swanson, K. et al. |
-| 2026-11-30 | [KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell lines](https://www.biorxiv.org/content/10.64898/2026.11.19.767987v1) | Liang, Q. et al. |
-| 2026-11-30 | [whittle: annotation-preserving trimming and filtering of long reads](https://www.biorxiv.org/content/10.64898/2026.11.27.769621v2) | Kilic, E. et al. |
+| 2026-12-01 | [When Attribution Deceives: Feature Direction Reverses Across Cohorts in Urothelial Cancer Immunotherapy Prediction](https://www.biorxiv.org/content/10.64898/2026.11.29.769938v1) | Tantour, M. et al. |
+| 2026-12-01 | [Contrastive Dual Encoders Enable Ultrafast Proteome-Wide Antigen Presentation Prediction across Population-Scale HLA Diversity](https://www.biorxiv.org/content/10.64898/2026.11.29.770000v1) | Zeng, B. et al. |
+| 2026-12-01 | [BreWeRY: fast and accurate ancient DNA mapping using a Burrows-Wheeler encoding of RYmers](https://www.biorxiv.org/content/10.64898/2026.11.28.769906v1) | Renaud et al. |
+| 2026-12-01 | [HLA class I anchor architecture determines which ERAP1 and ERAP2 trimming preferences reach the cellular peptide repertoire](https://www.biorxiv.org/content/10.64898/2026.11.29.770093v1) | Asiaee, A. et al. |
+| 2026-12-01 | [Base editing rescues neurological, visual, and diabetic phenotypes in cellular and mouse models of Wolfram syndrome](https://www.biorxiv.org/content/10.64898/2026.11.29.770016v1) | Gallardo Pinera, J. et al. |
+| 2026-12-01 | [An empirical benchmark of reference linkage disequilibrium for multi-ancestry fine-mapping](https://www.biorxiv.org/content/10.64898/2026.11.30.770261v1) | He, Q. et al. |
+| 2026-12-01 | [Quadruplex library construction enables accurate four-copy consensus sequencing](https://www.biorxiv.org/content/10.64898/2026.11.29.770069v1) | Brookhart, A. et al. |
+| 2026-12-01 | [Engage-and-release visits to transcriptional clusters enable hyperactivation of zygotic genes](https://www.biorxiv.org/content/10.64898/2026.11.29.770050v1) | Wachter, I. et al. |
+| 2026-12-01 | [Updated GTEx resource expands the catalog of lncRNA QTLs across human tissues](https://www.biorxiv.org/content/10.64898/2026.11.29.770051v1) | Lawrence, K. A. et al. |
+| 2026-12-01 | [DNA Methylation Signatures of Substance Use in People with HIV: A Cross-Cohort Analysis](https://www.biorxiv.org/content/10.64898/2026.11.28.769865v1) | Zhang, J. et al. |
+| 2026-12-01 | [AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification](https://www.biorxiv.org/content/10.64898/2026.11.30.770110v1) | Bulut, T. et al. |
+| 2026-12-01 | [fastmixture2: Scalable genetic ancestry estimation for biobank-scale cohorts and beyond](https://www.biorxiv.org/content/10.64898/2026.11.30.770199v1) | Thunegard, L. et al. |

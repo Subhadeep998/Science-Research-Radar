@@ -1,21 +1,21 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-11-30
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [Object-Action Congruency Shapes Movement Smoothness and Action Preferences in Reachable Space](https://www.biorxiv.org/content/10.64898/2026.11.27.769690v1) | Moretti, R. et al. |
-| 2026-11-30 | [Layer-specific transcriptomic changes across astrocyte subtypes in the aging human prefrontal cortex](https://www.biorxiv.org/content/10.64898/2026.11.27.769633v1) | Chen, C.-K. et al. |
-| 2026-11-30 | [Dysregulation of the CeA->BNST pathway is associated with alcohol-induced anxiety-like behaviors in female mice](https://www.biorxiv.org/content/10.64898/2026.11.20.768212v1) | Chong, S. et al. |
-| 2026-11-30 | [Learning to see surface properties by predicting visual experience](https://www.biorxiv.org/content/10.64898/2026.11.20.768077v1) | Kilic, F. et al. |
-| 2026-11-30 | [Detecting Binocular Disparity in Photorealistic Objects](https://www.biorxiv.org/content/10.64898/2026.11.27.769657v1) | Pravalitha, G. P. et al. |
-| 2026-11-30 | [Beyond Cross-Sectional BARTharm: A Comprehensive Bayesian Framework for Longitudinal Harmonisation, Posterior Prediction, and Uncertainty Quantification](https://www.biorxiv.org/content/10.64898/2026.11.27.769670v1) | Ghassaei, Y. et al. |
-| 2026-11-30 | [A Translational Porcine Model Linking Brain 5-HT2A Receptor Occupancy to Psychedelic-like Behaviour](https://www.biorxiv.org/content/10.64898/2026.11.16.767031v1) | Madsen, C. A. et al. |
-| 2026-11-30 | [Directional motor encoding captured in human micro-ECoG enables brain-computer interface cursor control](https://www.biorxiv.org/content/10.64898/2026.11.13.766241v1) | Lehner, K. R. et al. |
-| 2026-11-30 | [Multimodal definition and characterization of the tail of the ventral tegmental area through Sox14](https://www.biorxiv.org/content/10.64898/2026.11.27.769527v1) | Muller, B. M. et al. |
-| 2026-11-30 | [Neuronal control of learned behavioral sequencing](https://www.biorxiv.org/content/10.64898/2026.11.27.769643v1) | Lopez-Fernandez, G. et al. |
-| 2026-11-30 | [Epoch-specific frontal eye field control of saccades revealed by optogenetic inhibition in common marmosets](https://www.biorxiv.org/content/10.64898/2026.11.27.769641v1) | Isa, T. et al. |
-| 2026-11-30 | [SALSA: resolving sign ambiguity in M/EEG source reconstruction with no task dependence](https://www.biorxiv.org/content/10.64898/2026.11.16.766397v1) | Ali, R. et al. |
+| 2026-12-01 | [Perceptual manifolds capture distinct mechanisms for attentional deployment and contrast enhancement](https://www.biorxiv.org/content/10.64898/2026.11.28.769849v1) | Neri et al. |
+| 2026-12-01 | [Missing predictable speech enhances word-specific semantic representations and expands lexical representational geometry](https://www.biorxiv.org/content/10.64898/2026.11.29.769994v1) | Lyu, B. et al. |
+| 2026-12-01 | [Terahertz waves modulate glial responses and enhance functional recovery after traumatic brain injury in mice](https://www.biorxiv.org/content/10.64898/2026.11.30.770104v1) | Ma, Q. et al. |
+| 2026-12-01 | [Alexithymia mediates the altered neural processing of autobiographical guilt memories associated with social difficulties in autism](https://www.biorxiv.org/content/10.64898/2026.11.30.770125v1) | Montolio, M. I. et al. |
+| 2026-12-01 | [Carbamazepine and GS967/Prax-330 reduce neuronal excitability in neonatal pyramidal neurons with Kcnq2 loss-of-function ex vivo](https://www.biorxiv.org/content/10.64898/2026.11.29.770042v1) | Hou, B. et al. |
+| 2026-12-01 | [Differences attributed to bilingualism track population background, not bilingual status](https://www.biorxiv.org/content/10.64898/2026.11.29.769163v1) | Chen, X. J. et al. |
+| 2026-12-01 | [Two pathways link lip movements to lexical semantic representations: envelope tracking and viseme-based prediction refinement](https://www.biorxiv.org/content/10.64898/2026.11.29.769986v1) | Yang, J. et al. |
+| 2026-12-01 | [Brain-wide mapping of arousal-coupled activity in neuronal populations reveals parallel gradients of composition and timing](https://www.biorxiv.org/content/10.64898/2026.11.29.770088v1) | Dervinis, M. et al. |
+| 2026-12-01 | [A Cosine-Similarity Disease Score Quantifies Cell-Level Alzheimer's Disease Severity Across Independent Brain Cohorts](https://www.biorxiv.org/content/10.64898/2026.11.30.770139v1) | Anwer, D. et al. |
+| 2026-12-01 | [Joint Walking Training with Virtual and Real Partners: Testing the Transfer from Virtual Reality to the Real World](https://www.biorxiv.org/content/10.64898/2026.11.25.767275v1) | Dammeyer, C. et al. |
+| 2026-12-01 | [Age-related enhancement of beta desynchronization during smartphone use](https://www.biorxiv.org/content/10.64898/2026.11.29.765322v1) | Wan, W. et al. |
+| 2026-12-01 | [Targeting IL-1 Signaling to Improve Antidepressant Efficacy in a Rodent Model of Postpartum Depression](https://www.biorxiv.org/content/10.64898/2026.11.26.769549v1) | Garcia de leon, R. et al. |
