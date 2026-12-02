@@ -1,21 +1,21 @@
 # 🌍 Earth & Climate
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble](https://arxiv.org/abs/2611.41660v1) | Zhewen Hou et al. |
-| 2026-11-30 | [Wave Decomposition and Power-Law Scaling of Vertical Momentum Fluxes on the Sphere: Application to the QBO](https://arxiv.org/abs/2611.41628v1) | Valentino Neduhal et al. |
-| 2026-11-30 | [Do Ionogram Images Improve Short-Term Forecasts of Post-Sunset Equatorial GNSS Scintillation?](https://arxiv.org/abs/2611.41592v1) | Mert Can Turkmen et al. |
-| 2026-11-30 | [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428v1) | Dmitrii Pantiukhin et al. |
-| 2026-11-30 | [Earthquake magnitude dependence: Scale invariance through local broken scaling](https://arxiv.org/abs/2611.41350v1) | Didier Sornette et al. |
-| 2026-11-30 | [Validation of Physics-Informed Neural Networks in a One-Dimensional Magnetohydrodynamic Inverse Problem](https://arxiv.org/abs/2611.41340v1) | T. D. Sandnes et al. |
-| 2026-11-30 | [Post-processing probabilities of exceeding historical heat records](https://arxiv.org/abs/2611.40734v1) | Yucan Wang et al. |
-| 2026-11-30 | [Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges](https://arxiv.org/abs/2611.40450v1) | Neelesh Rampal et al. |
-| 2026-11-30 | [Joint Controls of Stem Water Storage, Root Conductance, and Rhizosphere Radial Flow on Hydraulic Redistribution](https://arxiv.org/abs/2611.40281v1) | Mahmoud Mbarak et al. |
-| 2026-11-30 | [A kinematic rupture generator for multi-segment fault geometries](https://arxiv.org/abs/2611.40280v1) | B. A. Bradley et al. |
-| 2026-11-30 | [Nowcasting earthquakes with QuakeGPT off Hokkaido and Tohoku, Japan](https://arxiv.org/abs/2611.40228v1) | K. Z. Nanjo et al. |
-| 2026-11-29 | [Generative Model-Based Parameterization and Geometry-Aware Surrogate Model for Fracture Network Inversion](https://arxiv.org/abs/2611.40168v1) | Weiquan Ouyang et al. |
+| 2026-12-01 | [POC flux without sediment traps: estimation from autonomous oxygen concentration measurements](https://arxiv.org/abs/2612.02275v1) | Radost Waszkiewicz et al. |
+| 2026-12-01 | [Generative emulation of past and near-future climate variability](https://arxiv.org/abs/2612.02227v1) | Violette Launeau et al. |
+| 2026-12-01 | [A stage-by-stage checklist for responsible AI in weather and climate modelling](https://arxiv.org/abs/2612.01953v1) | Amirpasha Mozaffari et al. |
+| 2026-12-01 | [Basin-Scale Nonlinear Dynamics of Thermohaline Ocean Circulation. Part II: Forecasting Tipping Points](https://arxiv.org/abs/2612.01716v1) | Conner W. Lester et al. |
+| 2026-12-01 | [Bayesian learning and data assimilation with differentiable glacier mass-balance models](https://arxiv.org/abs/2612.01539v1) | Pragay Shourya Moudgil et al. |
+| 2026-12-01 | [Space Dart, a Delta-Wing Stratospheric Glider, for Entertainment, Education and Scientific Research](https://arxiv.org/abs/2612.01067v1) | Jacopo Sartori et al. |
+| 2026-12-01 | [Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events](https://arxiv.org/abs/2612.00839v1) | Zhaowei Li et al. |
+| 2026-12-01 | [A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences](https://arxiv.org/abs/2612.00613v1) | Bayley Knights et al. |
+| 2026-11-30 | [Connecting Climate Projections to Disaster Impacts and Economic Vulnerability through an Interactive Visual Analytics Dashboard](https://arxiv.org/abs/2612.00516v1) | Peter Waldert et al. |
+| 2026-11-30 | [A finite-discrete element framework for sea-ice fragmentation and floe dynamics](https://arxiv.org/abs/2612.00463v1) | Ado Farsi et al. |
+| 2026-11-30 | [Parameter Sensitivity of an Ultra-Low-Resolution Climate Model](https://arxiv.org/abs/2612.00294v1) | Benjamin Moose et al. |
+| 2026-11-30 | [The Cascade Remembers: Measuring the Coherence of Turbulence](https://arxiv.org/abs/2612.00192v1) | Raul Jimenez et al. |

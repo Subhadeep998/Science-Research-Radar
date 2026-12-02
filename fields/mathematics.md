@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902v1) | Hao Chen et al. |
-| 2026-11-30 | [A six-functor formalism for potent D-modules](https://arxiv.org/abs/2611.41899v1) | Jacob Erlikhman et al. |
-| 2026-11-30 | [Asymptotic estimates for sifted sums involving the Möbius function and the number of prime factors](https://arxiv.org/abs/2611.41891v1) | Yazan Alamoudi et al. |
-| 2026-11-30 | [Finite-Order Independence: Stability, Lifting, and Strong Convergence](https://arxiv.org/abs/2611.41877v1) | Ethan Davis |
-| 2026-11-30 | [Invariant subsets and invariable generation of Ewens random permutations and cyclations](https://arxiv.org/abs/2611.41875v1) | Charles Burnette |
-| 2026-11-30 | [Proper edge-weightings of bipartite multigraphs](https://arxiv.org/abs/2611.41853v1) | Péter Madarasi et al. |
-| 2026-11-30 | [Fixed-point-free involution factorizations (and the permutations that admit them)](https://arxiv.org/abs/2611.41850v1) | Charles Burnette |
-| 2026-11-30 | [Persistence of a first-class particle in the two-species PushASEP](https://arxiv.org/abs/2611.41824v1) | Alikhan Aliaidar et al. |
-| 2026-11-30 | [Higher-order Yurinskii coupling](https://arxiv.org/abs/2611.41795v1) | Matias D. Cattaneo et al. |
-| 2026-11-30 | [Divisible additive codes](https://arxiv.org/abs/2611.41770v1) | Sascha Kurz |
-| 2026-11-30 | [Ramsey sets which are not canonically Ramsey](https://arxiv.org/abs/2611.41764v1) | Ayush Basu et al. |
-| 2026-11-30 | [Small cap decoupling, exponential sums and lattice points](https://arxiv.org/abs/2611.41762v1) | Xiangyu Wang |
+| 2026-12-01 | [Graph Minor Decomposition in Almost-Linear Time](https://arxiv.org/abs/2612.02453v1) | MohammadTaghi Hajiaghayi et al. |
+| 2026-12-01 | [Absorbing Empirical Strata for Interacting Particle Systems](https://arxiv.org/abs/2612.02435v1) | Jean-Gabriel Attali |
+| 2026-12-01 | [Ramsey Numbers of Sparse Graphs: The Power of Many Cliques](https://arxiv.org/abs/2612.02430v1) | Nemanja Draganić et al. |
+| 2026-12-01 | [Codimension-4 singularities in nilpotent orbit closures and the symmetric pair $(\mathfrak{gl}_{p+q},\mathfrak{gl}_p+\mathfrak{gl}_q)$](https://arxiv.org/abs/2612.02422v1) | Mengwei Hu |
+| 2026-12-01 | [Invariance of log pluricanonical jump loci in families of compact Kähler manifolds](https://arxiv.org/abs/2612.02420v1) | Zhengyu Hu et al. |
+| 2026-12-01 | [The Nikodym Set problem over finite fields](https://arxiv.org/abs/2612.02415v1) | Ting-Wei Chao et al. |
+| 2026-12-01 | [$p$-adic Hodge theory of de Rham local systems, II: semistable reduction theorem and monodromy](https://arxiv.org/abs/2612.02411v1) | Heng Du |
+| 2026-12-01 | [Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory](https://arxiv.org/abs/2612.02401v1) | Dawei Chen et al. |
+| 2026-12-01 | [Polytope Measure of Genuine Multipartite Entanglement](https://arxiv.org/abs/2612.02394v1) | Masoud Gharahi |
+| 2026-12-01 | [The planar Gates of Hell problem via recursive matrix sparsification](https://arxiv.org/abs/2612.02393v1) | Balázs Maga |
+| 2026-12-01 | [Positive Greedoids from Concave Phylogenetic Functions](https://arxiv.org/abs/2612.02365v1) | Darij Grinberg et al. |
+| 2026-12-01 | [Dimers and $n$-Valued Groups](https://arxiv.org/abs/2612.02364v1) | Mikhail Kornev |

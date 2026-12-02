@@ -28,14 +28,13 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Transcription from megabase-scale heterochromatin generates neural barcodes](https://doi.org/10.1038/s41586-026-11311-y) | 2026-11-25 |
+| **Nature** | [Hole- and electron-doped infinite-layer cuprate superconductors](https://doi.org/10.1038/s41586-026-11486-4) | 2026-12-01 |
 | **Science** | [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) | 2026-11-26 |
-| **Cell** | [An engineered probiotic synthesizes stercobilinogen for MASH therapy](https://doi.org/10.1016/j.cell.2026.11.007) | 2026-11-30 |
+| **Cell** | [A BRINP3-derived peptide suppresses food ingestion without taste aversion](https://doi.org/10.1016/j.cell.2026.11.004) | 2026-12-01 |
 | **The New England Journal of Medicine** | [The "Food Is Medicine" Movement - Historical Roots and Current Approaches](https://doi.org/10.1056/nejmp2612982) | 2026-11-28 |
 | **The Lancet** | [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) | 2026-12-01 |
-| **Nature Medicine** | [Preparing health systems for the next El Niño](https://doi.org/10.1038/s41591-026-04805-9) | 2026-11-30 |
-| **Nature Biotechnology** | [Modular mRNA-encoded helper proteins enhance DNA delivery](https://doi.org/10.1038/s41587-026-03351-6) | 2026-11-24 |
-| **PNAS** | [A sweeping twist defect as a topological flagellum that enhances colloid translation](https://doi.org/10.1073/pnas.2618414123) | 2026-11-25 |
+| **Nature Medicine** | [Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China](https://doi.org/10.1038/s41591-026-04794-9) | 2026-12-01 |
+| **PNAS** | [Monarch butterfly Na+/K+-ATPase substitutions match plant chemical defense of their dominant milkweed host species](https://doi.org/10.1073/pnas.2621346123) | 2026-11-30 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

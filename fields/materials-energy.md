@@ -1,21 +1,21 @@
 # 🔋 Materials & Energy
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [FormalGen: Agentic formalization and verification of physical mechanisms for compositional design](https://arxiv.org/abs/2611.41809v1) | Lee Marom et al. |
-| 2026-11-30 | [Piezoelectric energy harvesting from ambient vibrations](https://arxiv.org/abs/2611.41802v1) | Igor A. Khovanov |
-| 2026-11-30 | [From molecular to atomic superionic water under extreme confinement and pressure](https://arxiv.org/abs/2611.41780v1) | Ioachim G. Dusa et al. |
-| 2026-11-30 | [Optimizing the performances of quantum sensing foils based on boron vacancy centers in hexagonal boron nitride](https://arxiv.org/abs/2611.41751v1) | J. Lacaze et al. |
-| 2026-11-30 | [CrysViz: A Portable, Browser-Based Tool for Crystal Structure Visualisation and Analysis](https://arxiv.org/abs/2611.41613v1) | Abhijith S. Parackal et al. |
-| 2026-11-30 | [Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel](https://arxiv.org/abs/2611.41545v1) | Sebastián Echeverri Restrepo et al. |
-| 2026-11-30 | [Path-Resolved Molecular Dynamics Framework for Dumbbell-Interstitial Transport in Fe-Cr Alloys](https://arxiv.org/abs/2611.41532v1) | Yasir Mahmood et al. |
-| 2026-11-30 | [Isotropic Failure Without Symmetry: Stochastic Fracture Topology Optimization Converges on and Rivals Bioinspired Architected Materials](https://arxiv.org/abs/2611.41498v1) | Jaime A. Berkovich et al. |
-| 2026-11-30 | [Universal Magnetic Scaling of the Quantum Metric: Implications for the Magneto-Optical Voigt Effect](https://arxiv.org/abs/2611.41494v1) | Yongpan Li et al. |
-| 2026-11-30 | [Magnetic feedback cooling of a Meissner-levitated micromagnet](https://arxiv.org/abs/2611.41477v1) | Andrea Marchese et al. |
-| 2026-11-30 | [Determining electron transfer flows between ligands and substrates with density functional theory in real time](https://arxiv.org/abs/2611.41473v1) | Emmi P. Gareis et al. |
-| 2026-11-30 | [Training of scattering neural networks based on coupled electromagnetic dipoles](https://arxiv.org/abs/2611.41432v1) | Tim Tuuva et al. |
+| 2026-12-01 | [Towards a quantum ruby lattice antiferromagnet](https://arxiv.org/abs/2612.02449v1) | Pratyay Ghosh et al. |
+| 2026-12-01 | [Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration](https://arxiv.org/abs/2612.02441v1) | Anguie Gonzalez Duque et al. |
+| 2026-12-01 | [Optopiezo-anomalous Hall effect: Diagnosing altermagnets](https://arxiv.org/abs/2612.02414v1) | Mohsen Yarmohammadi et al. |
+| 2026-12-01 | [Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization](https://arxiv.org/abs/2612.02384v1) | Tsung-Han Tsai et al. |
+| 2026-12-01 | [Low-Density InAs/InP Quantum Dots for Short-Wave Infrared (SWIR) Single-Photon Sources: Density and Wavelength Control by MOVPE Growth Parameters](https://arxiv.org/abs/2612.02342v1) | Jan Mikołaj Śmigiel et al. |
+| 2026-12-01 | [Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water](https://arxiv.org/abs/2612.02339v1) | Yining Gan et al. |
+| 2026-12-01 | [SO(3)-Covariant Formulation and Identifiability Limits in Powder-Averaged Magnetic Small-Angle Neutron Scattering](https://arxiv.org/abs/2612.02265v1) | Michael P. Adams |
+| 2026-12-01 | [NeXus as a Community Standard for Data Interoperability in Experimental Materials Science](https://arxiv.org/abs/2612.02200v1) | Markus Kühbach et al. |
+| 2026-12-01 | [Shape-Engineered Field-Free Voltage-Controlled Magnetic Tunnel Junction Entropy Source](https://arxiv.org/abs/2612.02180v1) | Jordan Athas et al. |
+| 2026-12-01 | [Surface-Bulk Topology of Bloch Points](https://arxiv.org/abs/2612.02092v1) | Yuri Tikhonov et al. |
+| 2026-12-01 | [High-density, conformable temporary tattoo electrodes enable decoding hand gestures from intrinsic hand muscles](https://arxiv.org/abs/2612.02083v1) | Valentina Giannotti et al. |
+| 2026-12-01 | [Quantifying Electronic, Thermal, and Photonic Contributions to the Spatiotemporal Dynamics of Amorphous Silicon Thin Films](https://arxiv.org/abs/2612.02024v1) | Anton Kyrylenko et al. |

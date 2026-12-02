@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [Discrete event-chain Monte Carlo algorithm](https://arxiv.org/abs/2611.41876v1) | Hidemaro Suwa |
-| 2026-11-30 | [exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs](https://arxiv.org/abs/2611.41837v1) | Fabian Langkabel et al. |
-| 2026-11-30 | [From molecular to atomic superionic water under extreme confinement and pressure](https://arxiv.org/abs/2611.41780v1) | Ioachim G. Dusa et al. |
-| 2026-11-30 | [Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application](https://arxiv.org/abs/2611.41716v1) | Christopher Erickson et al. |
-| 2026-11-30 | [Sound propagation in loosely confined rubble-pile surfaces](https://arxiv.org/abs/2611.41573v1) | Eric S. Frizzell et al. |
-| 2026-11-30 | [Uncovering nonlinear dynamics hidden by correlated noise](https://arxiv.org/abs/2611.41547v1) | Cai Dieball et al. |
-| 2026-11-30 | [Determining electron transfer flows between ligands and substrates with density functional theory in real time](https://arxiv.org/abs/2611.41473v1) | Emmi P. Gareis et al. |
-| 2026-11-30 | [Generalized Quantum Electrodynamics Self-Consistent Field Theory For Strong Light-Matter Interactions](https://arxiv.org/abs/2611.41452v1) | Ilia M. Mazin et al. |
-| 2026-11-30 | [Shear No-Go Theorem and Poiseuille Focusing of Chiral Active Particles](https://arxiv.org/abs/2611.41441v1) | Yating Wang et al. |
-| 2026-11-30 | [Highly accurate first-principles models of molecular interactions](https://arxiv.org/abs/2611.41399v1) | Alexander G. Donchev et al. |
-| 2026-11-30 | [Flow localization and rarefied gas flow in hierarchical porous aerogels](https://arxiv.org/abs/2611.41385v1) | Prakul Pandit et al. |
-| 2026-11-30 | [Penetration Resistance Force in Granular Matter](https://arxiv.org/abs/2611.41297v1) | Tongge Wen et al. |
+| 2026-12-01 | [Exact virial relation linking kinetic correlation and total energy for approximate density functionals](https://arxiv.org/abs/2612.02427v1) | Raina Y. Xu et al. |
+| 2026-12-01 | [Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water](https://arxiv.org/abs/2612.02339v1) | Yining Gan et al. |
+| 2026-12-01 | [GPU-parallel flicker spectroscopy of red blood cell populations](https://arxiv.org/abs/2612.02317v1) | Jorge Barcenilla González et al. |
+| 2026-12-01 | [Real-Time TDDFT with the Skala Neural-Network Functional: Excitation Energies and Current-Density Correction](https://arxiv.org/abs/2612.02286v1) | Pulkit Joshi et al. |
+| 2026-12-01 | [The geometry and topology of 3-periodic tangles: construction, enumeration and analysis](https://arxiv.org/abs/2612.02272v1) | Toky Andriamanalina et al. |
+| 2026-12-01 | [Multicanonical Monte Carlo ensemble growth of atomistic peptide chains](https://arxiv.org/abs/2612.02188v1) | Graziano Vernizzi et al. |
+| 2026-12-01 | [An approach to characterise dynamics and extract space and time coherence without object tracking or identification, the example of flocking: m2DDM](https://arxiv.org/abs/2612.02085v1) | Finn Dawson et al. |
+| 2026-12-01 | [Extending Differential Dynamic Microscopy (DDM) to the continuum](https://arxiv.org/abs/2612.02045v1) | Finn Dawson et al. |
+| 2026-12-01 | [Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane](https://arxiv.org/abs/2612.02037v1) | Simon Gravelle et al. |
+| 2026-12-01 | [Electrical and optical properties of hydrothermally-reduced graphene oxide](https://arxiv.org/abs/2612.01972v1) | Radovan Kukobat et al. |
+| 2026-12-01 | [CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference](https://arxiv.org/abs/2612.01886v1) | Jihang Zhai et al. |
+| 2026-12-01 | [A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs](https://arxiv.org/abs/2612.01844v1) | Anna Katharina Picha et al. |

@@ -1,21 +1,21 @@
 # 🌿 Ecology & Evolution
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-01 | [Response of barley (Hordeum vulgare) leaves to vapour pressure deficit (VPD) involves rapid shifts in transcript pools](https://www.biorxiv.org/content/10.64898/2026.11.24.768816v1) | Paul, M. et al. |
-| 2026-12-01 | [Expansion of the tyrosine aminomutase family in grasses: Identification of tyrosine aminomutase activity in sorghum and rice phenylalanine ammonia-lyases](https://www.biorxiv.org/content/10.64898/2026.11.28.769626v1) | Sakamoto, S. et al. |
-| 2026-12-01 | [Genomic evidence of Great Hornbill (Buceros bicornis) consuming the endemic Southern Hill Myna (Gracula indica) and first mitochondrial genome of G. indica](https://www.biorxiv.org/content/10.64898/2026.11.23.768500v1) | Pawar, P. Y. et al. |
-| 2026-12-01 | [Soundscapes as indicators of ecological and environmental differences across spatiotemporal scales: a view from the tropics](https://www.biorxiv.org/content/10.64898/2026.11.28.769858v1) | Singh, G. et al. |
-| 2026-12-01 | [Gut feelings: host identity shapes microbiomes in cartilaginous fishes](https://www.biorxiv.org/content/10.64898/2026.11.24.766244v1) | Henault, T. et al. |
-| 2026-12-01 | [Revisiting phylogenetic relationships of Pycnodontiformes (Actinopterygii): New insights from Bayesian inference](https://www.biorxiv.org/content/10.64898/2026.11.30.770182v1) | Costa, V. P. G. et al. |
-| 2026-12-01 | [Assessing the effect of biogeography on the evolutionary conservatism of species interactions](https://www.biorxiv.org/content/10.64898/2026.11.30.770173v1) | Ibos, Y. et al. |
-| 2026-12-01 | [ROSAC: A Web-Based Tool for Ontogenetic Sequence Analysis and Visualization](https://www.biorxiv.org/content/10.64898/2026.11.29.770048v1) | Zhang, Y. et al. |
-| 2026-12-01 | [Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs](https://www.biorxiv.org/content/10.64898/2026.11.28.769910v1) | Dyer et al. |
-| 2026-12-01 | [Functional redundancy of spatially segregated plant V-ATPase isoforms is enabled by trafficking between the TGN/EE and tonoplast](https://www.biorxiv.org/content/10.64898/2026.11.28.769861v1) | Lupanga, U. et al. |
-| 2026-12-01 | [Environmental DNA reveals biotic homogenization alongside elevated native and non-native species richness in marinas, supporting an ecological portuarization syndrome](https://www.biorxiv.org/content/10.1101/2025.10.27.684730v4) | Lilli, G. et al. |
-| 2026-12-01 | [Disentangling the eco-evolutionary drivers of host-associated microbiota at the scale of an arthropod meta-community](https://www.biorxiv.org/content/10.64898/2026.11.24.768847v1) | Fromm, E. et al. |
+| 2026-12-02 | [Ensemble Boolean network of floral sex determination: attractor basins predict a graded DELLA gate in Trichosanthes kirilowii](https://www.biorxiv.org/content/10.64898/2026.11.30.770111v1) | Qiao, Z. et al. |
+| 2026-12-02 | [Widespread but not universal productivity declines in Northeast Atlantic fish stocks](https://www.biorxiv.org/content/10.64898/2026.11.30.770161v1) | Lindmark, M. et al. |
+| 2026-12-02 | [Reindeer effects on vegetation structure, community composition, and diversity of rich fens in a forest-tundra ecotone](https://www.biorxiv.org/content/10.64898/2026.11.30.770103v1) | Jokikokko, M. et al. |
+| 2026-12-02 | [Positive assortment can impair the evolution of public goods](https://www.biorxiv.org/content/10.64898/2026.11.30.770341v1) | Archetti et al. |
+| 2026-12-02 | [Evolution of RNA Editing in Drosophila melanogaster Populations Adapted to Novel Thermal Environments](https://www.biorxiv.org/content/10.64898/2026.11.30.770315v1) | Yang, B. et al. |
+| 2026-12-02 | [Specificity-subunit truncation drives repeated loss of Type I restriction in multi-host Streptococcus agalactiae](https://www.biorxiv.org/content/10.64898/2026.11.30.770246v1) | Sule, H. A. et al. |
+| 2026-12-02 | [Cooperation in nonlinear public goods games: exact results from Bernstein polynomials](https://www.biorxiv.org/content/10.64898/2026.11.30.770347v1) | Archetti et al. |
+| 2026-12-02 | [Dissecting the mercury-induced nitro-oxidative signaling cascade in Arabidopsis thaliana cells](https://www.biorxiv.org/content/10.64898/2026.11.30.768797v1) | Cosenza, F. et al. |
+| 2026-12-02 | [Metabolic fate of pre-emergence herbicides in annual ryegrass (Lolium rigidum) seedlings](https://www.biorxiv.org/content/10.64898/2026.11.29.770062v1) | Goggin, D. et al. |
+| 2026-12-02 | [Enterobacter sp. SA187 induces early flowering time on Arabidopsis thaliana under low nitrate conditions](https://www.biorxiv.org/content/10.64898/2026.11.30.769692v1) | Decouard, B. et al. |
+| 2026-12-02 | [Visual microhabitat verification resolves ecological bias in automated plant georeferencing](https://www.biorxiv.org/content/10.64898/2026.11.30.769817v2) | He, J. et al. |
+| 2026-12-02 | [Co-expression network and functional analyses link wheat NIN-LIKE PROTEIN 5 to the sulfur deficiency response in roots](https://www.biorxiv.org/content/10.64898/2026.11.30.770371v1) | Arenas-M, A. et al. |

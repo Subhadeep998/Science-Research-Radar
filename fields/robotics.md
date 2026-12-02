@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](https://arxiv.org/abs/2611.41908v1) | Xueyi Liu et al. |
-| 2026-11-30 | [LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control](https://arxiv.org/abs/2611.41903v1) | Shu Han et al. |
-| 2026-11-30 | [Control Barrier Function Synthesis for Differential-Algebraic Systems](https://arxiv.org/abs/2611.41885v1) | Hongchao Zhang et al. |
-| 2026-11-30 | [Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846v1) | Zekai Li et al. |
-| 2026-11-30 | [Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors](https://arxiv.org/abs/2611.41803v1) | Hang Ye et al. |
-| 2026-11-30 | [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797v1) | Siyuan Hu et al. |
-| 2026-11-30 | [ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions](https://arxiv.org/abs/2611.41794v1) | Tzu-Yuan Huang et al. |
-| 2026-11-30 | [Proprioceptive State Estimation for Lower-Limb Exoskeleton via Factor Graphs](https://arxiv.org/abs/2611.41776v1) | Vladyslav Havriutkin et al. |
-| 2026-11-30 | [Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://arxiv.org/abs/2611.41771v1) | Matthias Heyrman et al. |
-| 2026-11-30 | [WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation](https://arxiv.org/abs/2611.41757v1) | Chengzhi Wang et al. |
-| 2026-11-30 | [Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections](https://arxiv.org/abs/2611.41730v1) | Jae Hun Hwang et al. |
-| 2026-11-30 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729v1) | Hongjin Chen et al. |
+| 2026-12-01 | [WASD: Writing Agents Steer Dreams](https://arxiv.org/abs/2612.02446v1) | Xi Lin et al. |
+| 2026-12-01 | [SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures](https://arxiv.org/abs/2612.02438v1) | Like Liu et al. |
+| 2026-12-01 | [Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2612.02433v1) | Daniel Ekpo et al. |
+| 2026-12-01 | [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385v1) | Weiwei Gu et al. |
+| 2026-12-01 | [Image Robotic Auto-photographing System for Remote Visual Train Bogie Inspection: A Multi-Environment Gaze-Speed and 3D Clustering Approach](https://arxiv.org/abs/2612.02379v1) | Nobuaki Aoki et al. |
+| 2026-12-01 | [Beyond the Average Velocity: Temporal Moments and a Legendre View of MeanFlow](https://arxiv.org/abs/2612.02347v1) | Venkataraman Natarajan Iyer |
+| 2026-12-01 | [Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators](https://arxiv.org/abs/2612.02316v1) | Enes Ulas Dincer et al. |
+| 2026-12-01 | [Risk-Aware Off-Road Obstacle Avoidance With Coherent Gaussian-Process Sampling](https://arxiv.org/abs/2612.02311v1) | Nobuaki Aoki et al. |
+| 2026-12-01 | [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290v1) | Egor Cherepanov et al. |
+| 2026-12-01 | [Robot to Elicit Resilience Reflection for Individuals Living with Cognitive Decline](https://arxiv.org/abs/2612.02262v1) | Long-Jing Hsu et al. |
+| 2026-12-01 | [ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration](https://arxiv.org/abs/2612.02234v1) | Sreehari Rajan et al. |
+| 2026-12-01 | [ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting](https://arxiv.org/abs/2612.02194v1) | Jin-Chuan Shi et al. |

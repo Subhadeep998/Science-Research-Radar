@@ -1,21 +1,21 @@
 # 🛠️ Synthetic Biology & Bioengineering
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-02 | [Prussian blue nanoparticle-mediated photothermal therapy defines a thermal dose threshold for durable tumor control with B7-H3 CAR T cells](https://www.biorxiv.org/content/10.64898/2026.11.30.769978v1) | Chin, S. J. et al. |
+| 2026-12-02 | [Modulating Adipose Cells and Tissues via Audible Range of Acoustic Stimulation](https://www.biorxiv.org/content/10.64898/2026.11.29.770077v1) | Kumeta, M. et al. |
+| 2026-12-02 | [Extracellular Matrix Micropatterning for Regulation of Endothelial Cell-Cell Junction Position](https://www.biorxiv.org/content/10.64898/2026.11.28.769883v1) | Solomon, S. et al. |
+| 2026-12-02 | [WolSEP: A modular genetic platform for scalable Wolbachia-based insect population suppression](https://www.biorxiv.org/content/10.64898/2026.11.30.770217v1) | Chen, F. et al. |
+| 2026-12-02 | [OpenSkeleton: An Open, Sex-Specific Full-Body Skeletal dataset for Statistical Shape Modeling](https://www.biorxiv.org/content/10.64898/2026.11.30.770165v1) | Duquesne, K. et al. |
+| 2026-12-02 | [Open-Source Framework for Measurement of the Gradient Impulse Response Function](https://www.biorxiv.org/content/10.64898/2026.08.24.745510v2) | Bacon, J. B. et al. |
+| 2026-12-02 | [Model-based strain screening with a process-wide KPI](https://www.biorxiv.org/content/10.64898/2026.11.30.770212v1) | Yazgin, O. et al. |
+| 2026-12-02 | [AbGround:Independent benchmarking of AI-designed VHH antibodies reveals a reproducibility gap](https://www.biorxiv.org/content/10.64898/2026.11.30.770269v1) | Zhang, Y. et al. |
+| 2026-12-02 | [A programmable TCR-CD3-based scaffold in natural killer cells enables highly cytotoxic and versatile targeting of intra- and extracellular antigens](https://www.biorxiv.org/content/10.64898/2026.11.30.770353v1) | Chen, Y. G. et al. |
+| 2026-12-02 | [Development of a Novel Ultra Rapid Anticlog (UltRA) Mixer for Low-Shear Passive Mixing of High-Viscosity Fluids and Protein Functionalization of Magnetic Microbeads](https://www.biorxiv.org/content/10.64898/2026.11.30.770351v1) | Larios, Y. et al. |
 | 2026-12-01 | [Fibroblasts dynamically regulate lymphatic barrier function by modulating cell-cell junctions](https://www.biorxiv.org/content/10.1101/2025.04.17.649442v5) | Ejazi, S. A. et al. |
 | 2026-12-01 | [RhoBAST-ID enables proximity labeling using a genetically encoded light-up aptamer](https://www.biorxiv.org/content/10.64898/2026.11.29.770059v1) | Sathyan, D. et al. |
-| 2026-11-30 | [An RNA-guided genome editing tool for mammalian cells and embryos: Universal CRNA-guided GE AssemblY (UCAY) system](https://www.biorxiv.org/content/10.64898/2026.11.26.769381v1) | Nguyen, S. T. et al. |
-| 2026-11-30 | [Steric bulk at one position of a tight junction modulator switches the kinetic step governing angulin paralog selectivity](https://www.biorxiv.org/content/10.64898/2026.11.26.769419v1) | Kuzu, T. et al. |
-| 2026-11-30 | [Development of a 3D-printed Polymeric Heart Valve Structures: From Material Screening to Valve Prototype Evaluation](https://www.biorxiv.org/content/10.64898/2026.11.23.768508v1) | Saadi, M. et al. |
-| 2026-11-30 | [Comparative Transcriptomic Analysis of a Kluyveromyces marxianus Chassis Expressing Heterologous Proteins with Different Expression Efficiencies](https://www.biorxiv.org/content/10.64898/2026.11.26.769105v1) | zhao, w. et al. |
-| 2026-11-30 | [Integration with a toehold switch expands the dynamic range of a transcription factor-based whole-cell pyruvate biosensor](https://www.biorxiv.org/content/10.64898/2026.11.26.769166v1) | Gao, Z. et al. |
-| 2026-11-30 | [Hydrogel chemistry modulates mesenchymal stromal cell outgrowth and cytokine secretion profile](https://www.biorxiv.org/content/10.64898/2026.11.26.769272v1) | Chen, W. et al. |
-| 2026-11-30 | [Language Model Exploration and Survival Behavior Under Offline Replay of Organoid Neural Signals: A Paired Controlled Study Using Matched Seeds](https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1) | Chen, H. et al. |
-| 2026-11-30 | [Electrical stimulation enhances carbon tetrachloride removal in a simulated wetland and groundwater interaction zone](https://www.biorxiv.org/content/10.64898/2026.11.26.768792v1) | Chen, X. et al. |
-| 2026-11-30 | [A Pilot Study: Light-Based Estimation of Dim-Light Melatonin Onset Using a Wrist-Worn Illuminance Sensor](https://www.biorxiv.org/content/10.64898/2026.11.26.769519v1) | Shimura, A. et al. |
-| 2026-11-30 | [Interpretable Machine Learning-Assisted Analysis of Spatial and Temporal Drug Responses in a Multilayer Paper-Supported 3D Tumor Model](https://www.biorxiv.org/content/10.64898/2026.11.27.769630v1) | Kumar, A. et al. |

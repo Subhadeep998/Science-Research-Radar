@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b](https://arxiv.org/abs/2611.41912v1) | Måns Holmberg et al. |
-| 2026-11-30 | [A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection](https://arxiv.org/abs/2611.41895v1) | Andy H. Y. Chen et al. |
-| 2026-11-30 | [Dynamical Confirmation of the Astrometric Microlensing Mass of the White Dwarf Stein 2051 B](https://arxiv.org/abs/2611.41878v1) | Mark R. Giovinazzi et al. |
-| 2026-11-30 | [Epoch Astrometry and Radial Velocities Jointly Resolve the Resoeccentric Degeneracy in Gaia-4: A Case Study and Forecast for Gaia DR4](https://arxiv.org/abs/2611.41873v1) | Daniel A. Yahalomi et al. |
-| 2026-11-30 | [Revisiting discrete mappings for the orbital evolution of closely spaced planets](https://arxiv.org/abs/2611.41872v1) | Supawich Trongdee et al. |
-| 2026-11-30 | [Confirmation of 11 brown-dwarf companions to low-mass stars and an estimate of their intrinsic occurrence](https://arxiv.org/abs/2611.41859v1) | Kamil K. Kalinowski et al. |
-| 2026-11-30 | [New Methods of Cosmic Chronometer Identification Using Anomaly Detection](https://arxiv.org/abs/2611.41847v1) | Laura J. Hunt et al. |
-| 2026-11-30 | [Phantom crossing and cosmological constraints in a Hu-Sawicki-inspired f(Q) model](https://arxiv.org/abs/2611.41832v1) | Giovanni Tuccio et al. |
-| 2026-11-30 | [Gaia in Technicolor. II. Overlooked Post-Common-Envelope Hot Subdwarf Binary Candidates Identified from Their Variability-Encoded CMD Trajectories](https://arxiv.org/abs/2611.41828v1) | Bennett C. Kirby et al. |
-| 2026-11-30 | [Evolution of Cosmological Magnetic Fields from Ultralight Dark Matter](https://arxiv.org/abs/2611.41800v1) | Abdias Aires |
-| 2026-11-30 | [Reheating effects on inflationary dark photon dark matter](https://arxiv.org/abs/2611.41796v1) | Mar Bastero-Gil et al. |
-| 2026-11-30 | [Gravitational-wave detection of LISA massive black hole hierarchical triples via line-of-sight acceleration](https://arxiv.org/abs/2611.41749v1) | Zheng Wu et al. |
+| 2026-12-01 | [The Kelpie groupfinder: Algorithm and application to GAMA](https://arxiv.org/abs/2612.02418v1) | Sam Philipsborn et al. |
+| 2026-12-01 | [A Comprehensive Early-Time Study of the Nearby Tidal Disruption Event 2025aarm](https://arxiv.org/abs/2612.02412v1) | Joshua Candanoza et al. |
+| 2026-12-01 | [An emulator-based halo model for galaxy assembly bias](https://arxiv.org/abs/2612.02407v1) | Keitaro Ishikawa et al. |
+| 2026-12-01 | [Measuring the flavor composition of high-energy astrophysical neutrino sources](https://arxiv.org/abs/2612.02406v1) | Mauricio Bustamante |
+| 2026-12-01 | [Inferring vertical and radial dust diffusion from numerical experiments of dust evolution](https://arxiv.org/abs/2612.02400v1) | Juanita Antilen et al. |
+| 2026-12-01 | [The Solar Neighborhood LVII: The RKSTAR Catalog of the Nearest 4466 K Dwarf Systems and 1076 of Their Wide Companions](https://arxiv.org/abs/2612.02390v1) | Tim M. Johns et al. |
+| 2026-12-01 | [Charged-lepton asymmetries reshape neutrino flavor evolution in the early Universe](https://arxiv.org/abs/2612.02366v1) | Julien Froustey et al. |
+| 2026-12-01 | [Disruptions of Planet Nine's Orbit due to Stellar Encounters](https://arxiv.org/abs/2612.02363v1) | Richard E. Zeebe |
+| 2026-12-01 | [Measuring the Lateral Distribution of Muons in Air Showers with IceTop](https://arxiv.org/abs/2612.02352v1) | Lincoln Draper et al. |
+| 2026-12-01 | [The merger mass ratio shapes the local radial velocity distributions of accreted stars and dark matter](https://arxiv.org/abs/2612.02341v1) | Hai Zhu et al. |
+| 2026-12-01 | [21 cm Signatures of Mass-varying Dark Matter](https://arxiv.org/abs/2612.02330v1) | Sourav Pal et al. |
+| 2026-12-01 | [Mapping the Milky Way extinction curve with classical Cepheids](https://arxiv.org/abs/2612.02325v1) | Huajian Wang et al. |

@@ -1,21 +1,21 @@
 # 🌀 Quantum Science
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-01
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [Quantum limits of adiabatic drift filtering](https://arxiv.org/abs/2611.41911v1) | Wonyong Chung |
-| 2026-11-30 | [Dicke superradiance without entanglement: an exact spin-coherent-state diffusion](https://arxiv.org/abs/2611.41890v1) | Darius Bostan |
-| 2026-11-30 | [Communication Bandwidth Limits of Rydberg-Atom Receivers](https://arxiv.org/abs/2611.41889v1) | Rajavardhan Talashila et al. |
-| 2026-11-30 | [Encoding Gravitational Waves on Quantum Computers](https://arxiv.org/abs/2611.41854v1) | Hong Qi |
-| 2026-11-30 | [A Microscopic Approach to Gravitationally Induced Entanglement of Quantum Clocks](https://arxiv.org/abs/2611.41848v1) | Moslem Zarei |
-| 2026-11-30 | [exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs](https://arxiv.org/abs/2611.41837v1) | Fabian Langkabel et al. |
-| 2026-11-30 | [Observation of Curvature-Controlled Spatial Phase Separation in a Momentum-State Lattice](https://arxiv.org/abs/2611.41835v1) | Chen Chen et al. |
-| 2026-11-30 | [Dynamic range extension of an inverse weak value tiltmeter](https://arxiv.org/abs/2611.41834v1) | Benjamin A. Baldwin et al. |
-| 2026-11-30 | [Symmetry, circulant structure, and local unitary equivalence of chiral $W$ states](https://arxiv.org/abs/2611.41831v1) | Vladimir M. Stojanovic |
-| 2026-11-30 | [A quantum store-and-forward switch achieving order-of-magnitude throughput gains from combining logical ebits on atom-cavity arrays](https://arxiv.org/abs/2611.41826v1) | Willers Yang et al. |
-| 2026-11-30 | [Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States](https://arxiv.org/abs/2611.41818v1) | Igor Gaidai et al. |
-| 2026-11-30 | [Product Formulas for Hamiltonian Simulation: A Survey of Optimization Techniques](https://arxiv.org/abs/2611.41812v1) | Anna Matsekh et al. |
+| 2026-12-01 | [Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search](https://arxiv.org/abs/2612.02426v1) | Devroop Kar et al. |
+| 2026-12-01 | [Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices](https://arxiv.org/abs/2612.02416v1) | Ralf Riedinger |
+| 2026-12-01 | [Shallow quantum circuits are deeper than you think](https://arxiv.org/abs/2612.02413v1) | Marten Folkertsma et al. |
+| 2026-12-01 | [Minimal Ancilla Dimensions for Unambiguous Discrimination](https://arxiv.org/abs/2612.02410v1) | Anna Honeycutt et al. |
+| 2026-12-01 | [Gibbs-preserving covariant maps requiring large amounts of free energy](https://arxiv.org/abs/2612.02405v1) | Rhea Alexander |
+| 2026-12-01 | [Towards understanding quantum advantage in generative modeling](https://arxiv.org/abs/2612.02404v1) | Andrii Kurkin et al. |
+| 2026-12-01 | [Polytope Measure of Genuine Multipartite Entanglement](https://arxiv.org/abs/2612.02394v1) | Masoud Gharahi |
+| 2026-12-01 | [Saturating intrinsic geometry constraints of quantum codes](https://arxiv.org/abs/2612.02388v1) | Yimin Lu et al. |
+| 2026-12-01 | [Ideal or classical? An IQP-based test for quantum processors](https://arxiv.org/abs/2612.02387v1) | Petr Ptáček et al. |
+| 2026-12-01 | [The composition of any two PPT channels is key breaking](https://arxiv.org/abs/2612.02372v1) | Siddhartha Das et al. |
+| 2026-12-01 | [Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations](https://arxiv.org/abs/2612.02353v1) | Weichen Winston Yin et al. |
+| 2026-12-01 | [Quantum distance of large symmetry-sector codes equals a classical systole](https://arxiv.org/abs/2612.02314v1) | Jan Jakob |
