@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-03
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-01 | [Exact virial relation linking kinetic correlation and total energy for approximate density functionals](https://arxiv.org/abs/2612.02427v1) | Raina Y. Xu et al. |
-| 2026-12-01 | [Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water](https://arxiv.org/abs/2612.02339v1) | Yining Gan et al. |
-| 2026-12-01 | [GPU-parallel flicker spectroscopy of red blood cell populations](https://arxiv.org/abs/2612.02317v1) | Jorge Barcenilla González et al. |
-| 2026-12-01 | [Real-Time TDDFT with the Skala Neural-Network Functional: Excitation Energies and Current-Density Correction](https://arxiv.org/abs/2612.02286v1) | Pulkit Joshi et al. |
-| 2026-12-01 | [The geometry and topology of 3-periodic tangles: construction, enumeration and analysis](https://arxiv.org/abs/2612.02272v1) | Toky Andriamanalina et al. |
-| 2026-12-01 | [Multicanonical Monte Carlo ensemble growth of atomistic peptide chains](https://arxiv.org/abs/2612.02188v1) | Graziano Vernizzi et al. |
-| 2026-12-01 | [An approach to characterise dynamics and extract space and time coherence without object tracking or identification, the example of flocking: m2DDM](https://arxiv.org/abs/2612.02085v1) | Finn Dawson et al. |
-| 2026-12-01 | [Extending Differential Dynamic Microscopy (DDM) to the continuum](https://arxiv.org/abs/2612.02045v1) | Finn Dawson et al. |
-| 2026-12-01 | [Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane](https://arxiv.org/abs/2612.02037v1) | Simon Gravelle et al. |
-| 2026-12-01 | [Electrical and optical properties of hydrothermally-reduced graphene oxide](https://arxiv.org/abs/2612.01972v1) | Radovan Kukobat et al. |
-| 2026-12-01 | [CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference](https://arxiv.org/abs/2612.01886v1) | Jihang Zhai et al. |
-| 2026-12-01 | [A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs](https://arxiv.org/abs/2612.01844v1) | Anna Katharina Picha et al. |
+| 2026-12-02 | [Shear and confinement control bacterial accumulation in narrow ducts](https://arxiv.org/abs/2612.03076v1) | Andy S. García-Gordillo et al. |
+| 2026-12-02 | [A Unified Framework for Viscosity from Dual Molecular Mechanisms](https://arxiv.org/abs/2612.03048v1) | Songjie Zheng et al. |
+| 2026-12-02 | [Frontier orbitals in sample-based quantum diagonalization of atomic layer deposition reactions: a controlled assessment](https://arxiv.org/abs/2612.03020v1) | Doyeol et al. |
+| 2026-12-01 | [Decoding Long-Time Open Quantum Dynamics from Short-Time Observations](https://arxiv.org/abs/2612.02904v1) | Muhammad Atif et al. |
+| 2026-12-01 | [Simulating X-ray transient absorption spectroscopy with EOM-DSRG: theory, near-exact benchmarks, and ultrafast dynamics](https://arxiv.org/abs/2612.02895v1) | Shuhang Li et al. |
+| 2026-12-01 | [Conditional-mode expansion: Many three-dimensional eigenstates from two-dimensional cross sections](https://arxiv.org/abs/2612.02823v1) | Attila Cangi |
+| 2026-12-01 | [Emergent Nonlocal Dipolar Interactions and the Microscopic Origin of Size Scaling in Dielectric Breakdown](https://arxiv.org/abs/2612.02813v1) | Pratik Khandagale et al. |
+| 2026-12-01 | [Improving sensitivity in 4-pulse DEER spectroscopy with broadband observer pulses](https://arxiv.org/abs/2612.02767v1) | Eric R. Lowe et al. |
+| 2026-12-01 | [Decoherence of a molecule in an optical cavity through numerically exact methods](https://arxiv.org/abs/2612.02759v1) | Ignacio Gustin et al. |
+| 2026-12-01 | [All-electron GW and BSE methods with numeric atom-centered orbitals: A review](https://arxiv.org/abs/2612.02709v1) | Ruiyi Zhou et al. |
+| 2026-12-01 | [Interfacial Anchoring and Tilting Control Topological Defect Structures in Nematic Microwells](https://arxiv.org/abs/2612.02708v1) | Taha Andac et al. |
+| 2026-12-01 | [Predicting Multicomponent Mixture Properties with Hierarchical Representation Learning](https://arxiv.org/abs/2612.02688v1) | Luca Mondonico et al. |

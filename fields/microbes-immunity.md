@@ -1,6 +1,6 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-02
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-03
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)

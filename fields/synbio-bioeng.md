@@ -1,6 +1,6 @@
 # 🛠️ Synthetic Biology & Bioengineering
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-02
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-03
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -17,5 +17,5 @@
 | 2026-12-02 | [AbGround:Independent benchmarking of AI-designed VHH antibodies reveals a reproducibility gap](https://www.biorxiv.org/content/10.64898/2026.11.30.770269v1) | Zhang, Y. et al. |
 | 2026-12-02 | [A programmable TCR-CD3-based scaffold in natural killer cells enables highly cytotoxic and versatile targeting of intra- and extracellular antigens](https://www.biorxiv.org/content/10.64898/2026.11.30.770353v1) | Chen, Y. G. et al. |
 | 2026-12-02 | [Development of a Novel Ultra Rapid Anticlog (UltRA) Mixer for Low-Shear Passive Mixing of High-Viscosity Fluids and Protein Functionalization of Magnetic Microbeads](https://www.biorxiv.org/content/10.64898/2026.11.30.770351v1) | Larios, Y. et al. |
-| 2026-12-01 | [Fibroblasts dynamically regulate lymphatic barrier function by modulating cell-cell junctions](https://www.biorxiv.org/content/10.1101/2025.04.17.649442v5) | Ejazi, S. A. et al. |
-| 2026-12-01 | [RhoBAST-ID enables proximity labeling using a genetically encoded light-up aptamer](https://www.biorxiv.org/content/10.64898/2026.11.29.770059v1) | Sathyan, D. et al. |
+| 2026-12-02 | [ECG-guided reconstruction of cardiac optical signals with optical calibration](https://www.biorxiv.org/content/10.64898/2026.11.30.770302v1) | Devadasan, M. et al. |
+| 2026-12-02 | [Colonic mucus architecture and particle-specific interactions shape the transport of viruses and bacterial extracellular vesicles](https://www.biorxiv.org/content/10.64898/2026.11.30.770358v1) | Arias, S. L. et al. |

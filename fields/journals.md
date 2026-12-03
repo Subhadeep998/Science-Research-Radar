@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-02
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-03
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -9,13 +9,6 @@
 | Date | Paper | First author |
 |:--|:--|:--|
 | 2026-12-01 | [Hole- and electron-doped infinite-layer cuprate superconductors](https://doi.org/10.1038/s41586-026-11486-4) | Wang F et al. |
-| 2026-11-25 | [Transcription from megabase-scale heterochromatin generates neural barcodes](https://doi.org/10.1038/s41586-026-11311-y) | Buckley A et al. |
-| 2026-11-25 | [Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST](https://doi.org/10.1038/s41586-026-11287-9) | Fatma S et al. |
-| 2026-11-25 | [Context-dependent response of endothelial cells to PIK3CA mutation](https://doi.org/10.1038/s41586-026-11318-5) | Sabata H et al. |
-| 2026-11-25 | [Unconventional resistivity reduction in NbP semimetal nanoribbons](https://doi.org/10.1038/s41586-026-11288-8) | Su H et al. |
-| 2026-11-25 | [Submillimetre hot-electron transport in manganese-doped quantum dot solids](https://doi.org/10.1038/s41586-026-11279-9) | Kim WD et al. |
-| 2026-11-25 | [An enduring climatic burden from past peatland drainage](https://doi.org/10.1038/s41586-026-11339-0) | Yu JB et al. |
-| 2026-11-25 | [Sustainable cement production via a liquid-phase pathway](https://doi.org/10.1038/s41586-026-11313-w) | Zheng Q et al. |
 
 ## Science
 
@@ -47,7 +40,6 @@
 | 2026-11-28 | [The "Food Is Medicine" Movement - Historical Roots and Current Approaches](https://doi.org/10.1056/nejmp2612982) | Posner H et al. |
 | 2026-11-28 | [Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions](https://doi.org/10.1056/nejmp2612255) | Shuey B et al. |
 | 2026-11-28 | [Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis](https://doi.org/10.1056/nejmicm2611165) | El-Mahrouk M et al. |
-| 2026-11-25 | [Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer](https://doi.org/10.1056/nejmoa2608669) | Geyer CE et al. |
 
 ## The Lancet
 
@@ -60,7 +52,7 @@
 | 2026-11-30 | [AI-based supplemental MRI for risk-based breast cancer screening](https://doi.org/10.1016/s0140-6736(26)02037-4) | Pinker K. |
 | 2026-11-30 | [Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials](https://doi.org/10.1016/s0140-6736(26)01499-6) | Gold LS et al. |
 | 2026-11-30 | [Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02036-2) | Jairath V et al. |
-| 2026-11-30 | [Treatment targets in ulcerative colitis: how far to go?](https://doi.org/10.1016/s0140-6736(26)02293-2) | Long MD et al. |
+| 2026-11-30 | [OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place](https://doi.org/10.1016/s0140-6736(26)01711-3) | Napolitano M et al. |
 
 ## Nature Medicine
 
@@ -72,7 +64,6 @@
 | 2026-11-27 | [Wastewater sequencing enables scalable measles surveillance](https://doi.org/10.1038/s41591-026-04761-4) | — |
 | 2026-11-26 | [Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period](https://doi.org/10.1038/s41591-026-04530-3) | Hahn NV et al. |
 | 2026-11-26 | [Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission](https://doi.org/10.1038/s41591-026-04754-3) | Gwala S et al. |
-| 2026-11-25 | [Later-born generations have better memory and lose it more slowly](https://doi.org/10.1038/s41591-026-04758-z) | — |
 
 ## Nature Biotechnology
 
@@ -82,11 +73,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-11-30 | [Monarch butterfly Na+/K+-ATPase substitutions match plant chemical defense of their dominant milkweed host species](https://doi.org/10.1073/pnas.2621346123) | Zhang X et al. |
-| 2026-11-30 | [Apparent bistability masks resilience in the boreal forest](https://doi.org/10.1073/pnas.2621377123) | Layritz LS et al. |
-| 2026-11-30 | [Evolution of protein regulation in the vertebrate glucose sensor](https://doi.org/10.1073/pnas.2632495123) | Kamalaldinezabadi SS et al. |
-| 2026-11-30 | [Nuclear IGF1R promotes tumorigenesis via preventing Smurf2-dependent degradation of EZH2 in hepatocellular carcinoma](https://doi.org/10.1073/pnas.2611194123) | Wu X et al. |
-| 2026-11-30 | [Growth plate chondrocytes give rise to osteosarcoma with early dissemination and conserved genomic deletions](https://doi.org/10.1073/pnas.2536761123) | Zhou X et al. |
-| 2026-11-30 | [Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination](https://doi.org/10.1073/pnas.2627574123) | Dong R et al. |
-| 2026-11-30 | [Paleomagnetic evidence suggesting atmospheric Hadley Cells at 3.4 Ga](https://doi.org/10.1073/pnas.2614799123) | Brenner AR et al. |
-| 2026-11-30 | [Study of the ICOM-dependent lateral regulation of the B cell antigen receptor](https://doi.org/10.1073/pnas.2625439123) | Kläsener K et al. |
+| 2026-12-01 | [Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches](https://doi.org/10.1073/pnas.2613002123) | Wu R et al. |
+| 2026-12-01 | [Sleep timing is associated with lunar gravity](https://doi.org/10.1073/pnas.2612981123) | Rodríguez Ferrante G et al. |
+| 2026-12-01 | [The lac operon in uropathogenic Escherichia coli enhances intracellular growth by enabling host glycan utilization](https://doi.org/10.1073/pnas.2533746123) | Bazan Villicana J et al. |
+| 2026-12-01 | [Autonomous assembly of programmable DNA condensates as functional synthetic organelles in living cells](https://doi.org/10.1073/pnas.2630429123) | Li S et al. |
+| 2026-12-01 | [Genomic hallmarks of parasexual reproduction in three hybrid groups of the human pathogen Cryptococcus neoformans](https://doi.org/10.1073/pnas.2619010123) | Anand R et al. |
+| 2026-12-01 | [Molecular origins of heterogeneous aging and spatial organization in RNA condensates](https://doi.org/10.1073/pnas.2615882123) | Mohanta D et al. |
+| 2026-12-01 | [USP19 orchestrates environmental cues to suppress mTORC1 signaling via deubiquitination-driven TSC2 stabilization](https://doi.org/10.1073/pnas.2623855123) | Feng J et al. |
+| 2026-12-01 | [ZFP574-THAP12 complex sustains lymphopoiesis through transcriptional regulation of POLR1H](https://doi.org/10.1073/pnas.2629240123) | Zhong X et al. |

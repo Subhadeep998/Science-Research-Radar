@@ -34,7 +34,7 @@
 | **The New England Journal of Medicine** | [The "Food Is Medicine" Movement - Historical Roots and Current Approaches](https://doi.org/10.1056/nejmp2612982) | 2026-11-28 |
 | **The Lancet** | [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) | 2026-12-01 |
 | **Nature Medicine** | [Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China](https://doi.org/10.1038/s41591-026-04794-9) | 2026-12-01 |
-| **PNAS** | [Monarch butterfly Na+/K+-ATPase substitutions match plant chemical defense of their dominant milkweed host species](https://doi.org/10.1073/pnas.2621346123) | 2026-11-30 |
+| **PNAS** | [Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches](https://doi.org/10.1073/pnas.2613002123) | 2026-12-01 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

@@ -1,21 +1,21 @@
 # 🔋 Materials & Energy
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-02
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-03
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-01 | [Towards a quantum ruby lattice antiferromagnet](https://arxiv.org/abs/2612.02449v1) | Pratyay Ghosh et al. |
-| 2026-12-01 | [Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration](https://arxiv.org/abs/2612.02441v1) | Anguie Gonzalez Duque et al. |
-| 2026-12-01 | [Optopiezo-anomalous Hall effect: Diagnosing altermagnets](https://arxiv.org/abs/2612.02414v1) | Mohsen Yarmohammadi et al. |
-| 2026-12-01 | [Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization](https://arxiv.org/abs/2612.02384v1) | Tsung-Han Tsai et al. |
-| 2026-12-01 | [Low-Density InAs/InP Quantum Dots for Short-Wave Infrared (SWIR) Single-Photon Sources: Density and Wavelength Control by MOVPE Growth Parameters](https://arxiv.org/abs/2612.02342v1) | Jan Mikołaj Śmigiel et al. |
-| 2026-12-01 | [Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water](https://arxiv.org/abs/2612.02339v1) | Yining Gan et al. |
-| 2026-12-01 | [SO(3)-Covariant Formulation and Identifiability Limits in Powder-Averaged Magnetic Small-Angle Neutron Scattering](https://arxiv.org/abs/2612.02265v1) | Michael P. Adams |
-| 2026-12-01 | [NeXus as a Community Standard for Data Interoperability in Experimental Materials Science](https://arxiv.org/abs/2612.02200v1) | Markus Kühbach et al. |
-| 2026-12-01 | [Shape-Engineered Field-Free Voltage-Controlled Magnetic Tunnel Junction Entropy Source](https://arxiv.org/abs/2612.02180v1) | Jordan Athas et al. |
-| 2026-12-01 | [Surface-Bulk Topology of Bloch Points](https://arxiv.org/abs/2612.02092v1) | Yuri Tikhonov et al. |
-| 2026-12-01 | [High-density, conformable temporary tattoo electrodes enable decoding hand gestures from intrinsic hand muscles](https://arxiv.org/abs/2612.02083v1) | Valentina Giannotti et al. |
-| 2026-12-01 | [Quantifying Electronic, Thermal, and Photonic Contributions to the Spatiotemporal Dynamics of Amorphous Silicon Thin Films](https://arxiv.org/abs/2612.02024v1) | Anton Kyrylenko et al. |
+| 2026-12-02 | [High-Temperature Detection of Environmentally Hazardous Sulfur Dioxide (SO2) Using MgMoO4 and NiWO4 Chemiresistive Microsensors: Surface Chemical States and Microstructural Reconstruction](https://arxiv.org/abs/2612.02998v1) | Engin Ciftyurek et al. |
+| 2026-12-02 | [Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes](https://arxiv.org/abs/2612.02947v1) | Brandon Momanyi et al. |
+| 2026-12-02 | [Phonon Spectral Functions in Harmonic Mass-disordered Alloys: the Coherent Potential Approximation and Cluster Extensions](https://arxiv.org/abs/2612.02933v1) | Ruining Zhang et al. |
+| 2026-12-01 | [Differentiable coercivity for microstructure optimization and the bifurcations of magnetic textures](https://arxiv.org/abs/2612.02899v1) | Yu Miyazaki |
+| 2026-12-01 | [Emergent Nonlocal Dipolar Interactions and the Microscopic Origin of Size Scaling in Dielectric Breakdown](https://arxiv.org/abs/2612.02813v1) | Pratik Khandagale et al. |
+| 2026-12-01 | [Orbital Character Encoded in the Complementary Photoemission Intensities from Silicon Conduction and Valence Bands](https://arxiv.org/abs/2612.02772v1) | N. R. S. van Venrooij et al. |
+| 2026-12-01 | [Comparing Bragg coherent diffraction imaging and molecular statics simulations to investigate three-dimensional strain field in metallic nanocrystals](https://arxiv.org/abs/2612.02753v1) | Maxime Dupraz et al. |
+| 2026-12-01 | [Charge-Tunable Optical and Vibrational Fingerprints of Odd [n]Cumulenes for Organic Electronics](https://arxiv.org/abs/2612.02733v1) | Marco Agozzino et al. |
+| 2026-12-01 | [Large-Scale Acceleration of Structure-Aware Coulomb Kernels and Lindhard Screening for Gate-All-Around Transistors](https://arxiv.org/abs/2612.02726v1) | Krishnendu Ghosh et al. |
+| 2026-12-01 | [Testing ABC Recombination in Semiconductor Materials: A Graphical Approach to Model Assessment and Coefficient Extraction](https://arxiv.org/abs/2612.02705v1) | Barnaby A. I. Lewis et al. |
+| 2026-12-01 | [Predicting Multicomponent Mixture Properties with Hierarchical Representation Learning](https://arxiv.org/abs/2612.02688v1) | Luca Mondonico et al. |
+| 2026-12-01 | [Strain susceptibility of vanadium in silicon carbide](https://arxiv.org/abs/2612.02669v1) | Christina Wicker et al. |
