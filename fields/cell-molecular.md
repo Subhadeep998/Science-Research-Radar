@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [Transcription affects Argonaute-mediated DNA interference](https://www.biorxiv.org/content/10.64898/2026.11.30.770146v1) | Godneeva, B. et al. |
-| 2026-12-02 | [Screening development-altering candidate effectors from a plant-parasitic cyst nematode](https://www.biorxiv.org/content/10.64898/2026.11.30.770189v1) | Molloy, B. et al. |
-| 2026-12-02 | [Phosphomimetic substitutions reveal a phosphorylation-sensitive regulatory region in the C-terminal arm of the fijivirus viroplasm protein P9-1](https://www.biorxiv.org/content/10.64898/2026.11.30.769722v1) | Monti, D. et al. |
-| 2026-12-02 | [High-Throughput Profiling Approach of Adaptive and Innate Immunity Cross-Talk Reveals Enhancers of Monocyte Priming](https://www.biorxiv.org/content/10.64898/2026.11.30.770140v1) | Shumanska, M. et al. |
-| 2026-12-02 | [Proof-of-Concept of a Fluorescently Labelled TE1PA-Conjugated Murine Monoclonal Anti-D-Dimer Antibody for Fibrin-Targeted Imaging of Venous Thrombosis](https://www.biorxiv.org/content/10.64898/2026.11.30.770395v1) | Elhasnaoui, J. et al. |
-| 2026-12-02 | [A Chaperone-Mediated Autophagy-Like Pathway Targets Cell-Surface Proteins to Lysosomes](https://www.biorxiv.org/content/10.64898/2026.11.30.768338v1) | Sidibe, D. et al. |
-| 2026-12-02 | [Ubiquitination of non-muscle myosins restricts pre-ciliary vesicle transport to determine cilium size](https://www.biorxiv.org/content/10.64898/2026.11.30.770122v1) | Mukhopadhyay, U. et al. |
-| 2026-12-02 | [Evidence for broad, sublethal caspase activation in the C. elegans oogenic germline](https://www.biorxiv.org/content/10.64898/2026.11.30.770267v1) | Thomas, L. et al. |
-| 2026-12-02 | [Cilia-mediated transport across scales in the mammalian brain: from basal bodies to cell geometry to streams](https://www.biorxiv.org/content/10.64898/2026.11.30.770375v1) | Kapoor, S. et al. |
-| 2026-12-02 | [The Batten disease protein CLN7/MFSD8 is a lysosomal lysophosphatidylglycerol transporter for the BMP pathway](https://www.biorxiv.org/content/10.64898/2026.11.30.765113v1) | Alsohybe, H. N. et al. |
-| 2026-12-02 | [FoTO1 orchestrates Taxol biosynthesis through catalytic and non-catalytic mechanisms](https://www.biorxiv.org/content/10.64898/2026.03.21.713420v2) | Wick, C. et al. |
-| 2026-12-02 | [IgM Antibodies Against Aberrant Glycans in IgAN Pathogenesis](https://www.biorxiv.org/content/10.64898/2026.11.30.768149v1) | Aryal, R. P. et al. |
+| 2026-12-03 | [Tabula Sapiens reveals the non-coding RNA landscape across 22 human organs and tissues](https://www.biorxiv.org/content/10.64898/2026.03.23.713770v2) | Lee, J. et al. |
+| 2026-12-03 | [Multifaceted Functional Complexity of SARS-CoV-2 Helicase Nsp13 Underlies Its Integrated Motor and Remodeling Activities](https://www.biorxiv.org/content/10.64898/2026.01.26.701677v2) | Li, H. et al. |
+| 2026-12-03 | [Structure-Guided Design of a c-Src-Inspired Polypeptide Inhibitor Targeting KRas4B-G12D](https://www.biorxiv.org/content/10.64898/2026.11.26.769561v2) | LU, H. et al. |
+| 2026-12-03 | [Genetic variants affect various properties and functions of miRNA genes](https://www.biorxiv.org/content/10.64898/2026.12.01.770493v1) | Tire, A. et al. |
+| 2026-12-03 | [ZNF638 protects long neural genes from passenger retroelements](https://www.biorxiv.org/content/10.64898/2026.12.01.770484v1) | Ong, A. L. C. et al. |
+| 2026-12-03 | [Ribosomal protein genes reinforce their own transcription through their nascent RNA](https://www.biorxiv.org/content/10.64898/2026.12.01.770449v1) | Sabath, K. et al. |
+| 2026-12-03 | [circTmem59-tRNA-derived fragment crosstalk promotes endothelial ferroptosis via arachidonic acid metabolism in pulmonary hypertension](https://www.biorxiv.org/content/10.64898/2026.12.01.770440v1) | gao, y. et al. |
+| 2026-12-03 | [Wnt/β-catenin signaling regulates osteocyte dendritic architecture and intercellular connectivity](https://www.biorxiv.org/content/10.64898/2026.12.01.770417v1) | Kusano, S. et al. |
+| 2026-12-03 | [Aurora kinase C prevents aneuploidy by regulating abscission timing during meiosis I in mouse oocytes](https://www.biorxiv.org/content/10.64898/2026.12.01.770561v1) | Tang, S. et al. |
+| 2026-12-03 | [Haplotype-resolved single-cell analysis of X-chromosome inactivation in female PBMCs across adulthood](https://www.biorxiv.org/content/10.64898/2026.12.01.770483v1) | Dey et al. |
+| 2026-12-03 | [Compositional de-confounding reveals a constitutive MMP2hi fibroblast matrix programme in load-bearing connective tissues with disease-specific intra-programme ECM remodelling](https://www.biorxiv.org/content/10.64898/2026.11.25.769121v1) | He, S. et al. |
+| 2026-12-03 | [Regenerable scientific software: an AI agent builds and validates a macromolecular crystallography suite](https://www.biorxiv.org/content/10.64898/2026.11.24.768798v1) | Godoy et al. |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [Ensemble Boolean network of floral sex determination: attractor basins predict a graded DELLA gate in Trichosanthes kirilowii](https://www.biorxiv.org/content/10.64898/2026.11.30.770111v1) | Qiao, Z. et al. |
-| 2026-12-02 | [Widespread but not universal productivity declines in Northeast Atlantic fish stocks](https://www.biorxiv.org/content/10.64898/2026.11.30.770161v1) | Lindmark, M. et al. |
-| 2026-12-02 | [Reindeer effects on vegetation structure, community composition, and diversity of rich fens in a forest-tundra ecotone](https://www.biorxiv.org/content/10.64898/2026.11.30.770103v1) | Jokikokko, M. et al. |
-| 2026-12-02 | [Positive assortment can impair the evolution of public goods](https://www.biorxiv.org/content/10.64898/2026.11.30.770341v1) | Archetti et al. |
-| 2026-12-02 | [Evolution of RNA Editing in Drosophila melanogaster Populations Adapted to Novel Thermal Environments](https://www.biorxiv.org/content/10.64898/2026.11.30.770315v1) | Yang, B. et al. |
-| 2026-12-02 | [Specificity-subunit truncation drives repeated loss of Type I restriction in multi-host Streptococcus agalactiae](https://www.biorxiv.org/content/10.64898/2026.11.30.770246v1) | Sule, H. A. et al. |
-| 2026-12-02 | [Cooperation in nonlinear public goods games: exact results from Bernstein polynomials](https://www.biorxiv.org/content/10.64898/2026.11.30.770347v1) | Archetti et al. |
-| 2026-12-02 | [Dissecting the mercury-induced nitro-oxidative signaling cascade in Arabidopsis thaliana cells](https://www.biorxiv.org/content/10.64898/2026.11.30.768797v1) | Cosenza, F. et al. |
-| 2026-12-02 | [Metabolic fate of pre-emergence herbicides in annual ryegrass (Lolium rigidum) seedlings](https://www.biorxiv.org/content/10.64898/2026.11.29.770062v1) | Goggin, D. et al. |
-| 2026-12-02 | [Enterobacter sp. SA187 induces early flowering time on Arabidopsis thaliana under low nitrate conditions](https://www.biorxiv.org/content/10.64898/2026.11.30.769692v1) | Decouard, B. et al. |
-| 2026-12-02 | [Visual microhabitat verification resolves ecological bias in automated plant georeferencing](https://www.biorxiv.org/content/10.64898/2026.11.30.769817v2) | He, J. et al. |
-| 2026-12-02 | [Co-expression network and functional analyses link wheat NIN-LIKE PROTEIN 5 to the sulfur deficiency response in roots](https://www.biorxiv.org/content/10.64898/2026.11.30.770371v1) | Arenas-M, A. et al. |
+| 2026-12-03 | [Magnetic nanoparticle enrichment reveals conserved nitric oxide burst responses in Arabidopsis and wheat](https://www.biorxiv.org/content/10.64898/2026.11.12.765547v2) | Ji, R. et al. |
+| 2026-12-03 | [Deep soil water as a dominant source for spruce water uptake in a subalpine forest: evidence from multi-year isotope data](https://www.biorxiv.org/content/10.64898/2026.03.10.710581v2) | Beria, H. et al. |
+| 2026-12-03 | [A shade-responsive microprotein in ATHB2 regulates Arabidopsis growth and root development](https://www.biorxiv.org/content/10.1101/2024.02.01.578400v4) | Edwards, A. K. et al. |
+| 2026-12-03 | [Vertical in-flight wind selectivity enables substantial energy savings in a migratory bird](https://www.biorxiv.org/content/10.64898/2026.11.26.769459v2) | Priedniece, A. et al. |
+| 2026-12-03 | [Cyclic electron transport via NADH dehydrogenase-like complex supports photosynthetic acclimation and plant growth under natural light dynamics in Arabidopsis](https://www.biorxiv.org/content/10.64898/2026.11.26.769350v1) | Kodama, H. et al. |
+| 2026-12-03 | [CrowNet 2.0: automated tree canopy monitoring system](https://www.biorxiv.org/content/10.64898/2026.12.02.770768v1) | Chianucci, F. et al. |
+| 2026-12-03 | [Fine-scale light distribution shapes temperate forest regeneration composition and structure: insights from terrestrial laser scanning and 3D radiative transfer modelling](https://www.biorxiv.org/content/10.64898/2026.12.01.769743v1) | Baranger, A. et al. |
+| 2026-12-03 | [Silica bead drying as a suitable preservation method for animal microbiome- and diet metabarcoding](https://www.biorxiv.org/content/10.64898/2026.12.01.770295v1) | Enkvist, C. et al. |
+| 2026-12-03 | [Ecological memory generates transient dynamics that bias empirical estimates of demographic parameters](https://www.biorxiv.org/content/10.64898/2026.11.25.769264v1) | Ou, W. J.-A. et al. |
+| 2026-12-03 | [Linking predicted seascape connectivity, environmental conditions and spatial structure to cockle distribution in a coastal sound](https://www.biorxiv.org/content/10.64898/2026.12.01.770589v1) | Maioli, F. et al. |
+| 2026-12-03 | [Hot, cheap, and fair: considering conservation value, costs and social impacts for genetic diversity in protected areas](https://www.biorxiv.org/content/10.64898/2026.12.01.770498v1) | Chiocchio, A. et al. |
+| 2026-12-03 | [Evolutionary Conservation of Cardiac Regenerative Networks in Zebrafish and Humans: A Computational Systems Biology Investigation of Fisetin and Trans-Resveratrol-Mediated Myocardial Restoration Using Intrinsic Network Pharmacology](https://www.biorxiv.org/content/10.64898/2026.12.02.770725v1) | Manikyam, H. K. et al. |

@@ -8,7 +8,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-01 | [Hole- and electron-doped infinite-layer cuprate superconductors](https://doi.org/10.1038/s41586-026-11486-4) | Wang F et al. |
+| 2026-12-02 | [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) | Lyu Z et al. |
+| 2026-12-02 | [Biotic facilitation drives forest expansion in a Congo Basin rainforest-savanna mosaic](https://doi.org/10.1038/s41586-026-11347-0) | Hockridge EG et al. |
+| 2026-12-02 | [Dopamine reward transients calibrate movement timing via next-trial updates](https://doi.org/10.1038/s41586-026-11286-w) | Hamilos AE et al. |
+| 2026-12-02 | [Evidence of abiotic phosphorylation in samples from asteroid Bennu](https://doi.org/10.1038/s41586-026-11329-2) | Hirakawa Y et al. |
+| 2026-12-02 | [Evidence for a charged vortex lattice in an exciton superfluid](https://doi.org/10.1038/s41586-026-11393-8) | Lee RL et al. |
+| 2026-12-02 | [PARP inhibitors induce centromeric DNA rearrangements](https://doi.org/10.1038/s41586-026-11379-6) | Bajrami I et al. |
+| 2026-12-02 | [Generation and measurement of rarefaction shock waves in dense vapours](https://doi.org/10.1038/s41586-026-11310-z) | Colonna P et al. |
+| 2026-12-02 | [Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis](https://doi.org/10.1038/s41586-026-11365-y) | Nogales Moral A et al. |
 
 ## Science
 
@@ -27,6 +34,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-02 | [A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk](https://doi.org/10.1016/j.cell.2026.11.009) | Zhao X et al. |
+| 2026-12-02 | [Structural basis for broad recognition specificity of an Arabidopsis immune receptor](https://doi.org/10.1016/j.cell.2026.11.005) | Zhao H et al. |
 | 2026-12-01 | [A BRINP3-derived peptide suppresses food ingestion without taste aversion](https://doi.org/10.1016/j.cell.2026.11.004) | Lone J et al. |
 | 2026-12-01 | [Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint](https://doi.org/10.1016/j.cell.2026.11.022) | Gunn S et al. |
 | 2026-11-30 | [An engineered probiotic synthesizes stercobilinogen for MASH therapy](https://doi.org/10.1016/j.cell.2026.11.007) | Zhuo Y et al. |
@@ -37,6 +46,10 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-01 | [Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss](https://doi.org/10.1056/nejmclde2600661) | Campos A et al. |
+| 2026-12-01 | [Comprehensive Cancer Pain Management](https://doi.org/10.1056/nejmra2514107) | Blinderman CD et al. |
+| 2026-12-01 | [Acute Retinal Necrosis Due to Varicella-Zoster Virus](https://doi.org/10.1056/nejmicm2610150) | Liu Z et al. |
+| 2026-12-01 | [At the Heart of the Matter](https://doi.org/10.1056/nejmimc2603116) | Dockery H et al. |
 | 2026-11-28 | [The "Food Is Medicine" Movement - Historical Roots and Current Approaches](https://doi.org/10.1056/nejmp2612982) | Posner H et al. |
 | 2026-11-28 | [Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions](https://doi.org/10.1056/nejmp2612255) | Shuey B et al. |
 | 2026-11-28 | [Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis](https://doi.org/10.1056/nejmicm2611165) | El-Mahrouk M et al. |
@@ -45,19 +58,21 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-02 | [Announcing the Lancet Series on foreign policy and global health in an era of geopolitical crisis](https://doi.org/10.1016/s0140-6736(26)02420-7) | Gibson RM et al. |
 | 2026-12-01 | [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) | Chow EW et al. |
 | 2026-12-01 | [Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health](https://doi.org/10.1016/s0140-6736(26)02350-0) | Buss PM et al. |
 | 2026-11-30 | [Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02194-x) | Wang L et al. |
 | 2026-11-30 | [Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)01728-9) | Salim M et al. |
 | 2026-11-30 | [AI-based supplemental MRI for risk-based breast cancer screening](https://doi.org/10.1016/s0140-6736(26)02037-4) | Pinker K. |
-| 2026-11-30 | [Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials](https://doi.org/10.1016/s0140-6736(26)01499-6) | Gold LS et al. |
 | 2026-11-30 | [Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02036-2) | Jairath V et al. |
-| 2026-11-30 | [OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place](https://doi.org/10.1016/s0140-6736(26)01711-3) | Napolitano M et al. |
+| 2026-11-30 | [Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials](https://doi.org/10.1016/s0140-6736(26)01499-6) | Gold LS et al. |
 
 ## Nature Medicine
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-02 | [Eleven clinical trials that will shape medicine in 2027](https://doi.org/10.1038/s41591-026-04791-y) | May M. |
+| 2026-12-02 | [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://doi.org/10.1038/s41591-026-04727-6) | Morelli MP et al. |
 | 2026-12-01 | [Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China](https://doi.org/10.1038/s41591-026-04794-9) | Tian H et al. |
 | 2026-11-30 | [Preparing health systems for the next El Niño](https://doi.org/10.1038/s41591-026-04805-9) | Rojas-Rueda D. |
 | 2026-11-30 | [New technologies for One Health surveillance](https://doi.org/10.1038/s41591-026-04773-0) | Rocklöv J et al. |

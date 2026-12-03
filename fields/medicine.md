@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [Reduced serum carboxymethyllysine is independently associated with Alzheimer's disease](https://www.medrxiv.org/content/10.64898/2026.11.08.26367562v2) | Li, Y. et al. |
-| 2026-12-02 | [Structural, Functional and Cognitive Validation of a Deep-Learning MCI-to-AD Conversion Model in OASIS-3](https://www.medrxiv.org/content/10.64898/2026.09.05.26362318v2) | Fin, S. et al. |
-| 2026-12-02 | [Target engagement during interleaved theta-burst stimulation-functional magnetic resonance imaging predicts improvement following connectivity-guided accelerated treatment in treatment-resistant depression](https://www.medrxiv.org/content/10.64898/2026.04.09.26350062v4) | Pople, C. B. et al. |
-| 2026-12-02 | [Data Resource Profile: Mother and Infant Research Electronic Data Analysis (MIREDA)](https://www.medrxiv.org/content/10.64898/2026.03.23.26349078v3) | Seaborne, M. et al. |
-| 2026-12-02 | [Prevalence and Clinical-Epidemiological Profile of Germinal Matrix Hemorrhage in Preterm Newborns at a Reference Neonatal Intensive Care Unit in Northern Brazil](https://www.medrxiv.org/content/10.64898/2026.11.30.26369267v2) | Petillo, T. M. L. et al. |
-| 2026-12-02 | [Where transmission persisted: health-zone reproduction numbers in the 2026 Bundibugyo outbreak](https://www.medrxiv.org/content/10.64898/2026.08.19.26360792v3) | Verheyden, J. G. L. et al. |
-| 2026-12-02 | [Lower-Limb Electromyography as a Robust Hands-Free Wheelchair Interface Across Indoor and Outdoor Environments](https://www.medrxiv.org/content/10.64898/2026.12.02.26369066v1) | Olamazadeh, A. et al. |
-| 2026-12-02 | [A Pilot Randomized Controlled Trial of Immersive versus Non-immersive Group-Based Activity: Effects on Engagement and Attention Control](https://www.medrxiv.org/content/10.64898/2026.12.02.26369134v1) | Tolulope Ibrahim, S. et al. |
-| 2026-12-02 | [AI-derived quantitative histologic measures of CKD are associated with kidney failure across native and allograft kidney biopsy cohorts](https://www.medrxiv.org/content/10.64898/2026.11.30.26368754v1) | Denic, A. et al. |
-| 2026-12-02 | [RAB29 p.Arg175Lys in Parkinson's disease](https://www.medrxiv.org/content/10.64898/2026.12.02.26368190v1) | Gabbert, C. et al. |
-| 2026-12-02 | [Phenotype risk scores (PheRS) for eating disorder aid in the identification of novel eating disorder associated genetic loci](https://www.medrxiv.org/content/10.64898/2026.11.30.26369334v1) | Scalici, A. et al. |
-| 2026-12-02 | [Alcohol Use Disorder Prediction from Incomplete Survey Data: Deterministic andUncertainty-Aware Modeling](https://www.medrxiv.org/content/10.64898/2026.11.30.26368540v1) | Wang, C. et al. |
+| 2026-12-03 | [Fine-tuned encoders, generative large language models and typed decisions for classifying findings in chest CT reports: paired English-Japanese internal testing and external testing on naturally written Japanese reports](https://www.medrxiv.org/content/10.64898/2026.11.18.26368388v3) | fukui, y. et al. |
+| 2026-12-03 | [Exercise misinformation in fitness content targeted at women on Instagram and TikTok: a cross-sectional content analysis of 6,982 posts](https://www.medrxiv.org/content/10.64898/2026.11.19.26368260v3) | Schlegel, I. et al. |
+| 2026-12-03 | [Genetic diversity of Multiple Sclerosis patients in the French national OFSEP-HD cohort](https://www.medrxiv.org/content/10.1101/2025.04.28.25326562v5) | Paris, J. et al. |
+| 2026-12-03 | [Malnutrition and healthcare costs in older adults in Sweden: a longitudinal study based on a population-based cohort and Swedish registers](https://www.medrxiv.org/content/10.64898/2026.05.29.26354412v2) | Xia, X. et al. |
+| 2026-12-03 | [Accumulation of Benzalkonium Chloride from Disinfectants in Dust Associated with Increased Microbial Tolerance](https://www.medrxiv.org/content/10.64898/2026.04.14.26350823v2) | Yu, J. et al. |
+| 2026-12-03 | [Weakly Supervised Multiple-Instance Learning for Seizure Onset Zone Identification](https://www.medrxiv.org/content/10.64898/2026.09.30.26364032v2) | Mao, J. et al. |
+| 2026-12-03 | [Integrated fluid management in paediatric dengue care and reduced progression to shock and fluid overload: a 20-year longitudinal study in Nicaragua](https://www.medrxiv.org/content/10.64898/2026.12.01.26369316v1) | Narvaez, F. et al. |
+| 2026-12-03 | [Pathway Genetic Risk Scores to Dissect COPD heterogeneity](https://www.medrxiv.org/content/10.64898/2026.12.01.26367362v1) | Moll, M. et al. |
+| 2026-12-03 | [Knowledge, preparedness and educational needs regarding cannabis-based medicine among healthcare professionals and health professions students in Zimbabwe: A cross-sectional survey](https://www.medrxiv.org/content/10.64898/2026.12.01.26369420v1) | Nathoo, S. et al. |
+| 2026-12-03 | [Defining intradialytic hypotension: a comparison of four definitions across 107,974 sessions, enabled by on-premise language-model structuring of nursing records](https://www.medrxiv.org/content/10.64898/2026.12.01.26369350v1) | Iwatsubo, K. et al. |
+| 2026-12-03 | [Flicker-induced cortical excitability and visual discomfort in photosensitive epilepsy: a prospective EEG study](https://www.medrxiv.org/content/10.64898/2026.12.01.26369285v1) | Timar, L. et al. |
+| 2026-12-03 | [PMS2CL n.1183_1186del arose more than 2200 years ago, is a common founder variant in the Ashkenazi Jewish population, and is not disease-associated](https://www.medrxiv.org/content/10.64898/2026.12.01.26369336v1) | Kuru, N. et al. |

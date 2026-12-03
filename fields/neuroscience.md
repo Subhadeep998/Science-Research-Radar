@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [Advancing neuroprosthetic speech decoding from electrocorticographic recordings](https://www.biorxiv.org/content/10.64898/2026.11.30.770354v1) | Morozova, E. et al. |
-| 2026-12-02 | [Illusory colors do not induce gamma waves in macaque primary visual cortex](https://www.biorxiv.org/content/10.64898/2026.11.30.770224v1) | Gouroju, S. et al. |
-| 2026-12-02 | [Investigating the role of acetylcholine in attention and perceptual decision-making using donepezil](https://www.biorxiv.org/content/10.64898/2026.11.30.770346v1) | Foster, L. et al. |
-| 2026-12-02 | [Context reconfigures cerebellar inputs to facilitate flexible learning](https://www.biorxiv.org/content/10.64898/2026.11.30.770336v1) | Chen, X. et al. |
-| 2026-12-02 | [Cross-Modal Correspondence between Spectral Aperiodicity and Temporal Complexity in Spontaneous Brain Activity](https://www.biorxiv.org/content/10.64898/2026.11.30.770357v1) | Chen, J. et al. |
-| 2026-12-02 | [Hopfield networks trained with natural images express orientation selectivity](https://www.biorxiv.org/content/10.64898/2026.11.30.769897v1) | Helde, M. L. et al. |
-| 2026-12-02 | [Goal-directed learning is hemispherically segregated in the dorsal striatum](https://www.biorxiv.org/content/10.64898/2026.11.30.770394v1) | Hart, G. et al. |
-| 2026-12-02 | [Presurgical White Matter Tract Mapping in Intracerebral Hemorrhage Using CT-based Tractography](https://www.biorxiv.org/content/10.64898/2026.05.18.724202v2) | Huang, G. et al. |
-| 2026-12-02 | [Comparing the effects of temporal regularity on brain activity during perceptual and motor timing](https://www.biorxiv.org/content/10.64898/2026.11.30.770335v1) | Niida, M. et al. |
-| 2026-12-02 | [Acetylcholinesterase inhibition restores rhythmic motor circuit activity in animal models of KCNMA1-linked dyskinesia](https://www.biorxiv.org/content/10.64898/2026.12.01.770451v1) | Wilson, A. D. et al. |
-| 2026-12-02 | [World-centered sound location tuning in auditory cortex is anchored to behaviourally relevant locations](https://www.biorxiv.org/content/10.64898/2025.11.29.691317v2) | Aghilli, N. et al. |
-| 2026-12-02 | [Sensory neuron remodeling by endocrine signals drives detection and avoidance of toxins from bacterial pathogens](https://www.biorxiv.org/content/10.64898/2026.11.30.770383v1) | Feng, L. et al. |
+| 2026-12-03 | [A generalized synthetic control algorithm for sparse functional data](https://www.biorxiv.org/content/10.64898/2026.02.23.707582v2) | Shao, L. et al. |
+| 2026-12-03 | [Impaired cholinergic modulation of striatal spiny projection neurons in repetitive behaviors associated with TSHZ3-linked autism spectrum disorder](https://www.biorxiv.org/content/10.64898/2026.11.12.766099v2) | Graniou, J. et al. |
+| 2026-12-03 | [Alexithymia mediates the altered neural processing of autobiographical guilt memories associated with social difficulties in autism](https://www.biorxiv.org/content/10.64898/2026.11.30.770125v2) | Montolio, M. I. et al. |
+| 2026-12-03 | [Tactile stimulation transiently disrupts encoding of whisker position by cerebellar molecular layer interneuron ensembles](https://www.biorxiv.org/content/10.1101/2025.08.12.669821v2) | Meyer, E. M. M. et al. |
+| 2026-12-03 | [PP1β opposes classic PP1 function, inhibiting spine maturation and promoting LTP](https://www.biorxiv.org/content/10.1101/2023.01.26.525737v3) | Foley, K. et al. |
+| 2026-12-03 | [Searching across working memory and perception](https://www.biorxiv.org/content/10.64898/2026.09.15.751716v2) | Wei, D. et al. |
+| 2026-12-03 | [AIs sycophantic tone makes users feel smarter without becoming smarter](https://www.biorxiv.org/content/10.64898/2026.12.02.770750v1) | Duettmann, A. et al. |
+| 2026-12-03 | [Pupil dynamics track monkeys' emerging distortions of probability](https://www.biorxiv.org/content/10.64898/2026.12.02.770710v1) | Liu, Y.-F. et al. |
+| 2026-12-03 | [Transplantation of a synaptogenic astrocyte subpopulation for reconnecting respiratory neural circuitry following spinal cord injury](https://www.biorxiv.org/content/10.64898/2026.11.26.769131v1) | Michel-Flutot, P. et al. |
+| 2026-12-03 | [The epilepsy-causing T314A mutation decouples KCNT1 from Na+, pH and voltage and renders it resistant to pore-blocking drugs](https://www.biorxiv.org/content/10.64898/2026.11.25.769290v1) | Saqib, S. et al. |
+| 2026-12-03 | [Fast and reproducible sign-flipping methods for source-level M/EEG parcel time courses](https://www.biorxiv.org/content/10.64898/2026.12.02.769701v1) | Cho, S. et al. |
+| 2026-12-03 | [Pain-evoked neural activity scales with subjective pain across individuals](https://www.biorxiv.org/content/10.64898/2026.12.02.770772v1) | Goltermann, O. et al. |

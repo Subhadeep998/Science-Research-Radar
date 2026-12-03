@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [Slide-wide association studies using whole-slide images and a label-free tile vocabulary](https://www.biorxiv.org/content/10.64898/2026.12.01.770550v1) | Hart, S. N. et al. |
-| 2026-12-02 | [Beyond Identification Counts: Benchmarking Missingness, Quantitative Reliability, and Biological Inference Across Four DIA Proteomics Pipelines](https://www.biorxiv.org/content/10.64898/2026.12.01.770178v1) | Vadadokhau, U. et al. |
-| 2026-12-02 | [Multi-level Prediction and Landscape Characterization of Human γδ T Cells Across Single-Cell and Spatial Transcriptomic Atlases](https://www.biorxiv.org/content/10.64898/2026.11.24.769075v1) | Wen, K. N. et al. |
-| 2026-12-02 | [Interpretable lead optimization by deterministic bidirectional traversal of the space between known actives](https://www.biorxiv.org/content/10.64898/2026.11.30.770266v1) | Sharma, R. et al. |
-| 2026-12-02 | [Towards automated development of computational biology methods](https://www.biorxiv.org/content/10.64898/2026.12.01.770660v1) | Turcan, A. et al. |
-| 2026-12-02 | [CreatiPhage-1.6: Scaling an autoregressive DNA language model for bacteriophages](https://www.biorxiv.org/content/10.64898/2026.11.30.769980v1) | Ding, H. et al. |
-| 2026-12-02 | [Zero-burial background calibration improves zero-shot protein stability prediction across modeling paradigms](https://www.biorxiv.org/content/10.64898/2026.12.01.770148v1) | Ren, Y. et al. |
-| 2026-12-02 | [Linkage-aware diploid genome inference using pangenome graphs](https://www.biorxiv.org/content/10.64898/2026.11.30.770268v1) | Doan, W. T. et al. |
-| 2026-12-02 | [Capabilities and limitations of methods for clonal and phylogenetic inference from single-cell DNA sequencing data](https://www.biorxiv.org/content/10.64898/2026.11.30.770329v1) | Yuan, W. et al. |
-| 2026-12-02 | [Factors affecting SNP array imputation accuracy in apple (Malus domestica Borkh.)](https://www.biorxiv.org/content/10.64898/2026.11.30.770154v1) | Edge-Garza, D. A. et al. |
-| 2026-12-02 | [Council: reconstructing prospective research trajectories fromrice-breeding literature with multi-agent reasoning](https://www.biorxiv.org/content/10.64898/2026.12.01.770415v1) | Meng, Z. et al. |
-| 2026-12-02 | [SOAPnuke3: fast and memory-efficient FASTQ preprocessing](https://www.biorxiv.org/content/10.64898/2026.12.01.770427v1) | Chen, Y. et al. |
+| 2026-12-03 | [Allelic coverage analyses reveal a high proportion and uneven chromosomal distribution of SNPs associated with polymorphic duplications in the oyster Ostrea edulis](https://www.biorxiv.org/content/10.1101/2025.06.24.661118v5) | Colston-Nepali, L. et al. |
+| 2026-12-03 | [Structure-guided sampling with AlphaConformers for multiple protein conformation prediction](https://www.biorxiv.org/content/10.64898/2026.08.18.745512v2) | Daniel, J. L. et al. |
+| 2026-12-03 | [Sequence-clustered active learning acceleratesAlphaFold-based mapping of peptide-bindingepitopes](https://www.biorxiv.org/content/10.64898/2026.04.16.718999v2) | Gaza, J. et al. |
+| 2026-12-03 | [Non-canonical metal response proteins MYMR-3 (mycotoxin and metal-responsive-3) and NUMR-1/2 function in distinct cytoplasmic and nuclear condensates](https://www.biorxiv.org/content/10.64898/2026.12.02.770301v1) | Raval, B. et al. |
+| 2026-12-03 | [Regulated Subunit Exchange Generates an Alternative RNA Polymerase II Assembly](https://www.biorxiv.org/content/10.64898/2026.12.02.770962v1) | Ji, X. et al. |
+| 2026-12-03 | [A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage](https://www.biorxiv.org/content/10.64898/2026.12.02.770752v1) | Coghlan, A. et al. |
+| 2026-12-03 | [Conjugation machinery divergence defines F-like plasmid species](https://www.biorxiv.org/content/10.64898/2026.12.02.770823v1) | Matlock, W. et al. |
+| 2026-12-03 | [Where Pretrained Models Fall Short: Domain-specific Deep Learning for Mitochondria and Cristae Segmentation in Volume EM](https://www.biorxiv.org/content/10.64898/2026.11.27.769664v1) | Freckmann, L. et al. |
+| 2026-12-03 | [FREDY: A comprehensive pipeline for detecting and characterizing exonization of TE-derived sequences](https://www.biorxiv.org/content/10.1101/2024.04.22.590610v2) | Mercuri, R. L. V. et al. |
+| 2026-12-03 | [STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning](https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2) | Wang, S. et al. |
+| 2026-12-03 | [Replisome-dependent co-regulation of genes and transposable elements in animals](https://www.biorxiv.org/content/10.64898/2026.11.25.769237v1) | Rueda-Silva, J. C. et al. |
+| 2026-12-03 | [Population-Scale Single-Cell-Guided Reconstruction Reveals Cell-Specific Gene Expression Signatures of Cigarette Smoking](https://www.biorxiv.org/content/10.64898/2026.12.02.770931v1) | Zhang, X. et al. |

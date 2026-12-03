@@ -28,12 +28,12 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Hole- and electron-doped infinite-layer cuprate superconductors](https://doi.org/10.1038/s41586-026-11486-4) | 2026-12-01 |
+| **Nature** | [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) | 2026-12-02 |
 | **Science** | [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) | 2026-11-26 |
-| **Cell** | [A BRINP3-derived peptide suppresses food ingestion without taste aversion](https://doi.org/10.1016/j.cell.2026.11.004) | 2026-12-01 |
-| **The New England Journal of Medicine** | [The "Food Is Medicine" Movement - Historical Roots and Current Approaches](https://doi.org/10.1056/nejmp2612982) | 2026-11-28 |
-| **The Lancet** | [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) | 2026-12-01 |
-| **Nature Medicine** | [Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China](https://doi.org/10.1038/s41591-026-04794-9) | 2026-12-01 |
+| **Cell** | [A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk](https://doi.org/10.1016/j.cell.2026.11.009) | 2026-12-02 |
+| **The New England Journal of Medicine** | [Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss](https://doi.org/10.1056/nejmclde2600661) | 2026-12-01 |
+| **The Lancet** | [Announcing the Lancet Series on foreign policy and global health in an era of geopolitical crisis](https://doi.org/10.1016/s0140-6736(26)02420-7) | 2026-12-02 |
+| **Nature Medicine** | [Eleven clinical trials that will shape medicine in 2027](https://doi.org/10.1038/s41591-026-04791-y) | 2026-12-02 |
 | **PNAS** | [Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches](https://doi.org/10.1073/pnas.2613002123) | 2026-12-01 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
