@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-04 | [Data scaling consistently improves zero-shot prediction of antibody variant effects](https://www.biorxiv.org/content/10.64898/2026.12.01.770605v1) | Noble, D. et al. |
 | 2026-12-03 | [Denoising magnetic resonance spectroscopy data using anisotropic diffusion](https://www.biorxiv.org/content/10.64898/2026.12.01.770539v1) | Chaturvedi, S. et al. |
 | 2026-12-03 | [Programmable STEER particles co-deliver Cas9 RNPs and HDR templates for targeted gene knock-in in primary human cells](https://www.biorxiv.org/content/10.64898/2026.12.01.770437v1) | Fu, Y. et al. |
 | 2026-12-03 | [Time-resolved Luminal Cross-Sectional Area Waveform Reconstruction in Arteries and Veins using Physics-Informed Neural Networks: From In-Silico Benchmarks to In-Vivo Echo-Doppler Data](https://www.biorxiv.org/content/10.64898/2026.12.01.770424v1) | Orera, J. et al. |
@@ -16,6 +17,5 @@
 | 2026-12-03 | [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://www.biorxiv.org/content/10.64898/2026.12.01.769756v1) | Kolcak, O. F. et al. |
 | 2026-12-03 | [Compact synthetic promoters enable autonomous stress-sensing gene therapy circuits](https://www.biorxiv.org/content/10.64898/2026.12.01.769473v1) | Guo, L. Y. et al. |
 | 2026-12-03 | [Microbial synthesis of process-advantaged oligomeric nylon precursors](https://www.biorxiv.org/content/10.64898/2026.12.01.770590v1) | Qian, L. et al. |
+| 2026-12-03 | [Hydrogel chemistry modulates mesenchymal stromal cell outgrowth and cytokine secretion profile](https://www.biorxiv.org/content/10.64898/2026.11.26.769272v2) | Chen, W. et al. |
 | 2026-12-02 | [Prussian blue nanoparticle-mediated photothermal therapy defines a thermal dose threshold for durable tumor control with B7-H3 CAR T cells](https://www.biorxiv.org/content/10.64898/2026.11.30.769978v1) | Chin, S. J. et al. |
-| 2026-12-02 | [Modulating Adipose Cells and Tissues via Audible Range of Acoustic Stimulation](https://www.biorxiv.org/content/10.64898/2026.11.29.770077v1) | Kumeta, M. et al. |
-| 2026-12-02 | [Extracellular Matrix Micropatterning for Regulation of Endothelial Cell-Cell Junction Position](https://www.biorxiv.org/content/10.64898/2026.11.28.769883v1) | Solomon, S. et al. |

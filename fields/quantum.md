@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [Constructive examples of superadditivity of classical communication via quantum error correcting codes](https://arxiv.org/abs/2612.06131v1) | Peixue Wu |
-| 2026-12-03 | [Efficient optimal Clifford synthesis with global interactions](https://arxiv.org/abs/2612.06108v1) | Jonathan Nemirovsky et al. |
-| 2026-12-03 | [Quantum entropies violate classical entropy inequalities without entanglement](https://arxiv.org/abs/2612.06097v1) | Marco Fanizza |
-| 2026-12-03 | [Finite-time detectability of gravity-induced entanglement in a laser interferometer](https://arxiv.org/abs/2612.06073v1) | Kosei Hatakeyama |
-| 2026-12-03 | [Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale](https://arxiv.org/abs/2612.06071v1) | Amit Jamadagni et al. |
-| 2026-12-03 | [Momentum spectra of multiphoton electron-positron pair production in elliptically polarized weak fields](https://arxiv.org/abs/2612.06054v1) | Obulkasim Olugh |
-| 2026-12-03 | [Improved quantum algorithm for factoring integers with Jacobi symbol](https://arxiv.org/abs/2612.06046v1) | Priyanka Mukhopadhyay et al. |
-| 2026-12-03 | [An Out-of-Lamb-Dicke Optimization Scheme for Multi-Level Trapped-Ion Gates](https://arxiv.org/abs/2612.06039v1) | Agustin Valdes Martinez et al. |
-| 2026-12-03 | [Is training worth it? Matched-budget search over untrained circuits as a baseline for sparse dictionary learning with parameterized quantum-circuit atoms](https://arxiv.org/abs/2612.06036v1) | Ashley Stewart Morgan |
-| 2026-12-03 | [Efficient and Addressable Magic State Cultivation on High-Rate Codes](https://arxiv.org/abs/2612.05984v1) | Cheng-Cheng Yu et al. |
-| 2026-12-03 | [The Computational Complexity of Translation Invariant Quantum Systems](https://arxiv.org/abs/2612.05978v1) | Gesa Dünnweber et al. |
-| 2026-12-03 | [Curriculum Learning-Based Agent for Approximate Quantum State Preparation](https://arxiv.org/abs/2612.05973v1) | Marco Mordacci et al. |
+| 2026-12-03 | [Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator](https://arxiv.org/abs/2612.06317v1) | Chan Bin Bark et al. |
+| 2026-12-03 | [Low-entanglement tensor-network reservoir computing with memory provided by width](https://arxiv.org/abs/2612.06309v1) | Ryo Sakai et al. |
+| 2026-12-03 | [Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](https://arxiv.org/abs/2612.06305v1) | Ryo Sakai et al. |
+| 2026-12-03 | [Compressibility of randomized quantum measurement records reveals entanglement and criticality](https://arxiv.org/abs/2612.06300v1) | Zahra Farahmand et al. |
+| 2026-12-03 | [A tensor is all you need: resolving quantum field theory to four loops and beyond](https://arxiv.org/abs/2612.06299v1) | S Abel et al. |
+| 2026-12-03 | [Universality of Entanglement Purification](https://arxiv.org/abs/2612.06288v1) | Allen Zang et al. |
+| 2026-12-03 | [Local ground-state stability under distant perturbations and weak errors in long-range quantum systems](https://arxiv.org/abs/2612.06286v1) | Ángela Capel et al. |
+| 2026-12-03 | [Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling](https://arxiv.org/abs/2612.06277v1) | Habitamu Y. Walelign et al. |
+| 2026-12-03 | [Sampling from Pauli Representations of Quantum States](https://arxiv.org/abs/2612.06260v1) | Michele Minervini et al. |
+| 2026-12-03 | [Interpretability in Quantum Machine Learning](https://arxiv.org/abs/2612.06245v1) | Michael Montgomery et al. |
+| 2026-12-03 | [General theory and precision limits of quasi-Hermitian quantum sensors](https://arxiv.org/abs/2612.06224v1) | Aritra Ghosh |
+| 2026-12-03 | [Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons](https://arxiv.org/abs/2612.06205v1) | Sridhar Prabhu et al. |

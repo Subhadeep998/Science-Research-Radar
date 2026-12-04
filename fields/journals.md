@@ -64,8 +64,8 @@
 | 2026-11-30 | [Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02194-x) | Wang L et al. |
 | 2026-11-30 | [Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)01728-9) | Salim M et al. |
 | 2026-11-30 | [AI-based supplemental MRI for risk-based breast cancer screening](https://doi.org/10.1016/s0140-6736(26)02037-4) | Pinker K. |
-| 2026-11-30 | [Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials](https://doi.org/10.1016/s0140-6736(26)01499-6) | Gold LS et al. |
 | 2026-11-30 | [Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02036-2) | Jairath V et al. |
+| 2026-11-30 | [Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials](https://doi.org/10.1016/s0140-6736(26)01499-6) | Gold LS et al. |
 
 ## Nature Medicine
 
@@ -86,11 +86,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-01 | [Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches](https://doi.org/10.1073/pnas.2613002123) | Wu R et al. |
+| 2026-12-01 | [Sleep timing is associated with lunar gravity](https://doi.org/10.1073/pnas.2612981123) | Rodríguez Ferrante G et al. |
+| 2026-12-01 | [The lac operon in uropathogenic Escherichia coli enhances intracellular growth by enabling host glycan utilization](https://doi.org/10.1073/pnas.2533746123) | Bazan Villicana J et al. |
 | 2026-12-01 | [Autonomous assembly of programmable DNA condensates as functional synthetic organelles in living cells](https://doi.org/10.1073/pnas.2630429123) | Li S et al. |
 | 2026-12-01 | [Genomic hallmarks of parasexual reproduction in three hybrid groups of the human pathogen Cryptococcus neoformans](https://doi.org/10.1073/pnas.2619010123) | Anand R et al. |
 | 2026-12-01 | [Molecular origins of heterogeneous aging and spatial organization in RNA condensates](https://doi.org/10.1073/pnas.2615882123) | Mohanta D et al. |
 | 2026-12-01 | [USP19 orchestrates environmental cues to suppress mTORC1 signaling via deubiquitination-driven TSC2 stabilization](https://doi.org/10.1073/pnas.2623855123) | Feng J et al. |
-| 2026-12-01 | [Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches](https://doi.org/10.1073/pnas.2613002123) | Wu R et al. |
-| 2026-12-01 | [Sleep timing is associated with lunar gravity](https://doi.org/10.1073/pnas.2612981123) | Rodríguez Ferrante G et al. |
-| 2026-12-01 | [The lac operon in uropathogenic Escherichia coli enhances intracellular growth by enabling host glycan utilization](https://doi.org/10.1073/pnas.2533746123) | Bazan Villicana J et al. |
 | 2026-12-01 | [Molecular basis of the evolutionary shift in an Hsp70 client-binding preference](https://doi.org/10.1073/pnas.2627040123) | Pitek M et al. |

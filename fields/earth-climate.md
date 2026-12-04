@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-03 | [Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling](https://arxiv.org/abs/2612.06265v1) | Benjamin Hernandez et al. |
 | 2026-12-03 | [Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction](https://arxiv.org/abs/2612.06156v1) | Yanbo Nie et al. |
 | 2026-12-03 | [The Oxygen Fugacity Gradient of Rocky Worlds](https://arxiv.org/abs/2612.06151v1) | Meng Tian et al. |
 | 2026-12-03 | [Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S](https://arxiv.org/abs/2612.05767v1) | Minjong Cheon |
@@ -18,4 +19,3 @@
 | 2026-12-03 | [ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset](https://arxiv.org/abs/2612.04939v1) | Joseph Ko et al. |
 | 2026-12-02 | [Instrument intercomparison of in situ water vapor measurements in the UTLS during the ACCLIP aircraft campaign](https://arxiv.org/abs/2612.04739v1) | Carly KleinStern et al. |
 | 2026-12-02 | [Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset](https://arxiv.org/abs/2612.04729v1) | Valentine G. Anantharaj et al. |
-| 2026-12-02 | [Relative Atlantic Warming and a La Niña-Like Pacific Trend in the Post-1980 Increase in North Atlantic Hurricane Activity: A Statistical Decomposition](https://arxiv.org/abs/2612.04695v1) | Adam H. Sobel |

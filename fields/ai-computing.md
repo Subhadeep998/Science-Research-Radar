@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [Reading Orientation from Quantum Subspace Encodings](https://arxiv.org/abs/2612.05547v1) | Andrea Gasparini et al. |
-| 2026-12-03 | [MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research](https://arxiv.org/abs/2612.05544v1) | Jinyi Ye et al. |
-| 2026-12-03 | [Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment](https://arxiv.org/abs/2612.05542v1) | Lili Chen et al. |
-| 2026-12-03 | [Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data](https://arxiv.org/abs/2612.05538v1) | Jan Mackensen et al. |
-| 2026-12-03 | [Beyond Character Accuracy: Rewarding Complete Text in Infographic Image Generation](https://arxiv.org/abs/2612.05535v1) | Zhaoran Zhao et al. |
-| 2026-12-03 | [Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot](https://arxiv.org/abs/2612.05532v1) | Maria-Teresa Segarra et al. |
-| 2026-12-03 | [SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection](https://arxiv.org/abs/2612.05531v1) | Run Hao et al. |
-| 2026-12-03 | [Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research](https://arxiv.org/abs/2612.05529v1) | Yao Wang et al. |
-| 2026-12-03 | [Do Fandoms Have a Voice? Tracing Stylistic Conventions Across Fan Communities and Genre Norms](https://arxiv.org/abs/2612.05528v1) | Marc Barcelos et al. |
-| 2026-12-03 | [SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design](https://arxiv.org/abs/2612.05516v1) | Wangcheng Tao et al. |
-| 2026-12-03 | [PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium](https://arxiv.org/abs/2612.05509v1) | Zhangming Niu et al. |
-| 2026-12-03 | [VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training](https://arxiv.org/abs/2612.05507v1) | Manh Quy Nguyen et al. |
+| 2026-12-03 | [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322v1) | Seokju Cho et al. |
+| 2026-12-03 | [Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321v1) | Benjamin Heinzerling et al. |
+| 2026-12-03 | [Learning to Learn Experiential Knowledge](https://arxiv.org/abs/2612.06319v1) | Tong Chen et al. |
+| 2026-12-03 | [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://arxiv.org/abs/2612.06318v1) | Mian-Heng Shan et al. |
+| 2026-12-03 | [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312v1) | Jerry Xiong et al. |
+| 2026-12-03 | [Sphere Encoders for One-Step Text-to-Image Generation](https://arxiv.org/abs/2612.06311v1) | Ruchit Rawal et al. |
+| 2026-12-03 | [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1) | Ziyao Shangguan et al. |
+| 2026-12-03 | [Low-entanglement tensor-network reservoir computing with memory provided by width](https://arxiv.org/abs/2612.06309v1) | Ryo Sakai et al. |
+| 2026-12-03 | [Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](https://arxiv.org/abs/2612.06305v1) | Ryo Sakai et al. |
+| 2026-12-03 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304v1) | Florent Chiaroni et al. |
+| 2026-12-03 | [What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages](https://arxiv.org/abs/2612.06303v1) | Jaume Ivars Grimalt |
+| 2026-12-03 | [Self-Reinforcing Creativity in Diffusion Generative Models](https://arxiv.org/abs/2612.06302v1) | Maya Vishnevsky et al. |

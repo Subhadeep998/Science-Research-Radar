@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-04 | [Molecularly targeted fluorescent probes for IDH1-mutant glioma imaging](https://www.biorxiv.org/content/10.64898/2026.12.01.770704v1) | Yang, R. et al. |
 | 2026-12-03 | [A generalized synthetic control algorithm for sparse functional data](https://www.biorxiv.org/content/10.64898/2026.02.23.707582v2) | Shao, L. et al. |
 | 2026-12-03 | [Impaired cholinergic modulation of striatal spiny projection neurons in repetitive behaviors associated with TSHZ3-linked autism spectrum disorder](https://www.biorxiv.org/content/10.64898/2026.11.12.766099v2) | Graniou, J. et al. |
 | 2026-12-03 | [Alexithymia mediates the altered neural processing of autobiographical guilt memories associated with social difficulties in autism](https://www.biorxiv.org/content/10.64898/2026.11.30.770125v2) | Montolio, M. I. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-03 | [Transplantation of a synaptogenic astrocyte subpopulation for reconnecting respiratory neural circuitry following spinal cord injury](https://www.biorxiv.org/content/10.64898/2026.11.26.769131v1) | Michel-Flutot, P. et al. |
 | 2026-12-03 | [The epilepsy-causing T314A mutation decouples KCNT1 from Na+, pH and voltage and renders it resistant to pore-blocking drugs](https://www.biorxiv.org/content/10.64898/2026.11.25.769290v1) | Saqib, S. et al. |
 | 2026-12-03 | [Fast and reproducible sign-flipping methods for source-level M/EEG parcel time courses](https://www.biorxiv.org/content/10.64898/2026.12.02.769701v1) | Cho, S. et al. |
-| 2026-12-03 | [Pain-evoked neural activity scales with subjective pain across individuals](https://www.biorxiv.org/content/10.64898/2026.12.02.770772v1) | Goltermann, O. et al. |

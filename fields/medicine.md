@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-04 | [Evaluation of Outpatient Antibiotic Prescribing Patterns Using the 2023 WHO AWaRe Classification in a Tertiary Care Teaching Hospital in Sana'a, Yemen: A Cross-Sectional Study](https://www.medrxiv.org/content/10.64898/2026.12.02.26369545v1) | Alamrani, B. et al. |
+| 2026-12-04 | [Minimum Dietary Diversity and Associated Factors among Pregnant Women in Lamjung District, Nepal: A Community-Based Cross-Sectional Study](https://www.medrxiv.org/content/10.64898/2026.12.02.26369544v1) | Thapa, S. et al. |
 | 2026-12-03 | [Fine-tuned encoders, generative large language models and typed decisions for classifying findings in chest CT reports: paired English-Japanese internal testing and external testing on naturally written Japanese reports](https://www.medrxiv.org/content/10.64898/2026.11.18.26368388v3) | fukui, y. et al. |
 | 2026-12-03 | [Exercise misinformation in fitness content targeted at women on Instagram and TikTok: a cross-sectional content analysis of 6,982 posts](https://www.medrxiv.org/content/10.64898/2026.11.19.26368260v3) | Schlegel, I. et al. |
 | 2026-12-03 | [Genetic diversity of Multiple Sclerosis patients in the French national OFSEP-HD cohort](https://www.medrxiv.org/content/10.1101/2025.04.28.25326562v5) | Paris, J. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-03 | [Pathway Genetic Risk Scores to Dissect COPD heterogeneity](https://www.medrxiv.org/content/10.64898/2026.12.01.26367362v1) | Moll, M. et al. |
 | 2026-12-03 | [Knowledge, preparedness and educational needs regarding cannabis-based medicine among healthcare professionals and health professions students in Zimbabwe: A cross-sectional survey](https://www.medrxiv.org/content/10.64898/2026.12.01.26369420v1) | Nathoo, S. et al. |
 | 2026-12-03 | [Defining intradialytic hypotension: a comparison of four definitions across 107,974 sessions, enabled by on-premise language-model structuring of nursing records](https://www.medrxiv.org/content/10.64898/2026.12.01.26369350v1) | Iwatsubo, K. et al. |
-| 2026-12-03 | [Flicker-induced cortical excitability and visual discomfort in photosensitive epilepsy: a prospective EEG study](https://www.medrxiv.org/content/10.64898/2026.12.01.26369285v1) | Timar, L. et al. |
-| 2026-12-03 | [PMS2CL n.1183_1186del arose more than 2200 years ago, is a common founder variant in the Ashkenazi Jewish population, and is not disease-associated](https://www.medrxiv.org/content/10.64898/2026.12.01.26369336v1) | Kuru, N. et al. |

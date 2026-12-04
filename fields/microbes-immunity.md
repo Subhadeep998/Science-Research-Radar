@@ -7,6 +7,9 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-04 | [CD19-CAR T-cell therapy resets the EBV+ autoreactive B cell repertoire in autoimmune disease](https://www.biorxiv.org/content/10.64898/2026.10.24.761515v3) | Courtney, Y. et al. |
+| 2026-12-04 | [Human vaginal epithelial organoids for biotherapeutic development against uropathogens](https://www.biorxiv.org/content/10.64898/2026.12.03.771057v1) | Ottinger, S. et al. |
+| 2026-12-04 | [Inferred gut microbial network topology does not improve infection prediction beyond species richness in Gambian toddlers](https://www.biorxiv.org/content/10.64898/2026.12.02.770947v1) | Ofordile et al. |
 | 2026-12-03 | [Dual C5aR1 and C5aR2 deficiency uncouples neutrophilic inflammation from antibacterial host defense](https://www.biorxiv.org/content/10.64898/2026.11.19.767710v2) | Walachowski, S. et al. |
 | 2026-12-03 | [Machine learning enables early detection of resistance plasmids from routine MALDI-TOF spectra](https://www.biorxiv.org/content/10.64898/2026.07.12.738056v2) | Sattler, J. et al. |
 | 2026-12-03 | [Forward genetic analysis of anti-trypanosomal nitroaromatic drugs reveals novel genes and pathways of survival](https://www.biorxiv.org/content/10.64898/2026.12.02.770798v1) | Faussete, K. et al. |
@@ -16,6 +19,3 @@
 | 2026-12-03 | [Intrinsic epidermal signaling shapes early psoriasis- and atopic dermatitis-associated inflammatory trajectories in 3D human skin organoids](https://www.biorxiv.org/content/10.64898/2026.12.01.770283v1) | Grudzien, P. et al. |
 | 2026-12-03 | [An environmental bacterium emerges as an avian pathogen: experimental evidence of Castellaniella ginsengisoli pathogenicity](https://www.biorxiv.org/content/10.64898/2026.12.01.770706v1) | Luo, Y.-C. et al. |
 | 2026-12-03 | [Nucleoid-associated ParC gradients direct pole-specific assembly of a membrane-destined chemotaxis array](https://www.biorxiv.org/content/10.64898/2026.12.02.770788v1) | Panchaud, J. K. et al. |
-| 2026-12-03 | [Isolation and characterization of wastewater derived bacteriophage against Neisseria spp.](https://www.biorxiv.org/content/10.64898/2026.12.02.770517v1) | Abdellati, S. et al. |
-| 2026-12-03 | [Host sensing of microbial nutrient consumption couples epithelial differentiation to type 2 immunity](https://www.biorxiv.org/content/10.64898/2026.12.02.770566v1) | Wu, H. et al. |
-| 2026-12-03 | [Genomic and Proteomic Landscape of dksA Mutants Reveals a Vital Link Between Trans-Translation and Transcription Processivity](https://www.biorxiv.org/content/10.64898/2026.12.02.770818v1) | Onder, L. M. et al. |

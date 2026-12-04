@@ -18,4 +18,4 @@
 | 2026-12-03 | [GAINS: a resource of spontaneous tumors in genetically diverse aged mice that display the spectrum of early human lung cancer](https://www.biorxiv.org/content/10.64898/2026.12.01.770536v1) | Thiesen, A. et al. |
 | 2026-12-03 | [Modeling Tumors as Bounded, Engineered Ecological Communities as a Framework for Cancer](https://www.biorxiv.org/content/10.64898/2026.11.25.769158v1) | Pienta, K. et al. |
 | 2026-12-03 | [NXP800 suppresses HSF1 through coordinated stress signaling and GCN2-dependent translational repression in glioblastoma](https://www.biorxiv.org/content/10.64898/2026.11.17.764637v2) | DeHart, H. et al. |
-| 2026-12-02 | [Subtype-Specific m⁶A Landscapes Reveal Molecular Heterogeneity in Pancreatic Cancer](https://www.biorxiv.org/content/10.64898/2026.11.30.770128v1) | Meng, S. et al. |
+| 2026-12-03 | [Basal gland localization and focal distribution of OLFM4-expressing cells in increasing severity of gastric intestinal metaplasia](https://www.biorxiv.org/content/10.64898/2026.05.14.725297v3) | Sathe, A. et al. |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159v1) | Chenhui Dong et al. |
-| 2026-12-03 | [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153v1) | Bofang Jia et al. |
-| 2026-12-03 | [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147v1) | Bofang Jia et al. |
-| 2026-12-03 | [StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion](https://arxiv.org/abs/2612.06111v1) | David Müller et al. |
-| 2026-12-03 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090v1) | Haoxiang Ma et al. |
-| 2026-12-03 | [An Efficient Autonomous Exploration Method based on Frontier and Space Division for Quadrotors](https://arxiv.org/abs/2612.06079v1) | Zhaoqi Wang et al. |
-| 2026-12-03 | [Exploration through Splicing](https://arxiv.org/abs/2612.06076v1) | Itay Hazan et al. |
-| 2026-12-03 | [Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion](https://arxiv.org/abs/2612.06050v1) | Baoshan Song et al. |
-| 2026-12-03 | [SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation](https://arxiv.org/abs/2612.06044v1) | Zhiyuan Zhang et al. |
-| 2026-12-03 | [DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043v1) | Minghao Liu et al. |
-| 2026-12-03 | [A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge](https://arxiv.org/abs/2612.06035v1) | Walter Iran Amador Valenzuela et al. |
-| 2026-12-03 | [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032v1) | Brooke Zita Vrbanic et al. |
+| 2026-12-03 | [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://arxiv.org/abs/2612.06316v1) | Haodi Weng et al. |
+| 2026-12-03 | [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1) | Ziyao Shangguan et al. |
+| 2026-12-03 | [DexNDF: Object-Aware Geometric Dexterous Hand Priors](https://arxiv.org/abs/2612.06306v1) | Zuhao Liu et al. |
+| 2026-12-03 | [Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301v1) | Benjamin A. Christie et al. |
+| 2026-12-03 | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297v1) | Mingfei Chen et al. |
+| 2026-12-03 | [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](https://arxiv.org/abs/2612.06289v1) | Aditya Dutt et al. |
+| 2026-12-03 | [Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion](https://arxiv.org/abs/2612.06272v1) | Vaughn Gzenda et al. |
+| 2026-12-03 | [Language to Co-Design (L2D): Towards Self Evolving Robots](https://arxiv.org/abs/2612.06259v1) | Kehlani Fay et al. |
+| 2026-12-03 | [Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1) | Gaia Borghi et al. |
+| 2026-12-03 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252v1) | Xinyue Zhu et al. |
+| 2026-12-03 | [Compensating for Time Delay in Risk-Sensitive Teleoperation](https://arxiv.org/abs/2612.06236v1) | Mason O. Smith et al. |
+| 2026-12-03 | [DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response](https://arxiv.org/abs/2612.06219v1) | Krrish Jain et al. |
