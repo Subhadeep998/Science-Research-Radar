@@ -1,6 +1,6 @@
 # 🩺 Medicine & Public Health
 
-> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-03
+> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-04
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)

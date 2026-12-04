@@ -1,21 +1,21 @@
 # 🌍 Earth & Climate
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-03
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-04
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [Passive Acoustic Tracking of Multiple Sperm Whales in 3-D Using Belief Propagation With Integrated Ray-Tracing](https://arxiv.org/abs/2612.02946v1) | Luisa Watkins et al. |
-| 2026-12-01 | [BiGraFV: A K-Orthogonal Bipartite Graph Reduction for Scalable Fracture Flow and Reactive Transport Simulation](https://arxiv.org/abs/2612.02836v1) | Collin R. Sutton et al. |
-| 2026-12-01 | [ENSO Simulation in a Coupled AI Climate Emulator](https://arxiv.org/abs/2612.02784v1) | Gerardo A. Rivera Tello et al. |
-| 2026-12-01 | [Observation-space verification of AI weather models in JEDI](https://arxiv.org/abs/2612.02723v1) | Clémentine Hardy Gas et al. |
-| 2026-12-01 | [Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model](https://arxiv.org/abs/2612.02711v1) | Chau-Lam Yu et al. |
-| 2026-12-01 | [Predicting the lunar seismic background from meteoroid impacts and its influence on LGWA detection horizons](https://arxiv.org/abs/2612.02610v1) | Han Yan et al. |
-| 2026-12-01 | [POC flux without sediment traps: estimation from autonomous oxygen concentration measurements](https://arxiv.org/abs/2612.02275v1) | Radost Waszkiewicz et al. |
-| 2026-12-01 | [Generative emulation of past and near-future climate variability](https://arxiv.org/abs/2612.02227v1) | Violette Launeau et al. |
-| 2026-12-01 | [A stage-by-stage checklist for responsible AI in weather and climate modelling](https://arxiv.org/abs/2612.01953v1) | Amirpasha Mozaffari et al. |
-| 2026-12-01 | [Basin-Scale Nonlinear Dynamics of Thermohaline Ocean Circulation. Part II: Forecasting Tipping Points](https://arxiv.org/abs/2612.01716v1) | Conner W. Lester et al. |
-| 2026-12-01 | [Bayesian learning and data assimilation with differentiable glacier mass-balance models](https://arxiv.org/abs/2612.01539v1) | Pragay Shourya Moudgil et al. |
-| 2026-12-01 | [Space Dart, a Delta-Wing Stratospheric Glider, for Entertainment, Education and Scientific Research](https://arxiv.org/abs/2612.01067v1) | Jacopo Sartori et al. |
+| 2026-12-03 | [Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction](https://arxiv.org/abs/2612.06156v1) | Yanbo Nie et al. |
+| 2026-12-03 | [The Oxygen Fugacity Gradient of Rocky Worlds](https://arxiv.org/abs/2612.06151v1) | Meng Tian et al. |
+| 2026-12-03 | [Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S](https://arxiv.org/abs/2612.05767v1) | Minjong Cheon |
+| 2026-12-03 | [Surface-Wave Dispersion and Sensitivities in Vertically Transversely Isotropic Media Using Richardson Extrapolation and Automatic Differentiation](https://arxiv.org/abs/2612.05744v1) | Kiwamu Nishida |
+| 2026-12-03 | [IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors](https://arxiv.org/abs/2612.05495v1) | Simone Raciti et al. |
+| 2026-12-03 | [Forecasting Seismic Wavefields with Latent Flow Matching for Earthquake Early Warning](https://arxiv.org/abs/2612.05146v1) | Yang Wang et al. |
+| 2026-12-03 | [From Fluxes to Traits: Uncertainty-aware one-point estimation of ecosystem-scale maximum carboxylation rate](https://arxiv.org/abs/2612.05137v1) | Jisu Han et al. |
+| 2026-12-03 | [First Operational Verification of a Kilometre-Scale Regional Forecasting System for India: The WeatherEx Forecasting System (WFS), 2018-2026](https://arxiv.org/abs/2612.05112v1) | Akshay Sunil et al. |
+| 2026-12-03 | [ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset](https://arxiv.org/abs/2612.04939v1) | Joseph Ko et al. |
+| 2026-12-02 | [Instrument intercomparison of in situ water vapor measurements in the UTLS during the ACCLIP aircraft campaign](https://arxiv.org/abs/2612.04739v1) | Carly KleinStern et al. |
+| 2026-12-02 | [Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset](https://arxiv.org/abs/2612.04729v1) | Valentine G. Anantharaj et al. |
+| 2026-12-02 | [Relative Atlantic Warming and a La Niña-Like Pacific Trend in the Post-1980 Increase in North Atlantic Hurricane Activity: A Statistical Decomposition](https://arxiv.org/abs/2612.04695v1) | Adam H. Sobel |

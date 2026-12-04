@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 03 December 2026
+# 🛰️ Research digest — 04 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -8,8 +8,8 @@
 
 - **Nature** · [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) — _Lyu Z et al._
 - **Nature** · [Biotic facilitation drives forest expansion in a Congo Basin rainforest-savanna mosaic](https://doi.org/10.1038/s41586-026-11347-0) — _Hockridge EG et al._
-- **Science** · [Advancing undergraduates' skills for communicating science with the public](https://doi.org/10.1126/science.aee9867) — _Rowland-Schaefer EG et al._
-- **Science** · [An engineered cohesion system reduces errors in aged mammalian eggs](https://doi.org/10.1126/science.aei5852) — _Webster A et al._
+- **Science** · [Did CAR T cell therapies for blood cancer teach the wrong lesson?](https://doi.org/10.1126/science.aem9861) — _Brenner MK._
+- **Science** · [Science must resist casting the public as passive](https://doi.org/10.1126/science.aem2610) — _Poupardin E et al._
 - **Cell** · [A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk](https://doi.org/10.1016/j.cell.2026.11.009) — _Zhao X et al._
 - **Cell** · [Structural basis for broad recognition specificity of an Arabidopsis immune receptor](https://doi.org/10.1016/j.cell.2026.11.005) — _Zhao H et al._
 - **The New England Journal of Medicine** · [Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss](https://doi.org/10.1056/nejmclde2600661) — _Campos A et al._
@@ -18,87 +18,87 @@
 - **The Lancet** · [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) — _Chow EW et al._
 - **Nature Medicine** · [Eleven clinical trials that will shape medicine in 2027](https://doi.org/10.1038/s41591-026-04791-y) — _May M._
 - **Nature Medicine** · [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://doi.org/10.1038/s41591-026-04727-6) — _Morelli MP et al._
-- **PNAS** · [Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches](https://doi.org/10.1073/pnas.2613002123) — _Wu R et al._
-- **PNAS** · [Sleep timing is associated with lunar gravity](https://doi.org/10.1073/pnas.2612981123) — _Rodríguez Ferrante G et al._
+- **PNAS** · [Autonomous assembly of programmable DNA condensates as functional synthetic organelles in living cells](https://doi.org/10.1073/pnas.2630429123) — _Li S et al._
+- **PNAS** · [Genomic hallmarks of parasexual reproduction in three hybrid groups of the human pathogen Cryptococcus neoformans](https://doi.org/10.1073/pnas.2619010123) — _Anand R et al._
 
 ## 🤖 AI & Computing
 
-- 2026-12-01 · [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456v1)
-- 2026-12-01 · [Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning](https://arxiv.org/abs/2612.02448v1)
-- 2026-12-01 · [WASD: Writing Agents Steer Dreams](https://arxiv.org/abs/2612.02446v1)
-- 2026-12-01 · [SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents](https://arxiv.org/abs/2612.02447v1)
+- 2026-12-03 · [Reading Orientation from Quantum Subspace Encodings](https://arxiv.org/abs/2612.05547v1)
+- 2026-12-03 · [MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research](https://arxiv.org/abs/2612.05544v1)
+- 2026-12-03 · [Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment](https://arxiv.org/abs/2612.05542v1)
+- 2026-12-03 · [Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data](https://arxiv.org/abs/2612.05538v1)
 
 [More AI & Computing →](fields/ai-computing.md)
 
 ## 🦾 Robotics
 
-- 2026-12-02 · [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362v1)
-- 2026-12-02 · [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361v1)
-- 2026-12-02 · [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358v1)
-- 2026-12-02 · [AnyH: One Action-Chunking Policy for Any Execution Horizon](https://arxiv.org/abs/2612.04360v1)
+- 2026-12-03 · [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159v1)
+- 2026-12-03 · [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153v1)
+- 2026-12-03 · [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147v1)
+- 2026-12-03 · [StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion](https://arxiv.org/abs/2612.06111v1)
 
 [More Robotics →](fields/robotics.md)
 
 ## ⚛️ Physics
 
-- 2026-12-02 · [Breaking the $H_0$-$ω_{\rm b}f_d$ Degeneracy of Fast Radio Bursts with a Calibrated Energy Distribution](https://arxiv.org/abs/2612.03079v1)
-- 2026-12-02 · [A Dynamical Origin of Radial Acceleration Relations](https://arxiv.org/abs/2612.03078v1)
-- 2026-12-02 · [Rigorous bounds on transport for hydrodynamic models](https://arxiv.org/abs/2612.02945v1)
-- 2026-12-02 · [Iterative Solution of the Reissner-Nordström Metric to All Orders](https://arxiv.org/abs/2612.02920v1)
+- 2026-12-03 · [Investigating Leptogenesis in a Modular $A_4$ Type-III Seesaw framework with Fast Cosmic Expansion](https://arxiv.org/abs/2612.06129v1)
+- 2026-12-03 · [Construction and integration of two-loop local subtraction counterterms for $q\bar{q}\to γ^*γ^*$](https://arxiv.org/abs/2612.06117v1)
+- 2026-12-03 · [From Scattering Amplitudes to Geometry: Periods and Feynman Integrals in Classical Gravity](https://arxiv.org/abs/2612.06116v1)
+- 2026-12-03 · [Extended $O(n)$ symmetry and correlation functions of loop models](https://arxiv.org/abs/2612.06112v1)
 
 [More Physics →](fields/physics.md)
 
 ## 🌀 Quantum Science
 
-- 2026-12-02 · [Quantum incompressibility with a binary classical reference](https://arxiv.org/abs/2612.03046v1)
-- 2026-12-02 · [Characterization of equal-entanglement subspaces](https://arxiv.org/abs/2612.03033v1)
-- 2026-12-02 · [The success probability of quantum teleportation based on the elegant joint measurement](https://arxiv.org/abs/2612.03022v1)
-- 2026-12-02 · [Frontier orbitals in sample-based quantum diagonalization of atomic layer deposition reactions: a controlled assessment](https://arxiv.org/abs/2612.03020v1)
+- 2026-12-03 · [Constructive examples of superadditivity of classical communication via quantum error correcting codes](https://arxiv.org/abs/2612.06131v1)
+- 2026-12-03 · [Efficient optimal Clifford synthesis with global interactions](https://arxiv.org/abs/2612.06108v1)
+- 2026-12-03 · [Quantum entropies violate classical entropy inequalities without entanglement](https://arxiv.org/abs/2612.06097v1)
+- 2026-12-03 · [Finite-time detectability of gravity-induced entanglement in a laser interferometer](https://arxiv.org/abs/2612.06073v1)
 
 [More Quantum Science →](fields/quantum.md)
 
 ## 🔭 Astronomy & Space
 
-- 2026-12-02 · [Phantom dark energy does not necessarily imply a Big Rip](https://arxiv.org/abs/2612.03097v1)
-- 2026-12-02 · [A new spectral feature in Neutral Fe K-Shell Emission from the Galactic Center Resolved by XRISM](https://arxiv.org/abs/2612.03085v1)
-- 2026-12-02 · [Breaking the $H_0$-$ω_{\rm b}f_d$ Degeneracy of Fast Radio Bursts with a Calibrated Energy Distribution](https://arxiv.org/abs/2612.03079v1)
-- 2026-12-02 · [Unexpected angular momentum distributions in nearby disc galaxies](https://arxiv.org/abs/2612.03039v1)
+- 2026-12-03 · [The Oxygen Fugacity Gradient of Rocky Worlds](https://arxiv.org/abs/2612.06151v1)
+- 2026-12-03 · [Do the Hardest Fermi-LAT Photons from Flat Spectrum Radio Quasars Follow Their GeV Flares?](https://arxiv.org/abs/2612.06150v1)
+- 2026-12-03 · [From the flash to the wind. Following up the environmental response to the S255IR NIRS 3 accretion burst](https://arxiv.org/abs/2612.06144v1)
+- 2026-12-03 · [Polarimetric VLBI constraints on the magnetic field in the inner jet of the Seyfert galaxy 3C 120](https://arxiv.org/abs/2612.06140v1)
 
 [More Astronomy & Space →](fields/astronomy-space.md)
 
 ## 🔋 Materials & Energy
 
-- 2026-12-02 · [High-Temperature Detection of Environmentally Hazardous Sulfur Dioxide (SO2) Using MgMoO4 and NiWO4 Chemiresistive Microsensors: Surface Chemical States and Microstructural Reconstruction](https://arxiv.org/abs/2612.02998v1)
-- 2026-12-02 · [Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes](https://arxiv.org/abs/2612.02947v1)
-- 2026-12-02 · [Phonon Spectral Functions in Harmonic Mass-disordered Alloys: the Coherent Potential Approximation and Cluster Extensions](https://arxiv.org/abs/2612.02933v1)
-- 2026-12-01 · [Differentiable coercivity for microstructure optimization and the bifurcations of magnetic textures](https://arxiv.org/abs/2612.02899v1)
+- 2026-12-03 · [Symmetry-Driven Electrical Control of Majorana Fusion and Braiding via Altermagnetism](https://arxiv.org/abs/2612.06080v1)
+- 2026-12-03 · [Efficient Simulation of Texture Evolution using Optimal Sampling](https://arxiv.org/abs/2612.06075v1)
+- 2026-12-03 · [Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists](https://arxiv.org/abs/2612.06060v1)
+- 2026-12-03 · [BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations](https://arxiv.org/abs/2612.06019v1)
 
 [More Materials & Energy →](fields/materials-energy.md)
 
 ## 🧪 Chemistry
 
-- 2026-12-02 · [Shear and confinement control bacterial accumulation in narrow ducts](https://arxiv.org/abs/2612.03076v1)
-- 2026-12-02 · [A Unified Framework for Viscosity from Dual Molecular Mechanisms](https://arxiv.org/abs/2612.03048v1)
-- 2026-12-02 · [Frontier orbitals in sample-based quantum diagonalization of atomic layer deposition reactions: a controlled assessment](https://arxiv.org/abs/2612.03020v1)
-- 2026-12-01 · [Decoding Long-Time Open Quantum Dynamics from Short-Time Observations](https://arxiv.org/abs/2612.02904v1)
+- 2026-12-03 · [A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals](https://arxiv.org/abs/2612.06053v1)
+- 2026-12-03 · [Ab initio electronic coupling for asymmetric $\ell$-type doubling in YbOH](https://arxiv.org/abs/2612.06049v1)
+- 2026-12-03 · [Competing Chirality and Alignment Generate Active Turbulence](https://arxiv.org/abs/2612.06001v1)
+- 2026-12-03 · [Coalescence via mean curvature flow](https://arxiv.org/abs/2612.06000v1)
 
 [More Chemistry →](fields/chemistry.md)
 
 ## 🌍 Earth & Climate
 
-- 2026-12-02 · [Passive Acoustic Tracking of Multiple Sperm Whales in 3-D Using Belief Propagation With Integrated Ray-Tracing](https://arxiv.org/abs/2612.02946v1)
-- 2026-12-01 · [BiGraFV: A K-Orthogonal Bipartite Graph Reduction for Scalable Fracture Flow and Reactive Transport Simulation](https://arxiv.org/abs/2612.02836v1)
-- 2026-12-01 · [ENSO Simulation in a Coupled AI Climate Emulator](https://arxiv.org/abs/2612.02784v1)
-- 2026-12-01 · [Observation-space verification of AI weather models in JEDI](https://arxiv.org/abs/2612.02723v1)
+- 2026-12-03 · [Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction](https://arxiv.org/abs/2612.06156v1)
+- 2026-12-03 · [The Oxygen Fugacity Gradient of Rocky Worlds](https://arxiv.org/abs/2612.06151v1)
+- 2026-12-03 · [Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S](https://arxiv.org/abs/2612.05767v1)
+- 2026-12-03 · [Surface-Wave Dispersion and Sensitivities in Vertically Transversely Isotropic Media Using Richardson Extrapolation and Automatic Differentiation](https://arxiv.org/abs/2612.05744v1)
 
 [More Earth & Climate →](fields/earth-climate.md)
 
 ## ➗ Mathematics
 
-- 2026-12-02 · [Classification of 24-point spherical $5$-designs on $\Sph^3$](https://arxiv.org/abs/2612.03094v1)
-- 2026-12-02 · [Multiple Riordan Group Involutions and Multiple Almost-Riordan Group Involutions](https://arxiv.org/abs/2612.03089v1)
-- 2026-12-02 · [Galois realizations of $U_3(8)$ and $U_3(9)$ over $\mathbb{Q}$](https://arxiv.org/abs/2612.03027v1)
-- 2026-12-02 · [On Common Zeros of Real-Rooted Exponential Sums via Lee-Yang Polynomials](https://arxiv.org/abs/2612.03026v1)
+- 2026-12-03 · [The $Γ_{00}$ conjecture and hyperelliptic Jacobians](https://arxiv.org/abs/2612.06158v1)
+- 2026-12-03 · [Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D](https://arxiv.org/abs/2612.06146v1)
+- 2026-12-03 · [The nonnegative inverse eigenvalue problem of order four via invariant quadrilaterals](https://arxiv.org/abs/2612.06145v1)
+- 2026-12-03 · [Refined $b$-conjecture, Hurwitz theory and Hilbert schemes](https://arxiv.org/abs/2612.06115v1)
 
 [More Mathematics →](fields/mathematics.md)
 

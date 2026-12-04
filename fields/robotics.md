@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-03
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-04
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362v1) | Chengyang Li et al. |
-| 2026-12-02 | [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361v1) | Qixin Xiao et al. |
-| 2026-12-02 | [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358v1) | Yinxi Wang et al. |
-| 2026-12-02 | [AnyH: One Action-Chunking Policy for Any Execution Horizon](https://arxiv.org/abs/2612.04360v1) | Guian Fang et al. |
-| 2026-12-02 | [Praxis-1: From Video Pretraining to Robot Control](https://arxiv.org/abs/2612.04352v1) | Aarush Gupta et al. |
-| 2026-12-02 | [ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait](https://arxiv.org/abs/2612.04350v1) | Liming Kuang et al. |
-| 2026-12-02 | [Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](https://arxiv.org/abs/2612.04330v1) | Yang Yi et al. |
-| 2026-12-02 | [AfterMath: Predicting 3D World Motion from Human and Robot Actions](https://arxiv.org/abs/2612.04328v1) | Suyu Ye et al. |
-| 2026-12-02 | [Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks](https://arxiv.org/abs/2612.04327v1) | Shubham Sanjeev Kolhe et al. |
-| 2026-12-02 | [A Pilot of Robots' Last Exam](https://arxiv.org/abs/2612.04318v1) | Yutao Ouyang et al. |
-| 2026-12-02 | [DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?](https://arxiv.org/abs/2612.04225v1) | Rohan Nagabhirava et al. |
-| 2026-12-02 | [Compressing a Learned Quadruped Simulator: Accuracy over Long Rollouts and Cost on a CPU](https://arxiv.org/abs/2612.04208v1) | Joyjeet Singh |
+| 2026-12-03 | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159v1) | Chenhui Dong et al. |
+| 2026-12-03 | [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153v1) | Bofang Jia et al. |
+| 2026-12-03 | [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147v1) | Bofang Jia et al. |
+| 2026-12-03 | [StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion](https://arxiv.org/abs/2612.06111v1) | David Müller et al. |
+| 2026-12-03 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090v1) | Haoxiang Ma et al. |
+| 2026-12-03 | [An Efficient Autonomous Exploration Method based on Frontier and Space Division for Quadrotors](https://arxiv.org/abs/2612.06079v1) | Zhaoqi Wang et al. |
+| 2026-12-03 | [Exploration through Splicing](https://arxiv.org/abs/2612.06076v1) | Itay Hazan et al. |
+| 2026-12-03 | [Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion](https://arxiv.org/abs/2612.06050v1) | Baoshan Song et al. |
+| 2026-12-03 | [SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation](https://arxiv.org/abs/2612.06044v1) | Zhiyuan Zhang et al. |
+| 2026-12-03 | [DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043v1) | Minghao Liu et al. |
+| 2026-12-03 | [A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge](https://arxiv.org/abs/2612.06035v1) | Walter Iran Amador Valenzuela et al. |
+| 2026-12-03 | [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032v1) | Brooke Zita Vrbanic et al. |

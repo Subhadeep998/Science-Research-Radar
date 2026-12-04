@@ -1,21 +1,21 @@
 # ⚛️ Physics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-03
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-04
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [Breaking the $H_0$-$ω_{\rm b}f_d$ Degeneracy of Fast Radio Bursts with a Calibrated Energy Distribution](https://arxiv.org/abs/2612.03079v1) | Yang Liu et al. |
-| 2026-12-02 | [A Dynamical Origin of Radial Acceleration Relations](https://arxiv.org/abs/2612.03078v1) | Sandipan Sengupta |
-| 2026-12-02 | [Rigorous bounds on transport for hydrodynamic models](https://arxiv.org/abs/2612.02945v1) | Alexandre Serantes |
-| 2026-12-02 | [Iterative Solution of the Reissner-Nordström Metric to All Orders](https://arxiv.org/abs/2612.02920v1) | Xinguang Chen et al. |
-| 2026-12-02 | [Future facilities: the Electron-Ion Collider](https://arxiv.org/abs/2612.02917v1) | Xuan Li |
-| 2026-12-01 | [Hunting for quark flavour violating decay $H(125) \to b \, s$ at the FCC-ee](https://arxiv.org/abs/2612.02907v1) | Aman Desai et al. |
-| 2026-12-01 | [Dynamic growth and formation of massive scalar hair in scalar Gauss-Bonnet gravity](https://arxiv.org/abs/2612.02885v1) | Noora Ghadiri et al. |
-| 2026-12-01 | [Approaching the Luders bound of the Leggett-Garg inequality with near-maximal atmospheric leptonic mixing](https://arxiv.org/abs/2612.02883v1) | Son Cao et al. |
-| 2026-12-01 | [Exact chiral nuclear waffle phase in dense QCD](https://arxiv.org/abs/2612.02882v1) | Fabrizio Canfora et al. |
-| 2026-12-01 | [Timelike Pion and Kaon Form Factors and Quark-Hadron Duality](https://arxiv.org/abs/2612.02880v1) | Daniele Binosi et al. |
-| 2026-12-01 | [Scale separation as a stability condition under a positive vacuum energy](https://arxiv.org/abs/2612.02879v1) | Min-Seok Seo |
-| 2026-12-01 | [On the Theoretical Precision of the Luminosity at Future Lepton Colliders](https://arxiv.org/abs/2612.02862v1) | B. F. L. Ward et al. |
+| 2026-12-03 | [Investigating Leptogenesis in a Modular $A_4$ Type-III Seesaw framework with Fast Cosmic Expansion](https://arxiv.org/abs/2612.06129v1) | Debjyoti Dutta et al. |
+| 2026-12-03 | [Construction and integration of two-loop local subtraction counterterms for $q\bar{q}\to γ^*γ^*$](https://arxiv.org/abs/2612.06117v1) | John M. Campbell et al. |
+| 2026-12-03 | [From Scattering Amplitudes to Geometry: Periods and Feynman Integrals in Classical Gravity](https://arxiv.org/abs/2612.06116v1) | Pierre Vanhove |
+| 2026-12-03 | [Extended $O(n)$ symmetry and correlation functions of loop models](https://arxiv.org/abs/2612.06112v1) | Paul Roux et al. |
+| 2026-12-03 | [hydroff: Exact evaluation of hydrogenic atomic form factors with unequal masses](https://arxiv.org/abs/2612.06098v1) | Nuzhat Anjum et al. |
+| 2026-12-03 | [Covariant Jet Momentum Broadening in QCD Effective Kinetic Theory](https://arxiv.org/abs/2612.06091v1) | Isabella Danhoni et al. |
+| 2026-12-03 | [Reconstruction of $b$-Hadron Semileptonic Decays: Analytical Approximation vs. Machine Learning](https://arxiv.org/abs/2612.06087v1) | Yevgeny Kats et al. |
+| 2026-12-03 | [From 5d Coulomb branch to isolated singularities: rank two and three SCFTs](https://arxiv.org/abs/2612.06085v1) | Yi-Nan Wang |
+| 2026-12-03 | [Finite-time detectability of gravity-induced entanglement in a laser interferometer](https://arxiv.org/abs/2612.06073v1) | Kosei Hatakeyama |
+| 2026-12-03 | [Momentum spectra of multiphoton electron-positron pair production in elliptically polarized weak fields](https://arxiv.org/abs/2612.06054v1) | Obulkasim Olugh |
+| 2026-12-03 | [The impact of the $SO(5)/SO(2)$ Stiefel sigma model on Zhang's unified model](https://arxiv.org/abs/2612.06051v1) | A. M. Gavrilik et al. |
+| 2026-12-03 | [Does nonlinear electrodynamics violate cosmic distance duality?](https://arxiv.org/abs/2612.05995v1) | Gustavo Gancedo Crespo et al. |

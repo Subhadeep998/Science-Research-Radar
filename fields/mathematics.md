@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-03
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-04
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-02 | [Classification of 24-point spherical $5$-designs on $\Sph^3$](https://arxiv.org/abs/2612.03094v1) | Zhuo Cheng et al. |
-| 2026-12-02 | [Multiple Riordan Group Involutions and Multiple Almost-Riordan Group Involutions](https://arxiv.org/abs/2612.03089v1) | Tian-Xiao He et al. |
-| 2026-12-02 | [Galois realizations of $U_3(8)$ and $U_3(9)$ over $\mathbb{Q}$](https://arxiv.org/abs/2612.03027v1) | T. Shaska |
-| 2026-12-02 | [On Common Zeros of Real-Rooted Exponential Sums via Lee-Yang Polynomials](https://arxiv.org/abs/2612.03026v1) | Zhi-Tao Wen et al. |
-| 2026-12-02 | [Positive Laurent Expressions for Temperley--Lieb Immanants](https://arxiv.org/abs/2612.03018v1) | Chau Nguyen |
-| 2026-12-02 | [Positive gradings of local algebras and solvability of new Yau algebras](https://arxiv.org/abs/2612.03016v1) | Zhiwen Liu et al. |
-| 2026-12-02 | [Stable Harbourne conjecture and expected resurgence](https://arxiv.org/abs/2612.03012v1) | Sankhaneel Bisui et al. |
-| 2026-12-02 | [Oracle inequalities for honest trees and honest forests and the implications for pruning](https://arxiv.org/abs/2612.02974v1) | Linxi Liu et al. |
-| 2026-12-02 | [Off-diagonal Rado numbers for equations with unit fractions](https://arxiv.org/abs/2612.02949v1) | Collier Gaiser et al. |
-| 2026-12-02 | [Conformal Prediction with Nested Modality Masks](https://arxiv.org/abs/2612.02928v1) | Alireza Moayedikia |
-| 2026-12-02 | [Optimal Cramér-type moderate deviation principles, optimal transport and weak dependence](https://arxiv.org/abs/2612.02925v1) | Moritz Jirak |
-| 2026-12-02 | [Nonconvex Stochastic Gradient Sampling at Second Order Accuracy via Noise Correction](https://arxiv.org/abs/2612.02923v1) | Xuda Ye et al. |
+| 2026-12-03 | [The $Γ_{00}$ conjecture and hyperelliptic Jacobians](https://arxiv.org/abs/2612.06158v1) | Samuel Grushevsky et al. |
+| 2026-12-03 | [Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D](https://arxiv.org/abs/2612.06146v1) | Antonio Cocan et al. |
+| 2026-12-03 | [The nonnegative inverse eigenvalue problem of order four via invariant quadrilaterals](https://arxiv.org/abs/2612.06145v1) | Brecht Verbeken et al. |
+| 2026-12-03 | [Refined $b$-conjecture, Hurwitz theory and Hilbert schemes](https://arxiv.org/abs/2612.06115v1) | Sergey Mozgovoy |
+| 2026-12-03 | [On Gabriel's convexity theorem and zeros in the extended Selberg class](https://arxiv.org/abs/2612.06113v1) | Kevin Smith |
+| 2026-12-03 | [Gizatullin's problem for K3 surfaces in Fano threefolds](https://arxiv.org/abs/2612.06104v1) | Michela Artebani et al. |
+| 2026-12-03 | [Commuting Skew Products and Twisted Rational Maps](https://arxiv.org/abs/2612.06103v1) | Hongming Nie et al. |
+| 2026-12-03 | [Guillotine Cuts for Rectangle Packings and Independent Sets](https://arxiv.org/abs/2612.06102v1) | Rishikesh Gajjala et al. |
+| 2026-12-03 | [Optimal Reduced-Dimension Sequential Fusion Filtering of $β$-quaternion Signals under Fading Measurements, Mixed Attacks, and Correlated Noises](https://arxiv.org/abs/2612.06094v1) | Felicidad Gutiérrez-Trujillo et al. |
+| 2026-12-03 | [From 5d Coulomb branch to isolated singularities: rank two and three SCFTs](https://arxiv.org/abs/2612.06085v1) | Yi-Nan Wang |
+| 2026-12-03 | [Interlacing of genus polynomials for iterated 3-wheels and 3-prisms](https://arxiv.org/abs/2612.06072v1) | Shi-Mei Ma |
+| 2026-12-03 | [Special values of zeta functions, higher Fitting ideals and the Birch--Tate formula for tori](https://arxiv.org/abs/2612.06070v1) | Xuyang Chen |

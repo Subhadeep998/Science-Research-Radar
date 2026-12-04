@@ -1,6 +1,6 @@
 # 🎯 Cancer Research
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-03
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-04
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -16,6 +16,6 @@
 | 2026-12-03 | [Mitochondrial respiration constrains MYC-driven mammary tumourigenesis](https://www.biorxiv.org/content/10.64898/2026.12.01.770046v1) | Kossifos, M. et al. |
 | 2026-12-03 | [MYC-PPRC1 axis drives ribosome biogenesis and cancer](https://www.biorxiv.org/content/10.64898/2026.12.01.770473v1) | Sur, I. et al. |
 | 2026-12-03 | [GAINS: a resource of spontaneous tumors in genetically diverse aged mice that display the spectrum of early human lung cancer](https://www.biorxiv.org/content/10.64898/2026.12.01.770536v1) | Thiesen, A. et al. |
+| 2026-12-03 | [Modeling Tumors as Bounded, Engineered Ecological Communities as a Framework for Cancer](https://www.biorxiv.org/content/10.64898/2026.11.25.769158v1) | Pienta, K. et al. |
+| 2026-12-03 | [NXP800 suppresses HSF1 through coordinated stress signaling and GCN2-dependent translational repression in glioblastoma](https://www.biorxiv.org/content/10.64898/2026.11.17.764637v2) | DeHart, H. et al. |
 | 2026-12-02 | [Subtype-Specific m⁶A Landscapes Reveal Molecular Heterogeneity in Pancreatic Cancer](https://www.biorxiv.org/content/10.64898/2026.11.30.770128v1) | Meng, S. et al. |
-| 2026-12-02 | [An orally bioavailable monovalent DDR1 degrader disrupts collagen alignment and enhances CAR T cell activity in solid tumors](https://www.biorxiv.org/content/10.64898/2026.11.30.770198v1) | Bao, Y. et al. |
-| 2026-12-02 | [Genotype-informed spatial profiling reveals immune escape in myelofibrosis](https://www.biorxiv.org/content/10.64898/2026.11.30.770045v1) | Biswas, J. et al. |
