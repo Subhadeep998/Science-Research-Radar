@@ -1,6 +1,6 @@
 # 🌿 Ecology & Evolution
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-04
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-05
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -11,11 +11,11 @@
 | 2026-12-04 | [Three Levels of Language Comprehension in Neurodevelopmental Disorders: Implications for the Evolution of Human Cognition](https://www.biorxiv.org/content/10.64898/2026.11.29.770015v1) | Vyshedskiy et al. |
 | 2026-12-04 | [Influence of Post-Application Duration and Rates on Diazinon Dissipation and Residue Levels in Brassica oleracea Var. Acephala of the Kimira-Oluch Smallholder Farmers Improvement Project, Kenya](https://www.biorxiv.org/content/10.64898/2026.12.01.770654v1) | Oromo, G. O. et al. |
 | 2026-12-04 | [CassavaLLM 1.0: a large language model for cassava biological research and genomic breeding](https://www.biorxiv.org/content/10.64898/2026.12.02.770671v1) | Zhang, W. et al. |
-| 2026-12-03 | [Magnetic nanoparticle enrichment reveals conserved nitric oxide burst responses in Arabidopsis and wheat](https://www.biorxiv.org/content/10.64898/2026.11.12.765547v2) | Ji, R. et al. |
-| 2026-12-03 | [Deep soil water as a dominant source for spruce water uptake in a subalpine forest: evidence from multi-year isotope data](https://www.biorxiv.org/content/10.64898/2026.03.10.710581v2) | Beria, H. et al. |
-| 2026-12-03 | [A shade-responsive microprotein in ATHB2 regulates Arabidopsis growth and root development](https://www.biorxiv.org/content/10.1101/2024.02.01.578400v4) | Edwards, A. K. et al. |
-| 2026-12-03 | [Vertical in-flight wind selectivity enables substantial energy savings in a migratory bird](https://www.biorxiv.org/content/10.64898/2026.11.26.769459v2) | Priedniece, A. et al. |
-| 2026-12-03 | [Cyclic electron transport via NADH dehydrogenase-like complex supports photosynthetic acclimation and plant growth under natural light dynamics in Arabidopsis](https://www.biorxiv.org/content/10.64898/2026.11.26.769350v1) | Kodama, H. et al. |
-| 2026-12-03 | [CrowNet 2.0: automated tree canopy monitoring system](https://www.biorxiv.org/content/10.64898/2026.12.02.770768v1) | Chianucci, F. et al. |
-| 2026-12-03 | [Fine-scale light distribution shapes temperate forest regeneration composition and structure: insights from terrestrial laser scanning and 3D radiative transfer modelling](https://www.biorxiv.org/content/10.64898/2026.12.01.769743v1) | Baranger, A. et al. |
-| 2026-12-03 | [Silica bead drying as a suitable preservation method for animal microbiome- and diet metabarcoding](https://www.biorxiv.org/content/10.64898/2026.12.01.770295v1) | Enkvist, C. et al. |
+| 2026-12-04 | [Bias-reduced estimation of contemporary effective population size from sparse sibship data](https://www.biorxiv.org/content/10.64898/2026.12.01.770665v1) | Akita et al. |
+| 2026-12-04 | [Technical artifacts cause false signatures of genomic erosion in a biodiversity hotspot](https://www.biorxiv.org/content/10.64898/2026.12.02.770552v1) | Ferrer Obiol, J. et al. |
+| 2026-12-04 | [A chloroplast protein interactome reveals novel complexes and extensive cross-talk between metabolic pathways](https://www.biorxiv.org/content/10.64898/2026.12.01.770578v1) | Wang, L. et al. |
+| 2026-12-04 | [Single-gene immune receptors confer made-to-order plant disease resistance](https://www.biorxiv.org/content/10.64898/2026.12.01.770624v1) | Azcue, J. M. et al. |
+| 2026-12-04 | [Getting the whole earthworm picture: biologically informed evaluation of image classification](https://www.biorxiv.org/content/10.64898/2026.12.02.770209v1) | Mehrotra, D. et al. |
+| 2026-12-04 | [Hierarchical trait filtering shapes bacterial communities across different strata of the oak phyllosphere](https://www.biorxiv.org/content/10.64898/2026.12.02.769372v1) | Wagner, A. R. et al. |
+| 2026-12-04 | [Embryogenic callus induction and shoot regeneration in two cultivars of pearl millet](https://www.biorxiv.org/content/10.64898/2026.12.02.770134v1) | Kambara, K. et al. |
+| 2026-12-04 | [Integrating Pollen Ultrastructure, Morphometric Analysis, and Machine Learning for Species-Level Classification of California Oaks](https://www.biorxiv.org/content/10.64898/2026.12.03.771005v1) | Hsiung et al. |

@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 04 December 2026
+# 🛰️ Research digest — 05 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -6,20 +6,20 @@
 
 ## 📚 Peer-reviewed highlights (last 7 days)
 
+- **Nature** · [Photochemical isomerization of alkyl pyridines](https://doi.org/10.1038/s41586-026-11500-9) — _Regli CC et al._
 - **Nature** · [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) — _Lyu Z et al._
-- **Nature** · [Biotic facilitation drives forest expansion in a Congo Basin rainforest-savanna mosaic](https://doi.org/10.1038/s41586-026-11347-0) — _Hockridge EG et al._
-- **Science** · [Did CAR T cell therapies for blood cancer teach the wrong lesson?](https://doi.org/10.1126/science.aem9861) — _Brenner MK._
-- **Science** · [Science must resist casting the public as passive](https://doi.org/10.1126/science.aem2610) — _Poupardin E et al._
+- **Science** · [Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex](https://doi.org/10.1126/science.aee5904) — _Xing K et al._
+- **Science** · [Surface-code logical operations on a superconducting quantum processor](https://doi.org/10.1126/science.aek2102) — _Lin W et al._
 - **Cell** · [A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk](https://doi.org/10.1016/j.cell.2026.11.009) — _Zhao X et al._
 - **Cell** · [Structural basis for broad recognition specificity of an Arabidopsis immune receptor](https://doi.org/10.1016/j.cell.2026.11.005) — _Zhao H et al._
-- **The New England Journal of Medicine** · [Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss](https://doi.org/10.1056/nejmclde2600661) — _Campos A et al._
 - **The New England Journal of Medicine** · [Comprehensive Cancer Pain Management](https://doi.org/10.1056/nejmra2514107) — _Blinderman CD et al._
-- **The Lancet** · [Announcing the Lancet Series on foreign policy and global health in an era of geopolitical crisis](https://doi.org/10.1016/s0140-6736(26)02420-7) — _Gibson RM et al._
-- **The Lancet** · [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) — _Chow EW et al._
-- **Nature Medicine** · [Eleven clinical trials that will shape medicine in 2027](https://doi.org/10.1038/s41591-026-04791-y) — _May M._
-- **Nature Medicine** · [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://doi.org/10.1038/s41591-026-04727-6) — _Morelli MP et al._
-- **PNAS** · [Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches](https://doi.org/10.1073/pnas.2613002123) — _Wu R et al._
-- **PNAS** · [Sleep timing is associated with lunar gravity](https://doi.org/10.1073/pnas.2612981123) — _Rodríguez Ferrante G et al._
+- **The New England Journal of Medicine** · [Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss](https://doi.org/10.1056/nejmclde2600661) — _Campos A et al._
+- **The Lancet** · [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02024-6) — _Parry-Smith W et al._
+- **The Lancet** · [Nature and health at the midpoint of the Global Biodiversity Framework](https://doi.org/10.1016/s0140-6736(26)02408-6) — _Willetts L et al._
+- **Nature Medicine** · [Wolbachia adds to the growing evidence for dengue control](https://doi.org/10.1038/s41591-026-04767-y) — _Brady OJ et al._
+- **Nature Medicine** · [Is medicine ready for agentic AI?](https://doi.org/10.1038/s41591-026-04795-8) — _Adam D._
+- **PNAS** · [Accelerating long-ranged collective tissue healing with local electrotaxis and optimal control](https://doi.org/10.1073/pnas.2624567123) — _Yodh JS et al._
+- **PNAS** · [Transcriptomic rewiring rather than acute plasticity underlies long-term heat adaptation in a zooplankton system](https://doi.org/10.1073/pnas.2628638123) — _Xiao J et al._
 
 ## 🤖 AI & Computing
 
@@ -106,17 +106,17 @@
 
 - 2026-12-04 · [Late germline Cas9 promoters enable efficient sex chromosome shredding in Drosophila melanogaster](https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1)
 - 2026-12-04 · [Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction](https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1)
-- 2026-12-03 · [Allelic coverage analyses reveal a high proportion and uneven chromosomal distribution of SNPs associated with polymorphic duplications in the oyster Ostrea edulis](https://www.biorxiv.org/content/10.1101/2025.06.24.661118v5)
-- 2026-12-03 · [Structure-guided sampling with AlphaConformers for multiple protein conformation prediction](https://www.biorxiv.org/content/10.64898/2026.08.18.745512v2)
+- 2026-12-04 · [Pleiotropic coupling governs evolutionary retention across the human dark genome](https://www.biorxiv.org/content/10.64898/2026.12.02.770834v1)
+- 2026-12-04 · [AlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation](https://www.biorxiv.org/content/10.64898/2026.12.03.771044v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
 - 2026-12-04 · [Molecularly targeted fluorescent probes for IDH1-mutant glioma imaging](https://www.biorxiv.org/content/10.64898/2026.12.01.770704v1)
-- 2026-12-03 · [A generalized synthetic control algorithm for sparse functional data](https://www.biorxiv.org/content/10.64898/2026.02.23.707582v2)
-- 2026-12-03 · [Impaired cholinergic modulation of striatal spiny projection neurons in repetitive behaviors associated with TSHZ3-linked autism spectrum disorder](https://www.biorxiv.org/content/10.64898/2026.11.12.766099v2)
-- 2026-12-03 · [Alexithymia mediates the altered neural processing of autobiographical guilt memories associated with social difficulties in autism](https://www.biorxiv.org/content/10.64898/2026.11.30.770125v2)
+- 2026-12-04 · [Modulation of astrocytic FERMT2 modifies resilience to stress, prevents astrocytic atrophy, and contributes to beneficial effects of physical exercise](https://www.biorxiv.org/content/10.64898/2026.12.03.771093v1)
+- 2026-12-04 · [A three-dimensional organizational framework for sensory neuron identity and microenvironment in the mouse trigeminal ganglion](https://www.biorxiv.org/content/10.64898/2026.12.03.771110v1)
+- 2026-12-04 · [Predictive anchoring explains stable and heterogeneous predictive coding in grid cells](https://www.biorxiv.org/content/10.64898/2026.12.03.771061v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
@@ -124,8 +124,8 @@
 
 - 2026-12-04 · [Structural Basis for Human Milk Oligosaccharides Recognition by Evolutionarily Dominant Norovirus Genogroup II Genotypes](https://www.biorxiv.org/content/10.64898/2026.11.04.764187v3)
 - 2026-12-04 · [Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.02.770736v1)
-- 2026-12-03 · [Tabula Sapiens reveals the non-coding RNA landscape across 22 human organs and tissues](https://www.biorxiv.org/content/10.64898/2026.03.23.713770v2)
-- 2026-12-03 · [Multifaceted Functional Complexity of SARS-CoV-2 Helicase Nsp13 Underlies Its Integrated Motor and Remodeling Activities](https://www.biorxiv.org/content/10.64898/2026.01.26.701677v2)
+- 2026-12-04 · [Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome](https://www.biorxiv.org/content/10.64898/2026.12.01.770650v1)
+- 2026-12-04 · [Distinct epithelial properties and cellular responses among IPEC-J2 cell populations](https://www.biorxiv.org/content/10.64898/2026.12.02.770699v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
@@ -134,25 +134,25 @@
 - 2026-12-04 · [CD19-CAR T-cell therapy resets the EBV+ autoreactive B cell repertoire in autoimmune disease](https://www.biorxiv.org/content/10.64898/2026.10.24.761515v3)
 - 2026-12-04 · [Human vaginal epithelial organoids for biotherapeutic development against uropathogens](https://www.biorxiv.org/content/10.64898/2026.12.03.771057v1)
 - 2026-12-04 · [Inferred gut microbial network topology does not improve infection prediction beyond species richness in Gambian toddlers](https://www.biorxiv.org/content/10.64898/2026.12.02.770947v1)
-- 2026-12-03 · [Dual C5aR1 and C5aR2 deficiency uncouples neutrophilic inflammation from antibacterial host defense](https://www.biorxiv.org/content/10.64898/2026.11.19.767710v2)
+- 2026-12-04 · [The Speed of Immunity: Sub-Second Neurochemical Signaling from CD4+ T Cells](https://www.biorxiv.org/content/10.64898/2026.12.03.771103v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
-- 2026-12-03 · [IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition](https://www.biorxiv.org/content/10.64898/2026.07.21.739717v2)
-- 2026-12-03 · [Exploiting Ion Homeostasis Vulnerabilities in Glioblastoma through Multitarget Pharmacology](https://www.biorxiv.org/content/10.64898/2026.11.16.765581v2)
-- 2026-12-03 · [A somatic model of IDH-mutant astrocytoma reveals spatially organized tumor states conserved in human disease](https://www.biorxiv.org/content/10.64898/2026.12.02.770562v1)
-- 2026-12-03 · [Computational Discovery and Evaluation of Natural Compounds Targeting Collagen-Modifying Enzymes: A Novel Therapeutic Strategy to Combat Non-Small Cell Lung Cancer](https://www.biorxiv.org/content/10.64898/2026.12.01.770422v1)
+- 2026-12-04 · [Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma](https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1)
+- 2026-12-04 · [The melanoma IFNγ gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface](https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1)
+- 2026-12-04 · [Hyperemic-Type Oxygenation Observed in Normal Skin versus Tumor with FLASH Radiotherapy](https://www.biorxiv.org/content/10.64898/2026.12.02.770743v1)
+- 2026-12-04 · [Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis](https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
 - 2026-12-04 · [Data scaling consistently improves zero-shot prediction of antibody variant effects](https://www.biorxiv.org/content/10.64898/2026.12.01.770605v1)
-- 2026-12-03 · [Denoising magnetic resonance spectroscopy data using anisotropic diffusion](https://www.biorxiv.org/content/10.64898/2026.12.01.770539v1)
-- 2026-12-03 · [Programmable STEER particles co-deliver Cas9 RNPs and HDR templates for targeted gene knock-in in primary human cells](https://www.biorxiv.org/content/10.64898/2026.12.01.770437v1)
-- 2026-12-03 · [Time-resolved Luminal Cross-Sectional Area Waveform Reconstruction in Arteries and Veins using Physics-Informed Neural Networks: From In-Silico Benchmarks to In-Vivo Echo-Doppler Data](https://www.biorxiv.org/content/10.64898/2026.12.01.770424v1)
+- 2026-12-04 · [Predicting the crystallinity dependence of the glass transition of structural proteins from network dynamics](https://www.biorxiv.org/content/10.64898/2026.12.01.770661v1)
+- 2026-12-04 · [Metabolic and joint-loading benefits of a soft pneumatic hip exoskeleton across actuator placements: a musculoskeletal simulation study](https://www.biorxiv.org/content/10.64898/2026.12.01.768263v1)
+- 2026-12-04 · [Polymeric immunoglobulin receptor (pIgR)-driven transcytosis clears target antigens from systemic circulation via a bispecific antibody.](https://www.biorxiv.org/content/10.64898/2026.12.01.769238v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
@@ -169,8 +169,8 @@
 
 - 2026-12-04 · [Evaluation of Outpatient Antibiotic Prescribing Patterns Using the 2023 WHO AWaRe Classification in a Tertiary Care Teaching Hospital in Sana'a, Yemen: A Cross-Sectional Study](https://www.medrxiv.org/content/10.64898/2026.12.02.26369545v1)
 - 2026-12-04 · [Minimum Dietary Diversity and Associated Factors among Pregnant Women in Lamjung District, Nepal: A Community-Based Cross-Sectional Study](https://www.medrxiv.org/content/10.64898/2026.12.02.26369544v1)
-- 2026-12-03 · [Fine-tuned encoders, generative large language models and typed decisions for classifying findings in chest CT reports: paired English-Japanese internal testing and external testing on naturally written Japanese reports](https://www.medrxiv.org/content/10.64898/2026.11.18.26368388v3)
-- 2026-12-03 · [Exercise misinformation in fitness content targeted at women on Instagram and TikTok: a cross-sectional content analysis of 6,982 posts](https://www.medrxiv.org/content/10.64898/2026.11.19.26368260v3)
+- 2026-12-04 · [Higher-normal serum sodium is associated with older biological age in young and middle-aged adults: evidence from general healthcare medical records and NHANES](https://www.medrxiv.org/content/10.64898/2026.08.23.26361167v2)
+- 2026-12-04 · [Flicker-induced cortical excitability and visual discomfort in photosensitive epilepsy: a prospective EEG study](https://www.medrxiv.org/content/10.64898/2026.12.01.26369285v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

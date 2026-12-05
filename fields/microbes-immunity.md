@@ -1,6 +1,6 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-04
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-05
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -10,12 +10,12 @@
 | 2026-12-04 | [CD19-CAR T-cell therapy resets the EBV+ autoreactive B cell repertoire in autoimmune disease](https://www.biorxiv.org/content/10.64898/2026.10.24.761515v3) | Courtney, Y. et al. |
 | 2026-12-04 | [Human vaginal epithelial organoids for biotherapeutic development against uropathogens](https://www.biorxiv.org/content/10.64898/2026.12.03.771057v1) | Ottinger, S. et al. |
 | 2026-12-04 | [Inferred gut microbial network topology does not improve infection prediction beyond species richness in Gambian toddlers](https://www.biorxiv.org/content/10.64898/2026.12.02.770947v1) | Ofordile et al. |
-| 2026-12-03 | [Dual C5aR1 and C5aR2 deficiency uncouples neutrophilic inflammation from antibacterial host defense](https://www.biorxiv.org/content/10.64898/2026.11.19.767710v2) | Walachowski, S. et al. |
-| 2026-12-03 | [Machine learning enables early detection of resistance plasmids from routine MALDI-TOF spectra](https://www.biorxiv.org/content/10.64898/2026.07.12.738056v2) | Sattler, J. et al. |
-| 2026-12-03 | [Forward genetic analysis of anti-trypanosomal nitroaromatic drugs reveals novel genes and pathways of survival](https://www.biorxiv.org/content/10.64898/2026.12.02.770798v1) | Faussete, K. et al. |
-| 2026-12-03 | [Rational design of a multi-antigen ChAdOx2 influenza A virus vaccine: co-expression of two neuraminidase proteins with matrix protein 1 elicits cellular and humoral immunity in mice.](https://www.biorxiv.org/content/10.64898/2026.11.27.769651v1) | Hlavac, M. et al. |
-| 2026-12-03 | [A chemical transcriptomic atlas reveals microbiome-derived small molecules as modulators of host stress responses](https://www.biorxiv.org/content/10.64898/2026.12.02.770897v1) | Maier, N. K. et al. |
-| 2026-12-03 | [First evidence of Rickettsia aeschlimannii in exotic Hyalomma rufipes ticks in Denmark](https://www.biorxiv.org/content/10.64898/2026.12.02.770786v1) | Canuti, M. et al. |
-| 2026-12-03 | [Intrinsic epidermal signaling shapes early psoriasis- and atopic dermatitis-associated inflammatory trajectories in 3D human skin organoids](https://www.biorxiv.org/content/10.64898/2026.12.01.770283v1) | Grudzien, P. et al. |
-| 2026-12-03 | [An environmental bacterium emerges as an avian pathogen: experimental evidence of Castellaniella ginsengisoli pathogenicity](https://www.biorxiv.org/content/10.64898/2026.12.01.770706v1) | Luo, Y.-C. et al. |
-| 2026-12-03 | [Nucleoid-associated ParC gradients direct pole-specific assembly of a membrane-destined chemotaxis array](https://www.biorxiv.org/content/10.64898/2026.12.02.770788v1) | Panchaud, J. K. et al. |
+| 2026-12-04 | [The Speed of Immunity: Sub-Second Neurochemical Signaling from CD4+ T Cells](https://www.biorxiv.org/content/10.64898/2026.12.03.771103v1) | Seibold, J. M. et al. |
+| 2026-12-04 | [LAG3 couples regulatory T cell synapse mechanics to antigen-specific editing of dendritic cells](https://www.biorxiv.org/content/10.64898/2026.12.03.770976v1) | Singh, V. et al. |
+| 2026-12-04 | [Nutrient dependency of aging in Escherichia coli bacteria](https://www.biorxiv.org/content/10.64898/2026.12.03.771096v1) | Schmitt, E. G. et al. |
+| 2026-12-04 | [A global infant gut metagenomic resource identifies factors shaping the early-life microbiota](https://www.biorxiv.org/content/10.64898/2026.12.03.771094v1) | Tiffany, C. et al. |
+| 2026-12-04 | [A novel approach to identify aquatic pollutants that could select for antimicrobial resistance: compound prioritisation for environmental risk assessment research](https://www.biorxiv.org/content/10.64898/2026.12.03.771095v1) | Rossiter, E. L. et al. |
+| 2026-12-04 | [Chemical fixation enables single-cell proteomics of infectious virus-containing samples](https://www.biorxiv.org/content/10.64898/2026.12.03.770486v1) | Holmes, S. et al. |
+| 2026-12-04 | [Fragment-to-lead expansion of FtsZ-binding hits reveals five druggable pockets and broad-spectrum antibacterial analogues](https://www.biorxiv.org/content/10.64898/2026.12.03.771014v1) | Wang, X. et al. |
+| 2026-12-04 | [MyD88 and TRIF trade dominance in directing B cell responses](https://www.biorxiv.org/content/10.64898/2026.12.03.771108v1) | Gokcek, S. et al. |
+| 2026-12-04 | [C. albicans ergosterol synthesis tunes neutrophil antifungal responses](https://www.biorxiv.org/content/10.64898/2026.05.18.721578v2) | Jiang, H. et al. |

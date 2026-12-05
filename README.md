@@ -28,13 +28,13 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) | 2026-12-02 |
-| **Science** | [Did CAR T cell therapies for blood cancer teach the wrong lesson?](https://doi.org/10.1126/science.aem9861) | 2026-12-03 |
+| **Nature** | [Photochemical isomerization of alkyl pyridines](https://doi.org/10.1038/s41586-026-11500-9) | 2026-12-03 |
+| **Science** | [Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex](https://doi.org/10.1126/science.aee5904) | 2026-12-03 |
 | **Cell** | [A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk](https://doi.org/10.1016/j.cell.2026.11.009) | 2026-12-02 |
-| **The New England Journal of Medicine** | [Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss](https://doi.org/10.1056/nejmclde2600661) | 2026-12-01 |
-| **The Lancet** | [Announcing the Lancet Series on foreign policy and global health in an era of geopolitical crisis](https://doi.org/10.1016/s0140-6736(26)02420-7) | 2026-12-02 |
-| **Nature Medicine** | [Eleven clinical trials that will shape medicine in 2027](https://doi.org/10.1038/s41591-026-04791-y) | 2026-12-02 |
-| **PNAS** | [Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches](https://doi.org/10.1073/pnas.2613002123) | 2026-12-01 |
+| **The New England Journal of Medicine** | [Comprehensive Cancer Pain Management](https://doi.org/10.1056/nejmra2514107) | 2026-12-01 |
+| **The Lancet** | [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02024-6) | 2026-12-03 |
+| **Nature Medicine** | [Wolbachia adds to the growing evidence for dengue control](https://doi.org/10.1038/s41591-026-04767-y) | 2026-12-03 |
+| **PNAS** | [Accelerating long-ranged collective tissue healing with local electrotaxis and optimal control](https://doi.org/10.1073/pnas.2624567123) | 2026-12-03 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 
