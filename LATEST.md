@@ -104,10 +104,10 @@
 
 ## 🧬 Genomics & Genetics
 
+- 2026-12-05 · [MetaboCensoR: A Shiny Application for Data Filtering in Untargeted LC-MS Metabolomics to Enhance Interpretability](https://www.biorxiv.org/content/10.64898/2026.07.02.735197v3)
+- 2026-12-05 · [Extreme conservation and rare evolutionary deviations in mammalian NOTCH3 inform the interpretation of CADASIL pathogenicity](https://www.biorxiv.org/content/10.1101/2025.09.28.678708v4)
 - 2026-12-04 · [Late germline Cas9 promoters enable efficient sex chromosome shredding in Drosophila melanogaster](https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1)
 - 2026-12-04 · [Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction](https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1)
-- 2026-12-04 · [Pleiotropic coupling governs evolutionary retention across the human dark genome](https://www.biorxiv.org/content/10.64898/2026.12.02.770834v1)
-- 2026-12-04 · [AlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation](https://www.biorxiv.org/content/10.64898/2026.12.03.771044v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
@@ -122,10 +122,10 @@
 
 ## 🔬 Cell & Molecular Biology
 
+- 2026-12-05 · [Engineered TasR genome editors enhance target-motif-independent editing in plants](https://www.biorxiv.org/content/10.64898/2026.11.23.768706v2)
 - 2026-12-04 · [Structural Basis for Human Milk Oligosaccharides Recognition by Evolutionarily Dominant Norovirus Genogroup II Genotypes](https://www.biorxiv.org/content/10.64898/2026.11.04.764187v3)
 - 2026-12-04 · [Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.02.770736v1)
 - 2026-12-04 · [Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome](https://www.biorxiv.org/content/10.64898/2026.12.01.770650v1)
-- 2026-12-04 · [Distinct epithelial properties and cellular responses among IPEC-J2 cell populations](https://www.biorxiv.org/content/10.64898/2026.12.02.770699v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
@@ -140,10 +140,10 @@
 
 ## 🎯 Cancer Research
 
+- 2026-12-05 · [Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer](https://www.biorxiv.org/content/10.64898/2026.12.03.770233v2)
 - 2026-12-04 · [Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma](https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1)
 - 2026-12-04 · [The melanoma IFNγ gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface](https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1)
 - 2026-12-04 · [Hyperemic-Type Oxygenation Observed in Normal Skin versus Tumor with FLASH Radiotherapy](https://www.biorxiv.org/content/10.64898/2026.12.02.770743v1)
-- 2026-12-04 · [Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis](https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1)
 
 [More Cancer Research →](fields/cancer.md)
 
@@ -158,10 +158,10 @@
 
 ## 🌿 Ecology & Evolution
 
+- 2026-12-05 · [Passive irrigation increases transpiration and reduces heat stress for urban Lophostemon confertus trees in metropolitan Sydney](https://www.biorxiv.org/content/10.64898/2026.04.29.721794v3)
 - 2026-12-04 · [Two Histories in One Herd: Bone Histology Reveals Recent Reassembly of a Dinosaur Group](https://www.biorxiv.org/content/10.64898/2026.12.01.770052v1)
 - 2026-12-04 · [Three Levels of Language Comprehension in Neurodevelopmental Disorders: Implications for the Evolution of Human Cognition](https://www.biorxiv.org/content/10.64898/2026.11.29.770015v1)
 - 2026-12-04 · [Influence of Post-Application Duration and Rates on Diazinon Dissipation and Residue Levels in Brassica oleracea Var. Acephala of the Kimira-Oluch Smallholder Farmers Improvement Project, Kenya](https://www.biorxiv.org/content/10.64898/2026.12.01.770654v1)
-- 2026-12-04 · [CassavaLLM 1.0: a large language model for cassava biological research and genomic breeding](https://www.biorxiv.org/content/10.64898/2026.12.02.770671v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 

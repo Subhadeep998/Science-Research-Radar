@@ -94,4 +94,4 @@ _The feed fills on the next daily run._
 | 2026-12-03 | [Rewiring V-type and K-type enzyme allostery through subunit interface mutations](https://doi.org/10.1073/pnas.2619066123) | Chaudhuri A et al. |
 | 2026-12-03 | [The placenta is a stringent bottleneck on parasite population diversity during vertical transmission](https://doi.org/10.1073/pnas.2634696123) | Faral-Tello P et al. |
 | 2026-12-03 | [Zinc isotopic similarity between the Earth and Moon: Implications for giant impact models](https://doi.org/10.1073/pnas.2613736123) | Wimpenny J et al. |
-| 2026-12-03 | [Cave deposits reveal an unprecedented July 2021 Henan flood in a 7,200-y context](https://doi.org/10.1073/pnas.2633835123) | Tan L et al. |
+| 2026-12-03 | [Ultralow oxygen tension during in vitro fertilization improves embryonic development and adult health in mice](https://doi.org/10.1073/pnas.2626796123) | Hemphill CN et al. |

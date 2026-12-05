@@ -328,9 +328,9 @@
    },
    {
     "date": "2026-12-03",
-    "title": "Cave deposits reveal an unprecedented July 2021 Henan flood in a 7,200-y context",
-    "link": "https://doi.org/10.1073/pnas.2633835123",
-    "who": "Tan L et al."
+    "title": "Ultralow oxygen tension during in vitro fertilization improves embryonic development and adult health in mice",
+    "link": "https://doi.org/10.1073/pnas.2626796123",
+    "who": "Hemphill CN et al."
    }
   ]
  },
@@ -1003,6 +1003,18 @@
   ],
   "genomics": [
    {
+    "date": "2026-12-05",
+    "title": "MetaboCensoR: A Shiny Application for Data Filtering in Untargeted LC-MS Metabolomics to Enhance Interpretability",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.07.02.735197v3",
+    "who": "Plyushchenko, I. V. et al."
+   },
+   {
+    "date": "2026-12-05",
+    "title": "Extreme conservation and rare evolutionary deviations in mammalian NOTCH3 inform the interpretation of CADASIL pathogenicity",
+    "link": "https://www.biorxiv.org/content/10.1101/2025.09.28.678708v4",
+    "who": "Siddiqui, K. S. et al."
+   },
+   {
     "date": "2026-12-04",
     "title": "Late germline Cas9 promoters enable efficient sex chromosome shredding in Drosophila melanogaster",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1",
@@ -1061,18 +1073,6 @@
     "title": "Bruges-la-Morte: The second plague pandemic in a medieval metropolis",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.768039v1",
     "who": "Poulain, M. et al."
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Multi-omics integration reveals a hepatic Fgf21-glucose-lipid axis linking HMGCR inhibition to mitochondrial dysfunction and statin-related side effects",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771131v1",
-    "who": "Grausa, K. et al."
-   },
-   {
-    "date": "2026-12-04",
-    "title": "MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771111v1",
-    "who": "Cocozza et al."
    }
   ],
   "neuroscience": [
@@ -1119,37 +1119,43 @@
     "who": "Seavey, C. V. et al."
    },
    {
-    "date": "2026-12-03",
-    "title": "A generalized synthetic control algorithm for sparse functional data",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.02.23.707582v2",
-    "who": "Shao, L. et al."
+    "date": "2026-12-04",
+    "title": "Naturalistic Movie Viewing Reveals a Distributed Network Supporting Audiovisual Speech Processing",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.10.26.762007v2",
+    "who": "Smith, H. C. et al."
    },
    {
-    "date": "2026-12-03",
-    "title": "Impaired cholinergic modulation of striatal spiny projection neurons in repetitive behaviors associated with TSHZ3-linked autism spectrum disorder",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.11.12.766099v2",
-    "who": "Graniou, J. et al."
+    "date": "2026-12-04",
+    "title": "Mixed On-Off coding is latent in vertebrate visual circuits",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.05.01.722149v2",
+    "who": "Wang, X. et al."
    },
    {
-    "date": "2026-12-03",
-    "title": "Alexithymia mediates the altered neural processing of autobiographical guilt memories associated with social difficulties in autism",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.11.30.770125v2",
-    "who": "Montolio, M. I. et al."
+    "date": "2026-12-04",
+    "title": "Age-related decline in gravity perception does not impair movement optimization",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770825v2",
+    "who": "Mathieu, R. et al."
    },
    {
-    "date": "2026-12-03",
-    "title": "Tactile stimulation transiently disrupts encoding of whisker position by cerebellar molecular layer interneuron ensembles",
-    "link": "https://www.biorxiv.org/content/10.1101/2025.08.12.669821v2",
-    "who": "Meyer, E. M. M. et al."
+    "date": "2026-12-04",
+    "title": "Low-dose ketamine tilts a noninvasive read-out of cortical excitation--inhibition balance irrespective of the cardiovascular response",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.09.17.752361v2",
+    "who": "Kunze, J. et al."
    },
    {
-    "date": "2026-12-03",
-    "title": "PP1β opposes classic PP1 function, inhibiting spine maturation and promoting LTP",
-    "link": "https://www.biorxiv.org/content/10.1101/2023.01.26.525737v3",
-    "who": "Foley, K. et al."
+    "date": "2026-12-04",
+    "title": "Integration of iPSC-derived microglia into human midbrain organoids to model microglial biology and neuroinflammatory signaling",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.04.06.716748v2",
+    "who": "MacDougall, E. J. et al."
    }
   ],
   "cell-molecular": [
+   {
+    "date": "2026-12-05",
+    "title": "Engineered TasR genome editors enhance target-motif-independent editing in plants",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.11.23.768706v2",
+    "who": "Terrace, C. I. et al."
+   },
    {
     "date": "2026-12-04",
     "title": "Structural Basis for Human Milk Oligosaccharides Recognition by Evolutionarily Dominant Norovirus Genogroup II Genotypes",
@@ -1215,12 +1221,6 @@
     "title": "Challenges and Alternatives of cel-miR-67-3p Mimic as Reporter of miRNA Delivery Assays. Validation of a Custom Scrambled Oligonucleotide as New Transfection Control",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770746v1",
     "who": "Maza, R. M. et al."
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Human LINE-1 reverse transcriptase performs microhomology-mediated end joining to integrate diverse insertions",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770967v1",
-    "who": "Mendez-Dorantes, C. et al."
    }
   ],
   "microbes-immunity": [
@@ -1299,6 +1299,12 @@
   ],
   "cancer": [
    {
+    "date": "2026-12-05",
+    "title": "Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770233v2",
+    "who": "Sothyratnam, S. et al."
+   },
+   {
     "date": "2026-12-04",
     "title": "Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1",
@@ -1342,12 +1348,6 @@
    },
    {
     "date": "2026-12-04",
-    "title": "Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770233v1",
-    "who": "Sothyratnam, S. et al."
-   },
-   {
-    "date": "2026-12-04",
     "title": "An integrated single-cell atlas resolves malignant and stromal subtype heterogeneity in pancreatic ductal adenocarcinoma",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770369v1",
     "who": "Yang, Y. E. et al."
@@ -1365,10 +1365,10 @@
     "who": "Chai, B. et al."
    },
    {
-    "date": "2026-12-03",
-    "title": "IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.07.21.739717v2",
-    "who": "Zhao, L. N. et al."
+    "date": "2026-12-04",
+    "title": "Active Merlin Binds RalB to Regulate Contact Inhibition",
+    "link": "https://www.biorxiv.org/content/10.1101/2025.06.13.659557v2",
+    "who": "Hennigan, R. F. et al."
    }
   ],
   "synbio-bioeng": [
@@ -1447,6 +1447,12 @@
   ],
   "ecology-evolution": [
    {
+    "date": "2026-12-05",
+    "title": "Passive irrigation increases transpiration and reduces heat stress for urban Lophostemon confertus trees in metropolitan Sydney",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.04.29.721794v3",
+    "who": "Siclari, D. et al."
+   },
+   {
     "date": "2026-12-04",
     "title": "Two Histories in One Herd: Bone Histology Reveals Recent Reassembly of a Dinosaur Group",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770052v1",
@@ -1511,12 +1517,6 @@
     "title": "Embryogenic callus induction and shoot regeneration in two cultivars of pearl millet",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770134v1",
     "who": "Kambara, K. et al."
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Integrating Pollen Ultrastructure, Morphometric Analysis, and Machine Learning for Species-Level Classification of California Oaks",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771005v1",
-    "who": "Hsiung et al."
    }
   ],
   "medicine": [

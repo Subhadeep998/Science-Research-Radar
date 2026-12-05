@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-05 | [Engineered TasR genome editors enhance target-motif-independent editing in plants](https://www.biorxiv.org/content/10.64898/2026.11.23.768706v2) | Terrace, C. I. et al. |
 | 2026-12-04 | [Structural Basis for Human Milk Oligosaccharides Recognition by Evolutionarily Dominant Norovirus Genogroup II Genotypes](https://www.biorxiv.org/content/10.64898/2026.11.04.764187v3) | Pisapia, L. et al. |
 | 2026-12-04 | [Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.02.770736v1) | Hart, V. H. et al. |
 | 2026-12-04 | [Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome](https://www.biorxiv.org/content/10.64898/2026.12.01.770650v1) | Wada, M. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-04 | [Active transport of RecA filaments enables genome-wide homology search](https://www.biorxiv.org/content/10.64898/2026.12.03.771082v1) | Gupta, A. et al. |
 | 2026-12-04 | [FoxA/PHA-4 drives nutritional lifespan extension paradigms by modulating neuronal lysosome-related organelles](https://www.biorxiv.org/content/10.64898/2026.12.02.770793v1) | Li, S. et al. |
 | 2026-12-04 | [Challenges and Alternatives of cel-miR-67-3p Mimic as Reporter of miRNA Delivery Assays. Validation of a Custom Scrambled Oligonucleotide as New Transfection Control](https://www.biorxiv.org/content/10.64898/2026.12.02.770746v1) | Maza, R. M. et al. |
-| 2026-12-04 | [Human LINE-1 reverse transcriptase performs microhomology-mediated end joining to integrate diverse insertions](https://www.biorxiv.org/content/10.64898/2026.12.02.770967v1) | Mendez-Dorantes, C. et al. |
