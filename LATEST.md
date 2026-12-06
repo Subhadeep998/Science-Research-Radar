@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 05 December 2026
+# 🛰️ Research digest — 06 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -10,16 +10,16 @@
 - **Nature** · [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) — _Lyu Z et al._
 - **Science** · [Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex](https://doi.org/10.1126/science.aee5904) — _Xing K et al._
 - **Science** · [Surface-code logical operations on a superconducting quantum processor](https://doi.org/10.1126/science.aek2102) — _Lin W et al._
-- **Cell** · [A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk](https://doi.org/10.1016/j.cell.2026.11.009) — _Zhao X et al._
-- **Cell** · [Structural basis for broad recognition specificity of an Arabidopsis immune receptor](https://doi.org/10.1016/j.cell.2026.11.005) — _Zhao H et al._
+- **Cell** · [A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening](https://doi.org/10.1016/j.cell.2026.11.016) — _Rao VN et al._
+- **Cell** · [PSTK governs redox-sensitive forms of cell death](https://doi.org/10.1016/j.cell.2026.11.013) — _Mishima E et al._
 - **The New England Journal of Medicine** · [Comprehensive Cancer Pain Management](https://doi.org/10.1056/nejmra2514107) — _Blinderman CD et al._
 - **The New England Journal of Medicine** · [Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss](https://doi.org/10.1056/nejmclde2600661) — _Campos A et al._
-- **The Lancet** · [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02024-6) — _Parry-Smith W et al._
-- **The Lancet** · [Nature and health at the midpoint of the Global Biodiversity Framework](https://doi.org/10.1016/s0140-6736(26)02408-6) — _Willetts L et al._
-- **Nature Medicine** · [Wolbachia adds to the growing evidence for dengue control](https://doi.org/10.1038/s41591-026-04767-y) — _Brady OJ et al._
-- **Nature Medicine** · [Is medicine ready for agentic AI?](https://doi.org/10.1038/s41591-026-04795-8) — _Adam D._
-- **PNAS** · [Accelerating long-ranged collective tissue healing with local electrotaxis and optimal control](https://doi.org/10.1073/pnas.2624567123) — _Yodh JS et al._
-- **PNAS** · [Transcriptomic rewiring rather than acute plasticity underlies long-term heat adaptation in a zooplankton system](https://doi.org/10.1073/pnas.2628638123) — _Xiao J et al._
+- **The Lancet** · [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China](https://doi.org/10.1016/s0140-6736(26)02337-8) — _Li Z et al._
+- **The Lancet** · [Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer](https://doi.org/10.1016/s0140-6736(26)02397-4) — _Bylicki O et al._
+- **Nature Medicine** · [Post-CAR T enterocolitis and the risks of living drugs](https://doi.org/10.1038/s41591-026-04769-w) — _Rasche L et al._
+- **Nature Medicine** · [Don't leave public health leaders isolated and exposed](https://doi.org/10.1038/s41591-026-04778-9) — _Ige O._
+- **PNAS** · [ATP-driven client transfer from BiP to Grp94 reveals a mechanism that can mitigate a proteostasis capacity/stability trade-off](https://doi.org/10.1073/pnas.2621339123) — _Huang B et al._
+- **PNAS** · [Rewiring V-type and K-type enzyme allostery through subunit interface mutations](https://doi.org/10.1073/pnas.2619066123) — _Chaudhuri A et al._
 
 ## 🤖 AI & Computing
 
@@ -106,71 +106,71 @@
 
 - 2026-12-05 · [MetaboCensoR: A Shiny Application for Data Filtering in Untargeted LC-MS Metabolomics to Enhance Interpretability](https://www.biorxiv.org/content/10.64898/2026.07.02.735197v3)
 - 2026-12-05 · [Extreme conservation and rare evolutionary deviations in mammalian NOTCH3 inform the interpretation of CADASIL pathogenicity](https://www.biorxiv.org/content/10.1101/2025.09.28.678708v4)
-- 2026-12-04 · [Late germline Cas9 promoters enable efficient sex chromosome shredding in Drosophila melanogaster](https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1)
-- 2026-12-04 · [Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction](https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1)
+- 2026-12-05 · [Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data](https://www.biorxiv.org/content/10.64898/2026.04.30.720820v2)
+- 2026-12-05 · [GENET: An AI-Assisted Workflow for Exploring Genetic and Literature Evidence in Human Disease](https://www.biorxiv.org/content/10.64898/2025.12.12.694029v2)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
-- 2026-12-04 · [Molecularly targeted fluorescent probes for IDH1-mutant glioma imaging](https://www.biorxiv.org/content/10.64898/2026.12.01.770704v1)
-- 2026-12-04 · [Modulation of astrocytic FERMT2 modifies resilience to stress, prevents astrocytic atrophy, and contributes to beneficial effects of physical exercise](https://www.biorxiv.org/content/10.64898/2026.12.03.771093v1)
-- 2026-12-04 · [A three-dimensional organizational framework for sensory neuron identity and microenvironment in the mouse trigeminal ganglion](https://www.biorxiv.org/content/10.64898/2026.12.03.771110v1)
-- 2026-12-04 · [Predictive anchoring explains stable and heterogeneous predictive coding in grid cells](https://www.biorxiv.org/content/10.64898/2026.12.03.771061v1)
+- 2026-12-05 · [When the site predicts the diagnosis:evaluation and mitigation of site shortcuts in neuroimaging classifiers](https://www.biorxiv.org/content/10.64898/2026.12.01.770434v2)
+- 2026-12-05 · [Nanoscopic filtration of Alzheimer proteins in biofluids](https://www.biorxiv.org/content/10.64898/2026.11.30.770342v2)
+- 2026-12-05 · [Susceptibility of human valence judgment to model-guided, near-indiscriminable visual perturbation](https://www.biorxiv.org/content/10.64898/2026.12.04.771462v1)
+- 2026-12-05 · [The AUG spanning the 5' UGGAA repeat boundary drives pentapeptide repeat protein synthesis in SCA31](https://www.biorxiv.org/content/10.64898/2026.12.01.770672v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
 - 2026-12-05 · [Engineered TasR genome editors enhance target-motif-independent editing in plants](https://www.biorxiv.org/content/10.64898/2026.11.23.768706v2)
-- 2026-12-04 · [Structural Basis for Human Milk Oligosaccharides Recognition by Evolutionarily Dominant Norovirus Genogroup II Genotypes](https://www.biorxiv.org/content/10.64898/2026.11.04.764187v3)
-- 2026-12-04 · [Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.02.770736v1)
-- 2026-12-04 · [Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome](https://www.biorxiv.org/content/10.64898/2026.12.01.770650v1)
+- 2026-12-05 · [β-tubulin tyrosination expands the tubulin code in Trypanosoma brucei](https://www.biorxiv.org/content/10.64898/2026.11.20.767850v2)
+- 2026-12-05 · [Overcoming Limitation of AlphaFold2 by Deep-mutational Scanning and DHFR-reconstitution Selection of Foldable Protein Sequences](https://www.biorxiv.org/content/10.1101/2023.11.22.568372v3)
+- 2026-12-05 · [Cardiac calsequestrin is a biological Ca2+-switched capacitor tuned by surface-wide charge](https://www.biorxiv.org/content/10.64898/2026.04.04.716468v2)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
-- 2026-12-04 · [CD19-CAR T-cell therapy resets the EBV+ autoreactive B cell repertoire in autoimmune disease](https://www.biorxiv.org/content/10.64898/2026.10.24.761515v3)
-- 2026-12-04 · [Human vaginal epithelial organoids for biotherapeutic development against uropathogens](https://www.biorxiv.org/content/10.64898/2026.12.03.771057v1)
-- 2026-12-04 · [Inferred gut microbial network topology does not improve infection prediction beyond species richness in Gambian toddlers](https://www.biorxiv.org/content/10.64898/2026.12.02.770947v1)
-- 2026-12-04 · [The Speed of Immunity: Sub-Second Neurochemical Signaling from CD4+ T Cells](https://www.biorxiv.org/content/10.64898/2026.12.03.771103v1)
+- 2026-12-05 · [SIRT2 protects against Japanese encephalitis virus infection in mice](https://www.biorxiv.org/content/10.1101/2025.03.24.645101v3)
+- 2026-12-05 · [β-1,3-Glucan, Not Chitin, Is the Ordered Component of Hard Mushroom Pulps](https://www.biorxiv.org/content/10.64898/2026.11.29.770003v2)
+- 2026-12-05 · [Metallo-Supramolecular Helicates and Pillarplexes as Nucleic Acid Binders with Broad Spectrum Antiviral Activities](https://www.biorxiv.org/content/10.64898/2026.12.04.771415v1)
+- 2026-12-05 · [A horizontally acquired D-lactate dehydrogenase influences metabolism and host-associated phenotypes in Cryptococcus neoformans](https://www.biorxiv.org/content/10.64898/2026.12.04.770833v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
 - 2026-12-05 · [Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer](https://www.biorxiv.org/content/10.64898/2026.12.03.770233v2)
+- 2026-12-05 · [Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments](https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1)
+- 2026-12-05 · [Lineage tracing reveals sustained growth arrest and therapy resistance of post-hypoxia GBM cells via KDM3A mediated H3K9me2 remodeling](https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1)
 - 2026-12-04 · [Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma](https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1)
-- 2026-12-04 · [The melanoma IFNγ gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface](https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1)
-- 2026-12-04 · [Hyperemic-Type Oxygenation Observed in Normal Skin versus Tumor with FLASH Radiotherapy](https://www.biorxiv.org/content/10.64898/2026.12.02.770743v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
+- 2026-12-05 · [Rational Design and Machine Learning-Guided Engineering of a Hypercompact, PAM-Independent TIGR-Tas For Versatile Genome Engineering and Gene Regulation](https://www.biorxiv.org/content/10.64898/2026.12.02.770881v1)
+- 2026-12-05 · [Systematic 360-fold downsizing of a 20-Mb chromosomal locus in human cells](https://www.biorxiv.org/content/10.64898/2026.12.04.770914v1)
 - 2026-12-04 · [Data scaling consistently improves zero-shot prediction of antibody variant effects](https://www.biorxiv.org/content/10.64898/2026.12.01.770605v1)
 - 2026-12-04 · [Predicting the crystallinity dependence of the glass transition of structural proteins from network dynamics](https://www.biorxiv.org/content/10.64898/2026.12.01.770661v1)
-- 2026-12-04 · [Metabolic and joint-loading benefits of a soft pneumatic hip exoskeleton across actuator placements: a musculoskeletal simulation study](https://www.biorxiv.org/content/10.64898/2026.12.01.768263v1)
-- 2026-12-04 · [Polymeric immunoglobulin receptor (pIgR)-driven transcytosis clears target antigens from systemic circulation via a bispecific antibody.](https://www.biorxiv.org/content/10.64898/2026.12.01.769238v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
 - 2026-12-05 · [Passive irrigation increases transpiration and reduces heat stress for urban Lophostemon confertus trees in metropolitan Sydney](https://www.biorxiv.org/content/10.64898/2026.04.29.721794v3)
-- 2026-12-04 · [Two Histories in One Herd: Bone Histology Reveals Recent Reassembly of a Dinosaur Group](https://www.biorxiv.org/content/10.64898/2026.12.01.770052v1)
-- 2026-12-04 · [Three Levels of Language Comprehension in Neurodevelopmental Disorders: Implications for the Evolution of Human Cognition](https://www.biorxiv.org/content/10.64898/2026.11.29.770015v1)
-- 2026-12-04 · [Influence of Post-Application Duration and Rates on Diazinon Dissipation and Residue Levels in Brassica oleracea Var. Acephala of the Kimira-Oluch Smallholder Farmers Improvement Project, Kenya](https://www.biorxiv.org/content/10.64898/2026.12.01.770654v1)
+- 2026-12-05 · [A carbon-nitrogen acquisition trade-off determines nutrient-limited growth in phytoplankton](https://www.biorxiv.org/content/10.64898/2026.06.01.729340v4)
+- 2026-12-05 · [Woodland age, ancient trees, and population size as drivers of intraspecific functional trait variation](https://www.biorxiv.org/content/10.64898/2026.05.16.725641v2)
+- 2026-12-05 · [Phage-host interactions govern pathogen persistence in the gut microbiome](https://www.biorxiv.org/content/10.64898/2026.06.02.729649v3)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
-- 2026-12-04 · [Evaluation of Outpatient Antibiotic Prescribing Patterns Using the 2023 WHO AWaRe Classification in a Tertiary Care Teaching Hospital in Sana'a, Yemen: A Cross-Sectional Study](https://www.medrxiv.org/content/10.64898/2026.12.02.26369545v1)
-- 2026-12-04 · [Minimum Dietary Diversity and Associated Factors among Pregnant Women in Lamjung District, Nepal: A Community-Based Cross-Sectional Study](https://www.medrxiv.org/content/10.64898/2026.12.02.26369544v1)
-- 2026-12-04 · [Higher-normal serum sodium is associated with older biological age in young and middle-aged adults: evidence from general healthcare medical records and NHANES](https://www.medrxiv.org/content/10.64898/2026.08.23.26361167v2)
-- 2026-12-04 · [Flicker-induced cortical excitability and visual discomfort in photosensitive epilepsy: a prospective EEG study](https://www.medrxiv.org/content/10.64898/2026.12.01.26369285v2)
+- 2026-12-05 · [Microbial biomarkers of tuberculosis infection and disease in blood: a systematic review and meta-analysis](https://www.medrxiv.org/content/10.64898/2026.03.09.26347934v2)
+- 2026-12-05 · [Gut Microbial alterations and Enteric Inflammatory Markers in uncomplicated Severe Acute Malnutrition: A Case-Control Study from India](https://www.medrxiv.org/content/10.1101/2025.11.04.25339370v2)
+- 2026-12-05 · [Exome sequencing directly implicates 82 genes in inflammatory bowel disease](https://www.medrxiv.org/content/10.64898/2026.05.08.26352648v3)
+- 2026-12-05 · [Snakebite, care-seeking and antivenom use among women and men in Nigeria: Evidence from the 2024 Nigeria Demographic and Health Survey](https://www.medrxiv.org/content/10.64898/2026.12.04.26369649v1)
 
 [More Medicine & Public Health →](fields/medicine.md)
 
