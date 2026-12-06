@@ -18,8 +18,8 @@
 - **The Lancet** · [Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer](https://doi.org/10.1016/s0140-6736(26)02397-4) — _Bylicki O et al._
 - **Nature Medicine** · [Post-CAR T enterocolitis and the risks of living drugs](https://doi.org/10.1038/s41591-026-04769-w) — _Rasche L et al._
 - **Nature Medicine** · [Don't leave public health leaders isolated and exposed](https://doi.org/10.1038/s41591-026-04778-9) — _Ige O._
-- **PNAS** · [ATP-driven client transfer from BiP to Grp94 reveals a mechanism that can mitigate a proteostasis capacity/stability trade-off](https://doi.org/10.1073/pnas.2621339123) — _Huang B et al._
-- **PNAS** · [Rewiring V-type and K-type enzyme allostery through subunit interface mutations](https://doi.org/10.1073/pnas.2619066123) — _Chaudhuri A et al._
+- **PNAS** · [Assessing the risk of fire-driven feedbacks in the Congo Basin](https://doi.org/10.1073/pnas.2535035123) — _Stouter H et al._
+- **PNAS** · [Structural basis for the coordinated assembly of the F-type pyocin from Pseudomonas aeruginosa](https://doi.org/10.1073/pnas.2607902123) — _Yang F et al._
 
 ## 🤖 AI & Computing
 

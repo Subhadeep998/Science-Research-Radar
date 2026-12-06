@@ -24,11 +24,11 @@
 | 2026-12-03 | [Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex](https://doi.org/10.1126/science.aee5904) | Xing K et al. |
 | 2026-12-03 | [Surface-code logical operations on a superconducting quantum processor](https://doi.org/10.1126/science.aek2102) | Lin W et al. |
 | 2026-12-03 | [Electronic DNA functions in electrochemical transistors](https://doi.org/10.1126/science.aef6372) | Gao L et al. |
+| 2026-12-03 | [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) | Stock J et al. |
+| 2026-12-03 | [A trove of antiviral TRIM family E3 ligases in reptiles](https://doi.org/10.1126/science.adz8341) | Boys IN et al. |
+| 2026-12-03 | [Practical synthesis of chetomin-type alkaloids](https://doi.org/10.1126/science.aei2385) | Liu J et al. |
+| 2026-12-03 | [Engineered protein circuits for cancer therapy](https://doi.org/10.1126/science.ady7257) | Lu AC et al. |
 | 2026-12-03 | [Did CAR T cell therapies for blood cancer teach the wrong lesson?](https://doi.org/10.1126/science.aem9861) | Brenner MK. |
-| 2026-12-03 | [Science must resist casting the public as passive](https://doi.org/10.1126/science.aem2610) | Poupardin E et al. |
-| 2026-12-03 | [Chiral tertiary alcohols and epoxides from asymmetric C-H activation of α-oxy amides](https://doi.org/10.1126/science.aeh7574) | Lu P et al. |
-| 2026-12-03 | [A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance](https://doi.org/10.1126/science.aei0263) | Shimomura M et al. |
-| 2026-12-03 | [Cooperative nickel catalysis as a unifying strategy for C(sp2)-C(sp3) cross-electrophile coupling](https://doi.org/10.1126/science.aei5400) | Majumder M et al. |
 
 ## Cell
 
@@ -86,11 +86,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [ATP-driven client transfer from BiP to Grp94 reveals a mechanism that can mitigate a proteostasis capacity/stability trade-off](https://doi.org/10.1073/pnas.2621339123) | Huang B et al. |
-| 2026-12-03 | [Rewiring V-type and K-type enzyme allostery through subunit interface mutations](https://doi.org/10.1073/pnas.2619066123) | Chaudhuri A et al. |
-| 2026-12-03 | [Ultralow oxygen tension during in vitro fertilization improves embryonic development and adult health in mice](https://doi.org/10.1073/pnas.2626796123) | Hemphill CN et al. |
-| 2026-12-03 | [Electromechanically coupled topological polarization texture regulation in moiré ferroelectrics](https://doi.org/10.1073/pnas.2614754123) | Liang Q et al. |
-| 2026-12-03 | [Accelerating long-ranged collective tissue healing with local electrotaxis and optimal control](https://doi.org/10.1073/pnas.2624567123) | Yodh JS et al. |
-| 2026-12-03 | [The placenta is a stringent bottleneck on parasite population diversity during vertical transmission](https://doi.org/10.1073/pnas.2634696123) | Faral-Tello P et al. |
-| 2026-12-03 | [Zinc isotopic similarity between the Earth and Moon: Implications for giant impact models](https://doi.org/10.1073/pnas.2613736123) | Wimpenny J et al. |
-| 2026-12-03 | [Transcriptomic rewiring rather than acute plasticity underlies long-term heat adaptation in a zooplankton system](https://doi.org/10.1073/pnas.2628638123) | Xiao J et al. |
+| 2026-12-04 | [Assessing the risk of fire-driven feedbacks in the Congo Basin](https://doi.org/10.1073/pnas.2535035123) | Stouter H et al. |
+| 2026-12-04 | [Structural basis for the coordinated assembly of the F-type pyocin from Pseudomonas aeruginosa](https://doi.org/10.1073/pnas.2607902123) | Yang F et al. |
+| 2026-12-04 | [Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s](https://doi.org/10.1073/pnas.2628017123) | Tadros AM et al. |
+| 2026-12-04 | [Generative Monte Carlo sampling for constant-cost particle transport](https://doi.org/10.1073/pnas.2536588123) | Farmer JA et al. |
+| 2026-12-04 | [Reply to Sonmez: The original association is stable across weighting specifications, and heterogeneity is anticipated](https://doi.org/10.1073/pnas.2635683123) | Campbell OLK. |
+| 2026-12-04 | [Pannexin-1 regulates cellular identity and excitability in the developing cortex](https://doi.org/10.1073/pnas.2538062123) | Hylton NK et al. |
+| 2026-12-04 | [Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry](https://doi.org/10.1073/pnas.2600085123) | Kim HH et al. |
+| 2026-12-04 | [Contrasting skewness and fattening of meander bends in alluvial and bedrock rivers: A wavelet-based analysis](https://doi.org/10.1073/pnas.2614874123) | Asghar M et al. |

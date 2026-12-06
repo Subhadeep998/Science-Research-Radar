@@ -13,9 +13,9 @@
 | 2026-12-05 | [Cardiac calsequestrin is a biological Ca2+-switched capacitor tuned by surface-wide charge](https://www.biorxiv.org/content/10.64898/2026.04.04.716468v2) | Marabelli, C. et al. |
 | 2026-12-05 | [A Simplified Sequencing-by-Monovalent-Binding System Enabled by Kinetically Stabilized, Non-Extendable Nucleotides](https://www.biorxiv.org/content/10.64898/2026.12.03.770054v1) | Wang, H. et al. |
 | 2026-12-05 | [Multiscale Analysis of Molecular Motor Dynamics - Probing Effects of Glucose Level and Cell Environment Changes](https://www.biorxiv.org/content/10.64898/2026.12.03.771207v1) | Wimmenauer, C. et al. |
+| 2026-12-05 | [Role of Kdm6a in the regulation of adult cardiomyocyte function and transcriptional landscape](https://www.biorxiv.org/content/10.64898/2026.12.04.771360v1) | Eichenlaub, L. et al. |
 | 2026-12-04 | [Structural Basis for Human Milk Oligosaccharides Recognition by Evolutionarily Dominant Norovirus Genogroup II Genotypes](https://www.biorxiv.org/content/10.64898/2026.11.04.764187v3) | Pisapia, L. et al. |
 | 2026-12-04 | [Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.02.770736v1) | Hart, V. H. et al. |
 | 2026-12-04 | [Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome](https://www.biorxiv.org/content/10.64898/2026.12.01.770650v1) | Wada, M. et al. |
 | 2026-12-04 | [Distinct epithelial properties and cellular responses among IPEC-J2 cell populations](https://www.biorxiv.org/content/10.64898/2026.12.02.770699v1) | Zhang, D. et al. |
 | 2026-12-04 | [DENV-2 NS1 protein drives activation of hepatic stellate cells and reduces their vascular support in 2D and 3D assays](https://www.biorxiv.org/content/10.64898/2026.12.02.770776v1) | Abukunna, F. et al. |
-| 2026-12-04 | [Nudix Hydrolase 10/11 (NUDT10/11) modulates epidermal homeostasis and interacts with IQGAP1 and PTPN13 in skin keratinocytes](https://www.biorxiv.org/content/10.64898/2026.12.03.770994v1) | Huynh, T. K. et al. |

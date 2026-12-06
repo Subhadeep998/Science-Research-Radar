@@ -34,7 +34,7 @@
 | **The New England Journal of Medicine** | [Comprehensive Cancer Pain Management](https://doi.org/10.1056/nejmra2514107) | 2026-12-01 |
 | **The Lancet** | [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China](https://doi.org/10.1016/s0140-6736(26)02337-8) | 2026-12-04 |
 | **Nature Medicine** | [Post-CAR T enterocolitis and the risks of living drugs](https://doi.org/10.1038/s41591-026-04769-w) | 2026-12-04 |
-| **PNAS** | [ATP-driven client transfer from BiP to Grp94 reveals a mechanism that can mitigate a proteostasis capacity/stability trade-off](https://doi.org/10.1073/pnas.2621339123) | 2026-12-03 |
+| **PNAS** | [Assessing the risk of fire-driven feedbacks in the Congo Basin](https://doi.org/10.1073/pnas.2535035123) | 2026-12-04 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 
