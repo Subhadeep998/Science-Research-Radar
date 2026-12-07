@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-06
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-07
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://arxiv.org/abs/2612.06316v1) | Haodi Weng et al. |
-| 2026-12-03 | [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1) | Ziyao Shangguan et al. |
-| 2026-12-03 | [DexNDF: Object-Aware Geometric Dexterous Hand Priors](https://arxiv.org/abs/2612.06306v1) | Zuhao Liu et al. |
-| 2026-12-03 | [Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301v1) | Benjamin A. Christie et al. |
-| 2026-12-03 | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297v1) | Mingfei Chen et al. |
-| 2026-12-03 | [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](https://arxiv.org/abs/2612.06289v1) | Aditya Dutt et al. |
-| 2026-12-03 | [Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion](https://arxiv.org/abs/2612.06272v1) | Vaughn Gzenda et al. |
-| 2026-12-03 | [Language to Co-Design (L2D): Towards Self Evolving Robots](https://arxiv.org/abs/2612.06259v1) | Kehlani Fay et al. |
-| 2026-12-03 | [Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1) | Gaia Borghi et al. |
-| 2026-12-03 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252v1) | Xinyue Zhu et al. |
-| 2026-12-03 | [Compensating for Time Delay in Risk-Sensitive Teleoperation](https://arxiv.org/abs/2612.06236v1) | Mason O. Smith et al. |
-| 2026-12-03 | [DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response](https://arxiv.org/abs/2612.06219v1) | Krrish Jain et al. |
+| 2026-12-04 | [VarValve: An Adjustable Membrane Valve for Fluidic Control in Soft Robots](https://arxiv.org/abs/2612.07501v1) | Nikola Velimirović et al. |
+| 2026-12-04 | [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450v1) | Shichao Fan et al. |
+| 2026-12-04 | [AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction](https://arxiv.org/abs/2612.07435v1) | Yufei Liu et al. |
+| 2026-12-04 | [Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor](https://arxiv.org/abs/2612.07406v1) | Yu Sum Chen et al. |
+| 2026-12-04 | [MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction](https://arxiv.org/abs/2612.07365v1) | Weijin Lv et al. |
+| 2026-12-04 | [Launch Adapter Ring Detection and Pose Estimation for Robotic Grasping of In-Orbit Targets](https://arxiv.org/abs/2612.07356v1) | Kirimamuni Supuni Kaveendya et al. |
+| 2026-12-04 | [Multi-Evidence Attention for Autonomous Driving Planners](https://arxiv.org/abs/2612.07348v1) | Lechen Hu et al. |
+| 2026-12-04 | [TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining](https://arxiv.org/abs/2612.07347v1) | Junhao Gong et al. |
+| 2026-12-04 | [GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity](https://arxiv.org/abs/2612.07329v1) | Damián Benasco et al. |
+| 2026-12-04 | [Compositional Embodied World Models via Implicit Coupling](https://arxiv.org/abs/2612.07233v1) | Shaopeng Yi et al. |
+| 2026-12-04 | [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](https://arxiv.org/abs/2612.07222v1) | Yuanfan Xu et al. |
+| 2026-12-04 | [CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204v1) | Jianxun Cui et al. |

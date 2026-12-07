@@ -1,21 +1,21 @@
 # 🌀 Quantum Science
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-06
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-07
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator](https://arxiv.org/abs/2612.06317v1) | Chan Bin Bark et al. |
-| 2026-12-03 | [Low-entanglement tensor-network reservoir computing with memory provided by width](https://arxiv.org/abs/2612.06309v1) | Ryo Sakai et al. |
-| 2026-12-03 | [Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](https://arxiv.org/abs/2612.06305v1) | Ryo Sakai et al. |
-| 2026-12-03 | [Compressibility of randomized quantum measurement records reveals entanglement and criticality](https://arxiv.org/abs/2612.06300v1) | Zahra Farahmand et al. |
-| 2026-12-03 | [A tensor is all you need: resolving quantum field theory to four loops and beyond](https://arxiv.org/abs/2612.06299v1) | S Abel et al. |
-| 2026-12-03 | [Universality of Entanglement Purification](https://arxiv.org/abs/2612.06288v1) | Allen Zang et al. |
-| 2026-12-03 | [Local ground-state stability under distant perturbations and weak errors in long-range quantum systems](https://arxiv.org/abs/2612.06286v1) | Ángela Capel et al. |
-| 2026-12-03 | [Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling](https://arxiv.org/abs/2612.06277v1) | Habitamu Y. Walelign et al. |
-| 2026-12-03 | [Sampling from Pauli Representations of Quantum States](https://arxiv.org/abs/2612.06260v1) | Michele Minervini et al. |
-| 2026-12-03 | [Interpretability in Quantum Machine Learning](https://arxiv.org/abs/2612.06245v1) | Michael Montgomery et al. |
-| 2026-12-03 | [General theory and precision limits of quasi-Hermitian quantum sensors](https://arxiv.org/abs/2612.06224v1) | Aritra Ghosh |
-| 2026-12-03 | [Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons](https://arxiv.org/abs/2612.06205v1) | Sridhar Prabhu et al. |
+| 2026-12-04 | [On tunneling of electrons between two conducting coplanar half-planes](https://arxiv.org/abs/2612.07523v1) | Michael V. Davidovich |
+| 2026-12-04 | [Fejér-Averaged Operator Fourier Sawtooth Expansion for Effective Hamiltonian Optimal Control](https://arxiv.org/abs/2612.07518v1) | Thomas S. Untidt et al. |
+| 2026-12-04 | [Sensing Life Beyond the Classical Limit: Quantum Biotechnology from Cell to Clinic](https://arxiv.org/abs/2612.07508v1) | Issam A. Awad et al. |
+| 2026-12-04 | [Beyond classical diffusion: Do quantum walks improve the characterization of option prices?](https://arxiv.org/abs/2612.07502v1) | Stijn De Backer et al. |
+| 2026-12-04 | [Crystalline eigenstates of a quantum piecewise-linear map on the torus](https://arxiv.org/abs/2612.07485v1) | Hua Yan |
+| 2026-12-04 | [Gate-based Majorana braiding: Quantum simulation and top-transmon proposal](https://arxiv.org/abs/2612.07481v1) | Stefan Schmitz et al. |
+| 2026-12-04 | [Classical checkpoints in quantum reasoning: tight bounds on restart cost and reliability](https://arxiv.org/abs/2612.07470v1) | Andrea Gasparini et al. |
+| 2026-12-04 | [From classical scattering data to Heisenberg-scaling multiparameter sensing](https://arxiv.org/abs/2612.07464v1) | Maximilian Weimar et al. |
+| 2026-12-04 | [Certifying Quantum Storage in a Target Mode under Imperfect Locality](https://arxiv.org/abs/2612.07463v1) | Shirwan Abdullah |
+| 2026-12-04 | [Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays](https://arxiv.org/abs/2612.07454v1) | Diane Zink et al. |
+| 2026-12-04 | [All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling](https://arxiv.org/abs/2612.07449v1) | Noah D. Johnson et al. |
+| 2026-12-04 | [Gradient expansion of the kinetic energy functional on the torus](https://arxiv.org/abs/2612.07447v1) | Mihály A. Csirik |

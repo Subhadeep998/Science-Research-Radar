@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-06
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-07
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [Gaia DR4 Reveals the Coplanarity of Giant-Planet Pairs](https://arxiv.org/abs/2612.06296v1) | Caleb Lammers et al. |
-| 2026-12-03 | [Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts](https://arxiv.org/abs/2612.06282v1) | Alina Sabyr et al. |
-| 2026-12-03 | [The blueprint of primeval galaxy assembly: strong UV line boosts tracing hard radiation fields unveiled in $z > 9$ JADES NIRCam galaxies](https://arxiv.org/abs/2612.06269v1) | James A. A. Trussler et al. |
-| 2026-12-03 | [The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun](https://arxiv.org/abs/2612.06268v1) | Akshara Viswanathan et al. |
-| 2026-12-03 | [CLS-Gaia. II. Mutual Inclinations of Giant Planets](https://arxiv.org/abs/2612.06266v1) | Luke B. Handley et al. |
-| 2026-12-03 | [Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling](https://arxiv.org/abs/2612.06265v1) | Benjamin Hernandez et al. |
-| 2026-12-03 | [Probing Regular Black Holes Through Their Explosions](https://arxiv.org/abs/2612.06246v1) | Michael J. Baker et al. |
-| 2026-12-03 | [The vertex deviation of young giants with Gaia DR4: Two types of spiral arm in the Milky Way disc?](https://arxiv.org/abs/2612.06229v1) | Natsuki Funakoshi et al. |
-| 2026-12-03 | [Microlensing black holes from Gaia Data Release 4](https://arxiv.org/abs/2612.06217v1) | Zofia Kaczmarek et al. |
-| 2026-12-03 | [Real-time Identification of Space Weather Important Events](https://arxiv.org/abs/2612.06211v1) | P K Manoharan |
-| 2026-12-03 | [GRAVITAX: testing gravity with a differentiable Boltzmann code](https://arxiv.org/abs/2612.06208v1) | Alessio Spurio Mancini |
-| 2026-12-03 | [A rotating black-hole mimicker at all spins: the black shell, its thermodynamics and its electromagnetic observables](https://arxiv.org/abs/2612.06195v1) | Ulf Danielsson et al. |
+| 2026-12-04 | [High-phase-angle observations of (3200) Phaethon confirm latitudinal variation in the degree of linear polarisation](https://arxiv.org/abs/2612.07509v1) | Meri Kolehmainen et al. |
+| 2026-12-04 | [A new entry model for iron meteoroids: observational signatures and links to I-type micrometeorites](https://arxiv.org/abs/2612.07468v1) | Maximilian Vovk et al. |
+| 2026-12-04 | [Quantifying the local bulk flow anomaly with $Λ$CDM predictions](https://arxiv.org/abs/2612.07462v1) | C. Duangchan et al. |
+| 2026-12-04 | [Microphysical Constraints on Sub-solar Mass Neutron Star Formation in Collapsar Disks](https://arxiv.org/abs/2612.07422v1) | Patrick Chi-Kit Cheong et al. |
+| 2026-12-04 | [Planet formation in compact disks around low-mass M dwarfs: super-Earths abundance and giant planets scarcity](https://arxiv.org/abs/2612.07419v1) | Mariana Sanchez et al. |
+| 2026-12-04 | [Role of kink waves in the first ionization potential effect through element-transport calculations](https://arxiv.org/abs/2612.07410v1) | Haruka Washinoue et al. |
+| 2026-12-04 | [First Ultra-low Background Search for $^{23}$Na Axions from Carbon-Burning Stars with SALE under Gran Sasso](https://arxiv.org/abs/2612.07392v1) | Carlo Broggini et al. |
+| 2026-12-04 | [Gaia DR4: Single-lined spectroscopic binaries and multiple systems](https://arxiv.org/abs/2612.07386v1) | Y. Damerdji et al. |
+| 2026-12-04 | [Tidal Disruption of a Gas Giant Planet by a White Dwarf](https://arxiv.org/abs/2612.07319v1) | Duo-Le Cao et al. |
+| 2026-12-04 | [Optimizing Passive Optical Recycling For Gravitational-Wave Spectroscopy](https://arxiv.org/abs/2612.07301v1) | Kashif Ammar Yasir |
+| 2026-12-04 | [Revisiting the nature of two giants with undepleted lithium abundances in the open cluster Trumpler 20](https://arxiv.org/abs/2612.07296v1) | R. Smiljanic et al. |
+| 2026-12-04 | [Eigenfrequency sensitivity to boundary placement in stellar pulsation calculations](https://arxiv.org/abs/2612.07230v1) | Jan Zalewski |

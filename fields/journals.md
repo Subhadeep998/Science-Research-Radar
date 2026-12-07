@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-06
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-07
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -12,10 +12,10 @@
 | 2026-12-02 | [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) | Lyu Z et al. |
 | 2026-12-02 | [Biotic facilitation drives forest expansion in a Congo Basin rainforest-savanna mosaic](https://doi.org/10.1038/s41586-026-11347-0) | Hockridge EG et al. |
 | 2026-12-02 | [Dopamine reward transients calibrate movement timing via next-trial updates](https://doi.org/10.1038/s41586-026-11286-w) | Hamilos AE et al. |
-| 2026-12-02 | [Evidence for a charged vortex lattice in an exciton superfluid](https://doi.org/10.1038/s41586-026-11393-8) | Lee RL et al. |
-| 2026-12-02 | [PARP inhibitors induce centromeric DNA rearrangements](https://doi.org/10.1038/s41586-026-11379-6) | Bajrami I et al. |
-| 2026-12-02 | [Generation and measurement of rarefaction shock waves in dense vapours](https://doi.org/10.1038/s41586-026-11310-z) | Colonna P et al. |
-| 2026-12-02 | [Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis](https://doi.org/10.1038/s41586-026-11365-y) | Nogales Moral A et al. |
+| 2026-12-02 | [Stable microbial states in an unstable Arctic landscape](https://doi.org/10.1038/s41586-026-11359-w) | Cronin DR et al. |
+| 2026-12-02 | [Activation of sleep's ultradian oscillator by melatonin](https://doi.org/10.1038/s41586-026-11363-0) | Morris EL et al. |
+| 2026-12-02 | [Quantum simulation of the Dicke model in a two-dimensional ion crystal](https://doi.org/10.1038/s41586-026-11346-1) | Bullock B et al. |
+| 2026-12-02 | [A general framework for modelling realistic protein evolution in time](https://doi.org/10.1038/s41586-026-11370-1) | Koehl A et al. |
 
 ## Science
 
@@ -24,11 +24,11 @@
 | 2026-12-03 | [Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex](https://doi.org/10.1126/science.aee5904) | Xing K et al. |
 | 2026-12-03 | [Surface-code logical operations on a superconducting quantum processor](https://doi.org/10.1126/science.aek2102) | Lin W et al. |
 | 2026-12-03 | [Electronic DNA functions in electrochemical transistors](https://doi.org/10.1126/science.aef6372) | Gao L et al. |
-| 2026-12-03 | [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) | Stock J et al. |
-| 2026-12-03 | [A trove of antiviral TRIM family E3 ligases in reptiles](https://doi.org/10.1126/science.adz8341) | Boys IN et al. |
-| 2026-12-03 | [Practical synthesis of chetomin-type alkaloids](https://doi.org/10.1126/science.aei2385) | Liu J et al. |
-| 2026-12-03 | [Engineered protein circuits for cancer therapy](https://doi.org/10.1126/science.ady7257) | Lu AC et al. |
 | 2026-12-03 | [Did CAR T cell therapies for blood cancer teach the wrong lesson?](https://doi.org/10.1126/science.aem9861) | Brenner MK. |
+| 2026-12-03 | [Science must resist casting the public as passive](https://doi.org/10.1126/science.aem2610) | Poupardin E et al. |
+| 2026-12-03 | [Chiral tertiary alcohols and epoxides from asymmetric C-H activation of α-oxy amides](https://doi.org/10.1126/science.aeh7574) | Lu P et al. |
+| 2026-12-03 | [A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance](https://doi.org/10.1126/science.aei0263) | Shimomura M et al. |
+| 2026-12-03 | [Cooperative nickel catalysis as a unifying strategy for C(sp2)-C(sp3) cross-electrophile coupling](https://doi.org/10.1126/science.aei5400) | Majumder M et al. |
 
 ## Cell
 

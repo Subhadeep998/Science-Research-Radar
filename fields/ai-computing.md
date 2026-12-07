@@ -1,21 +1,21 @@
 # 🤖 AI & Computing
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-06
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-07
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322v1) | Seokju Cho et al. |
-| 2026-12-03 | [Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321v1) | Benjamin Heinzerling et al. |
-| 2026-12-03 | [Learning to Learn Experiential Knowledge](https://arxiv.org/abs/2612.06319v1) | Tong Chen et al. |
-| 2026-12-03 | [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://arxiv.org/abs/2612.06318v1) | Mian-Heng Shan et al. |
-| 2026-12-03 | [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312v1) | Jerry Xiong et al. |
-| 2026-12-03 | [Sphere Encoders for One-Step Text-to-Image Generation](https://arxiv.org/abs/2612.06311v1) | Ruchit Rawal et al. |
-| 2026-12-03 | [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1) | Ziyao Shangguan et al. |
-| 2026-12-03 | [Low-entanglement tensor-network reservoir computing with memory provided by width](https://arxiv.org/abs/2612.06309v1) | Ryo Sakai et al. |
-| 2026-12-03 | [Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](https://arxiv.org/abs/2612.06305v1) | Ryo Sakai et al. |
-| 2026-12-03 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304v1) | Florent Chiaroni et al. |
-| 2026-12-03 | [What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages](https://arxiv.org/abs/2612.06303v1) | Jaume Ivars Grimalt |
-| 2026-12-03 | [Self-Reinforcing Creativity in Diffusion Generative Models](https://arxiv.org/abs/2612.06302v1) | Maya Vishnevsky et al. |
+| 2026-12-04 | [UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing](https://arxiv.org/abs/2612.07530v1) | Tianhui Liu et al. |
+| 2026-12-04 | [Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test](https://arxiv.org/abs/2612.07527v1) | Alejandro de la Fuente Cuesta et al. |
+| 2026-12-04 | [Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images](https://arxiv.org/abs/2612.07512v1) | Chaozheng Wen et al. |
+| 2026-12-04 | [InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution](https://arxiv.org/abs/2612.07510v1) | Qun Xu et al. |
+| 2026-12-04 | [CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents](https://arxiv.org/abs/2612.07503v1) | Qun Xu et al. |
+| 2026-12-04 | [Three Types of Cost-Aware LLM Routing](https://arxiv.org/abs/2612.07500v1) | Guannan Lai et al. |
+| 2026-12-04 | [JoyTwin: Acting While Thinking in Real-Time 3D Games](https://arxiv.org/abs/2612.07498v1) | Xunlan Zhou et al. |
+| 2026-12-04 | [Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](https://arxiv.org/abs/2612.07495v1) | Lefei Zhang et al. |
+| 2026-12-04 | [Cumulant Neural Networks](https://arxiv.org/abs/2612.07490v1) | Andrea Cavallo et al. |
+| 2026-12-04 | [Rate, class, and the missing conserved quantity in language models](https://arxiv.org/abs/2612.07486v1) | Ron Yellin Bergovoy et al. |
+| 2026-12-04 | [GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing](https://arxiv.org/abs/2612.07483v1) | Pius Horn et al. |
+| 2026-12-04 | [Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions](https://arxiv.org/abs/2612.07479v1) | Xiangyu Zheng et al. |

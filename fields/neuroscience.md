@@ -1,12 +1,13 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-06
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-07
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-06 | [The Sweet Spot of Plasticity in Perceptual Learning Dependson Training Variability](https://www.biorxiv.org/content/10.64898/2025.12.17.694881v2) | Manenti, G. L. et al. |
 | 2026-12-05 | [When the site predicts the diagnosis:evaluation and mitigation of site shortcuts in neuroimaging classifiers](https://www.biorxiv.org/content/10.64898/2026.12.01.770434v2) | Hu, j. et al. |
 | 2026-12-05 | [Nanoscopic filtration of Alzheimer proteins in biofluids](https://www.biorxiv.org/content/10.64898/2026.11.30.770342v2) | Mantonico, M. V. et al. |
 | 2026-12-05 | [Susceptibility of human valence judgment to model-guided, near-indiscriminable visual perturbation](https://www.biorxiv.org/content/10.64898/2026.12.04.771462v1) | Kim, G. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-04 | [Predictive anchoring explains stable and heterogeneous predictive coding in grid cells](https://www.biorxiv.org/content/10.64898/2026.12.03.771061v1) | De Wulf, W. et al. |
 | 2026-12-04 | [Activation of peri-hippocampal mast cells induces microglial phagocytosis of oligodendrocytes with effects on schizophrenia-relevant outcomes](https://www.biorxiv.org/content/10.64898/2026.12.03.771098v1) | Bruce, M. R. et al. |
 | 2026-12-04 | [Gradient organisation of functional connectivity within resting state networks is apparent from 25 weeks gestation in the human fetal brain](https://www.biorxiv.org/content/10.1101/2023.06.26.546607v2) | Moore, J. W. et al. |
-| 2026-12-04 | [Toward naturalistic reaching: Intermediate reaches under uncertainty generalize to walking but are not obligatory](https://www.biorxiv.org/content/10.64898/2026.10.21.760749v2) | Seavey, C. V. et al. |

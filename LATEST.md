@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 06 December 2026
+# 🛰️ Research digest — 07 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -23,154 +23,154 @@
 
 ## 🤖 AI & Computing
 
-- 2026-12-03 · [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322v1)
-- 2026-12-03 · [Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321v1)
-- 2026-12-03 · [Learning to Learn Experiential Knowledge](https://arxiv.org/abs/2612.06319v1)
-- 2026-12-03 · [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://arxiv.org/abs/2612.06318v1)
+- 2026-12-04 · [UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing](https://arxiv.org/abs/2612.07530v1)
+- 2026-12-04 · [Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test](https://arxiv.org/abs/2612.07527v1)
+- 2026-12-04 · [Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images](https://arxiv.org/abs/2612.07512v1)
+- 2026-12-04 · [InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution](https://arxiv.org/abs/2612.07510v1)
 
 [More AI & Computing →](fields/ai-computing.md)
 
 ## 🦾 Robotics
 
-- 2026-12-03 · [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://arxiv.org/abs/2612.06316v1)
-- 2026-12-03 · [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1)
-- 2026-12-03 · [DexNDF: Object-Aware Geometric Dexterous Hand Priors](https://arxiv.org/abs/2612.06306v1)
-- 2026-12-03 · [Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301v1)
+- 2026-12-04 · [VarValve: An Adjustable Membrane Valve for Fluidic Control in Soft Robots](https://arxiv.org/abs/2612.07501v1)
+- 2026-12-04 · [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450v1)
+- 2026-12-04 · [AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction](https://arxiv.org/abs/2612.07435v1)
+- 2026-12-04 · [Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor](https://arxiv.org/abs/2612.07406v1)
 
 [More Robotics →](fields/robotics.md)
 
 ## ⚛️ Physics
 
-- 2026-12-03 · [Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory](https://arxiv.org/abs/2612.06313v1)
-- 2026-12-03 · [A tensor is all you need: resolving quantum field theory to four loops and beyond](https://arxiv.org/abs/2612.06299v1)
-- 2026-12-03 · [A Landscape from a Polytope: One Million Candidate de Sitter Vacua](https://arxiv.org/abs/2612.06295v1)
-- 2026-12-03 · [Covariant and consistent anomalies from form-factor bootstrap](https://arxiv.org/abs/2612.06275v1)
+- 2026-12-04 · [Quantum Fields and their Relative Entropy near Noncommutative Black Hole Horizons in Spherically Symmetric Spacetimes](https://arxiv.org/abs/2612.07497v1)
+- 2026-12-04 · [Missing $L_3$-Shell Electron Capture of $^{123}$Te and the Breakdown of Lepton-Nucleus Factorization](https://arxiv.org/abs/2612.07488v1)
+- 2026-12-04 · [$\mathbb Z_n$-symmetric deformations of circular Wilson loops in $\cal N=4$ Super Yang-Mills](https://arxiv.org/abs/2612.07469v1)
+- 2026-12-04 · [Topological Enhancement of Hawking Radiation by Grand Unified Cosmic Strings](https://arxiv.org/abs/2612.07457v1)
 
 [More Physics →](fields/physics.md)
 
 ## 🌀 Quantum Science
 
-- 2026-12-03 · [Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator](https://arxiv.org/abs/2612.06317v1)
-- 2026-12-03 · [Low-entanglement tensor-network reservoir computing with memory provided by width](https://arxiv.org/abs/2612.06309v1)
-- 2026-12-03 · [Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](https://arxiv.org/abs/2612.06305v1)
-- 2026-12-03 · [Compressibility of randomized quantum measurement records reveals entanglement and criticality](https://arxiv.org/abs/2612.06300v1)
+- 2026-12-04 · [On tunneling of electrons between two conducting coplanar half-planes](https://arxiv.org/abs/2612.07523v1)
+- 2026-12-04 · [Fejér-Averaged Operator Fourier Sawtooth Expansion for Effective Hamiltonian Optimal Control](https://arxiv.org/abs/2612.07518v1)
+- 2026-12-04 · [Sensing Life Beyond the Classical Limit: Quantum Biotechnology from Cell to Clinic](https://arxiv.org/abs/2612.07508v1)
+- 2026-12-04 · [Beyond classical diffusion: Do quantum walks improve the characterization of option prices?](https://arxiv.org/abs/2612.07502v1)
 
 [More Quantum Science →](fields/quantum.md)
 
 ## 🔭 Astronomy & Space
 
-- 2026-12-03 · [Gaia DR4 Reveals the Coplanarity of Giant-Planet Pairs](https://arxiv.org/abs/2612.06296v1)
-- 2026-12-03 · [Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts](https://arxiv.org/abs/2612.06282v1)
-- 2026-12-03 · [The blueprint of primeval galaxy assembly: strong UV line boosts tracing hard radiation fields unveiled in $z > 9$ JADES NIRCam galaxies](https://arxiv.org/abs/2612.06269v1)
-- 2026-12-03 · [The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun](https://arxiv.org/abs/2612.06268v1)
+- 2026-12-04 · [High-phase-angle observations of (3200) Phaethon confirm latitudinal variation in the degree of linear polarisation](https://arxiv.org/abs/2612.07509v1)
+- 2026-12-04 · [A new entry model for iron meteoroids: observational signatures and links to I-type micrometeorites](https://arxiv.org/abs/2612.07468v1)
+- 2026-12-04 · [Quantifying the local bulk flow anomaly with $Λ$CDM predictions](https://arxiv.org/abs/2612.07462v1)
+- 2026-12-04 · [Microphysical Constraints on Sub-solar Mass Neutron Star Formation in Collapsar Disks](https://arxiv.org/abs/2612.07422v1)
 
 [More Astronomy & Space →](fields/astronomy-space.md)
 
 ## 🔋 Materials & Energy
 
-- 2026-12-03 · [Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids](https://arxiv.org/abs/2612.06242v1)
-- 2026-12-03 · [Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids](https://arxiv.org/abs/2612.06216v1)
-- 2026-12-03 · [Differentiable 3D Quantum Transport Beyond Potentials](https://arxiv.org/abs/2612.06186v1)
-- 2026-12-03 · [Experimentally Determined Anisotropic and Temperature-Dependent Electron-Phonon Coupling in the Weyl Semimetal WTe$_2$](https://arxiv.org/abs/2612.06166v1)
+- 2026-12-04 · [Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data](https://arxiv.org/abs/2612.07499v1)
+- 2026-12-04 · [High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics](https://arxiv.org/abs/2612.07473v1)
+- 2026-12-04 · [Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential](https://arxiv.org/abs/2612.07458v1)
+- 2026-12-04 · [Cooperative Guest Ordering Drives Phase Selection in Flexible Metal-Organic Frameworks](https://arxiv.org/abs/2612.07433v1)
 
 [More Materials & Energy →](fields/materials-energy.md)
 
 ## 🧪 Chemistry
 
-- 2026-12-03 · [A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals](https://arxiv.org/abs/2612.06053v1)
-- 2026-12-03 · [Ab initio electronic coupling for asymmetric $\ell$-type doubling in YbOH](https://arxiv.org/abs/2612.06049v1)
-- 2026-12-03 · [Competing Chirality and Alignment Generate Active Turbulence](https://arxiv.org/abs/2612.06001v1)
-- 2026-12-03 · [Coalescence via mean curvature flow](https://arxiv.org/abs/2612.06000v1)
+- 2026-12-04 · [Fejér-Averaged Operator Fourier Sawtooth Expansion for Effective Hamiltonian Optimal Control](https://arxiv.org/abs/2612.07518v1)
+- 2026-12-04 · [Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data](https://arxiv.org/abs/2612.07499v1)
+- 2026-12-04 · [Calculating Reduction Properties of Organic Battery Materials using Quantum Computers: How Close are Current Quantum Simulations to Reality?](https://arxiv.org/abs/2612.07492v1)
+- 2026-12-04 · [High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics](https://arxiv.org/abs/2612.07473v1)
 
 [More Chemistry →](fields/chemistry.md)
 
 ## 🌍 Earth & Climate
 
-- 2026-12-03 · [Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling](https://arxiv.org/abs/2612.06265v1)
-- 2026-12-03 · [Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction](https://arxiv.org/abs/2612.06156v1)
-- 2026-12-03 · [The Oxygen Fugacity Gradient of Rocky Worlds](https://arxiv.org/abs/2612.06151v1)
-- 2026-12-03 · [Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S](https://arxiv.org/abs/2612.05767v1)
+- 2026-12-04 · [DeepRock: A Seismic Foundation Model Benchmark](https://arxiv.org/abs/2612.07379v1)
+- 2026-12-04 · [The verifying reference decides which weather ensemble looks calibrated for warm extremes](https://arxiv.org/abs/2612.07002v1)
+- 2026-12-04 · [How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting](https://arxiv.org/abs/2612.06773v1)
+- 2026-12-04 · [Reinforcement Learning Can Prevent Regime Transitions in Idealized Atmospheric Models Without Forecasts During Control](https://arxiv.org/abs/2612.06740v1)
 
 [More Earth & Climate →](fields/earth-climate.md)
 
 ## ➗ Mathematics
 
-- 2026-12-03 · [Empirical Influence Function for Nonparametric Regression: The Compositional Covariates Case](https://arxiv.org/abs/2612.06294v1)
-- 2026-12-03 · [Regularity of intermediate ideals between powers of edge ideals](https://arxiv.org/abs/2612.06271v1)
-- 2026-12-03 · [Lexicographic amplification for directed hypergraphs](https://arxiv.org/abs/2612.06264v1)
-- 2026-12-03 · [From the Parasymmetric to the Half-Space Airy Sheet](https://arxiv.org/abs/2612.06261v1)
+- 2026-12-04 · [Mean-field approximation under $G$-expectation](https://arxiv.org/abs/2612.07529v1)
+- 2026-12-04 · [Large values of short and long character sums at prescribed endpoints](https://arxiv.org/abs/2612.07525v1)
+- 2026-12-04 · [Observational equivalence and the limits of simulation: risk and confidence sets along parameter](https://arxiv.org/abs/2612.07522v1)
+- 2026-12-04 · [Allocating Restarts Across Instances: Tail Shape and the Value of Knowing the Optimum](https://arxiv.org/abs/2612.07517v1)
 
 [More Mathematics →](fields/mathematics.md)
 
 ## 🧬 Genomics & Genetics
 
-- 2026-12-05 · [MetaboCensoR: A Shiny Application for Data Filtering in Untargeted LC-MS Metabolomics to Enhance Interpretability](https://www.biorxiv.org/content/10.64898/2026.07.02.735197v3)
-- 2026-12-05 · [Extreme conservation and rare evolutionary deviations in mammalian NOTCH3 inform the interpretation of CADASIL pathogenicity](https://www.biorxiv.org/content/10.1101/2025.09.28.678708v4)
-- 2026-12-05 · [Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data](https://www.biorxiv.org/content/10.64898/2026.04.30.720820v2)
-- 2026-12-05 · [GENET: An AI-Assisted Workflow for Exploring Genetic and Literature Evidence in Human Disease](https://www.biorxiv.org/content/10.64898/2025.12.12.694029v2)
+- 2026-12-06 · [Chimera resolves closely related species in metagenomes as reference genomes accumulate](https://www.biorxiv.org/content/10.1101/2025.03.26.645388v2)
+- 2026-12-06 · [Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference](https://www.biorxiv.org/content/10.64898/2026.11.03.763968v5)
+- 2026-12-06 · [Beyond trajectory fit: auditing structure and intervention responses in white-box trans-omics ODE models](https://www.biorxiv.org/content/10.64898/2026.09.22.753490v3)
+- 2026-12-06 · [Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs](https://www.biorxiv.org/content/10.64898/2026.12.03.771065v2)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
+- 2026-12-06 · [The Sweet Spot of Plasticity in Perceptual Learning Dependson Training Variability](https://www.biorxiv.org/content/10.64898/2025.12.17.694881v2)
 - 2026-12-05 · [When the site predicts the diagnosis:evaluation and mitigation of site shortcuts in neuroimaging classifiers](https://www.biorxiv.org/content/10.64898/2026.12.01.770434v2)
 - 2026-12-05 · [Nanoscopic filtration of Alzheimer proteins in biofluids](https://www.biorxiv.org/content/10.64898/2026.11.30.770342v2)
 - 2026-12-05 · [Susceptibility of human valence judgment to model-guided, near-indiscriminable visual perturbation](https://www.biorxiv.org/content/10.64898/2026.12.04.771462v1)
-- 2026-12-05 · [The AUG spanning the 5' UGGAA repeat boundary drives pentapeptide repeat protein synthesis in SCA31](https://www.biorxiv.org/content/10.64898/2026.12.01.770672v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
-- 2026-12-05 · [Engineered TasR genome editors enhance target-motif-independent editing in plants](https://www.biorxiv.org/content/10.64898/2026.11.23.768706v2)
-- 2026-12-05 · [β-tubulin tyrosination expands the tubulin code in Trypanosoma brucei](https://www.biorxiv.org/content/10.64898/2026.11.20.767850v2)
-- 2026-12-05 · [Overcoming Limitation of AlphaFold2 by Deep-mutational Scanning and DHFR-reconstitution Selection of Foldable Protein Sequences](https://www.biorxiv.org/content/10.1101/2023.11.22.568372v3)
-- 2026-12-05 · [Cardiac calsequestrin is a biological Ca2+-switched capacitor tuned by surface-wide charge](https://www.biorxiv.org/content/10.64898/2026.04.04.716468v2)
+- 2026-12-06 · [Sterically Accommodated Asynchronous Co-Translocation Enables Massively Parallel Nanopore Sensing of Single-Molecule Interactions](https://www.biorxiv.org/content/10.64898/2026.12.05.771024v1)
+- 2026-12-06 · [Hyaluronan accelerates hIAPP aggregation but limits its cytotoxicity in cell-based systems](https://www.biorxiv.org/content/10.64898/2026.12.01.770501v1)
+- 2026-12-06 · [Smoothened conformation and K63-linked ubiquitin chains govern its packaging into ciliary EVs](https://www.biorxiv.org/content/10.64898/2026.07.01.735856v3)
+- 2026-12-06 · [Alternative splicing within Bemisia tabaci OBP2 decouples detoxification from chemoreception](https://www.biorxiv.org/content/10.64898/2026.12.03.771113v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
+- 2026-12-06 · [Measuring the information budget of cross-target antibody affinity generalization: a robust cross-target wall, and why structure reaches developability but not affinity](https://www.biorxiv.org/content/10.64898/2026.11.17.767172v2)
 - 2026-12-05 · [SIRT2 protects against Japanese encephalitis virus infection in mice](https://www.biorxiv.org/content/10.1101/2025.03.24.645101v3)
 - 2026-12-05 · [β-1,3-Glucan, Not Chitin, Is the Ordered Component of Hard Mushroom Pulps](https://www.biorxiv.org/content/10.64898/2026.11.29.770003v2)
 - 2026-12-05 · [Metallo-Supramolecular Helicates and Pillarplexes as Nucleic Acid Binders with Broad Spectrum Antiviral Activities](https://www.biorxiv.org/content/10.64898/2026.12.04.771415v1)
-- 2026-12-05 · [A horizontally acquired D-lactate dehydrogenase influences metabolism and host-associated phenotypes in Cryptococcus neoformans](https://www.biorxiv.org/content/10.64898/2026.12.04.770833v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
+- 2026-12-06 · [Fetal-like Cell-Surface Signatures in Glioblastoma-Associated Myeloid Lineages Reveal Novel Candidate Targets for Precision Therapeutics](https://www.biorxiv.org/content/10.64898/2026.12.01.770458v1)
+- 2026-12-06 · [Globular domain histone H3R131C mutation remodels chromatin accessibility to promote oncogenic transcriptional programs](https://www.biorxiv.org/content/10.64898/2026.05.27.728333v3)
+- 2026-12-06 · [PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer](https://www.biorxiv.org/content/10.64898/2026.12.03.770744v2)
 - 2026-12-05 · [Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer](https://www.biorxiv.org/content/10.64898/2026.12.03.770233v2)
-- 2026-12-05 · [Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments](https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1)
-- 2026-12-05 · [Lineage tracing reveals sustained growth arrest and therapy resistance of post-hypoxia GBM cells via KDM3A mediated H3K9me2 remodeling](https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1)
-- 2026-12-04 · [Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma](https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
+- 2026-12-06 · [Model-based strain screening with a process-wide KPI](https://www.biorxiv.org/content/10.64898/2026.11.30.770212v2)
 - 2026-12-05 · [Rational Design and Machine Learning-Guided Engineering of a Hypercompact, PAM-Independent TIGR-Tas For Versatile Genome Engineering and Gene Regulation](https://www.biorxiv.org/content/10.64898/2026.12.02.770881v1)
 - 2026-12-05 · [Systematic 360-fold downsizing of a 20-Mb chromosomal locus in human cells](https://www.biorxiv.org/content/10.64898/2026.12.04.770914v1)
 - 2026-12-04 · [Data scaling consistently improves zero-shot prediction of antibody variant effects](https://www.biorxiv.org/content/10.64898/2026.12.01.770605v1)
-- 2026-12-04 · [Predicting the crystallinity dependence of the glass transition of structural proteins from network dynamics](https://www.biorxiv.org/content/10.64898/2026.12.01.770661v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
+- 2026-12-06 · [Intraspecific trait variation shapes macro-scale patterns ofniche breadth and range size](https://www.biorxiv.org/content/10.64898/2026.10.31.763334v2)
 - 2026-12-05 · [Passive irrigation increases transpiration and reduces heat stress for urban Lophostemon confertus trees in metropolitan Sydney](https://www.biorxiv.org/content/10.64898/2026.04.29.721794v3)
 - 2026-12-05 · [A carbon-nitrogen acquisition trade-off determines nutrient-limited growth in phytoplankton](https://www.biorxiv.org/content/10.64898/2026.06.01.729340v4)
 - 2026-12-05 · [Woodland age, ancient trees, and population size as drivers of intraspecific functional trait variation](https://www.biorxiv.org/content/10.64898/2026.05.16.725641v2)
-- 2026-12-05 · [Phage-host interactions govern pathogen persistence in the gut microbiome](https://www.biorxiv.org/content/10.64898/2026.06.02.729649v3)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
-- 2026-12-05 · [Microbial biomarkers of tuberculosis infection and disease in blood: a systematic review and meta-analysis](https://www.medrxiv.org/content/10.64898/2026.03.09.26347934v2)
-- 2026-12-05 · [Gut Microbial alterations and Enteric Inflammatory Markers in uncomplicated Severe Acute Malnutrition: A Case-Control Study from India](https://www.medrxiv.org/content/10.1101/2025.11.04.25339370v2)
-- 2026-12-05 · [Exome sequencing directly implicates 82 genes in inflammatory bowel disease](https://www.medrxiv.org/content/10.64898/2026.05.08.26352648v3)
-- 2026-12-05 · [Snakebite, care-seeking and antivenom use among women and men in Nigeria: Evidence from the 2024 Nigeria Demographic and Health Survey](https://www.medrxiv.org/content/10.64898/2026.12.04.26369649v1)
+- 2026-12-06 · [Holder-Optimized Elastography Reveals Subcutaneous High-Velocity Areas Closely Corresponding to the Distribution of Lymphatic Vessels in Breast Cancer-Related Lymphedema](https://www.medrxiv.org/content/10.64898/2026.02.25.26344759v3)
+- 2026-12-06 · [Accelerated biological ageing precedes epilepsy: a multi-omics cohort study in UK Biobank and All of Us](https://www.medrxiv.org/content/10.64898/2026.12.03.26369315v2)
+- 2026-12-06 · [A detectability floor for treatment-response labels in transcriptomics: a methodological audit using rheumatoid arthritis as a test case](https://www.medrxiv.org/content/10.64898/2026.10.04.26364671v3)
+- 2026-12-06 · [Locating findings along the whole colon from colonoscopy video alone: 3D reconstruction tested against CT colonography in simulation](https://www.medrxiv.org/content/10.64898/2026.12.01.26369442v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 
