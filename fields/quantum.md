@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-04 | [On tunneling of electrons between two conducting coplanar half-planes](https://arxiv.org/abs/2612.07523v1) | Michael V. Davidovich |
-| 2026-12-04 | [Fejér-Averaged Operator Fourier Sawtooth Expansion for Effective Hamiltonian Optimal Control](https://arxiv.org/abs/2612.07518v1) | Thomas S. Untidt et al. |
-| 2026-12-04 | [Sensing Life Beyond the Classical Limit: Quantum Biotechnology from Cell to Clinic](https://arxiv.org/abs/2612.07508v1) | Issam A. Awad et al. |
-| 2026-12-04 | [Beyond classical diffusion: Do quantum walks improve the characterization of option prices?](https://arxiv.org/abs/2612.07502v1) | Stijn De Backer et al. |
-| 2026-12-04 | [Crystalline eigenstates of a quantum piecewise-linear map on the torus](https://arxiv.org/abs/2612.07485v1) | Hua Yan |
-| 2026-12-04 | [Gate-based Majorana braiding: Quantum simulation and top-transmon proposal](https://arxiv.org/abs/2612.07481v1) | Stefan Schmitz et al. |
-| 2026-12-04 | [Classical checkpoints in quantum reasoning: tight bounds on restart cost and reliability](https://arxiv.org/abs/2612.07470v1) | Andrea Gasparini et al. |
-| 2026-12-04 | [From classical scattering data to Heisenberg-scaling multiparameter sensing](https://arxiv.org/abs/2612.07464v1) | Maximilian Weimar et al. |
-| 2026-12-04 | [Certifying Quantum Storage in a Target Mode under Imperfect Locality](https://arxiv.org/abs/2612.07463v1) | Shirwan Abdullah |
-| 2026-12-04 | [Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays](https://arxiv.org/abs/2612.07454v1) | Diane Zink et al. |
-| 2026-12-04 | [All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling](https://arxiv.org/abs/2612.07449v1) | Noah D. Johnson et al. |
-| 2026-12-04 | [Gradient expansion of the kinetic energy functional on the torus](https://arxiv.org/abs/2612.07447v1) | Mihály A. Csirik |
+| 2026-12-04 | [Integrable Landau--Zener Hamiltonians of Majorana fermions](https://arxiv.org/abs/2612.07973v1) | Bhavay Tyagi et al. |
+| 2026-12-04 | [Efficient pretty good measurements](https://arxiv.org/abs/2612.07952v1) | Maxwell West et al. |
+| 2026-12-04 | [Quantum probabilities as a race of burning fuses](https://arxiv.org/abs/2612.07917v1) | Massimiliano Sassoli de Bianchi |
+| 2026-12-04 | [Neural Quantum States for Scalar Lattice Field Theories](https://arxiv.org/abs/2612.07905v1) | Daniel Knüttel et al. |
+| 2026-12-04 | [Sub-nanosecond reset time and timing jitter in superconducting Fe(Te,Se) microbridge photodetectors above 10 K](https://arxiv.org/abs/2612.07899v1) | Aswini K. Pattanayak et al. |
+| 2026-12-04 | [Strong converse for visible ensemble-source quantum state redistribution](https://arxiv.org/abs/2612.07895v1) | Kohdai Kuroiwa |
+| 2026-12-04 | [Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements](https://arxiv.org/abs/2612.07891v1) | Duong The Do et al. |
+| 2026-12-04 | [How to take the continuum limit of a gravity algebra](https://arxiv.org/abs/2612.07888v1) | Chris Akers et al. |
+| 2026-12-04 | [Photon measurement-basis controlled spin-squeezing in superradiant decay](https://arxiv.org/abs/2612.07883v1) | Pedro Rosario et al. |
+| 2026-12-04 | [Nonlocal Sampling Games and Classical Verification of Quantum Sampling](https://arxiv.org/abs/2612.07873v1) | Alexander Kulpe et al. |
+| 2026-12-04 | [Quantum geometry from non-Hermitian gauge fields: A Středa-type relation for the quantum metric](https://arxiv.org/abs/2612.07854v1) | Nathan Goldman et al. |
+| 2026-12-04 | [Spontaneous quantum vacuum forces: Homogeneous objects in third order](https://arxiv.org/abs/2612.07841v1) | Kimball A. Milton et al. |

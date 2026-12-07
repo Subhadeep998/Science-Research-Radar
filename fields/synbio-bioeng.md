@@ -7,7 +7,9 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-07 | [Nanomechanics of Mandible Wear in Insects](https://www.biorxiv.org/content/10.64898/2026.06.12.731969v2) | Deegala, D. I. et al. |
 | 2026-12-06 | [Model-based strain screening with a process-wide KPI](https://www.biorxiv.org/content/10.64898/2026.11.30.770212v2) | Yazgin, O. et al. |
+| 2026-12-06 | [A Multiscale Computational Analysis of Myometrial Excitation during Late Pregnancy](https://www.biorxiv.org/content/10.64898/2026.06.22.733909v2) | Mixon, P. R. et al. |
 | 2026-12-05 | [Rational Design and Machine Learning-Guided Engineering of a Hypercompact, PAM-Independent TIGR-Tas For Versatile Genome Engineering and Gene Regulation](https://www.biorxiv.org/content/10.64898/2026.12.02.770881v1) | Nguyen, L. T. et al. |
 | 2026-12-05 | [Systematic 360-fold downsizing of a 20-Mb chromosomal locus in human cells](https://www.biorxiv.org/content/10.64898/2026.12.04.770914v1) | Akase, T. et al. |
 | 2026-12-04 | [Data scaling consistently improves zero-shot prediction of antibody variant effects](https://www.biorxiv.org/content/10.64898/2026.12.01.770605v1) | Noble, D. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-04 | [Human-based and nuclease-free programmable RNA knockdown with reduced transcriptome-wide toxicity](https://www.biorxiv.org/content/10.64898/2026.12.02.770920v1) | Sinnott, R. W. et al. |
 | 2026-12-04 | [Chemical holdouts reveal limited generalization in AI-guided LNP discovery](https://www.biorxiv.org/content/10.64898/2026.12.02.770558v1) | Georgiev, D. et al. |
 | 2026-12-04 | [Impact of Nanoscale Mechanics of Liquid-Liquid Interfaces on the Forward Programming of Induced Pluripotent Stem Cells](https://www.biorxiv.org/content/10.64898/2026.12.03.771012v1) | Hayler, D. et al. |
-| 2026-12-04 | [Genome editing efficiency in Spatula MVD-vitrified vs. fresh mouse zygotes: comparing microinjection and electroporation delivery](https://www.biorxiv.org/content/10.64898/2026.12.02.769680v1) | Schlapp, G. et al. |
-| 2026-12-04 | [Multi-modular human-derived assembloids as a scalable platform for modelling inter-regional network dynamics](https://www.biorxiv.org/content/10.64898/2026.12.02.770733v1) | Parodi, G. et al. |

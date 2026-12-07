@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-04 | [UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing](https://arxiv.org/abs/2612.07530v1) | Tianhui Liu et al. |
-| 2026-12-04 | [Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test](https://arxiv.org/abs/2612.07527v1) | Alejandro de la Fuente Cuesta et al. |
-| 2026-12-04 | [Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images](https://arxiv.org/abs/2612.07512v1) | Chaozheng Wen et al. |
-| 2026-12-04 | [InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution](https://arxiv.org/abs/2612.07510v1) | Qun Xu et al. |
-| 2026-12-04 | [CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents](https://arxiv.org/abs/2612.07503v1) | Qun Xu et al. |
-| 2026-12-04 | [Three Types of Cost-Aware LLM Routing](https://arxiv.org/abs/2612.07500v1) | Guannan Lai et al. |
-| 2026-12-04 | [JoyTwin: Acting While Thinking in Real-Time 3D Games](https://arxiv.org/abs/2612.07498v1) | Xunlan Zhou et al. |
-| 2026-12-04 | [Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](https://arxiv.org/abs/2612.07495v1) | Lefei Zhang et al. |
-| 2026-12-04 | [Cumulant Neural Networks](https://arxiv.org/abs/2612.07490v1) | Andrea Cavallo et al. |
-| 2026-12-04 | [Rate, class, and the missing conserved quantity in language models](https://arxiv.org/abs/2612.07486v1) | Ron Yellin Bergovoy et al. |
-| 2026-12-04 | [GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing](https://arxiv.org/abs/2612.07483v1) | Pius Horn et al. |
-| 2026-12-04 | [Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions](https://arxiv.org/abs/2612.07479v1) | Xiangyu Zheng et al. |
+| 2026-12-04 | [Predicting Final Model Behavior with Function Coordinates is Feasible](https://arxiv.org/abs/2612.07984v1) | George Stoica et al. |
+| 2026-12-04 | [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980v1) | Jaden Park et al. |
+| 2026-12-04 | [Manifold-Weighted Neural Networks](https://arxiv.org/abs/2612.07950v1) | Junyu Ren et al. |
+| 2026-12-04 | [PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](https://arxiv.org/abs/2612.07943v1) | Raphaël Couronné et al. |
+| 2026-12-04 | [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941v1) | Dongwon Kim et al. |
+| 2026-12-04 | [BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment](https://arxiv.org/abs/2612.07929v1) | Jinrui Fang et al. |
+| 2026-12-04 | [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](https://arxiv.org/abs/2612.07926v1) | Xinyu Guo et al. |
+| 2026-12-04 | [Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality](https://arxiv.org/abs/2612.07921v1) | Amartya Hatua |
+| 2026-12-04 | [AI Agents Can Self-Govern](https://arxiv.org/abs/2612.07908v1) | Davide Paglieri et al. |
+| 2026-12-04 | [Sparse Autoencoder Features Causally Influence Active-Site Token Predictions](https://arxiv.org/abs/2612.07896v1) | Amartya Hatua et al. |
+| 2026-12-04 | [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://arxiv.org/abs/2612.07894v1) | Jungwon Choi et al. |
+| 2026-12-04 | [Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements](https://arxiv.org/abs/2612.07891v1) | Duong The Do et al. |

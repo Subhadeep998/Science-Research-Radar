@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-04 | [Transfer learning of superhard to flexible wide band gap inorganic materials](https://arxiv.org/abs/2612.07979v1) | Roopshree Banchode et al. |
+| 2026-12-04 | [Shoal: Hundreds of docked ligands per second on a single GPU](https://arxiv.org/abs/2612.07960v1) | AkshatKumar Nigam et al. |
+| 2026-12-04 | [Holstein--Primakoff Dynamical Embedding for Finite-Temperature Response of Magnetic Quantum Materials](https://arxiv.org/abs/2612.07870v1) | Ming Wen et al. |
+| 2026-12-04 | [The structure factor: a bridge between theory and experiments to study crystal nucleation](https://arxiv.org/abs/2612.07867v1) | Timothée Devergne et al. |
+| 2026-12-04 | [Electron Density as an Inductive Bias for Molecular Representation Learning](https://arxiv.org/abs/2612.07781v1) | Ellis Baker et al. |
+| 2026-12-04 | [Towards an atomistic foundation model for atmospheric aerosol nucleation](https://arxiv.org/abs/2612.07673v1) | Yongjian Lian et al. |
+| 2026-12-04 | [Symmetry-Adapted Relaxation Theory (SART): A Density-Matrix formulation](https://arxiv.org/abs/2612.07650v1) | Edoardo Vanich et al. |
+| 2026-12-04 | [Observation of a Space-Glass Time Crystal](https://arxiv.org/abs/2612.07639v1) | Guoqing Liu et al. |
+| 2026-12-04 | [From droplets to capsules: a dimensionless number to characterize diffusion across particle-coated interfaces](https://arxiv.org/abs/2612.07613v1) | Matteo Camagna et al. |
 | 2026-12-04 | [Fejér-Averaged Operator Fourier Sawtooth Expansion for Effective Hamiltonian Optimal Control](https://arxiv.org/abs/2612.07518v1) | Thomas S. Untidt et al. |
 | 2026-12-04 | [Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data](https://arxiv.org/abs/2612.07499v1) | Daniel Khaykelson et al. |
 | 2026-12-04 | [Calculating Reduction Properties of Organic Battery Materials using Quantum Computers: How Close are Current Quantum Simulations to Reality?](https://arxiv.org/abs/2612.07492v1) | Filip Novak et al. |
-| 2026-12-04 | [High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics](https://arxiv.org/abs/2612.07473v1) | Qi-Dong Hao et al. |
-| 2026-12-04 | [Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential](https://arxiv.org/abs/2612.07458v1) | Sunghyun Yoon et al. |
-| 2026-12-04 | [Gradient expansion of the kinetic energy functional on the torus](https://arxiv.org/abs/2612.07447v1) | Mihály A. Csirik |
-| 2026-12-04 | [Wrinkling Criticality in Disordered Membranes from Schwinger-Dyson Equations](https://arxiv.org/abs/2612.07438v1) | Simon Metayer |
-| 2026-12-04 | [Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE](https://arxiv.org/abs/2612.07285v1) | Jianpeng Chen et al. |
-| 2026-12-04 | [Well-posedness of the geometric time-dependent Kohn-Sham equations on the torus](https://arxiv.org/abs/2612.07267v1) | Asbjørn Bækgaard Lauritsen et al. |
-| 2026-12-04 | [Accelerating NMR Experiments by Spatially Decoupled Paramagnetic Relaxation](https://arxiv.org/abs/2612.07206v1) | Sarah Mross et al. |
-| 2026-12-04 | [Charge and spin inconsistencies limit size extrapolation in machine-learned potentials](https://arxiv.org/abs/2612.07113v1) | Jianrui Geng et al. |
-| 2026-12-04 | [Systematic construction of numerical basis sets from radial moments of confined atoms](https://arxiv.org/abs/2612.06965v1) | Zheng Pan et al. |

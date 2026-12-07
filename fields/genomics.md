@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-07 | [Toward Bounded Recursive Self-Improvement in Protein Design](https://www.biorxiv.org/content/10.64898/2026.12.01.770703v4) | Zhang, H. et al. |
+| 2026-12-07 | [Epigenetic mitotic clocks in tumors track methylome remodeling and genome instability more than proliferation](https://www.biorxiv.org/content/10.64898/2026.07.29.741419v3) | Mukherji, A. et al. |
 | 2026-12-06 | [Chimera resolves closely related species in metagenomes as reference genomes accumulate](https://www.biorxiv.org/content/10.1101/2025.03.26.645388v2) | Tian, Q. et al. |
 | 2026-12-06 | [Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference](https://www.biorxiv.org/content/10.64898/2026.11.03.763968v5) | Cupaioli, F. A. et al. |
 | 2026-12-06 | [Beyond trajectory fit: auditing structure and intervention responses in white-box trans-omics ODE models](https://www.biorxiv.org/content/10.64898/2026.09.22.753490v3) | Zhang, Z. et al. |
 | 2026-12-06 | [Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs](https://www.biorxiv.org/content/10.64898/2026.12.03.771065v2) | Tshimanga, L. F. et al. |
 | 2026-12-06 | [Mining antimicrobial peptides across Earth's isolated microbiomes via an integrated computational-experimental framework](https://www.biorxiv.org/content/10.1101/2025.11.13.688364v4) | Kang, Z. et al. |
 | 2026-12-06 | [CAcnesDB: A database of Cutibacterium acnes with Integrated Functional Insights derived from Multi-modal Genome Annotation](https://www.biorxiv.org/content/10.1101/2025.11.20.689451v2) | Pandia, B. et al. |
-| 2026-12-05 | [MetaboCensoR: A Shiny Application for Data Filtering in Untargeted LC-MS Metabolomics to Enhance Interpretability](https://www.biorxiv.org/content/10.64898/2026.07.02.735197v3) | Plyushchenko, I. V. et al. |
-| 2026-12-05 | [Extreme conservation and rare evolutionary deviations in mammalian NOTCH3 inform the interpretation of CADASIL pathogenicity](https://www.biorxiv.org/content/10.1101/2025.09.28.678708v4) | Siddiqui, K. S. et al. |
-| 2026-12-05 | [Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data](https://www.biorxiv.org/content/10.64898/2026.04.30.720820v2) | Isaev, S. et al. |
-| 2026-12-05 | [GENET: An AI-Assisted Workflow for Exploring Genetic and Literature Evidence in Human Disease](https://www.biorxiv.org/content/10.64898/2025.12.12.694029v2) | Kwon, B. C. et al. |
-| 2026-12-05 | [Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient](https://www.biorxiv.org/content/10.1101/2025.03.21.644136v5) | Eze, P. M. et al. |
-| 2026-12-05 | [ReVSeq Visuals: Rapid, Extensible Viral Sequence Visualizations for Genomic Surveillance](https://www.biorxiv.org/content/10.64898/2026.12.04.771374v1) | Bürki, C. et al. |
+| 2026-12-06 | [What is a cell state? A Schrödinger-inspired cell state language for foundation models of life](https://www.biorxiv.org/content/10.64898/2026.12.02.770721v2) | Liu, L. et al. |
+| 2026-12-06 | [scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis](https://www.biorxiv.org/content/10.1101/2025.11.03.686374v3) | Lopez Candelaria, R. J. et al. |
+| 2026-12-06 | [Mapping bioimage-analysis software adoption in microscopy](https://www.biorxiv.org/content/10.64898/2026.10.21.760457v4) | Shakespeare, T. et al. |
+| 2026-12-06 | [Tandem-paralog dosage variation links multi-stress tolerance and antifungal responses in Pichia kudriavzevii](https://www.biorxiv.org/content/10.1101/2025.08.29.673034v2) | Hsieh, P.-H. et al. |

@@ -21,14 +21,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-03 | [Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex](https://doi.org/10.1126/science.aee5904) | Xing K et al. |
-| 2026-12-03 | [Surface-code logical operations on a superconducting quantum processor](https://doi.org/10.1126/science.aek2102) | Lin W et al. |
-| 2026-12-03 | [Electronic DNA functions in electrochemical transistors](https://doi.org/10.1126/science.aef6372) | Gao L et al. |
+| 2026-12-03 | [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) | Stock J et al. |
+| 2026-12-03 | [A trove of antiviral TRIM family E3 ligases in reptiles](https://doi.org/10.1126/science.adz8341) | Boys IN et al. |
+| 2026-12-03 | [Practical synthesis of chetomin-type alkaloids](https://doi.org/10.1126/science.aei2385) | Liu J et al. |
+| 2026-12-03 | [Engineered protein circuits for cancer therapy](https://doi.org/10.1126/science.ady7257) | Lu AC et al. |
 | 2026-12-03 | [Did CAR T cell therapies for blood cancer teach the wrong lesson?](https://doi.org/10.1126/science.aem9861) | Brenner MK. |
 | 2026-12-03 | [Science must resist casting the public as passive](https://doi.org/10.1126/science.aem2610) | Poupardin E et al. |
 | 2026-12-03 | [Chiral tertiary alcohols and epoxides from asymmetric C-H activation of α-oxy amides](https://doi.org/10.1126/science.aeh7574) | Lu P et al. |
 | 2026-12-03 | [A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance](https://doi.org/10.1126/science.aei0263) | Shimomura M et al. |
-| 2026-12-03 | [Cooperative nickel catalysis as a unifying strategy for C(sp2)-C(sp3) cross-electrophile coupling](https://doi.org/10.1126/science.aei5400) | Majumder M et al. |
 
 ## Cell
 
@@ -59,8 +59,8 @@
 | 2026-12-04 | [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China](https://doi.org/10.1016/s0140-6736(26)02337-8) | Li Z et al. |
 | 2026-12-04 | [Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer](https://doi.org/10.1016/s0140-6736(26)02397-4) | Bylicki O et al. |
 | 2026-12-03 | [High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial](https://doi.org/10.1016/s0140-6736(26)02024-6) | Parry-Smith W et al. |
-| 2026-12-03 | [Nature and health at the midpoint of the Global Biodiversity Framework](https://doi.org/10.1016/s0140-6736(26)02408-6) | Willetts L et al. |
 | 2026-12-03 | [Ketamine for prevention of chronic post-surgical pain: what we learned from the ROCKet trial](https://doi.org/10.1016/s0140-6736(26)01920-3) | Ong MC et al. |
+| 2026-12-03 | [Nature and health at the midpoint of the Global Biodiversity Framework](https://doi.org/10.1016/s0140-6736(26)02408-6) | Willetts L et al. |
 | 2026-12-03 | [Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial](https://doi.org/10.1016/s0140-6736(26)01764-2) | Peyton PJ et al. |
 | 2026-12-03 | [Oxytocin for induction of labour: when more is not better](https://doi.org/10.1016/s0140-6736(26)02366-4) | Patabendige M et al. |
 | 2026-12-02 | [Announcing the Lancet Series on foreign policy and global health in an era of geopolitical crisis](https://doi.org/10.1016/s0140-6736(26)02420-7) | Gibson RM et al. |
@@ -86,10 +86,10 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-04 | [Assessing the risk of fire-driven feedbacks in the Congo Basin](https://doi.org/10.1073/pnas.2535035123) | Stouter H et al. |
-| 2026-12-04 | [Structural basis for the coordinated assembly of the F-type pyocin from Pseudomonas aeruginosa](https://doi.org/10.1073/pnas.2607902123) | Yang F et al. |
 | 2026-12-04 | [Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s](https://doi.org/10.1073/pnas.2628017123) | Tadros AM et al. |
 | 2026-12-04 | [Generative Monte Carlo sampling for constant-cost particle transport](https://doi.org/10.1073/pnas.2536588123) | Farmer JA et al. |
+| 2026-12-04 | [Assessing the risk of fire-driven feedbacks in the Congo Basin](https://doi.org/10.1073/pnas.2535035123) | Stouter H et al. |
+| 2026-12-04 | [Structural basis for the coordinated assembly of the F-type pyocin from Pseudomonas aeruginosa](https://doi.org/10.1073/pnas.2607902123) | Yang F et al. |
 | 2026-12-04 | [Reply to Sonmez: The original association is stable across weighting specifications, and heterogeneity is anticipated](https://doi.org/10.1073/pnas.2635683123) | Campbell OLK. |
 | 2026-12-04 | [Pannexin-1 regulates cellular identity and excitability in the developing cortex](https://doi.org/10.1073/pnas.2538062123) | Hylton NK et al. |
 | 2026-12-04 | [Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry](https://doi.org/10.1073/pnas.2600085123) | Kim HH et al. |

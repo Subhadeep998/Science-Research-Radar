@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-04 | [Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data](https://arxiv.org/abs/2612.07499v1) | Daniel Khaykelson et al. |
-| 2026-12-04 | [High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics](https://arxiv.org/abs/2612.07473v1) | Qi-Dong Hao et al. |
-| 2026-12-04 | [Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential](https://arxiv.org/abs/2612.07458v1) | Sunghyun Yoon et al. |
-| 2026-12-04 | [Cooperative Guest Ordering Drives Phase Selection in Flexible Metal-Organic Frameworks](https://arxiv.org/abs/2612.07433v1) | Sumea Klokic et al. |
-| 2026-12-04 | [InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](https://arxiv.org/abs/2612.07421v1) | Xin-De Wang et al. |
-| 2026-12-04 | [Mechanical Properties and Lattice Thermal Conductivity of $\mathrm{UO_2}$ from First Principles: An Optimized Exchange-Correlation Functional Approach Without Hubbard Correction](https://arxiv.org/abs/2612.07295v1) | Mahmoud Payami et al. |
-| 2026-12-04 | [From Multiband Fermiology to Radiation Shielding: A Comprehensive Computational Investigation of \b{eta}Pd5 (\b{eta} = Ba, Ca, Sr) Kagome Compounds](https://arxiv.org/abs/2612.07277v1) | Tanvir Khan et al. |
-| 2026-12-04 | [Well-posedness of the geometric time-dependent Kohn-Sham equations on the torus](https://arxiv.org/abs/2612.07267v1) | Asbjørn Bækgaard Lauritsen et al. |
-| 2026-12-04 | [Event-Triggered Optical Tuning With A Matched Interferometer Control Sensor](https://arxiv.org/abs/2612.07262v1) | Kashif Ammar Yasir |
-| 2026-12-04 | [Periodic Driving with Periodic Dissipation: Signatures of Floquet Exceptional Points in ARPES Spectra](https://arxiv.org/abs/2612.07196v1) | Zhenlin Zhang et al. |
-| 2026-12-04 | [Hopf Criticality from the Static Current-Voltage Curve in a Memristive Oscillator Model](https://arxiv.org/abs/2612.07184v1) | Rubén Blesa et al. |
-| 2026-12-04 | [Sublattice-resolved transport and tunable momentum-selective tunneling in antiferromagnetic Mn\(_3\)Ge/BN/Mn\(_3\)Ge junctions](https://arxiv.org/abs/2612.07171v1) | Chenyue Wen et al. |
+| 2026-12-04 | [Transfer learning of superhard to flexible wide band gap inorganic materials](https://arxiv.org/abs/2612.07979v1) | Roopshree Banchode et al. |
+| 2026-12-04 | [Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites](https://arxiv.org/abs/2612.07963v1) | Ke Ji et al. |
+| 2026-12-04 | [Composition-pressure topological phase diagram of TlBi(S$_{1-x}$Se$_x$)$_2$ calibrated against photoemission: Band inversions at $Γ$ and $F$ and the origin of the Raman anomalies](https://arxiv.org/abs/2612.07942v1) | Zahra Raeisdanaei et al. |
+| 2026-12-04 | [From Multi-Domain to Canted Single-Domain States for Efficient GHz Operation: Exchange Bias in Magnetoelectric Antennas](https://arxiv.org/abs/2612.07911v1) | Prasanth Velvaluri et al. |
+| 2026-12-04 | [Orbital Rashba-Edelstein effect in helical chains: Geometry and orbital hybridization](https://arxiv.org/abs/2612.07903v1) | Raymond J. Valencia et al. |
+| 2026-12-04 | [Blended and Bilayer NMC622/LFP Cathodes for Increasing Fast-Charge Capacity and Improving the Lithium-Plating Margin in Li-ion Full Cells](https://arxiv.org/abs/2612.07898v1) | Fiyanshu Kaka et al. |
+| 2026-12-04 | [Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite](https://arxiv.org/abs/2612.07846v1) | Hossein Vahid et al. |
+| 2026-12-04 | [Three-Wave-Mixing Kinetic-Inductance Traveling-Wave Parametric Amplifier with Integrated Diplexers and Bias Tees](https://arxiv.org/abs/2612.07832v1) | Linus Hektor et al. |
+| 2026-12-04 | [Persistent field tunability of three-state nematicity driven by triple-Q spin textures](https://arxiv.org/abs/2612.07831v1) | Pyeongjae Park et al. |
+| 2026-12-04 | [Observation of the In-plane Anomalous Nernst Effect](https://arxiv.org/abs/2612.07828v1) | Jiachen Zhang et al. |
+| 2026-12-04 | [Symmetry-based $k\cdot p$ theory of Rashba spin splitting and its field tunability in monolayer BiTeI](https://arxiv.org/abs/2612.07800v1) | Josep Mas i Garcia et al. |
+| 2026-12-04 | [TresSerols: High-Fidelity Band Integration for Densities of States, Green's Functions, and Phonon Scattering](https://arxiv.org/abs/2612.07767v1) | Jesús Carrete et al. |

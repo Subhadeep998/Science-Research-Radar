@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-04 | [Quantum Fields and their Relative Entropy near Noncommutative Black Hole Horizons in Spherically Symmetric Spacetimes](https://arxiv.org/abs/2612.07497v1) | Philipp Dorau et al. |
-| 2026-12-04 | [Missing $L_3$-Shell Electron Capture of $^{123}$Te and the Breakdown of Lepton-Nucleus Factorization](https://arxiv.org/abs/2612.07488v1) | M. Cadeddu et al. |
-| 2026-12-04 | [$\mathbb Z_n$-symmetric deformations of circular Wilson loops in $\cal N=4$ Super Yang-Mills](https://arxiv.org/abs/2612.07469v1) | Thales Azevedo et al. |
-| 2026-12-04 | [Topological Enhancement of Hawking Radiation by Grand Unified Cosmic Strings](https://arxiv.org/abs/2612.07457v1) | Celio R. Muniz |
-| 2026-12-04 | [Wrinkling Criticality in Disordered Membranes from Schwinger-Dyson Equations](https://arxiv.org/abs/2612.07438v1) | Simon Metayer |
-| 2026-12-04 | [On-shell factorisation and spinor helicity formalism for Furry picture amplitudes](https://arxiv.org/abs/2612.07436v1) | A. Hartin |
-| 2026-12-04 | [Linear Mass Trajectory from Positivity](https://arxiv.org/abs/2612.07430v1) | Justin Berman et al. |
-| 2026-12-04 | [Integrable formulation of three-point couplings in minimal models: the ${\cal M}_{5,6}$ tetracritical Ising CFT](https://arxiv.org/abs/2612.07428v1) | Arpad Hegedus et al. |
-| 2026-12-04 | [Microphysical Constraints on Sub-solar Mass Neutron Star Formation in Collapsar Disks](https://arxiv.org/abs/2612.07422v1) | Patrick Chi-Kit Cheong et al. |
-| 2026-12-04 | [Complex cubic model at order $1/N^3$](https://arxiv.org/abs/2612.07420v1) | John A. Gracey et al. |
-| 2026-12-04 | [First Ultra-low Background Search for $^{23}$Na Axions from Carbon-Burning Stars with SALE under Gran Sasso](https://arxiv.org/abs/2612.07392v1) | Carlo Broggini et al. |
-| 2026-12-04 | [Spinning Energy Correlators at Next-to-Leading-Order in QCD](https://arxiv.org/abs/2612.07378v1) | Marc Riembau et al. |
+| 2026-12-04 | [Testing the Limits of Neutrino-Assisted Early Dark Energy](https://arxiv.org/abs/2612.07982v1) | Mary Gerhardinger et al. |
+| 2026-12-04 | [Bubble hydrodynamics with a conserved particle number](https://arxiv.org/abs/2612.07970v1) | Matti Heikinheimo et al. |
+| 2026-12-04 | [Backreacted domain-walls in scale-separated AdS vacua](https://arxiv.org/abs/2612.07967v1) | Vincent Menet |
+| 2026-12-04 | [Tensor diagrams and Ward identities in unitary matrix models](https://arxiv.org/abs/2612.07961v1) | Alexei Morozov et al. |
+| 2026-12-04 | [A Self-Dual Expansion for De Sitter Yang-Mills Wavefunctions](https://arxiv.org/abs/2612.07959v1) | Yu-tin Huang et al. |
+| 2026-12-04 | [Transverse momentum dependent distributions: phenomenology](https://arxiv.org/abs/2612.07954v1) | Alexei Prokudin |
+| 2026-12-04 | [Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown](https://arxiv.org/abs/2612.07949v1) | Alan Zhang |
+| 2026-12-04 | [The first-order $\mathcal{E}$-model for auxiliary field sigma models](https://arxiv.org/abs/2612.07948v1) | Nicola Baglioni et al. |
+| 2026-12-04 | [Two-field solitons as an analogue of Karch-Randall de Sitter branes](https://arxiv.org/abs/2612.07932v1) | F. A. Brito et al. |
+| 2026-12-04 | [Yang-Baxter and Elliptic deformations of the $AdS_3 \times S^3 \times S^3 \times S^1$ superstring](https://arxiv.org/abs/2612.07919v1) | Ian Le Meur et al. |
+| 2026-12-04 | [Analytic constraints on elastic scattering amplitudes with helicity](https://arxiv.org/abs/2612.07900v1) | Yu-tin Huang et al. |
+| 2026-12-04 | [How to take the continuum limit of a gravity algebra](https://arxiv.org/abs/2612.07888v1) | Chris Akers et al. |
