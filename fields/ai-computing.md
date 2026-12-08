@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-07 | [LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams](https://arxiv.org/abs/2612.11563v1) | Frederick von Rönge |
-| 2026-12-07 | [AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations](https://arxiv.org/abs/2612.11559v1) | Felicia Fang-Yi Tan et al. |
-| 2026-12-07 | [Keeping Safety Monitors When the Model Changes](https://arxiv.org/abs/2612.11554v1) | Antonio-Gabriel Chacón Menke et al. |
-| 2026-12-07 | [Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations](https://arxiv.org/abs/2612.11549v1) | Chuhao Qin et al. |
-| 2026-12-07 | [AI Safety: How Would We Know? Optimization, Evidence, and Assurance](https://arxiv.org/abs/2612.11547v1) | Zachary Robertson |
-| 2026-12-07 | [Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models](https://arxiv.org/abs/2612.11542v1) | Aryan Das et al. |
-| 2026-12-07 | [A Transformer that estimates the throughput of serial production lines from the processing-time distribution of each station](https://arxiv.org/abs/2612.11536v1) | Silvestro Vespoli |
-| 2026-12-07 | [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533v1) | Haiquan Lu et al. |
-| 2026-12-07 | [Detection Is Not Protection: What Public Audits Certify After LLM Reranking](https://arxiv.org/abs/2612.11532v1) | Zhen Zhang et al. |
-| 2026-12-07 | [Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support](https://arxiv.org/abs/2612.11526v1) | Qi Chen et al. |
-| 2026-12-07 | [Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?](https://arxiv.org/abs/2612.11521v1) | Yuhong Shi et al. |
-| 2026-12-07 | [A Unified Merge Calculus for Learning-Rate Scaling on Neural Computation Graphs](https://arxiv.org/abs/2612.11518v1) | Haosong Zhang et al. |
+| 2026-12-07 | [EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](https://arxiv.org/abs/2612.11716v1) | Ananta R. Bhattarai et al. |
+| 2026-12-07 | [PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](https://arxiv.org/abs/2612.11717v1) | Yujie Guo et al. |
+| 2026-12-07 | [Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711v1) | Zixian Ma et al. |
+| 2026-12-07 | [How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](https://arxiv.org/abs/2612.11710v1) | Shantanu Jaiswal et al. |
+| 2026-12-07 | [Data-Aware Inductive Miner (Extended Version)](https://arxiv.org/abs/2612.11704v1) | Margarida Ferreira et al. |
+| 2026-12-07 | [Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own](https://arxiv.org/abs/2612.11691v1) | Liang Yue et al. |
+| 2026-12-07 | [Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL](https://arxiv.org/abs/2612.11688v1) | Arjun Rao et al. |
+| 2026-12-07 | [MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding](https://arxiv.org/abs/2612.11687v1) | Amir Aghdam et al. |
+| 2026-12-07 | [BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack](https://arxiv.org/abs/2612.11681v1) | Md Nabi Newaz Khan et al. |
+| 2026-12-07 | [The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture](https://arxiv.org/abs/2612.11677v1) | Surbhi Goel et al. |
+| 2026-12-07 | [Learning One Decision Tree Across Survival Prediction Horizons](https://arxiv.org/abs/2612.11676v1) | Pedro Chumpitaz-Flores et al. |
+| 2026-12-07 | [HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models](https://arxiv.org/abs/2612.11675v1) | Omer Haq |

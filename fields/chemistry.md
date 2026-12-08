@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-07 | [A Reciprocal Approach to Coupling Design: Tuning the Brightness of Modes and the Influence of Silent Modes](https://arxiv.org/abs/2612.11663v1) | Warren Kincaid et al. |
+| 2026-12-07 | [Friction changes the temperature partition in a liquid with nonreciprocal forces and reveals the memory of interspecies energy exchange](https://arxiv.org/abs/2612.11619v1) | Carlos Rey |
 | 2026-12-07 | [A matrix-free differentiable framework for soft elastohydrodynamic lubrication](https://arxiv.org/abs/2612.11544v1) | Jacopo Bilotto et al. |
 | 2026-12-07 | [Coordination-locked entanglement for wave attenuation and impact resistance](https://arxiv.org/abs/2612.11429v1) | Yuchen Lu et al. |
 | 2026-12-07 | [Exploring Ketohydroperoxide Reactions with a Hessian-Aware Reactive Potential](https://arxiv.org/abs/2612.11393v1) | Bowen Li et al. |
@@ -17,5 +19,3 @@
 | 2026-12-07 | [Kovacs memory in generalized Langevin dynamics: Signatures and timescales](https://arxiv.org/abs/2612.11231v1) | André Degro et al. |
 | 2026-12-07 | [Order-to-disorder transition in 2D polydisperse colloids](https://arxiv.org/abs/2612.11225v1) | Lucio Mauro Carenza et al. |
 | 2026-12-07 | [Beyond concentration polarization in ultrafiltration: phase separation, hysteresis, and the limiting flux](https://arxiv.org/abs/2612.11189v1) | Yoav Tsori |
-| 2026-12-07 | [Atomic scale structure and thermal stability of Ge-Bi-S and Ge-Bi-Sb-S glasses](https://arxiv.org/abs/2612.11186v1) | Ildikó Pethes et al. |
-| 2026-12-07 | [Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework](https://arxiv.org/abs/2612.11138v1) | Wendi Cai et al. |

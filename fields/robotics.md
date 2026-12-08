@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-07 | [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](https://arxiv.org/abs/2612.11564v1) | Yohan Abeysinghe et al. |
-| 2026-12-07 | [Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy](https://arxiv.org/abs/2612.11546v1) | Van Bang Nguyen et al. |
-| 2026-12-07 | [Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion](https://arxiv.org/abs/2612.11540v1) | Hangjun Liu et al. |
-| 2026-12-07 | [Interpretable Prediction of Human Drivers' Crossing Order and Pre-Entry Speed Reduction in Unprotected Left-Turn Interactions](https://arxiv.org/abs/2612.11530v1) | Yu Chul Lee et al. |
-| 2026-12-07 | [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498v1) | Kuangji Zuo et al. |
-| 2026-12-07 | [Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving](https://arxiv.org/abs/2612.11451v1) | Jaeyoon Kim et al. |
-| 2026-12-07 | [From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics](https://arxiv.org/abs/2612.11385v1) | Yanzhuo Fu et al. |
-| 2026-12-07 | [Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal](https://arxiv.org/abs/2612.11355v1) | Duarte Santos et al. |
-| 2026-12-07 | [GUAVA: GUiding Adaptation to Virtually Any Modality](https://arxiv.org/abs/2612.10961v1) | Michelle Li et al. |
-| 2026-12-07 | [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940v1) | Xuhang Chen et al. |
-| 2026-12-07 | [DARL-Pack: Dual-Attention Reinforcement Learning for Online 3D Bin Packing in Robotic Palletizing](https://arxiv.org/abs/2612.10919v1) | Beomjoon Lee et al. |
-| 2026-12-07 | [AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation](https://arxiv.org/abs/2612.10836v1) | Yuhan Gao et al. |
+| 2026-12-07 | [How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](https://arxiv.org/abs/2612.11710v1) | Shantanu Jaiswal et al. |
+| 2026-12-07 | [WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild](https://arxiv.org/abs/2612.11709v1) | Shihao Wang et al. |
+| 2026-12-07 | [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](https://arxiv.org/abs/2612.11705v1) | Lifang Liang et al. |
+| 2026-12-07 | [STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory](https://arxiv.org/abs/2612.11683v1) | Guangdao Zhu et al. |
+| 2026-12-07 | [Can Today's Communication Technologies Support Tomorrow's Connected and Automated Vehicles?](https://arxiv.org/abs/2612.11668v1) | Yuankai He et al. |
+| 2026-12-07 | [UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656v1) | Yikun Miao et al. |
+| 2026-12-07 | [From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots](https://arxiv.org/abs/2612.11650v1) | Travimadox Webb et al. |
+| 2026-12-07 | [R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects](https://arxiv.org/abs/2612.11634v1) | Uksang Yoo et al. |
+| 2026-12-07 | [Who Decides What a Care Robot Does? Healthcare Professionals' Perspectives on Delegating Care to Robots in Aging in Place](https://arxiv.org/abs/2612.11631v1) | Neil Fernandes et al. |
+| 2026-12-07 | [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](https://arxiv.org/abs/2612.11628v1) | Bin Wang et al. |
+| 2026-12-07 | [Can Ocean Dynamics Unlock Near Real-Time Underwater Acoustic Communications?](https://arxiv.org/abs/2612.11612v1) | Paulo E. Santos et al. |
+| 2026-12-07 | [Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models](https://arxiv.org/abs/2612.11606v1) | Tal Oved et al. |

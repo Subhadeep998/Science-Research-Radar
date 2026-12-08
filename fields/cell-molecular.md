@@ -7,6 +7,9 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-08 | [An anti-aggregation rather than phase-separating region of the SGS3 N-terminal IDR facilitates endogenous secondary siRNA biogenesis](https://www.biorxiv.org/content/10.64898/2026.01.02.697351v2) | Fujimoto, Y. et al. |
+| 2026-12-08 | [Ca2+ influx through ER-plasma membrane contacts is required for brown fat thermogenesis and metabolic health](https://www.biorxiv.org/content/10.64898/2026.03.20.712802v2) | Zhou, J. et al. |
+| 2026-12-08 | [Identification of key Y4R residues enables the discovery of selective non-peptide small-molecule agonists](https://www.biorxiv.org/content/10.64898/2026.04.27.721169v2) | Pelczyk, T. et al. |
 | 2026-12-07 | [Estrogen receptor evolution reveals structural determinants of functional preservation and disease variants](https://www.biorxiv.org/content/10.1101/2024.12.18.629305v2) | McDougal, D. P. et al. |
 | 2026-12-07 | [Exonuclease TOE1 is a molecular switch for glycoRNA biogenesis](https://www.biorxiv.org/content/10.64898/2026.12.01.770701v2) | Li, X. et al. |
 | 2026-12-07 | [A soft active matter models explains spiral epithelial cell migration on in-vivo corneas](https://www.biorxiv.org/content/10.1101/2024.08.14.608002v4) | Kostanjevec, K. et al. |
@@ -16,6 +19,3 @@
 | 2026-12-07 | [A nuclear-cytoplasmic compartment model of the cell cycle with two coupled bistable switches](https://www.biorxiv.org/content/10.64898/2026.12.03.770988v1) | Ruiz-Reynes, D. et al. |
 | 2026-12-07 | [β-tubulin tyrosination expands the tubulin code in Trypanosoma brucei](https://www.biorxiv.org/content/10.64898/2026.11.20.767850v3) | VINCENT, J. et al. |
 | 2026-12-07 | [Identification of Candidate Pockets at the MYC-MAX Interface for Protein-Protein Interaction Disruption](https://www.biorxiv.org/content/10.64898/2026.12.03.771159v1) | Rochera Ortega, M. et al. |
-| 2026-12-07 | [Improved Parameterization of Ion Channel Kinetic Models with Dataset Supplementation](https://www.biorxiv.org/content/10.64898/2026.12.03.771169v1) | Schoening, M. E. et al. |
-| 2026-12-07 | [Combinatorial control of membrane architecture by a bacterial ferrosome protein](https://www.biorxiv.org/content/10.64898/2026.12.03.771064v1) | Sun, R. et al. |
-| 2026-12-07 | [Persistent Mitochondrial Dysfunction and Non-Productive Angiogenesis in Human Heart Failure Endothelial Cells](https://www.biorxiv.org/content/10.64898/2026.12.04.771533v1) | Rolski, F. et al. |

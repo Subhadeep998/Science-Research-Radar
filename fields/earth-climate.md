@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-07 | [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637v1) | Travis A. O'Brien et al. |
 | 2026-12-07 | [Global variation in ecosystem-scale stomatal and non-stomatal responses to soil drying](https://arxiv.org/abs/2612.11342v1) | Jisu Han et al. |
 | 2026-12-07 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187v1) | Xiang Zheng et al. |
 | 2026-12-07 | [DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model](https://arxiv.org/abs/2612.11057v1) | Haixia Xiao et al. |
@@ -18,4 +19,3 @@
 | 2026-12-06 | [Helium-silicate miscibility in super-Earths and sub-Neptunes](https://arxiv.org/abs/2612.09506v1) | Akash Gupta et al. |
 | 2026-12-06 | [Test-time steering of AI models to out-of-distribution gray-swan extremes](https://arxiv.org/abs/2612.09432v1) | Moein Darman et al. |
 | 2026-12-06 | [Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures](https://arxiv.org/abs/2612.09411v1) | Bas Peters et al. |
-| 2026-12-05 | [Design of a dedicated solar-occultation satellite for monitoring stratospheric solid aerosol injection](https://arxiv.org/abs/2612.08761v1) | Doron Kushnir et al. |

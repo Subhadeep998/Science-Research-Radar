@@ -29,10 +29,10 @@
 | Journal | Paper | Published |
 |:--|:--|:--|
 | **Nature** | [Photochemical isomerization of alkyl pyridines](https://doi.org/10.1038/s41586-026-11500-9) | 2026-12-03 |
-| **Science** | [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) | 2026-12-03 |
+| **Science** | [Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex](https://doi.org/10.1126/science.aee5904) | 2026-12-03 |
 | **Cell** | [A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening](https://doi.org/10.1016/j.cell.2026.11.016) | 2026-12-04 |
-| **The New England Journal of Medicine** | [Comprehensive Cancer Pain Management](https://doi.org/10.1056/nejmra2514107) | 2026-12-01 |
-| **The Lancet** | [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China](https://doi.org/10.1016/s0140-6736(26)02337-8) | 2026-12-04 |
+| **The New England Journal of Medicine** | [Bring Back the Storytellers](https://doi.org/10.1056/nejmp2610481) | 2026-12-05 |
+| **The Lancet** | [Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer](https://doi.org/10.1016/s0140-6736(26)02397-4) | 2026-12-04 |
 | **Nature Medicine** | [Post-CAR T enterocolitis and the risks of living drugs](https://doi.org/10.1038/s41591-026-04769-w) | 2026-12-04 |
 | **PNAS** | [Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s](https://doi.org/10.1073/pnas.2628017123) | 2026-12-04 |
 

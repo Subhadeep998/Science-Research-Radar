@@ -18,4 +18,4 @@
 | 2026-12-07 | [Functional genomics reveals metabolic vulnerabilities of dhodh-inhibited non-small cell lung cancer](https://www.biorxiv.org/content/10.64898/2026.12.03.771058v1) | Alghadi, A. et al. |
 | 2026-12-07 | [Sub-unitary constitutional telomere retention across human cancers exposes the tumour - normal ratio fallacy](https://www.biorxiv.org/content/10.64898/2026.08.31.748414v2) | Dutta et al. |
 | 2026-12-07 | [The p62-Targeting Compound SQ-1 Attenuates Doxorubicin-Induced Cardiomyocyte Stress and Alters Paracrine Signalling to Cardiac Fibroblasts](https://www.biorxiv.org/content/10.64898/2026.12.03.771054v1) | Booth, L. K. et al. |
-| 2026-12-06 | [Fetal-like Cell-Surface Signatures in Glioblastoma-Associated Myeloid Lineages Reveal Novel Candidate Targets for Precision Therapeutics](https://www.biorxiv.org/content/10.64898/2026.12.01.770458v1) | Singh, S. et al. |
+| 2026-12-07 | [A mutation-resolved therapeutic atlas of NRAS-mutant melanoma reveals genotype-selective response to RAS(ON) inhibition and adaptive STAT3 survival](https://www.biorxiv.org/content/10.64898/2026.02.18.706707v3) | Yeung, S. F. et al. |
