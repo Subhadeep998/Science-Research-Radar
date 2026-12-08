@@ -1,21 +1,21 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-07
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-08
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-06 | [Measuring the information budget of cross-target antibody affinity generalization: a robust cross-target wall, and why structure reaches developability but not affinity](https://www.biorxiv.org/content/10.64898/2026.11.17.767172v2) | de Melo Martins, L. et al. |
-| 2026-12-06 | [Chicken embryos appear to clear H3N2 without RIG-I, but not from the brain](https://www.biorxiv.org/content/10.64898/2026.05.11.723864v3) | Gurses Sahin, O. S. et al. |
-| 2026-12-06 | [Isotope Labelling Reveals Complex Microbial Interactions during Agaricus bisporus Compost Colonisation](https://www.biorxiv.org/content/10.64898/2026.08.25.747027v2) | Vita, M. M. et al. |
-| 2026-12-06 | [Isolation and Characterization of Novel Honey-Derived Lactic Acid Bacteria with Probiotic Potential](https://www.biorxiv.org/content/10.64898/2026.09.27.754824v3) | Lee, W. et al. |
-| 2026-12-06 | [Associated Bacteria, Particularly Mucilaginibacter Species, Inhibit Sheath Formation in Nostoc commune](https://www.biorxiv.org/content/10.64898/2026.10.14.759064v2) | Ihara, M. et al. |
-| 2026-12-06 | [Antimicrobial Combination Effects at Sub-inhibitory Doses do not Reliably Predict Effects at Inhibitory Concentrations](https://www.biorxiv.org/content/10.64898/2026.02.07.703730v6) | Muetter, M. et al. |
-| 2026-12-06 | [Harnessing the PRDM1-PGC1A axis to enhance CAR T cell efficacy](https://www.biorxiv.org/content/10.64898/2026.10.15.759372v2) | Wang, S. Y.-Y. et al. |
-| 2026-12-06 | [Atypical lipopolysaccharide from Akkermansia muciniphila induces host miR-21 to drive Th17 neuroinflammation and blood-brain barrier disruption](https://www.biorxiv.org/content/10.64898/2026.07.06.736880v2) | Mallahalli, M. S. et al. |
-| 2026-12-05 | [SIRT2 protects against Japanese encephalitis virus infection in mice](https://www.biorxiv.org/content/10.1101/2025.03.24.645101v3) | Desingu, P. A. et al. |
-| 2026-12-05 | [β-1,3-Glucan, Not Chitin, Is the Ordered Component of Hard Mushroom Pulps](https://www.biorxiv.org/content/10.64898/2026.11.29.770003v2) | Tagawa, S. et al. |
-| 2026-12-05 | [Metallo-Supramolecular Helicates and Pillarplexes as Nucleic Acid Binders with Broad Spectrum Antiviral Activities](https://www.biorxiv.org/content/10.64898/2026.12.04.771415v1) | Tuekprakhon, A. et al. |
-| 2026-12-05 | [A horizontally acquired D-lactate dehydrogenase influences metabolism and host-associated phenotypes in Cryptococcus neoformans](https://www.biorxiv.org/content/10.64898/2026.12.04.770833v1) | David-Palma, M. et al. |
+| 2026-12-07 | [Neutrophils support brown adipose tissue function in the cold](https://www.biorxiv.org/content/10.64898/2026.12.03.770604v1) | Krysa, S. J. et al. |
+| 2026-12-07 | [Phylogenetic placement and draft plastome of the mangrove-leaf isolate Tetratostichococcus sp. CCAH0201 (Trebouxiophyceae)](https://www.biorxiv.org/content/10.64898/2026.11.05.764477v2) | Nguyen, T.-L. et al. |
+| 2026-12-07 | [Investigation of Distal Lung Tissue Reveals Restricted Microbial Diversity in Advanced Lung Disease](https://www.biorxiv.org/content/10.64898/2026.12.02.769020v1) | Levan, S. R. et al. |
+| 2026-12-07 | [Metabolic flexibility enables bacterial adaptation to changing rhizosphere conditions](https://www.biorxiv.org/content/10.64898/2026.12.03.771144v1) | Villa Rodriguez, E. D. et al. |
+| 2026-12-07 | [Inhibition of multidrug-resistant Staphylococcus aureus by commensal bacterial species from the human nose](https://www.biorxiv.org/content/10.64898/2026.02.27.708567v2) | Fait, A. et al. |
+| 2026-12-07 | [DMSP modulates virus-host interactions in the coral environment](https://www.biorxiv.org/content/10.64898/2026.11.16.766974v2) | Rubio-Portillo, E. et al. |
+| 2026-12-07 | [WNK1 Stabilizes B Cell Signaling Thresholds by Coupling Ion Homeostasis to Antigen Receptor and Chemokine Networks](https://www.biorxiv.org/content/10.64898/2026.12.03.771171v1) | Hwang, I.-Y. et al. |
+| 2026-12-07 | [Expanded chemical communication in staphylococci through extracellular proteolytic remodeling of quorum sensing peptides](https://www.biorxiv.org/content/10.64898/2026.12.07.771893v1) | Sereika-Bejder, B. S. et al. |
+| 2026-12-07 | [Diglucosyldiacylglycerol metabolism contributes to daptomycin resistance in Staphylococcus aureus](https://www.biorxiv.org/content/10.64898/2026.12.07.771845v1) | Yamamoto, R. et al. |
+| 2026-12-07 | [Swapping short-tail fiber tips across Pseudomonas aeruginosa bacteriophages retains therapeutic efficacy](https://www.biorxiv.org/content/10.64898/2026.12.05.771594v1) | Ecomard, S. et al. |
+| 2026-12-07 | [Targeted Tat mRNA delivery transactivates HIV-1 and SHIV expression in vivo despite suppressive therapy](https://www.biorxiv.org/content/10.64898/2026.12.05.771591v1) | Kreider, E. F. et al. |
+| 2026-12-07 | [Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity](https://www.biorxiv.org/content/10.64898/2026.12.04.771516v1) | Wełeszczuk, J. et al. |

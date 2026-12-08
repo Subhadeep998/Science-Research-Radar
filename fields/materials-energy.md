@@ -1,21 +1,21 @@
 # 🔋 Materials & Energy
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-07
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-08
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-04 | [Transfer learning of superhard to flexible wide band gap inorganic materials](https://arxiv.org/abs/2612.07979v1) | Roopshree Banchode et al. |
-| 2026-12-04 | [Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites](https://arxiv.org/abs/2612.07963v1) | Ke Ji et al. |
-| 2026-12-04 | [Composition-pressure topological phase diagram of TlBi(S$_{1-x}$Se$_x$)$_2$ calibrated against photoemission: Band inversions at $Γ$ and $F$ and the origin of the Raman anomalies](https://arxiv.org/abs/2612.07942v1) | Zahra Raeisdanaei et al. |
-| 2026-12-04 | [From Multi-Domain to Canted Single-Domain States for Efficient GHz Operation: Exchange Bias in Magnetoelectric Antennas](https://arxiv.org/abs/2612.07911v1) | Prasanth Velvaluri et al. |
-| 2026-12-04 | [Orbital Rashba-Edelstein effect in helical chains: Geometry and orbital hybridization](https://arxiv.org/abs/2612.07903v1) | Raymond J. Valencia et al. |
-| 2026-12-04 | [Blended and Bilayer NMC622/LFP Cathodes for Increasing Fast-Charge Capacity and Improving the Lithium-Plating Margin in Li-ion Full Cells](https://arxiv.org/abs/2612.07898v1) | Fiyanshu Kaka et al. |
-| 2026-12-04 | [Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite](https://arxiv.org/abs/2612.07846v1) | Hossein Vahid et al. |
-| 2026-12-04 | [Three-Wave-Mixing Kinetic-Inductance Traveling-Wave Parametric Amplifier with Integrated Diplexers and Bias Tees](https://arxiv.org/abs/2612.07832v1) | Linus Hektor et al. |
-| 2026-12-04 | [Persistent field tunability of three-state nematicity driven by triple-Q spin textures](https://arxiv.org/abs/2612.07831v1) | Pyeongjae Park et al. |
-| 2026-12-04 | [Observation of the In-plane Anomalous Nernst Effect](https://arxiv.org/abs/2612.07828v1) | Jiachen Zhang et al. |
-| 2026-12-04 | [Symmetry-based $k\cdot p$ theory of Rashba spin splitting and its field tunability in monolayer BiTeI](https://arxiv.org/abs/2612.07800v1) | Josep Mas i Garcia et al. |
-| 2026-12-04 | [TresSerols: High-Fidelity Band Integration for Densities of States, Green's Functions, and Phonon Scattering](https://arxiv.org/abs/2612.07767v1) | Jesús Carrete et al. |
+| 2026-12-07 | [Capturing many-body electronic correlations in the equations of state of iron at Earth's mantle conditions](https://arxiv.org/abs/2612.11562v1) | Ina Park et al. |
+| 2026-12-07 | [Navigating the Kohn-Sham Energy Landscape with Neural Fock Flow](https://arxiv.org/abs/2612.11410v1) | Yuxuan Zeng et al. |
+| 2026-12-07 | [Configurational spread and machine-learning potential error in a defective calcium silicate hydrate](https://arxiv.org/abs/2612.11308v1) | Seung Cho et al. |
+| 2026-12-07 | [Field-Induced Néel Vector Rotation and Magnon Gap in the Frustrated Antiferromagnet GdIn$_3$](https://arxiv.org/abs/2612.11246v1) | Dileep Kumar et al. |
+| 2026-12-07 | [Spectroscopic evidence of P-controlled Mn level hybridization in (Ga,Mn)(As,P)](https://arxiv.org/abs/2612.11221v1) | Oksana Yastrubchak et al. |
+| 2026-12-07 | [Compact-support reciprocal-space measures from a d-deformed uncertainty principle: finite van Hove cusps at fixed band structure](https://arxiv.org/abs/2612.11210v1) | Kleber C. Mundim |
+| 2026-12-07 | [Atomic scale structure and thermal stability of Ge-Bi-S and Ge-Bi-Sb-S glasses](https://arxiv.org/abs/2612.11186v1) | Ildikó Pethes et al. |
+| 2026-12-07 | [Pressure-induced superconductivity in 2H-TaS$_2$ with dilute magnetic Mn intercalation](https://arxiv.org/abs/2612.11181v1) | Xiangzhuo Xing et al. |
+| 2026-12-07 | [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173v1) | Hiuyu Ting et al. |
+| 2026-12-07 | [Demixing and Stepwise Crystallization in a Binary Colloidal System Driven by Critical Casimir Force](https://arxiv.org/abs/2612.11106v1) | Li Tian et al. |
+| 2026-12-07 | [Phase-Stable OAM-Spectrum Detector](https://arxiv.org/abs/2612.10993v1) | Nilakshi Senapati et al. |
+| 2026-12-07 | [Arbitrary Rotational Symmetry and High-Order van Hove Saddles in Three-Band Models](https://arxiv.org/abs/2612.10983v1) | Dongxiang Zhou et al. |

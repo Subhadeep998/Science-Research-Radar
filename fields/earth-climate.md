@@ -1,21 +1,21 @@
 # 🌍 Earth & Climate
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-07
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-08
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-04 | [Validating Gradient-Based Observation Impact in an Observation-Driven Neural Weather Model](https://arxiv.org/abs/2612.07864v1) | Azadeh Gholoubi et al. |
-| 2026-12-04 | [Summertime midlatitude circulation trends: important mechanisms, their representation in a seasonal prediction system, and the role of external forcing](https://arxiv.org/abs/2612.07794v1) | Jacob W. Maddison et al. |
-| 2026-12-04 | [Methodological choices and error modeling in triple collocation validation of significant wave height: Application to satellite altimeters, in situ data, and the NORA3 hindcast](https://arxiv.org/abs/2612.07589v1) | Fabien Collas et al. |
-| 2026-12-04 | [Evaluation of Southern Ocean mesoscale air-sea coupling in two high-resolution models](https://arxiv.org/abs/2612.07537v1) | Jan-Hendrik Malles et al. |
-| 2026-12-04 | [DeepRock: A Seismic Foundation Model Benchmark](https://arxiv.org/abs/2612.07379v1) | Otávio Oliveira Napoli et al. |
-| 2026-12-04 | [The verifying reference decides which weather ensemble looks calibrated for warm extremes](https://arxiv.org/abs/2612.07002v1) | Mohammad G. Torghabeh et al. |
-| 2026-12-04 | [How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting](https://arxiv.org/abs/2612.06773v1) | Clea Mehnia Laouar et al. |
-| 2026-12-04 | [Reinforcement Learning Can Prevent Regime Transitions in Idealized Atmospheric Models Without Forecasts During Control](https://arxiv.org/abs/2612.06740v1) | Pumeng Lyu et al. |
-| 2026-12-04 | [Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States](https://arxiv.org/abs/2612.06736v1) | Mohammad G. Torghabeh et al. |
-| 2026-12-04 | [Sensitivity-aware Digital Twins for CO2 Plume Monitoring under Rock-Physics Uncertainty](https://arxiv.org/abs/2612.06660v1) | Abhinav Prakash Gahlot et al. |
-| 2026-12-03 | [Km-scale weather forecasts in regions with little to no data](https://arxiv.org/abs/2612.06594v1) | Björn Lütjens et al. |
-| 2026-12-03 | [Autoencoder-based Background Error Covariance Model](https://arxiv.org/abs/2612.06548v1) | Liam Adams et al. |
+| 2026-12-07 | [Global variation in ecosystem-scale stomatal and non-stomatal responses to soil drying](https://arxiv.org/abs/2612.11342v1) | Jisu Han et al. |
+| 2026-12-07 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187v1) | Xiang Zheng et al. |
+| 2026-12-07 | [DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model](https://arxiv.org/abs/2612.11057v1) | Haixia Xiao et al. |
+| 2026-12-07 | [Summertime short-range midlatitude decameter radar echoes and low sporadic E layer](https://arxiv.org/abs/2612.10651v1) | O. I. Berngardt et al. |
+| 2026-12-07 | [Realistic heavy-rainfall intensity in day-1 forecasts of the WeatherEx Forecasting System (WFS v1) over India: verification against IMD gauge-based rainfall and four global models in 2026](https://arxiv.org/abs/2612.10419v1) | Akshay Sunil et al. |
+| 2026-12-07 | [Generating Particle-Resolved Aerosol Populations from Linear Latent Embeddings and Partial Observations](https://arxiv.org/abs/2612.10370v1) | Matthew West et al. |
+| 2026-12-06 | [High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill](https://arxiv.org/abs/2612.09865v1) | Jia-Rui Shi et al. |
+| 2026-12-06 | [Emirates Lunar Simulant: A High-Fidelity Geochemical Lunar Simulant Derived from the Semail Ophiolite, United Arab Emirates](https://arxiv.org/abs/2612.09550v1) | Vigneshwaran Krishnamoorthi et al. |
+| 2026-12-06 | [Helium-silicate miscibility in super-Earths and sub-Neptunes](https://arxiv.org/abs/2612.09506v1) | Akash Gupta et al. |
+| 2026-12-06 | [Test-time steering of AI models to out-of-distribution gray-swan extremes](https://arxiv.org/abs/2612.09432v1) | Moein Darman et al. |
+| 2026-12-06 | [Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures](https://arxiv.org/abs/2612.09411v1) | Bas Peters et al. |
+| 2026-12-05 | [Design of a dedicated solar-occultation satellite for monitoring stratospheric solid aerosol injection](https://arxiv.org/abs/2612.08761v1) | Doron Kushnir et al. |

@@ -1,21 +1,21 @@
 # 🎯 Cancer Research
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-07
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-08
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-07 | [A patient-centric therapeutic paradigm uncouples prostate cancer suppression from systemic metabolic collapse](https://www.biorxiv.org/content/10.64898/2026.08.30.748180v2) | Liu, Z. et al. |
+| 2026-12-07 | [C* spliceosome interface mutations and YLPM1 loss drive aberrant splicing in cancer](https://www.biorxiv.org/content/10.64898/2026.12.01.770565v1) | Hauck, Q. et al. |
+| 2026-12-07 | [RESISTANCE AND TOLERANCE TO RAS INHIBITION CONVERGE ON A SHARED TARGETABLE VULNERABILITY IN NRAS-MUTANT MELANOMA](https://www.biorxiv.org/content/10.64898/2026.12.01.770541v1) | Lipchick, B. et al. |
+| 2026-12-07 | [Recurrent Malignant States and Altered Intercellular Communication in Primary and Lung Metastatic Osteosarcoma](https://www.biorxiv.org/content/10.64898/2026.12.01.770421v1) | Kim, E. et al. |
+| 2026-12-07 | [SOX4 Drives DBN1-Dependent Cytoskeletal Remodeling and Dissemination in Ovarian Precancerous Lesions](https://www.biorxiv.org/content/10.64898/2026.12.01.770258v1) | Mandal, J. et al. |
+| 2026-12-07 | [Pericyte-tumor crosstalk facilitates metastatic tumor cell latency through PIEZO1-activated lysophospholipid transfer.](https://www.biorxiv.org/content/10.1101/2025.02.15.638347v2) | McErlain, T. et al. |
+| 2026-12-07 | [EMT-associated heterogeneity generates multiple metastasis-competent states in triple-negative breast cancer](https://www.biorxiv.org/content/10.1101/2025.08.15.670583v3) | Alsharief, F. et al. |
+| 2026-12-07 | [Single-Nucleus Transcriptomics of Archival Osteosarcoma Reveals Conserved Cell States and Genomic Alterations](https://www.biorxiv.org/content/10.64898/2026.12.03.768716v1) | Truong, D. D. et al. |
+| 2026-12-07 | [Functional genomics reveals metabolic vulnerabilities of dhodh-inhibited non-small cell lung cancer](https://www.biorxiv.org/content/10.64898/2026.12.03.771058v1) | Alghadi, A. et al. |
+| 2026-12-07 | [Sub-unitary constitutional telomere retention across human cancers exposes the tumour - normal ratio fallacy](https://www.biorxiv.org/content/10.64898/2026.08.31.748414v2) | Dutta et al. |
+| 2026-12-07 | [The p62-Targeting Compound SQ-1 Attenuates Doxorubicin-Induced Cardiomyocyte Stress and Alters Paracrine Signalling to Cardiac Fibroblasts](https://www.biorxiv.org/content/10.64898/2026.12.03.771054v1) | Booth, L. K. et al. |
 | 2026-12-06 | [Fetal-like Cell-Surface Signatures in Glioblastoma-Associated Myeloid Lineages Reveal Novel Candidate Targets for Precision Therapeutics](https://www.biorxiv.org/content/10.64898/2026.12.01.770458v1) | Singh, S. et al. |
-| 2026-12-06 | [Globular domain histone H3R131C mutation remodels chromatin accessibility to promote oncogenic transcriptional programs](https://www.biorxiv.org/content/10.64898/2026.05.27.728333v3) | Lohano, S. V. et al. |
-| 2026-12-06 | [PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer](https://www.biorxiv.org/content/10.64898/2026.12.03.770744v2) | Fraunhoffer, N. et al. |
-| 2026-12-06 | [Single-cell spatial mapping reveals alteration of tissue microenvironment during early colorectal cancer](https://www.biorxiv.org/content/10.1101/2024.11.20.622725v3) | Guha, T. K. et al. |
-| 2026-12-05 | [Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer](https://www.biorxiv.org/content/10.64898/2026.12.03.770233v2) | Sothyratnam, S. et al. |
-| 2026-12-05 | [Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments](https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1) | Xiong, X. et al. |
-| 2026-12-05 | [Lineage tracing reveals sustained growth arrest and therapy resistance of post-hypoxia GBM cells via KDM3A mediated H3K9me2 remodeling](https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1) | Sattiraju, A. et al. |
-| 2026-12-04 | [Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma](https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1) | Huang, G. et al. |
-| 2026-12-04 | [The melanoma IFNγ gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface](https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1) | Singh, N. et al. |
-| 2026-12-04 | [Hyperemic-Type Oxygenation Observed in Normal Skin versus Tumor with FLASH Radiotherapy](https://www.biorxiv.org/content/10.64898/2026.12.02.770743v1) | Hunter, D. I. et al. |
-| 2026-12-04 | [Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis](https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1) | Zhao, C. et al. |
-| 2026-12-04 | [Macrophage targeting in meningioma: tumor-associated immune niche determines differential sensitivity to CSF1R blockade](https://www.biorxiv.org/content/10.64898/2026.12.02.770722v1) | Lotsch, C. et al. |

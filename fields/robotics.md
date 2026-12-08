@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-07
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-08
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-04 | [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980v1) | Jaden Park et al. |
-| 2026-12-04 | [A Simple World Action Model](https://arxiv.org/abs/2612.07966v1) | Haodong Li et al. |
-| 2026-12-04 | [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941v1) | Dongwon Kim et al. |
-| 2026-12-04 | [Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids](https://arxiv.org/abs/2612.07939v1) | Ibrahim Ibrahim et al. |
-| 2026-12-04 | [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934v1) | Junyi Zhang et al. |
-| 2026-12-04 | [Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains](https://arxiv.org/abs/2612.07930v1) | Leandro Di Bella et al. |
-| 2026-12-04 | [Learning Stunt Driving for Safe Autonomous Agile Maneuvers](https://arxiv.org/abs/2612.07925v1) | Aliasghar Arab et al. |
-| 2026-12-04 | [TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation](https://arxiv.org/abs/2612.07906v1) | Ziheng Xu et al. |
-| 2026-12-04 | [Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition](https://arxiv.org/abs/2612.07820v1) | Yiqing Fan et al. |
-| 2026-12-04 | [Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents](https://arxiv.org/abs/2612.07807v1) | Farhad Ibrahimzade et al. |
-| 2026-12-04 | [Belief-Based Geometric Policy Composition for Shared Autonomy](https://arxiv.org/abs/2612.07790v1) | Kay Pompetzki et al. |
-| 2026-12-04 | [Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models](https://arxiv.org/abs/2612.07779v1) | Jing Li et al. |
+| 2026-12-07 | [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](https://arxiv.org/abs/2612.11564v1) | Yohan Abeysinghe et al. |
+| 2026-12-07 | [Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy](https://arxiv.org/abs/2612.11546v1) | Van Bang Nguyen et al. |
+| 2026-12-07 | [Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion](https://arxiv.org/abs/2612.11540v1) | Hangjun Liu et al. |
+| 2026-12-07 | [Interpretable Prediction of Human Drivers' Crossing Order and Pre-Entry Speed Reduction in Unprotected Left-Turn Interactions](https://arxiv.org/abs/2612.11530v1) | Yu Chul Lee et al. |
+| 2026-12-07 | [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498v1) | Kuangji Zuo et al. |
+| 2026-12-07 | [Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving](https://arxiv.org/abs/2612.11451v1) | Jaeyoon Kim et al. |
+| 2026-12-07 | [From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics](https://arxiv.org/abs/2612.11385v1) | Yanzhuo Fu et al. |
+| 2026-12-07 | [Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal](https://arxiv.org/abs/2612.11355v1) | Duarte Santos et al. |
+| 2026-12-07 | [GUAVA: GUiding Adaptation to Virtually Any Modality](https://arxiv.org/abs/2612.10961v1) | Michelle Li et al. |
+| 2026-12-07 | [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940v1) | Xuhang Chen et al. |
+| 2026-12-07 | [DARL-Pack: Dual-Attention Reinforcement Learning for Online 3D Bin Packing in Robotic Palletizing](https://arxiv.org/abs/2612.10919v1) | Beomjoon Lee et al. |
+| 2026-12-07 | [AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation](https://arxiv.org/abs/2612.10836v1) | Yuhan Gao et al. |

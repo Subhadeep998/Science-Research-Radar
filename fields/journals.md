@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-07
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-08
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -12,10 +12,10 @@
 | 2026-12-02 | [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) | Lyu Z et al. |
 | 2026-12-02 | [Biotic facilitation drives forest expansion in a Congo Basin rainforest-savanna mosaic](https://doi.org/10.1038/s41586-026-11347-0) | Hockridge EG et al. |
 | 2026-12-02 | [Dopamine reward transients calibrate movement timing via next-trial updates](https://doi.org/10.1038/s41586-026-11286-w) | Hamilos AE et al. |
-| 2026-12-02 | [Stable microbial states in an unstable Arctic landscape](https://doi.org/10.1038/s41586-026-11359-w) | Cronin DR et al. |
-| 2026-12-02 | [Activation of sleep's ultradian oscillator by melatonin](https://doi.org/10.1038/s41586-026-11363-0) | Morris EL et al. |
-| 2026-12-02 | [Quantum simulation of the Dicke model in a two-dimensional ion crystal](https://doi.org/10.1038/s41586-026-11346-1) | Bullock B et al. |
-| 2026-12-02 | [A general framework for modelling realistic protein evolution in time](https://doi.org/10.1038/s41586-026-11370-1) | Koehl A et al. |
+| 2026-12-02 | [Evidence for a charged vortex lattice in an exciton superfluid](https://doi.org/10.1038/s41586-026-11393-8) | Lee RL et al. |
+| 2026-12-02 | [PARP inhibitors induce centromeric DNA rearrangements](https://doi.org/10.1038/s41586-026-11379-6) | Bajrami I et al. |
+| 2026-12-02 | [Generation and measurement of rarefaction shock waves in dense vapours](https://doi.org/10.1038/s41586-026-11310-z) | Colonna P et al. |
+| 2026-12-02 | [Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis](https://doi.org/10.1038/s41586-026-11365-y) | Nogales Moral A et al. |
 
 ## Science
 

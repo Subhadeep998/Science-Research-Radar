@@ -1,21 +1,21 @@
 # 🩺 Medicine & Public Health
 
-> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-07
+> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-08
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-06 | [Holder-Optimized Elastography Reveals Subcutaneous High-Velocity Areas Closely Corresponding to the Distribution of Lymphatic Vessels in Breast Cancer-Related Lymphedema](https://www.medrxiv.org/content/10.64898/2026.02.25.26344759v3) | Hoe, Z.-Y. et al. |
-| 2026-12-06 | [Accelerated biological ageing precedes epilepsy: a multi-omics cohort study in UK Biobank and All of Us](https://www.medrxiv.org/content/10.64898/2026.12.03.26369315v2) | Westarp, P. W. et al. |
-| 2026-12-06 | [A detectability floor for treatment-response labels in transcriptomics: a methodological audit using rheumatoid arthritis as a test case](https://www.medrxiv.org/content/10.64898/2026.10.04.26364671v3) | Yang, H. et al. |
-| 2026-12-06 | [Locating findings along the whole colon from colonoscopy video alone: 3D reconstruction tested against CT colonography in simulation](https://www.medrxiv.org/content/10.64898/2026.12.01.26369442v2) | Kim, Y. b. et al. |
-| 2026-12-06 | [A dollar-aware food-environment index and a 27-year trajectory typology: a measurement foundation for diet and childhood-obesity research in Mississippi, 1997-2024](https://www.medrxiv.org/content/10.64898/2026.08.20.26360912v3) | Mandalapu, S. V. et al. |
-| 2026-12-06 | [AI-Enabled Electrocardiography for Heart Failure Prediction in Type 2 Diabetes:Insights from ECG-Flow-HF in the ACCORD Trial](https://www.medrxiv.org/content/10.64898/2026.12.01.26369381v2) | Mirjalili, S. R. et al. |
-| 2026-12-06 | [Marking computed tomography-Guided Burr-Hole Surgery with Middle Meningeal Artery Coagulation and Severance for Chronic Subdural Hematoma: A Technical Note](https://www.medrxiv.org/content/10.64898/2026.12.04.26369668v1) | Kimura, S. et al. |
-| 2026-12-06 | [Efficacy and Safety of Low-Dose Oral Modafinil (100 mg Daily) for Cancer-Related Fatigue in Patients Undergoing Curative Radiotherapy: A Stratified, Single-Blind, Randomized Placebo-Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.12.06.26369142v1) | Revannasiddaiah, S. et al. |
-| 2026-12-06 | [Certainty-Severity-Celerity: What Shapes Individuals' Protective Behavior in Bacterial Epidemics?](https://www.medrxiv.org/content/10.64898/2026.12.04.26369632v1) | S, S. et al. |
-| 2026-12-06 | [Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing](https://www.medrxiv.org/content/10.64898/2026.12.04.26369658v1) | Dreifuss, D. et al. |
-| 2026-12-06 | [Learning panoramic anatomy from CBCT: simulation and domain randomization for zero- and few-shot segmentation of dental panoramic radiographs](https://www.medrxiv.org/content/10.64898/2026.12.04.26369679v1) | Tripathi, D. et al. |
-| 2026-12-06 | [Towards an integrated clinical and implementation logic model of Mini-KIDS for early childhood stuttering: A multiphase mixed-methods study protocol](https://www.medrxiv.org/content/10.64898/2026.12.04.26369680v1) | Finlay, S. et al. |
+| 2026-12-07 | [Povidone-iodine ear wash and oral cotrimoxazole for chronic suppurative otitis media in Australian Aboriginal children: a randomised controlled 2x2 factorial design trial](https://www.medrxiv.org/content/10.64898/2026.07.20.26358454v2) | Beissbarth, J. et al. |
+| 2026-12-07 | [Long-Term Health and Economic Outcomes Associated with Smoking Cessation and Lung Cancer Screening in Singapore: A Microsimulation Analysis](https://www.medrxiv.org/content/10.64898/2026.05.06.26352560v2) | He, Y. et al. |
+| 2026-12-07 | [Radiologist-Directed Local Agentic Framework for Image Analysis: Evaluation in Mammography](https://www.medrxiv.org/content/10.64898/2026.08.03.26359608v2) | Cen, L. et al. |
+| 2026-12-07 | [MARLA: An Autonomous Agent for Medical AI Research and Development](https://www.medrxiv.org/content/10.64898/2026.08.21.26361049v3) | Chen, X. et al. |
+| 2026-12-07 | [Human pangenome structural variation and improved disease association](https://www.medrxiv.org/content/10.64898/2026.08.21.26361050v2) | Lin, J. et al. |
+| 2026-12-07 | [High-dimensional Characterization of Genome-Environment Fitness Landscapes in Klebsiella pneumoniae](https://www.medrxiv.org/content/10.64898/2026.05.28.26354339v2) | Zhou, G. et al. |
+| 2026-12-07 | [Enhancing molecular and genomic approaches for Bordetella pertussis investigation and public health surveillance in Victoria, Australia](https://www.medrxiv.org/content/10.64898/2026.10.11.26364704v2) | Sadeesh Kumar, L. et al. |
+| 2026-12-07 | [An fMRI Phenotype of Reward in Effort Expenditure in the VTA and Dorsal Raphe: A Longitudinal Study of Depression under Escitalopram Treatment](https://www.medrxiv.org/content/10.64898/2026.07.24.26358864v4) | Hajric, M. et al. |
+| 2026-12-07 | [Calibrated Alzheimer's disease progression simulations to predict phase III power from amyloid clearance dynamics](https://www.medrxiv.org/content/10.64898/2026.05.03.26352317v2) | Lorenzi, M. et al. |
+| 2026-12-07 | [The impact of observation models on epidemic inference for emerging infectious diseases: SARS-CoV-2 as a case study](https://www.medrxiv.org/content/10.64898/2026.01.27.26344924v3) | Domenech de Celles, M. et al. |
+| 2026-12-07 | [Narrow exploration of self-generated options is linked to negative symptoms and poorer functioning in schizophrenia: a multi-site study](https://www.medrxiv.org/content/10.64898/2026.08.03.26359552v2) | Wolpe, N. et al. |
+| 2026-12-07 | [Implementation of Guided Structured Reporting in Routine Radiological Practice: A Six-Week Multi-Site Study in the United Arab Emirates](https://www.medrxiv.org/content/10.64898/2026.05.20.26353646v2) | Lorenz, D. et al. |
