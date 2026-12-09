@@ -28,13 +28,13 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Photochemical isomerization of alkyl pyridines](https://doi.org/10.1038/s41586-026-11500-9) | 2026-12-03 |
-| **Science** | [Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex](https://doi.org/10.1126/science.aee5904) | 2026-12-03 |
-| **Cell** | [A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening](https://doi.org/10.1016/j.cell.2026.11.016) | 2026-12-04 |
+| **Nature** | [Modular, portable, high-end microscopy inside and outside the lab](https://doi.org/10.1038/s41586-026-11504-5) | 2026-12-07 |
+| **Science** | [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) | 2026-12-03 |
+| **Cell** | [Engineered T cells extensively populate the healthy brain via calibrated signaling](https://doi.org/10.1016/j.cell.2026.11.019) | 2026-12-07 |
 | **The New England Journal of Medicine** | [Bring Back the Storytellers](https://doi.org/10.1056/nejmp2610481) | 2026-12-05 |
-| **The Lancet** | [Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer](https://doi.org/10.1016/s0140-6736(26)02397-4) | 2026-12-04 |
+| **The Lancet** | [Pathway to harm: health effects of third-country removals](https://doi.org/10.1016/s0140-6736(26)02404-9) | 2026-12-07 |
 | **Nature Medicine** | [Post-CAR T enterocolitis and the risks of living drugs](https://doi.org/10.1038/s41591-026-04769-w) | 2026-12-04 |
-| **PNAS** | [Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s](https://doi.org/10.1073/pnas.2628017123) | 2026-12-04 |
+| **PNAS** | [People integrate physical simulation in social perception: A computational model](https://doi.org/10.1073/pnas.2538058123) | 2026-12-07 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

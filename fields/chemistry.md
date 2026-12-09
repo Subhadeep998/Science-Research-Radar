@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-08
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-09
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-07 | [A Reciprocal Approach to Coupling Design: Tuning the Brightness of Modes and the Influence of Silent Modes](https://arxiv.org/abs/2612.11663v1) | Warren Kincaid et al. |
-| 2026-12-07 | [Friction changes the temperature partition in a liquid with nonreciprocal forces and reveals the memory of interspecies energy exchange](https://arxiv.org/abs/2612.11619v1) | Carlos Rey |
-| 2026-12-07 | [A matrix-free differentiable framework for soft elastohydrodynamic lubrication](https://arxiv.org/abs/2612.11544v1) | Jacopo Bilotto et al. |
-| 2026-12-07 | [Coordination-locked entanglement for wave attenuation and impact resistance](https://arxiv.org/abs/2612.11429v1) | Yuchen Lu et al. |
-| 2026-12-07 | [Exploring Ketohydroperoxide Reactions with a Hessian-Aware Reactive Potential](https://arxiv.org/abs/2612.11393v1) | Bowen Li et al. |
-| 2026-12-07 | [The Manchester Inhomogeneous Radiation Chemistry by Linear Expansions (MIRaCLE) Toolkit: From Homogeneous Water Radiolysis to Processes Involving Immersed Surfaces](https://arxiv.org/abs/2612.11334v1) | Fred J. Currell et al. |
-| 2026-12-07 | [Configurational spread and machine-learning potential error in a defective calcium silicate hydrate](https://arxiv.org/abs/2612.11308v1) | Seung Cho et al. |
-| 2026-12-07 | [LOCK: A Common Contracted Basis for Rotational, Large-Amplitude, Spin, and Transition Operators](https://arxiv.org/abs/2612.11289v1) | Vincenzo Barone |
-| 2026-12-07 | [Fisher Information Geometry and Scaling of Nonequilibrium Phase Transitions in Active Matter](https://arxiv.org/abs/2612.11271v1) | Yuewei Du et al. |
-| 2026-12-07 | [Kovacs memory in generalized Langevin dynamics: Signatures and timescales](https://arxiv.org/abs/2612.11231v1) | André Degro et al. |
-| 2026-12-07 | [Order-to-disorder transition in 2D polydisperse colloids](https://arxiv.org/abs/2612.11225v1) | Lucio Mauro Carenza et al. |
-| 2026-12-07 | [Beyond concentration polarization in ultrafiltration: phase separation, hysteresis, and the limiting flux](https://arxiv.org/abs/2612.11189v1) | Yoav Tsori |
+| 2026-12-08 | [Collective ordering regulates escape in confined active systems](https://arxiv.org/abs/2612.13672v1) | Ludivine Sanchez Arias et al. |
+| 2026-12-08 | [Spontaneous Lipid Vesicle Formation Inside a Droplet Through an Evaporation-Hydration Cycle](https://arxiv.org/abs/2612.13576v1) | Robab Jahangir et al. |
+| 2026-12-08 | [Anti-synchronization in self-assembling Brownian oscillators](https://arxiv.org/abs/2612.13522v1) | Tim E. Veenstra et al. |
+| 2026-12-08 | [Controlling fiber network structure and dynamics with active fluid](https://arxiv.org/abs/2612.13482v1) | Sattvic Ray et al. |
+| 2026-12-08 | [Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry](https://arxiv.org/abs/2612.13461v1) | Rixin Zhao et al. |
+| 2026-12-08 | [Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation](https://arxiv.org/abs/2612.13434v1) | Kouhei Nakaji et al. |
+| 2026-12-08 | [Tortuosity scaling in graphite electrodes predicted by a combined FEM and EIS workflow](https://arxiv.org/abs/2612.13408v1) | Pierrick Guichard et al. |
+| 2026-12-08 | [Molecules as Coulomb problems: all-particle neural quantum Monte Carlo](https://arxiv.org/abs/2612.13348v1) | Corey Adams et al. |
+| 2026-12-08 | [cp2k-rs: Easy, idiomatic Rust and Python access to CP2K and its electronic-structure quantities](https://arxiv.org/abs/2612.13326v1) | Nils Holle et al. |
+| 2026-12-08 | [Classification of collision events in atomic gases: A microscopic view of gas-phase Xe and its nuclear spin interactions](https://arxiv.org/abs/2612.13305v1) | Perttu Hilla et al. |
+| 2026-12-08 | [Quantum number based machine learning of observables](https://arxiv.org/abs/2612.13271v1) | Thomas Schnake et al. |
+| 2026-12-08 | [A Nonperturbative Renormalization Group approach to crystalline membranes under stress](https://arxiv.org/abs/2612.13238v1) | O. Coquand et al. |

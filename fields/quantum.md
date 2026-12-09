@@ -1,21 +1,21 @@
 # 🌀 Quantum Science
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-08
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-09
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-07 | [Low-overhead quantum memories with higher-weight stabilizers](https://arxiv.org/abs/2612.11714v1) | Zijian Liang et al. |
-| 2026-12-07 | [Online Neural Postselection of Fault-Tolerant Quantum Resources](https://arxiv.org/abs/2612.11713v1) | Hongkun Chen et al. |
-| 2026-12-07 | [Coherent covariance-scaled quantum random walks on an adaptive mesh](https://arxiv.org/abs/2612.11699v1) | Amelia Fargason et al. |
-| 2026-12-07 | [Batched Grover Search for Problems in Computational Geometry](https://arxiv.org/abs/2612.11694v1) | Khaled Elbassioni et al. |
-| 2026-12-07 | [Frenkel's formula without complex analysis](https://arxiv.org/abs/2612.11682v1) | Filippo Girardi |
-| 2026-12-07 | [Absence and Presence of Noise-Robust Quantum Learning Advantage](https://arxiv.org/abs/2612.11662v1) | Weikang Li et al. |
-| 2026-12-07 | [Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.11630v1) | Kazi Mahathir Rahman et al. |
-| 2026-12-07 | [Entropic Derivations of Composition Rule, Spectrality, and Quantum Theory from Intersubjective Observables](https://arxiv.org/abs/2612.11629v1) | Hayato Arai et al. |
-| 2026-12-07 | [Phase-Space Analysis of the GRW and CSL Models](https://arxiv.org/abs/2612.11627v1) | Dibyajyoti Mech |
-| 2026-12-07 | [Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing](https://arxiv.org/abs/2612.11609v1) | Heramb Kumar Karil et al. |
-| 2026-12-07 | [The worst-case depth of Clifford circuits is asymptotically $4n/\log_2 n$](https://arxiv.org/abs/2612.11583v1) | Shiro Tamiya |
-| 2026-12-07 | [Fault-Tolerant Compilation of Guppy Programs](https://arxiv.org/abs/2612.11582v1) | Pablo Andres-Martinez et al. |
+| 2026-12-08 | [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694v1) | Tanuj Khattar et al. |
+| 2026-12-08 | [Belief Propagation for Tensor Networks: A Free Energy Perspective](https://arxiv.org/abs/2612.13693v1) | Joseph Tindall et al. |
+| 2026-12-08 | [All Gates in the Two-Qutrit Dual-Unitary Hierarchy](https://arxiv.org/abs/2612.13676v1) | Mateo Cárdenes Wuttig et al. |
+| 2026-12-08 | [Time crystal based on negative moment of inertia](https://arxiv.org/abs/2612.13670v1) | Maxim Chernodub et al. |
+| 2026-12-08 | [A Decoder Exploiting Lift Structure in Binary Quantum LDPC Codes](https://arxiv.org/abs/2612.13664v1) | Yoji Uchiyama et al. |
+| 2026-12-08 | [A general discussion on the relation between divergences in the dynamical Casimir effect and the discontinuities in the velocity and acceleration of the mirror](https://arxiv.org/abs/2612.13659v1) | Odemar Julião do N. Neto et al. |
+| 2026-12-08 | [Operator Spaces as a Localisation](https://arxiv.org/abs/2612.13655v1) | James Hefford |
+| 2026-12-08 | [In situ phase control of nonclassical magnon-pair correlations in a hybrid electromagnonic system](https://arxiv.org/abs/2612.13636v1) | Sabur A. Barbhuiya et al. |
+| 2026-12-08 | [Single-photon emission from near-surface donor - acceptor pairs in a disordered array of hydrogenated diamond nanopillars](https://arxiv.org/abs/2612.13632v1) | A. M. Romshin et al. |
+| 2026-12-08 | [Experimentally Certifiable Quantum Advantage for Oscillator Model Verification](https://arxiv.org/abs/2612.13595v1) | Malte Schade et al. |
+| 2026-12-08 | [Hamiltonian Formulation and Constraint studies in Non-Perturbative QCD](https://arxiv.org/abs/2612.13592v1) | Tejas et al. |
+| 2026-12-08 | [The Source of the Power and Limitations of QAC$^0$](https://arxiv.org/abs/2612.13584v1) | Lucas Gretta et al. |

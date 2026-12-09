@@ -1,6 +1,6 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-08
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-09
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -11,11 +11,11 @@
 | 2026-12-08 | [Synergistic mitigation of methane and ammonia emissions from the livestock manure management chain by a synthetic community](https://www.biorxiv.org/content/10.64898/2026.12.03.771270v1) | Liu, J. et al. |
 | 2026-12-08 | [Activation of the Spx redox sensor counters cysteine-driven Fe(II) depletion under disulfide stress](https://www.biorxiv.org/content/10.64898/2025.12.03.692063v2) | Hall, A. G. et al. |
 | 2026-12-08 | [Multi-Omics Profiling Reveals Coordinated RNA-Protein Networks Following ETI Therapy in Pediatric Cystic Fibrosis](https://www.biorxiv.org/content/10.64898/2026.12.07.771967v1) | Ozuna, H. et al. |
-| 2026-12-07 | [Neutrophils support brown adipose tissue function in the cold](https://www.biorxiv.org/content/10.64898/2026.12.03.770604v1) | Krysa, S. J. et al. |
-| 2026-12-07 | [Phylogenetic placement and draft plastome of the mangrove-leaf isolate Tetratostichococcus sp. CCAH0201 (Trebouxiophyceae)](https://www.biorxiv.org/content/10.64898/2026.11.05.764477v2) | Nguyen, T.-L. et al. |
-| 2026-12-07 | [Investigation of Distal Lung Tissue Reveals Restricted Microbial Diversity in Advanced Lung Disease](https://www.biorxiv.org/content/10.64898/2026.12.02.769020v1) | Levan, S. R. et al. |
-| 2026-12-07 | [Metabolic flexibility enables bacterial adaptation to changing rhizosphere conditions](https://www.biorxiv.org/content/10.64898/2026.12.03.771144v1) | Villa Rodriguez, E. D. et al. |
-| 2026-12-07 | [Inhibition of multidrug-resistant Staphylococcus aureus by commensal bacterial species from the human nose](https://www.biorxiv.org/content/10.64898/2026.02.27.708567v2) | Fait, A. et al. |
-| 2026-12-07 | [DMSP modulates virus-host interactions in the coral environment](https://www.biorxiv.org/content/10.64898/2026.11.16.766974v2) | Rubio-Portillo, E. et al. |
-| 2026-12-07 | [WNK1 Stabilizes B Cell Signaling Thresholds by Coupling Ion Homeostasis to Antigen Receptor and Chemokine Networks](https://www.biorxiv.org/content/10.64898/2026.12.03.771171v1) | Hwang, I.-Y. et al. |
-| 2026-12-07 | [Expanded chemical communication in staphylococci through extracellular proteolytic remodeling of quorum sensing peptides](https://www.biorxiv.org/content/10.64898/2026.12.07.771893v1) | Sereika-Bejder, B. S. et al. |
+| 2026-12-08 | [Infection-activated hematopoietic stem cells harbor central trained immunity](https://www.biorxiv.org/content/10.64898/2026.12.04.771175v1) | Cao, R. et al. |
+| 2026-12-08 | [Mucosal B Cell Aggregates are Associated with Non-response to JAK1 Inhibitor Therapy in Ulcerative Colitis](https://www.biorxiv.org/content/10.64898/2026.11.25.767053v2) | Veltkamp, S. H. C. et al. |
+| 2026-12-08 | [Altered nitrogen regulation and FNR-dependent metabolism contribute to pressure tolerant growth in adaptive laboratory evolved Escherichia coli](https://www.biorxiv.org/content/10.64898/2026.12.04.771493v1) | Fisher, L. et al. |
+| 2026-12-08 | [Chronic erythropoietin excess alters vascular responsiveness and aggravates experimental colitis](https://www.biorxiv.org/content/10.64898/2026.12.07.771917v1) | Langer, A. et al. |
+| 2026-12-08 | [METTL1 lactylation driven by age-associated lactate dissolves phase-separated condensates to impair antiviral immunity in immunosenescence](https://www.biorxiv.org/content/10.64898/2026.12.07.772093v1) | Zheng, Y. et al. |
+| 2026-12-08 | [Accounting for testing effort reshapes the hierarchy of human T-cell antigens](https://www.biorxiv.org/content/10.64898/2026.12.05.770409v1) | Asiaee, A. et al. |
+| 2026-12-08 | [Persistent but spatially and temporally varying IFN-γ responses of enterocytes in celiac disease before and after gluten avoidance](https://www.biorxiv.org/content/10.64898/2026.12.07.771953v1) | Agrawal, K. et al. |
+| 2026-12-08 | [Dual phage sensing activates an RNA-targeting reverse transcriptase for anti-phage defense](https://www.biorxiv.org/content/10.64898/2026.10.27.754916v2) | Wei, X.-Y. et al. |

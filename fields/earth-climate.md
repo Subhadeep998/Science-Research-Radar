@@ -1,21 +1,21 @@
 # 🌍 Earth & Climate
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-08
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-09
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-08 | [Atmospheric blocking steers atmospheric rivers poleward and fuels polar warm extremes](https://arxiv.org/abs/2612.13574v1) | Yuan-Bing Zhao et al. |
+| 2026-12-08 | [Approximate Bayesian inversion of geophysical data using flow maps](https://arxiv.org/abs/2612.13490v1) | Lin Zhou et al. |
+| 2026-12-08 | [Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry](https://arxiv.org/abs/2612.13461v1) | Rixin Zhao et al. |
+| 2026-12-08 | [Neural Operator-Assisted Full Waveform Inversion With Auxiliary Consistency Constraints and Its Application](https://arxiv.org/abs/2612.13261v1) | Fansheng Xiong et al. |
+| 2026-12-08 | [Strengthened Warm Conveyor Belts Amplify Upper-level Rossby Wave Extremes in a Warming Climate](https://arxiv.org/abs/2612.12563v1) | Zhaoyu Liu et al. |
+| 2026-12-07 | [Testing periodic-orbit theory on a chaotic baroclinic wave](https://arxiv.org/abs/2612.12065v1) | Nicholas B. Tufillaro |
+| 2026-12-07 | [The Lunar Underground eXplorer (LUX) Mission Concept](https://arxiv.org/abs/2612.11968v1) | Gilly Elor et al. |
 | 2026-12-07 | [A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year](https://arxiv.org/abs/2612.11637v1) | Travis A. O'Brien et al. |
 | 2026-12-07 | [Global variation in ecosystem-scale stomatal and non-stomatal responses to soil drying](https://arxiv.org/abs/2612.11342v1) | Jisu Han et al. |
 | 2026-12-07 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187v1) | Xiang Zheng et al. |
 | 2026-12-07 | [DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model](https://arxiv.org/abs/2612.11057v1) | Haixia Xiao et al. |
 | 2026-12-07 | [Summertime short-range midlatitude decameter radar echoes and low sporadic E layer](https://arxiv.org/abs/2612.10651v1) | O. I. Berngardt et al. |
-| 2026-12-07 | [Realistic heavy-rainfall intensity in day-1 forecasts of the WeatherEx Forecasting System (WFS v1) over India: verification against IMD gauge-based rainfall and four global models in 2026](https://arxiv.org/abs/2612.10419v1) | Akshay Sunil et al. |
-| 2026-12-07 | [Generating Particle-Resolved Aerosol Populations from Linear Latent Embeddings and Partial Observations](https://arxiv.org/abs/2612.10370v1) | Matthew West et al. |
-| 2026-12-06 | [High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill](https://arxiv.org/abs/2612.09865v1) | Jia-Rui Shi et al. |
-| 2026-12-06 | [Emirates Lunar Simulant: A High-Fidelity Geochemical Lunar Simulant Derived from the Semail Ophiolite, United Arab Emirates](https://arxiv.org/abs/2612.09550v1) | Vigneshwaran Krishnamoorthi et al. |
-| 2026-12-06 | [Helium-silicate miscibility in super-Earths and sub-Neptunes](https://arxiv.org/abs/2612.09506v1) | Akash Gupta et al. |
-| 2026-12-06 | [Test-time steering of AI models to out-of-distribution gray-swan extremes](https://arxiv.org/abs/2612.09432v1) | Moein Darman et al. |
-| 2026-12-06 | [Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures](https://arxiv.org/abs/2612.09411v1) | Bas Peters et al. |
