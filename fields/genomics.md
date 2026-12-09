@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [LRCP: identifying functionally related SNPs and genes from phenome-wide genetic-effect correlations using GWAS summary statistics](https://www.biorxiv.org/content/10.64898/2026.11.02.763742v4) | Chen, L. G. et al. |
-| 2026-12-08 | [Resolving how genetic perturbations act through gene regulatory paths](https://www.biorxiv.org/content/10.64898/2026.11.02.763749v2) | Ren, L. et al. |
-| 2026-12-08 | [Additive effects underlie Mendelian inheritance and contribute to crop heterosis](https://www.biorxiv.org/content/10.64898/2026.11.12.766085v2) | Dan, Z. et al. |
-| 2026-12-08 | [The Krt16 R123C hotspot mutation drives pachyonychia congenita-like palmoplantar keratoderma in mice](https://www.biorxiv.org/content/10.64898/2026.12.04.771443v1) | Orosco, A. C. et al. |
-| 2026-12-08 | [SARGENT: ARG-based modeling of complex traits across populations and through evolutionary time](https://www.biorxiv.org/content/10.64898/2026.12.04.771437v1) | Kuru, N. et al. |
-| 2026-12-08 | [A reserve pool of compacted mitochondrial DNA is protected against the accumulation of mutations](https://www.biorxiv.org/content/10.64898/2026.12.04.771279v1) | Fang, R. F. et al. |
-| 2026-12-08 | [High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types](https://www.biorxiv.org/content/10.64898/2026.12.04.771483v1) | Yan, X. et al. |
-| 2026-12-08 | [Microregional Genetic Networks and Continuity of Sarmatian Communities at the Western Edge of Barbaricum](https://www.biorxiv.org/content/10.64898/2026.12.04.771319v1) | Csaky, V. et al. |
-| 2026-12-08 | [Fine-scale 3D genome rewiring and quantitative enhancer dependence in mouse germline development](https://www.biorxiv.org/content/10.64898/2026.12.04.771499v1) | Nagano, M. et al. |
-| 2026-12-08 | [A progeria mutation in BAF protects neurons against polyQ aggregation](https://www.biorxiv.org/content/10.64898/2026.12.04.771421v1) | Fragoso-Luna, A. et al. |
-| 2026-12-08 | [SID-1, unlike its paralogs, supports import of double-stranded RNA and mutating its residues can alter its levels in vivo](https://www.biorxiv.org/content/10.64898/2026.12.07.771958v1) | Lowers, V. A. et al. |
-| 2026-12-08 | [Transcriptomic resources for all life stages and both sexes of the spotted lanternfly, Lycorma delicatula White](https://www.biorxiv.org/content/10.64898/2026.12.07.771117v1) | Heraghty, S. D. et al. |
+| 2026-12-09 | [Single-nucleus RNA sequencing of the human umbilical vein wall reveals coordinated suppression of translational programs in gestational diabetes](https://www.biorxiv.org/content/10.64898/2026.12.05.771573v1) | Zhu, Y. et al. |
+| 2026-12-09 | [How far are we from a Drosophila telomere-to-telomere assembly?](https://www.biorxiv.org/content/10.64898/2026.12.05.771616v1) | Carvalho, A. B. et al. |
+| 2026-12-09 | [Discovering functional networks from GWAS-derived genetic interactions](https://www.biorxiv.org/content/10.64898/2026.12.05.771607v1) | Hajiaghabozorgi, M. et al. |
+| 2026-12-09 | [LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes](https://www.biorxiv.org/content/10.64898/2026.12.05.771604v1) | Yang, L.-Y. et al. |
+| 2026-12-09 | [BurstKin: a local burst-model representation for RNA velocity](https://www.biorxiv.org/content/10.64898/2026.12.05.771564v1) | Li, Q. et al. |
+| 2026-12-09 | [SPICE: A Contrastive Embedding Framework for Patch-Wise Segmentation of Growth Plate Histology](https://www.biorxiv.org/content/10.64898/2026.12.06.771734v1) | Chung, Y. et al. |
+| 2026-12-09 | [Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect](https://www.biorxiv.org/content/10.64898/2026.12.05.771571v1) | Noor, D. H. et al. |
+| 2026-12-09 | [Do protein-level feature inputs improve post-translational modification prediction?](https://www.biorxiv.org/content/10.64898/2026.12.06.770618v1) | Li, J. et al. |
+| 2026-12-09 | [FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models](https://www.biorxiv.org/content/10.64898/2026.12.06.771728v1) | Rocha-Gomes et al. |
+| 2026-12-09 | [Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context](https://www.biorxiv.org/content/10.64898/2026.12.06.771805v1) | Zhang, H. et al. |
+| 2026-12-09 | [Adding new transcripts and fusion junctions to reference annotations from nanopore direct RNA reads with Autoref](https://www.biorxiv.org/content/10.64898/2026.12.06.771656v1) | Shirokikh, N. E. et al. |
+| 2026-12-09 | [Wide-scale genetic structure, diversity, and connectivity of Asian black bears (Ursus thibetanus) across the range of the Japanese subspecies](https://www.biorxiv.org/content/10.64898/2026.12.05.766387v1) | Koido, R. et al. |

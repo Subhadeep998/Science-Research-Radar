@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [An anti-aggregation rather than phase-separating region of the SGS3 N-terminal IDR facilitates endogenous secondary siRNA biogenesis](https://www.biorxiv.org/content/10.64898/2026.01.02.697351v2) | Fujimoto, Y. et al. |
-| 2026-12-08 | [Ca2+ influx through ER-plasma membrane contacts is required for brown fat thermogenesis and metabolic health](https://www.biorxiv.org/content/10.64898/2026.03.20.712802v2) | Zhou, J. et al. |
-| 2026-12-08 | [Identification of key Y4R residues enables the discovery of selective non-peptide small-molecule agonists](https://www.biorxiv.org/content/10.64898/2026.04.27.721169v2) | Pelczyk, T. et al. |
-| 2026-12-08 | [Retinoic acid-mediated epithelial reprogramming drives tube morphogenesis in hidradenitis suppurativa](https://www.biorxiv.org/content/10.64898/2026.12.01.770381v1) | Reznik, A. S. et al. |
-| 2026-12-08 | [Spatiotemporal JAK-STAT and TGF-β signalling dynamics define a sequential therapeutic strategy for cardiac remodelling](https://www.biorxiv.org/content/10.64898/2025.12.04.692460v3) | Yang, B. et al. |
-| 2026-12-08 | [SnoRNAs guide mRNA-specific translation via the multisynthetase complex](https://www.biorxiv.org/content/10.64898/2026.12.04.771299v1) | Blank, M. F. et al. |
-| 2026-12-08 | [Structural and Molecular Remodeling of the Left and Right Ventricles in Diet-Induced Obesity: Implications for Arrhythmia Susceptibility](https://www.biorxiv.org/content/10.64898/2026.12.04.771482v1) | Rahman, M. M. et al. |
-| 2026-12-08 | [Myosin VI regulates IGF-1R trafficking in pancreatic cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.04.771489v1) | Vang, D. et al. |
-| 2026-12-08 | [SIX6OS1 couples synaptonemal complex assembly to crossover patterning in mammalian meiosis](https://www.biorxiv.org/content/10.64898/2026.12.05.771548v1) | Gomez-H, L. et al. |
-| 2026-12-08 | [Comparative single-cell analysis reveals morphological heterogeneity in the mammalian ovarian stroma](https://www.biorxiv.org/content/10.64898/2026.12.04.771392v1) | Fennell, A. et al. |
-| 2026-12-08 | [Learning cellular perturbation responses as conditional dynamics](https://www.biorxiv.org/content/10.64898/2026.12.04.771522v1) | Yang, Y. et al. |
-| 2026-12-08 | [ProxiMate: A sensitive and user-friendly tool for statistical scoring of proximity labeling mass spectrometry data](https://www.biorxiv.org/content/10.64898/2026.12.04.771469v1) | Plutzer, I. B. et al. |
+| 2026-12-09 | [Topologically orchestrated crRNA enables sequential activation and inactivation of CRISPR/Cas9 editing](https://www.biorxiv.org/content/10.64898/2026.12.06.771681v1) | Lin, C.-L. et al. |
+| 2026-12-09 | [Linoleic acid remodels apolipoprotein E towards a compact, non-aggregating state](https://www.biorxiv.org/content/10.64898/2026.12.07.771826v1) | Marques, S. M. et al. |
+| 2026-12-09 | [Collective coordination through delayed mechanical feedback in ant collectives](https://www.biorxiv.org/content/10.64898/2026.12.05.771618v1) | Chatterjee, A. et al. |
+| 2026-12-09 | [Biomolecular condensates can modulate local ion channel activity](https://www.biorxiv.org/content/10.64898/2026.12.06.766826v1) | Gurunian, A. et al. |
+| 2026-12-09 | [Spatial distribution of FG repeats in the inner ring of the nuclear pore complex studied by molecular dynamics simulations](https://www.biorxiv.org/content/10.64898/2026.12.05.771558v1) | Bao, X. et al. |
+| 2026-12-09 | [Loss of HNF1B perturbs pancreatic hormone expression and cell types in a zebrafish model](https://www.biorxiv.org/content/10.64898/2026.12.06.771724v1) | Mchaina, E. K. et al. |
+| 2026-12-09 | [ARID1A loss reshapes nucleosome occupancy to redistribute TOP2A and modulate etoposide sensitivity](https://www.biorxiv.org/content/10.64898/2026.12.06.771686v1) | Holtta, E. A. et al. |
+| 2026-12-09 | [Mapping Organelle Remodeling Dynamics during Viral Infections](https://www.biorxiv.org/content/10.64898/2026.12.06.771648v1) | Lee, S.-C. et al. |
+| 2026-12-09 | [Extracellular Calcium and Magnesium Regulate Platelet Signaling, Aggregation, and Responsiveness to P2Y12 Inhibition](https://www.biorxiv.org/content/10.64898/2026.12.05.771641v1) | Li, A. Y. et al. |
+| 2026-12-09 | [TAX1BP1 is required for effective mitophagy](https://www.biorxiv.org/content/10.64898/2026.12.07.770748v1) | Collier, C. L. et al. |
+| 2026-12-09 | [Mirror-Image Synthetic DNA Helical Fibers for Chiroptical and Enantioselective Catalytic Applications](https://www.biorxiv.org/content/10.64898/2026.12.06.771680v1) | Xu, S. et al. |
+| 2026-12-09 | [Measuring Spatially Resolved Metabolic Enzyme Activity in Reproductive Tissues](https://www.biorxiv.org/content/10.64898/2026.12.06.771704v1) | Carrow, E. L. et al. |

@@ -8,14 +8,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-07 | [Modular, portable, high-end microscopy inside and outside the lab](https://doi.org/10.1038/s41586-026-11504-5) | Weber M et al. |
 | 2026-12-07 | [Photochemical deconstruction of alkenes into alkylating reagents](https://doi.org/10.1038/s41586-026-11502-7) | Luo X et al. |
+| 2026-12-07 | [Modular, portable, high-end microscopy inside and outside the lab](https://doi.org/10.1038/s41586-026-11504-5) | Weber M et al. |
 | 2026-12-03 | [Photochemical isomerization of alkyl pyridines](https://doi.org/10.1038/s41586-026-11500-9) | Regli CC et al. |
-| 2026-12-02 | [Fungal-bacterial cooperation secures plant growth under nitrogen limitation](https://doi.org/10.1038/s41586-026-11358-x) | Nguyen TAN et al. |
-| 2026-12-02 | [Prion strain evolution across a species barrier viewed at molecular scale](https://doi.org/10.1038/s41586-026-11392-9) | Wenborn A et al. |
-| 2026-12-02 | [A cortical basis for perception of internal gut sensations](https://doi.org/10.1038/s41586-026-11340-7) | Rafael O et al. |
 | 2026-12-02 | [Autonomous liquid-cell electron tomography for 4D nanoparticle reactions](https://doi.org/10.1038/s41586-026-11291-z) | Lyu Z et al. |
 | 2026-12-02 | [Biotic facilitation drives forest expansion in a Congo Basin rainforest-savanna mosaic](https://doi.org/10.1038/s41586-026-11347-0) | Hockridge EG et al. |
+| 2026-12-02 | [Dopamine reward transients calibrate movement timing via next-trial updates](https://doi.org/10.1038/s41586-026-11286-w) | Hamilos AE et al. |
+| 2026-12-02 | [Evidence for a charged vortex lattice in an exciton superfluid](https://doi.org/10.1038/s41586-026-11393-8) | Lee RL et al. |
+| 2026-12-02 | [PARP inhibitors induce centromeric DNA rearrangements](https://doi.org/10.1038/s41586-026-11379-6) | Bajrami I et al. |
 
 ## Science
 
@@ -69,13 +69,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-07 | [Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial](https://doi.org/10.1038/s41591-026-04763-2) | Chen Y et al. |
+| 2026-12-07 | [Acute infections and long-term conditions](https://doi.org/10.1038/s41591-026-04779-8) | Hurst JR et al. |
 | 2026-12-04 | [Post-CAR T enterocolitis and the risks of living drugs](https://doi.org/10.1038/s41591-026-04769-w) | Rasche L et al. |
 | 2026-12-04 | [Don't leave public health leaders isolated and exposed](https://doi.org/10.1038/s41591-026-04778-9) | Ige O. |
 | 2026-12-03 | [Wolbachia adds to the growing evidence for dengue control](https://doi.org/10.1038/s41591-026-04767-y) | Brady OJ et al. |
 | 2026-12-03 | [Is medicine ready for agentic AI?](https://doi.org/10.1038/s41591-026-04795-8) | Adam D. |
 | 2026-12-03 | [Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment](https://doi.org/10.1038/s41591-026-04764-1) | Indriani C et al. |
 | 2026-12-02 | [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://doi.org/10.1038/s41591-026-04727-6) | Morelli MP et al. |
-| 2026-12-01 | [Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China](https://doi.org/10.1038/s41591-026-04794-9) | Tian H et al. |
 
 ## Nature Biotechnology
 
@@ -89,7 +90,7 @@ _The feed fills on the next daily run._
 | 2026-12-07 | [Private value of mangrove coastal protection benefits](https://doi.org/10.1073/pnas.2611407123) | Liu T et al. |
 | 2026-12-07 | [Insufficient tRNA triggering ribosome-associated quality control causes male sterility in a two-line hybrid rice](https://doi.org/10.1073/pnas.2634456123) | Zhou C et al. |
 | 2026-12-07 | [Dynamic force representations underlie visual perception of social movements](https://doi.org/10.1073/pnas.2538055123) | Yun Y et al. |
-| 2026-12-07 | [Cryptic species in the dinosaur fossil record](https://doi.org/10.1073/pnas.2614968123) | Napoli JG et al. |
-| 2026-12-07 | [Half of atoll land becomes unsafe under half a meter of sea level rise due to wave-driven flooding](https://doi.org/10.1073/pnas.2600851123) | Möller T et al. |
-| 2026-12-07 | [Real-time embodied inference in social interaction supports early word learning](https://doi.org/10.1073/pnas.2625301123) | Zhang Y et al. |
-| 2026-12-07 | [A molecular switch in ORF3a drives the sustained attenuation of post-BA.1 Omicron](https://doi.org/10.1073/pnas.2633046123) | Deng J et al. |
+| 2026-12-07 | [Strong yet hidden changes in riverine floods across the globe](https://doi.org/10.1073/pnas.2627100123) | Shen C et al. |
+| 2026-12-07 | [The deubiquitinase AMSH3 maintains Arabidopsis immune homeostasis by deubiquitinating and stabilizing the MAPK kinase kinase MEKK1](https://doi.org/10.1073/pnas.2614709123) | Cai C et al. |
+| 2026-12-07 | [Community participation mitigates the negative impact of smartphone adoption on older adults' subjective well-being](https://doi.org/10.1073/pnas.2612796123) | He S et al. |
+| 2026-12-07 | [Microfluidic probe for drug response analysis in intact patient-derived brain-tumor slices](https://doi.org/10.1073/pnas.2625636123) | Mathur P et al. |

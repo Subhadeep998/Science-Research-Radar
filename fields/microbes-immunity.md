@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [Suppression of responses to IL-25 by secretions of an intestinal nematode](https://www.biorxiv.org/content/10.64898/2026.12.04.771321v1) | Gelly, J. et al. |
-| 2026-12-08 | [Synergistic mitigation of methane and ammonia emissions from the livestock manure management chain by a synthetic community](https://www.biorxiv.org/content/10.64898/2026.12.03.771270v1) | Liu, J. et al. |
-| 2026-12-08 | [Activation of the Spx redox sensor counters cysteine-driven Fe(II) depletion under disulfide stress](https://www.biorxiv.org/content/10.64898/2025.12.03.692063v2) | Hall, A. G. et al. |
-| 2026-12-08 | [Multi-Omics Profiling Reveals Coordinated RNA-Protein Networks Following ETI Therapy in Pediatric Cystic Fibrosis](https://www.biorxiv.org/content/10.64898/2026.12.07.771967v1) | Ozuna, H. et al. |
-| 2026-12-08 | [Infection-activated hematopoietic stem cells harbor central trained immunity](https://www.biorxiv.org/content/10.64898/2026.12.04.771175v1) | Cao, R. et al. |
-| 2026-12-08 | [Mucosal B Cell Aggregates are Associated with Non-response to JAK1 Inhibitor Therapy in Ulcerative Colitis](https://www.biorxiv.org/content/10.64898/2026.11.25.767053v2) | Veltkamp, S. H. C. et al. |
-| 2026-12-08 | [Altered nitrogen regulation and FNR-dependent metabolism contribute to pressure tolerant growth in adaptive laboratory evolved Escherichia coli](https://www.biorxiv.org/content/10.64898/2026.12.04.771493v1) | Fisher, L. et al. |
-| 2026-12-08 | [Chronic erythropoietin excess alters vascular responsiveness and aggravates experimental colitis](https://www.biorxiv.org/content/10.64898/2026.12.07.771917v1) | Langer, A. et al. |
-| 2026-12-08 | [METTL1 lactylation driven by age-associated lactate dissolves phase-separated condensates to impair antiviral immunity in immunosenescence](https://www.biorxiv.org/content/10.64898/2026.12.07.772093v1) | Zheng, Y. et al. |
-| 2026-12-08 | [Accounting for testing effort reshapes the hierarchy of human T-cell antigens](https://www.biorxiv.org/content/10.64898/2026.12.05.770409v1) | Asiaee, A. et al. |
-| 2026-12-08 | [Persistent but spatially and temporally varying IFN-γ responses of enterocytes in celiac disease before and after gluten avoidance](https://www.biorxiv.org/content/10.64898/2026.12.07.771953v1) | Agrawal, K. et al. |
-| 2026-12-08 | [Dual phage sensing activates an RNA-targeting reverse transcriptase for anti-phage defense](https://www.biorxiv.org/content/10.64898/2026.10.27.754916v2) | Wei, X.-Y. et al. |
+| 2026-12-09 | [Cross-population single-cell analysis identifies shared and subset-dependent monocyte transcriptional responses in asymptomatic falciparum malaria](https://www.biorxiv.org/content/10.64898/2026.12.04.771525v1) | Mapp, A. K. et al. |
+| 2026-12-09 | [Limits of static multiplexed imaging in inferring how T cells infiltrate tumors from blood vessels](https://www.biorxiv.org/content/10.64898/2026.12.05.771600v1) | Ju et al. |
+| 2026-12-09 | [Conserved herpesvirus motifs converge on peripheral self-peptides across HLA diversity](https://www.biorxiv.org/content/10.64898/2026.12.07.771810v1) | Asiaee, A. et al. |
+| 2026-12-09 | [Histidine reprograms TCR-pMHC mechano-sensitivity through chemically versatile interactions](https://www.biorxiv.org/content/10.64898/2026.12.06.771672v1) | Wu, S. et al. |
+| 2026-12-09 | [Mechano-sensitized bispecific TCR targeting KRAS-G12D and G12C neoantigens elicits potent anti-tumor immunity](https://www.biorxiv.org/content/10.64898/2026.12.06.771674v1) | Liu, J. et al. |
+| 2026-12-09 | [Mevalonate pathway inhibition sustains GSDMD-independent IL-1β release with limited macrophage lysis](https://www.biorxiv.org/content/10.64898/2026.12.07.771764v1) | Cao, Y. et al. |
+| 2026-12-09 | [Retron ADP-ribosyltransferases target translation release factors to defend against phages](https://www.biorxiv.org/content/10.64898/2026.12.06.771716v1) | Corona, F. et al. |
+| 2026-12-09 | [Genetic Basis of Cefiderocol Polyclonal Heteroresistance in Pseudomonas aeruginosa](https://www.biorxiv.org/content/10.64898/2026.12.06.771800v1) | Kang, D. et al. |
+| 2026-12-09 | [Malpighian tubule endosymbionts drive tick blood digestion through revolving nitrogen toxicity](https://www.biorxiv.org/content/10.64898/2026.12.07.771835v1) | Zeng, W. et al. |
+| 2026-12-09 | [The Candida albicans transcription factor Bcr1 governs hyphal morphogenesis in human saliva](https://www.biorxiv.org/content/10.64898/2026.12.06.771813v1) | Wakade, R. S. et al. |
+| 2026-12-09 | [Recognition of MGAT5-dependent glycan structures on target cells is required for antibody-enhanced trogocytosis and infection enhancement by anti-HIV broadly neutralizing antibodies](https://www.biorxiv.org/content/10.64898/2026.12.07.771838v1) | Yang, H.-H. et al. |
+| 2026-12-09 | [IL-1 promotes GM-CSF production by group 3 innate lymphoid cells](https://www.biorxiv.org/content/10.64898/2026.12.07.770021v1) | Shanmugavadivu, A. et al. |

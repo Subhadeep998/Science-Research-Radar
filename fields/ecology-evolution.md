@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [Structural characteristics of important daily movement corridors for waterbirds in urban areas: a field test focusing on Black-headed Gulls](https://www.biorxiv.org/content/10.64898/2026.09.01.748747v5) | Takeshige, S. et al. |
-| 2026-12-08 | [Sexual difference in defense and the evolution of sexual dimorphism in Mullerian mimicry](https://www.biorxiv.org/content/10.64898/2026.05.21.727037v2) | Kuo et al. |
-| 2026-12-08 | [Exploring nematode diversity in soils: comparison of extraction methods and sequencing protocols](https://www.biorxiv.org/content/10.64898/2026.09.29.755246v2) | Fioratti, M. et al. |
-| 2026-12-08 | [Double Trouble: Multiple infections and the coevolution of virulence and resistance in nested host-parasite populations](https://www.biorxiv.org/content/10.1101/2024.07.17.603867v4) | Lombard, J. D. et al. |
-| 2026-12-08 | [Bioclimatic versus multi-environmental niche modelling of the Balkan plant species Cirsium candelabrum Griseb. under present and future climates](https://www.biorxiv.org/content/10.64898/2026.12.04.771512v1) | Kermavnar, J. et al. |
-| 2026-12-08 | [Central carbon metabolism switching in lytic versus temperate coral reef viral communities](https://www.biorxiv.org/content/10.1101/2025.09.25.676695v4) | Kelman, J. et al. |
-| 2026-12-08 | [Identifiability of Phylogenetic Level-2 Networks under the Jukes-Cantor Model](https://www.biorxiv.org/content/10.1101/2025.04.18.649493v5) | Englander, A. K. et al. |
-| 2026-12-08 | [Paleogenomic time series reveal 14,000 years of extinction and recolonization in Alpine ibex](https://www.biorxiv.org/content/10.64898/2026.09.28.755134v2) | Wietlisbach, X. et al. |
-| 2026-12-08 | [PHYRE, a Translated uORF, is Required for Phytochrome B Translation and Photomorphogenesis in Arabidopsis](https://www.biorxiv.org/content/10.64898/2026.10.31.763305v2) | Alanga, N. S. et al. |
-| 2026-12-08 | [A temporally resolved analysis of AtMYB41-induced ectopic suberin formation reveals coordinated transcriptional, metabolic, and ultrastructural progression](https://www.biorxiv.org/content/10.64898/2026.12.04.771505v1) | Vulavala, V. K. R. et al. |
-| 2026-12-08 | [Domain architecture and phylogeny support the diversification of gel-forming mucins in Cnidaria.](https://www.biorxiv.org/content/10.64898/2026.12.01.770659v1) | Oakley, J. et al. |
-| 2026-12-08 | [Anthropogenic threats accelerate species extinction rates](https://www.biorxiv.org/content/10.64898/2026.12.04.771353v1) | Albrecht, J. et al. |
+| 2026-12-09 | [Metabolic rate in relation to nest architecture and body mass in passerine birds: an exploratory analysis](https://www.biorxiv.org/content/10.64898/2026.12.05.771590v1) | L'Herpiniere, K. et al. |
+| 2026-12-09 | [Altitude-associated genetic variation is highly repeatable in 11 species of tropical butterflies](https://www.biorxiv.org/content/10.64898/2026.12.05.769174v1) | Sorkhabi, S. et al. |
+| 2026-12-09 | [Building the experimental foundations for rubber dandelion as a plant model system](https://www.biorxiv.org/content/10.64898/2026.12.05.771388v1) | Burgis, M. et al. |
+| 2026-12-09 | [Heat of the moment: Cascading effects of short-term temperature variation on flower-microbe-bee interactions](https://www.biorxiv.org/content/10.64898/2026.12.05.771646v1) | Edge, K. N. et al. |
+| 2026-12-09 | [Genomic insights into population structure and migratory connectivity in a Palearctic passerine,Blyth's reed warbler (Acrocephalus dumetorum)](https://www.biorxiv.org/content/10.64898/2026.12.05.771630v1) | Ishtiaq, F. et al. |
+| 2026-12-09 | [Complex interactive effects of heat and hypoxia across life stages in a reef-building coral](https://www.biorxiv.org/content/10.64898/2026.12.06.771717v1) | Glass, B. H. et al. |
+| 2026-12-09 | [Activation of endogenous retroviruses characterized the placental diversification across mammals](https://www.biorxiv.org/content/10.64898/2026.12.06.771812v1) | Bi, X. et al. |
+| 2026-12-09 | [Uneven mutational input lowers the effective dimensionality of stabilizing selection](https://www.biorxiv.org/content/10.64898/2026.12.06.771808v1) | Cai et al. |
+| 2026-12-09 | [Revisiting the global phylogeography of Black-tailed Godwits Limosa limosa, with a new hypothesis for the origin of the islandica subspecies](https://www.biorxiv.org/content/10.64898/2026.12.06.771701v1) | Conklin, J. R. et al. |
+| 2026-12-09 | [How stochastic damage and juvenile growth shape Type I, II and III survivorship](https://www.biorxiv.org/content/10.64898/2026.12.05.771470v1) | Sangwan, J. et al. |
+| 2026-12-09 | [Modelling reveals the potential of gene drives for dengue control](https://www.biorxiv.org/content/10.64898/2026.12.05.771568v1) | Han, Y. et al. |
+| 2026-12-09 | [ZAvrs: Crystal structures of Zymoseptoria tritici avirulence effectors define two new fungal effector families](https://www.biorxiv.org/content/10.64898/2026.12.07.771859v1) | Tasneem, N. et al. |

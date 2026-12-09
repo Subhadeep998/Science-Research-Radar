@@ -28,12 +28,12 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Modular, portable, high-end microscopy inside and outside the lab](https://doi.org/10.1038/s41586-026-11504-5) | 2026-12-07 |
+| **Nature** | [Photochemical deconstruction of alkenes into alkylating reagents](https://doi.org/10.1038/s41586-026-11502-7) | 2026-12-07 |
 | **Science** | [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) | 2026-12-03 |
 | **Cell** | [Engineered T cells extensively populate the healthy brain via calibrated signaling](https://doi.org/10.1016/j.cell.2026.11.019) | 2026-12-07 |
 | **The New England Journal of Medicine** | [Bring Back the Storytellers](https://doi.org/10.1056/nejmp2610481) | 2026-12-05 |
 | **The Lancet** | [Pathway to harm: health effects of third-country removals](https://doi.org/10.1016/s0140-6736(26)02404-9) | 2026-12-07 |
-| **Nature Medicine** | [Post-CAR T enterocolitis and the risks of living drugs](https://doi.org/10.1038/s41591-026-04769-w) | 2026-12-04 |
+| **Nature Medicine** | [Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial](https://doi.org/10.1038/s41591-026-04763-2) | 2026-12-07 |
 | **PNAS** | [People integrate physical simulation in social perception: A computational model](https://doi.org/10.1073/pnas.2538058123) | 2026-12-07 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>

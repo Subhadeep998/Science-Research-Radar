@@ -6,8 +6,8 @@
 
 ## 📚 Peer-reviewed highlights (last 7 days)
 
-- **Nature** · [Modular, portable, high-end microscopy inside and outside the lab](https://doi.org/10.1038/s41586-026-11504-5) — _Weber M et al._
 - **Nature** · [Photochemical deconstruction of alkenes into alkylating reagents](https://doi.org/10.1038/s41586-026-11502-7) — _Luo X et al._
+- **Nature** · [Modular, portable, high-end microscopy inside and outside the lab](https://doi.org/10.1038/s41586-026-11504-5) — _Weber M et al._
 - **Science** · [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) — _Stock J et al._
 - **Science** · [A trove of antiviral TRIM family E3 ligases in reptiles](https://doi.org/10.1126/science.adz8341) — _Boys IN et al._
 - **Cell** · [Engineered T cells extensively populate the healthy brain via calibrated signaling](https://doi.org/10.1016/j.cell.2026.11.019) — _Xie WH et al._
@@ -16,8 +16,8 @@
 - **The New England Journal of Medicine** · [Covering Clinical Trial Costs - Challenging Proposed Boundaries](https://doi.org/10.1056/nejmp2612545) — _Singhal U et al._
 - **The Lancet** · [Pathway to harm: health effects of third-country removals](https://doi.org/10.1016/s0140-6736(26)02404-9) — _Lyons C et al._
 - **The Lancet** · [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China](https://doi.org/10.1016/s0140-6736(26)02337-8) — _Li Z et al._
-- **Nature Medicine** · [Post-CAR T enterocolitis and the risks of living drugs](https://doi.org/10.1038/s41591-026-04769-w) — _Rasche L et al._
-- **Nature Medicine** · [Don't leave public health leaders isolated and exposed](https://doi.org/10.1038/s41591-026-04778-9) — _Ige O._
+- **Nature Medicine** · [Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial](https://doi.org/10.1038/s41591-026-04763-2) — _Chen Y et al._
+- **Nature Medicine** · [Acute infections and long-term conditions](https://doi.org/10.1038/s41591-026-04779-8) — _Hurst JR et al._
 - **PNAS** · [People integrate physical simulation in social perception: A computational model](https://doi.org/10.1073/pnas.2538058123) — _Ying L et al._
 - **PNAS** · [Private value of mangrove coastal protection benefits](https://doi.org/10.1073/pnas.2611407123) — _Liu T et al._
 
@@ -104,73 +104,73 @@
 
 ## 🧬 Genomics & Genetics
 
-- 2026-12-08 · [LRCP: identifying functionally related SNPs and genes from phenome-wide genetic-effect correlations using GWAS summary statistics](https://www.biorxiv.org/content/10.64898/2026.11.02.763742v4)
-- 2026-12-08 · [Resolving how genetic perturbations act through gene regulatory paths](https://www.biorxiv.org/content/10.64898/2026.11.02.763749v2)
-- 2026-12-08 · [Additive effects underlie Mendelian inheritance and contribute to crop heterosis](https://www.biorxiv.org/content/10.64898/2026.11.12.766085v2)
-- 2026-12-08 · [The Krt16 R123C hotspot mutation drives pachyonychia congenita-like palmoplantar keratoderma in mice](https://www.biorxiv.org/content/10.64898/2026.12.04.771443v1)
+- 2026-12-09 · [Single-nucleus RNA sequencing of the human umbilical vein wall reveals coordinated suppression of translational programs in gestational diabetes](https://www.biorxiv.org/content/10.64898/2026.12.05.771573v1)
+- 2026-12-09 · [How far are we from a Drosophila telomere-to-telomere assembly?](https://www.biorxiv.org/content/10.64898/2026.12.05.771616v1)
+- 2026-12-09 · [Discovering functional networks from GWAS-derived genetic interactions](https://www.biorxiv.org/content/10.64898/2026.12.05.771607v1)
+- 2026-12-09 · [LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes](https://www.biorxiv.org/content/10.64898/2026.12.05.771604v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
-- 2026-12-08 · [Simplified model of intrinsically bursting neurons](https://www.biorxiv.org/content/10.64898/2026.03.03.709454v2)
-- 2026-12-08 · [SARM1 couples ferroptotic stress to axonal and neuronal destruction](https://www.biorxiv.org/content/10.64898/2026.12.07.771228v1)
-- 2026-12-08 · [Sex Differences in Early Face Encoding Vary Between Adolescents and Adults](https://www.biorxiv.org/content/10.64898/2026.12.02.770382v1)
-- 2026-12-08 · [Autonomic Neural Performance Index Estimation Using Cardiovascular, Respiratory and Behavioral Recordings.](https://www.biorxiv.org/content/10.64898/2026.12.02.770767v1)
+- 2026-12-09 · [Individual-level across-channel loudness suppression in normal-hearing and hearing-impaired listeners: Modeling and prediction of aided consonant-in-noise identification](https://www.biorxiv.org/content/10.64898/2026.12.05.771610v1)
+- 2026-12-09 · [Basic color categories structure color memory around their focal colors](https://www.biorxiv.org/content/10.64898/2026.12.05.771553v1)
+- 2026-12-09 · [Spec2Track: Compiling Multimodal Specifications into Deterministic Behavior-Tracking Software](https://www.biorxiv.org/content/10.64898/2026.12.06.771725v1)
+- 2026-12-09 · [Effects of a Simulated Scotoma on Gaze Behavior during the Exploration of a Virtual City](https://www.biorxiv.org/content/10.64898/2026.12.07.771839v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
-- 2026-12-08 · [An anti-aggregation rather than phase-separating region of the SGS3 N-terminal IDR facilitates endogenous secondary siRNA biogenesis](https://www.biorxiv.org/content/10.64898/2026.01.02.697351v2)
-- 2026-12-08 · [Ca2+ influx through ER-plasma membrane contacts is required for brown fat thermogenesis and metabolic health](https://www.biorxiv.org/content/10.64898/2026.03.20.712802v2)
-- 2026-12-08 · [Identification of key Y4R residues enables the discovery of selective non-peptide small-molecule agonists](https://www.biorxiv.org/content/10.64898/2026.04.27.721169v2)
-- 2026-12-08 · [Retinoic acid-mediated epithelial reprogramming drives tube morphogenesis in hidradenitis suppurativa](https://www.biorxiv.org/content/10.64898/2026.12.01.770381v1)
+- 2026-12-09 · [Topologically orchestrated crRNA enables sequential activation and inactivation of CRISPR/Cas9 editing](https://www.biorxiv.org/content/10.64898/2026.12.06.771681v1)
+- 2026-12-09 · [Linoleic acid remodels apolipoprotein E towards a compact, non-aggregating state](https://www.biorxiv.org/content/10.64898/2026.12.07.771826v1)
+- 2026-12-09 · [Collective coordination through delayed mechanical feedback in ant collectives](https://www.biorxiv.org/content/10.64898/2026.12.05.771618v1)
+- 2026-12-09 · [Biomolecular condensates can modulate local ion channel activity](https://www.biorxiv.org/content/10.64898/2026.12.06.766826v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
-- 2026-12-08 · [Suppression of responses to IL-25 by secretions of an intestinal nematode](https://www.biorxiv.org/content/10.64898/2026.12.04.771321v1)
-- 2026-12-08 · [Synergistic mitigation of methane and ammonia emissions from the livestock manure management chain by a synthetic community](https://www.biorxiv.org/content/10.64898/2026.12.03.771270v1)
-- 2026-12-08 · [Activation of the Spx redox sensor counters cysteine-driven Fe(II) depletion under disulfide stress](https://www.biorxiv.org/content/10.64898/2025.12.03.692063v2)
-- 2026-12-08 · [Multi-Omics Profiling Reveals Coordinated RNA-Protein Networks Following ETI Therapy in Pediatric Cystic Fibrosis](https://www.biorxiv.org/content/10.64898/2026.12.07.771967v1)
+- 2026-12-09 · [Cross-population single-cell analysis identifies shared and subset-dependent monocyte transcriptional responses in asymptomatic falciparum malaria](https://www.biorxiv.org/content/10.64898/2026.12.04.771525v1)
+- 2026-12-09 · [Limits of static multiplexed imaging in inferring how T cells infiltrate tumors from blood vessels](https://www.biorxiv.org/content/10.64898/2026.12.05.771600v1)
+- 2026-12-09 · [Conserved herpesvirus motifs converge on peripheral self-peptides across HLA diversity](https://www.biorxiv.org/content/10.64898/2026.12.07.771810v1)
+- 2026-12-09 · [Histidine reprograms TCR-pMHC mechano-sensitivity through chemically versatile interactions](https://www.biorxiv.org/content/10.64898/2026.12.06.771672v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
-- 2026-12-08 · [BRCA1 mutations drive conserved stromal remodeling and distinctive mesothelial enrichment in high-grade serous ovarian cancer](https://www.biorxiv.org/content/10.64898/2026.12.02.770488v1)
-- 2026-12-08 · [Exploiting the temporal asymmetry of reversible addiction to suppress kinase inhibitor resistance](https://www.biorxiv.org/content/10.64898/2026.12.04.771436v1)
-- 2026-12-08 · [Targeting MDM2 and Thymidylate Synthesis Suppresses Neurofibromatosis Type 1 Premalignant Peripheral Nerve Sheath Tumors in Human and Murine Preclinical Models](https://www.biorxiv.org/content/10.64898/2026.12.03.770819v1)
-- 2026-12-08 · [Progesterone receptor reprograms estrogen signaling in endometrial cancer through altered genomic binding](https://www.biorxiv.org/content/10.64898/2026.12.04.771445v1)
+- 2026-12-09 · [Thermal Cycling Stimulation Enhances the Anticancer Effects of Erdafitinib and Attenuates FGFR1/AKT/ERK Signaling in Non-Small Cell Lung Cancer Cells](https://www.biorxiv.org/content/10.64898/2026.12.05.771638v1)
+- 2026-12-09 · [Chromosome mis-segregation biases revealed by Micronucleus and same-cell Main nucleus genome analysis (MnM-Seq)](https://www.biorxiv.org/content/10.64898/2026.12.06.771715v1)
+- 2026-12-09 · [Targeting Aging-Associated GDF-15 Enhances Antitumor Immunity in Pancreatic Cancer](https://www.biorxiv.org/content/10.64898/2026.12.06.767341v1)
+- 2026-12-09 · [Mutant-Selective Covalent Targeting of Oncogenic K-Ras(Q61H)](https://www.biorxiv.org/content/10.64898/2026.12.06.771698v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
-- 2026-12-08 · [A hybrid physics-deep learning framework for designing small-molecule binders with defined interactions](https://www.biorxiv.org/content/10.64898/2026.04.12.717919v2)
-- 2026-12-08 · [Leveraging Multimodal Spleen-Targeted lipid-based nanoparticles to enhance immunotherapy](https://www.biorxiv.org/content/10.64898/2026.12.04.770844v1)
-- 2026-12-08 · [Engineering a Dynamic 3D Fibrin-Based Model of Osteosarcoma Hematogenous Dissemination and Metastatic Seeding](https://www.biorxiv.org/content/10.64898/2026.12.04.771456v1)
-- 2026-12-08 · [Programmable 4D Bioprinted Constructs with Controllable Transformations via Gradient Residual Stress Modulation](https://www.biorxiv.org/content/10.64898/2026.12.04.771497v1)
+- 2026-12-09 · [ENZYME-RESPONSIVE MICROPARTICLES FOR NEAR-VASCULAR WALL DELIVERY OF NANOPARTICLES](https://www.biorxiv.org/content/10.64898/2026.12.05.771596v1)
+- 2026-12-09 · [A droplet microfluidics platform for the ultrahigh-throughput evolution of photosynthesis](https://www.biorxiv.org/content/10.64898/2026.12.05.771639v1)
+- 2026-12-09 · [An Integrated Computational and Experimental Pipeline for Developing Porosome-Targeted Small Molecules and Engineered Peptide-Based Therapeutics for Alzheimers Disease](https://www.biorxiv.org/content/10.64898/2026.12.05.771599v1)
+- 2026-12-09 · [Peptide Nucleic Acid-Based Biomolecular Condensates Enable Enzyme-Resistant Cargo Retention](https://www.biorxiv.org/content/10.64898/2026.12.06.770542v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
-- 2026-12-08 · [Structural characteristics of important daily movement corridors for waterbirds in urban areas: a field test focusing on Black-headed Gulls](https://www.biorxiv.org/content/10.64898/2026.09.01.748747v5)
-- 2026-12-08 · [Sexual difference in defense and the evolution of sexual dimorphism in Mullerian mimicry](https://www.biorxiv.org/content/10.64898/2026.05.21.727037v2)
-- 2026-12-08 · [Exploring nematode diversity in soils: comparison of extraction methods and sequencing protocols](https://www.biorxiv.org/content/10.64898/2026.09.29.755246v2)
-- 2026-12-08 · [Double Trouble: Multiple infections and the coevolution of virulence and resistance in nested host-parasite populations](https://www.biorxiv.org/content/10.1101/2024.07.17.603867v4)
+- 2026-12-09 · [Metabolic rate in relation to nest architecture and body mass in passerine birds: an exploratory analysis](https://www.biorxiv.org/content/10.64898/2026.12.05.771590v1)
+- 2026-12-09 · [Altitude-associated genetic variation is highly repeatable in 11 species of tropical butterflies](https://www.biorxiv.org/content/10.64898/2026.12.05.769174v1)
+- 2026-12-09 · [Building the experimental foundations for rubber dandelion as a plant model system](https://www.biorxiv.org/content/10.64898/2026.12.05.771388v1)
+- 2026-12-09 · [Heat of the moment: Cascading effects of short-term temperature variation on flower-microbe-bee interactions](https://www.biorxiv.org/content/10.64898/2026.12.05.771646v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
+- 2026-12-09 · [Processing Pipelines for Tracking Longitudinal -FDG PET Decline in Neurodegenerative Dementias](https://www.medrxiv.org/content/10.64898/2026.12.07.26369791v1)
+- 2026-12-09 · [Evaluating the Clinical Impact of CYP2C19 and CYP2D6 on Amitriptyline Outcomes in a Real-World Chronic Pain Cohort](https://www.medrxiv.org/content/10.64898/2026.05.28.26354228v3)
+- 2026-12-09 · [Epidemiology and Antimicrobial Resistance of Klebsiella pneumoniae at a Tertiary Oncology Centre in Astana, Kazakhstan: Retrospective Descriptive Surveillance, October 2022-March 2026](https://www.medrxiv.org/content/10.64898/2026.10.23.26366297v2)
 - 2026-12-08 · [Varenicline as a Repurposable Drug Candidate for ADRD Prevention in Mid to Late Life](https://www.medrxiv.org/content/10.64898/2026.09.17.26363232v2)
-- 2026-12-08 · [How Does Psilocybin Affect Daily Life Experience and Behavior? Protocol For a Multimethod Ambulatory Assessment Study Within a Clinical Trial of Psilocybin for Depression](https://www.medrxiv.org/content/10.64898/2026.11.10.26367628v2)
-- 2026-12-08 · [Real-World Use Of Anti-Amyloid Therapies in Latin America: A Multicenter Cohort from Brazil](https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v2)
-- 2026-12-08 · [Female contraceptive cover duration for miltefosine-containing regimens for the treatment of women with leishmaniasis](https://www.medrxiv.org/content/10.64898/2026.08.31.26360682v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 
