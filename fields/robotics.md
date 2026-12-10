@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-09
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645v1) | Sweta Jena et al. |
-| 2026-12-08 | [SimNet++: From Real Captures to Physically Interactive Worlds](https://arxiv.org/abs/2612.13621v1) | Quan Meng et al. |
-| 2026-12-08 | [A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets](https://arxiv.org/abs/2612.13616v1) | Trusna Meher et al. |
-| 2026-12-08 | [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](https://arxiv.org/abs/2612.13613v1) | Chen Wu et al. |
-| 2026-12-08 | [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611v1) | Zijing Hu et al. |
-| 2026-12-08 | [A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics](https://arxiv.org/abs/2612.13598v1) | Seyed Ali Eshtehardian et al. |
-| 2026-12-08 | [FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling](https://arxiv.org/abs/2612.13580v1) | Lin Yao |
-| 2026-12-08 | [Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics](https://arxiv.org/abs/2612.13548v1) | Enric Cervera |
-| 2026-12-08 | [AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes](https://arxiv.org/abs/2612.13533v1) | Nathan Shankar et al. |
-| 2026-12-08 | [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13532v1) | Moyang Liu et al. |
-| 2026-12-08 | [OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams](https://arxiv.org/abs/2612.13518v1) | Jianxin Zhao et al. |
-| 2026-12-08 | [Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience](https://arxiv.org/abs/2612.13513v1) | Akash Karthikeyan et al. |
+| 2026-12-09 | [RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479v1) | Pang-Chi Lo et al. |
+| 2026-12-09 | [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470v1) | Xvyuan Liu et al. |
+| 2026-12-09 | [Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics](https://arxiv.org/abs/2612.15420v1) | Aurora Rossi et al. |
+| 2026-12-09 | [Extended Learning Self-Tuning Regulator: Learning What Repeats and Robust to Changes](https://arxiv.org/abs/2612.15412v1) | Homayoon Beigi |
+| 2026-12-09 | [The Learning Self-Tuning Regulator Revived and Extended for Robot Tasks That Repeat but Not Exactly](https://arxiv.org/abs/2612.15397v1) | Homayoon Beigi |
+| 2026-12-09 | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352v1) | Jiaji Deng et al. |
+| 2026-12-09 | [Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351v1) | Fan Yang et al. |
+| 2026-12-09 | [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277v1) | Hanyang Yu et al. |
+| 2026-12-09 | [Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning](https://arxiv.org/abs/2612.15255v1) | Aabhash Bhandari et al. |
+| 2026-12-09 | [A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models](https://arxiv.org/abs/2612.15254v1) | Bingxi Liu et al. |
+| 2026-12-09 | [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247v1) | Fan Yang et al. |
+| 2026-12-09 | [Atosek: Visual-Inertial Tracking of Anonymous LED Constellations with Sub-Centimeter Accuracy](https://arxiv.org/abs/2612.15245v1) | Nikita Karpuks et al. |

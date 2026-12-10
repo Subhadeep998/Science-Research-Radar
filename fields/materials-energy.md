@@ -1,21 +1,21 @@
 # 🔋 Materials & Energy
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-09
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [Ligand-Dependent Stability and ORR/OER Activity of Single-Layer Metal-Organic Frameworks](https://arxiv.org/abs/2612.13619v1) | Walter Orellana |
-| 2026-12-08 | [Anomalous Low-Energy Thermal Transport in the 1/9 Magnetization Plateau of a Kagome Antiferromagnet](https://arxiv.org/abs/2612.13609v1) | Suguru Hosoi et al. |
-| 2026-12-08 | [Automated extraction of the Curie temperature and critical exponents within a standardised global scaling optimisation framework](https://arxiv.org/abs/2612.13593v1) | Zhaojie Cheng et al. |
-| 2026-12-08 | [Spontaneous Lipid Vesicle Formation Inside a Droplet Through an Evaporation-Hydration Cycle](https://arxiv.org/abs/2612.13576v1) | Robab Jahangir et al. |
-| 2026-12-08 | [Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry](https://arxiv.org/abs/2612.13461v1) | Rixin Zhao et al. |
-| 2026-12-08 | [Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties](https://arxiv.org/abs/2612.13390v1) | Ibrahim Buba Garba et al. |
-| 2026-12-08 | [How To Make Good AFM Tip Terminations?](https://arxiv.org/abs/2612.13363v1) | Mithun Manikandan et al. |
-| 2026-12-08 | [First-Principles Insights into the Optical Response of the MOF-5 Metal-Organic Framework for Gas Sensing Applications](https://arxiv.org/abs/2612.13355v1) | Pedro H. Souza et al. |
-| 2026-12-08 | [cp2k-rs: Easy, idiomatic Rust and Python access to CP2K and its electronic-structure quantities](https://arxiv.org/abs/2612.13326v1) | Nils Holle et al. |
-| 2026-12-08 | [Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe$_{5-x}$GeTe$_2$](https://arxiv.org/abs/2612.13319v1) | Khadiza Ali et al. |
-| 2026-12-08 | [A machine-checked research foundation for cumulative fracture mechanics](https://arxiv.org/abs/2612.13267v1) | Yan Chen et al. |
-| 2026-12-08 | [Engineering spatial dispersion in aperiodic metagratings for extremely wide-angle absorption](https://arxiv.org/abs/2612.13216v1) | Kaiqi Xiao et al. |
+| 2026-12-09 | [Immersa.jl: an auto-differentiable 2D/3D fluid-structure interaction solver](https://arxiv.org/abs/2612.15431v1) | Nick O'Brien et al. |
+| 2026-12-09 | [Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework](https://arxiv.org/abs/2612.15430v1) | Haozhou Sun et al. |
+| 2026-12-09 | [\item Line-shaped heater reduces the dimensionality of heat flow](https://arxiv.org/abs/2612.15416v1) | Simon Freund et al. |
+| 2026-12-09 | [Thermal collapse and dynamical narrowing of a Th-229 nuclear clock transition in Calcium Fluoride](https://arxiv.org/abs/2612.15403v1) | Martin Pimon et al. |
+| 2026-12-09 | [Robust Phase Retrieval via Programmable Unitary Projections](https://arxiv.org/abs/2612.15349v1) | Kevin Zelaya et al. |
+| 2026-12-09 | [Same accuracy, different physics? Model multiplicity in machine-learned structure-property relations](https://arxiv.org/abs/2612.15341v1) | Mohammed Mahshook et al. |
+| 2026-12-09 | [When Does the Plasmon-Pole Approximation Work in GW? Insights from Doped and Defective Diamond](https://arxiv.org/abs/2612.15269v1) | Matúš Kaintz et al. |
+| 2026-12-09 | [Linear Scaling computation of Wannier functions: Applications to amorphous silicon, amorphous silica and Born effective charges](https://arxiv.org/abs/2612.15205v1) | D. A. Drabold |
+| 2026-12-09 | [Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials](https://arxiv.org/abs/2612.15193v1) | Aditya Karande et al. |
+| 2026-12-09 | [Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation](https://arxiv.org/abs/2612.15071v1) | Julia Santana-Andreo et al. |
+| 2026-12-09 | [Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes](https://arxiv.org/abs/2612.15054v1) | Antonia Gerstenberg et al. |
+| 2026-12-09 | [Aluminium, slip planarity, and notch fatigue performance in Ti alloys](https://arxiv.org/abs/2612.15053v1) | Oscar J. P. Langdon et al. |

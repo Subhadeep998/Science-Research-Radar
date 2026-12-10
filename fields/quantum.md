@@ -1,21 +1,21 @@
 # 🌀 Quantum Science
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-09
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694v1) | Tanuj Khattar et al. |
-| 2026-12-08 | [Belief Propagation for Tensor Networks: A Free Energy Perspective](https://arxiv.org/abs/2612.13693v1) | Joseph Tindall et al. |
-| 2026-12-08 | [All Gates in the Two-Qutrit Dual-Unitary Hierarchy](https://arxiv.org/abs/2612.13676v1) | Mateo Cárdenes Wuttig et al. |
-| 2026-12-08 | [Time crystal based on negative moment of inertia](https://arxiv.org/abs/2612.13670v1) | Maxim Chernodub et al. |
-| 2026-12-08 | [A Decoder Exploiting Lift Structure in Binary Quantum LDPC Codes](https://arxiv.org/abs/2612.13664v1) | Yoji Uchiyama et al. |
-| 2026-12-08 | [A general discussion on the relation between divergences in the dynamical Casimir effect and the discontinuities in the velocity and acceleration of the mirror](https://arxiv.org/abs/2612.13659v1) | Odemar Julião do N. Neto et al. |
-| 2026-12-08 | [Operator Spaces as a Localisation](https://arxiv.org/abs/2612.13655v1) | James Hefford |
-| 2026-12-08 | [In situ phase control of nonclassical magnon-pair correlations in a hybrid electromagnonic system](https://arxiv.org/abs/2612.13636v1) | Sabur A. Barbhuiya et al. |
-| 2026-12-08 | [Single-photon emission from near-surface donor - acceptor pairs in a disordered array of hydrogenated diamond nanopillars](https://arxiv.org/abs/2612.13632v1) | A. M. Romshin et al. |
-| 2026-12-08 | [Experimentally Certifiable Quantum Advantage for Oscillator Model Verification](https://arxiv.org/abs/2612.13595v1) | Malte Schade et al. |
-| 2026-12-08 | [Hamiltonian Formulation and Constraint studies in Non-Perturbative QCD](https://arxiv.org/abs/2612.13592v1) | Tejas et al. |
-| 2026-12-08 | [The Source of the Power and Limitations of QAC$^0$](https://arxiv.org/abs/2612.13584v1) | Lucas Gretta et al. |
+| 2026-12-09 | [How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems](https://arxiv.org/abs/2612.15480v1) | Debopriyo Ghosh et al. |
+| 2026-12-09 | [Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement](https://arxiv.org/abs/2612.15457v1) | Adrià Delhom et al. |
+| 2026-12-09 | [Chiral tuning of the Tavis-Cummings model to protect geometric phases against dissipation](https://arxiv.org/abs/2612.15454v1) | Ali Martin Zynda et al. |
+| 2026-12-09 | [Unconditional quantum advantage at the Razborov-Smolensky frontier](https://arxiv.org/abs/2612.15452v1) | Libor Caha et al. |
+| 2026-12-09 | [Classical algorithms for quantum many-body systems in equilibrium](https://arxiv.org/abs/2612.15446v1) | Naixu Guo et al. |
+| 2026-12-09 | [Nonlinear sources of single photons at near-visible wavelengths using small cross-section silicon nitride waveguides](https://arxiv.org/abs/2612.15429v1) | Matteo Sanna et al. |
+| 2026-12-09 | [Strong photon-magnon coupling with enhanced participation ratio of spiral resonators](https://arxiv.org/abs/2612.15418v1) | Tarang Singh et al. |
+| 2026-12-09 | [Sympathetic Cooling at an Exceptional Point](https://arxiv.org/abs/2612.15413v1) | Duanyang Wang et al. |
+| 2026-12-09 | [Tight error tolerance thresholds for quantum key distribution](https://arxiv.org/abs/2612.15380v1) | Zhenghang Shi et al. |
+| 2026-12-09 | [Thermalisation and vibrationally assisted electron transfer on a digital quantum computer](https://arxiv.org/abs/2612.15371v1) | Lewis. W. Anderson et al. |
+| 2026-12-09 | [Modeling fast three-dimensional tweezer transport of neutral atoms with Hagedorn wave packets](https://arxiv.org/abs/2612.15365v1) | Jackson C. Turner |
+| 2026-12-09 | [Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology](https://arxiv.org/abs/2612.15363v1) | Ahmed Shokry et al. |

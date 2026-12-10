@@ -28,13 +28,13 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Photochemical deconstruction of alkenes into alkylating reagents](https://doi.org/10.1038/s41586-026-11502-7) | 2026-12-07 |
+| **Nature** | [One-step azetidine synthesis by C(sp3)-H amination of free amines](https://doi.org/10.1038/s41586-026-11516-1) | 2026-12-08 |
 | **Science** | [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) | 2026-12-03 |
 | **Cell** | [Engineered T cells extensively populate the healthy brain via calibrated signaling](https://doi.org/10.1016/j.cell.2026.11.019) | 2026-12-07 |
-| **The New England Journal of Medicine** | [Bring Back the Storytellers](https://doi.org/10.1056/nejmp2610481) | 2026-12-05 |
+| **The New England Journal of Medicine** | [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) | 2026-12-09 |
 | **The Lancet** | [Pathway to harm: health effects of third-country removals](https://doi.org/10.1016/s0140-6736(26)02404-9) | 2026-12-07 |
-| **Nature Medicine** | [Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial](https://doi.org/10.1038/s41591-026-04763-2) | 2026-12-07 |
-| **PNAS** | [People integrate physical simulation in social perception: A computational model](https://doi.org/10.1073/pnas.2538058123) | 2026-12-07 |
+| **Nature Medicine** | [Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial](https://doi.org/10.1038/s41591-026-04804-w) | 2026-12-09 |
+| **PNAS** | [Structure-informed evolutionary analysis of the meiotic recombination machinery](https://doi.org/10.1073/pnas.2536189123) | 2026-12-08 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

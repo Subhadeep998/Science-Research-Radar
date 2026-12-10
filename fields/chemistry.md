@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-09
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [Collective ordering regulates escape in confined active systems](https://arxiv.org/abs/2612.13672v1) | Ludivine Sanchez Arias et al. |
-| 2026-12-08 | [Spontaneous Lipid Vesicle Formation Inside a Droplet Through an Evaporation-Hydration Cycle](https://arxiv.org/abs/2612.13576v1) | Robab Jahangir et al. |
-| 2026-12-08 | [Anti-synchronization in self-assembling Brownian oscillators](https://arxiv.org/abs/2612.13522v1) | Tim E. Veenstra et al. |
-| 2026-12-08 | [Controlling fiber network structure and dynamics with active fluid](https://arxiv.org/abs/2612.13482v1) | Sattvic Ray et al. |
-| 2026-12-08 | [Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry](https://arxiv.org/abs/2612.13461v1) | Rixin Zhao et al. |
-| 2026-12-08 | [Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation](https://arxiv.org/abs/2612.13434v1) | Kouhei Nakaji et al. |
-| 2026-12-08 | [Tortuosity scaling in graphite electrodes predicted by a combined FEM and EIS workflow](https://arxiv.org/abs/2612.13408v1) | Pierrick Guichard et al. |
-| 2026-12-08 | [Molecules as Coulomb problems: all-particle neural quantum Monte Carlo](https://arxiv.org/abs/2612.13348v1) | Corey Adams et al. |
-| 2026-12-08 | [cp2k-rs: Easy, idiomatic Rust and Python access to CP2K and its electronic-structure quantities](https://arxiv.org/abs/2612.13326v1) | Nils Holle et al. |
-| 2026-12-08 | [Classification of collision events in atomic gases: A microscopic view of gas-phase Xe and its nuclear spin interactions](https://arxiv.org/abs/2612.13305v1) | Perttu Hilla et al. |
-| 2026-12-08 | [Quantum number based machine learning of observables](https://arxiv.org/abs/2612.13271v1) | Thomas Schnake et al. |
-| 2026-12-08 | [A Nonperturbative Renormalization Group approach to crystalline membranes under stress](https://arxiv.org/abs/2612.13238v1) | O. Coquand et al. |
+| 2026-12-09 | [MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems](https://arxiv.org/abs/2612.15435v1) | Henrik Stooß et al. |
+| 2026-12-09 | [Detonation Modeling of High-Energy Materials: Integration of Experimental Data, Quantum-Chemical Calculations, and Neural Networks](https://arxiv.org/abs/2612.15312v1) | Ouyang Dihua et al. |
+| 2026-12-09 | [Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials](https://arxiv.org/abs/2612.15193v1) | Aditya Karande et al. |
+| 2026-12-09 | [MEC-FIRES: Shape-Adaptive QM/MM Boundaries from Minimum-Volume Enclosing Convex Surfaces](https://arxiv.org/abs/2612.15188v1) | Anoop Ajaya Kumar Nair et al. |
+| 2026-12-09 | [Exact non-Gaussian charge fluctuations of confined electrolytes](https://arxiv.org/abs/2612.15154v1) | Pierre Illien et al. |
+| 2026-12-09 | [Minimizing Entropy Production at Fixed Transport Current via Force Geometry](https://arxiv.org/abs/2612.15089v1) | Erez Aghion et al. |
+| 2026-12-09 | [Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation](https://arxiv.org/abs/2612.15071v1) | Julia Santana-Andreo et al. |
+| 2026-12-09 | [Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes](https://arxiv.org/abs/2612.15054v1) | Antonia Gerstenberg et al. |
+| 2026-12-09 | [Electrolyte-mediated interaction between charged surfaces at constant electrolyte chemical potential: Effects of surface dielectric constant and reservoir salt concentration](https://arxiv.org/abs/2612.14999v1) | Alexandre P. dos Santos et al. |
+| 2026-12-09 | [Field-driven structure formation in colloidal polymers of magnetic nanoparticles](https://arxiv.org/abs/2612.14998v1) | Deniz Mostarac et al. |
+| 2026-12-09 | [Modified Poisson-Boltzmann theory for electrolytes confined between planar conductors](https://arxiv.org/abs/2612.14984v1) | Alexandre P. dos Santos et al. |
+| 2026-12-09 | [Molecules in Neutron-Star Magnetic Fields from a Magnetic Green's Function in Multiresolution Analysis](https://arxiv.org/abs/2612.14894v1) | Armen Harutyunyan et al. |

@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-09
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-08 | [Radial chevrons in the Milky Way: not driven by mergers or bar resonance alone](https://arxiv.org/abs/2612.13698v1) | Hai Zhu et al. |
-| 2026-12-08 | [Linear Perturbation Theory for Cosmological First-Order Phase Transitions](https://arxiv.org/abs/2612.13696v1) | Yann Gouttenoire et al. |
-| 2026-12-08 | [Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions](https://arxiv.org/abs/2612.13695v1) | Yann Gouttenoire et al. |
-| 2026-12-08 | [Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA](https://arxiv.org/abs/2612.13688v1) | Sylvain Marsat |
-| 2026-12-08 | [DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs](https://arxiv.org/abs/2612.13687v1) | Adrian E. Bayer et al. |
-| 2026-12-08 | [Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions](https://arxiv.org/abs/2612.13680v1) | Andrés del Pino et al. |
-| 2026-12-08 | [One Event, Many Interpretations: Dark Matter Scenarios for the LZ High Energy Nuclear Recoil](https://arxiv.org/abs/2612.13677v1) | Ayan Chattaraj et al. |
-| 2026-12-08 | [Discovery of nine OB + BH binaries in Gaia DR4](https://arxiv.org/abs/2612.13669v1) | S. Janssens et al. |
-| 2026-12-08 | [Ages and metallicities of Globular Clusters in NGC 4258 using GTC/OSIRIS spectra](https://arxiv.org/abs/2612.13661v1) | Luis Lomelí-Núñez et al. |
-| 2026-12-08 | [A model-independent likelihood for the DES 3x2pt analysis](https://arxiv.org/abs/2612.13654v1) | Marco Raveri et al. |
-| 2026-12-08 | [On the prospect of identifying primordial black hole mergers in cosmic voids](https://arxiv.org/abs/2612.13648v1) | Titouan Lazeyras et al. |
-| 2026-12-08 | [High-Z: A Three-Octave Spectrometer for Global 21-cm Measurements at Meter Wavelengths](https://arxiv.org/abs/2612.13643v1) | Joy Zhou et al. |
+| 2026-12-09 | [An Excess of Gaia Giant Planets in Systems of Small Inner Planets](https://arxiv.org/abs/2612.15481v1) | Caleb Lammers et al. |
+| 2026-12-09 | [Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin](https://arxiv.org/abs/2612.15473v1) | Robert Reischke |
+| 2026-12-09 | [Optical spectropolarimetry of two $γ$-ray-emitting narrow-line Seyfert 1 galaxies: A probe of broad-line region geometry](https://arxiv.org/abs/2612.15471v1) | Bhoomika Rajput et al. |
+| 2026-12-09 | [Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping](https://arxiv.org/abs/2612.15469v1) | David Cerdeño et al. |
+| 2026-12-09 | [The environment and nature of MWC 656 in Gaia DR4](https://arxiv.org/abs/2612.15447v1) | P. Gandhi et al. |
+| 2026-12-09 | [Intertwined Substructures and Hub-Filament Systems Associated with Star Formation in the Massive Filament G351.77$-$0.53](https://arxiv.org/abs/2612.15442v1) | A. K. Maity et al. |
+| 2026-12-09 | [Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream](https://arxiv.org/abs/2612.15439v1) | R. H. Wechsler et al. |
+| 2026-12-09 | [On the Stability of Oscillons in the Presence of Direct Couplings](https://arxiv.org/abs/2612.15438v1) | J'sun Gardner et al. |
+| 2026-12-09 | [Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing](https://arxiv.org/abs/2612.15432v1) | Despoina Farakou et al. |
+| 2026-12-09 | [Ultramassive white dwarf models for asteroseismology](https://arxiv.org/abs/2612.15407v1) | Francisco C. De Gerónimo et al. |
+| 2026-12-09 | [The Scalar Spectral Index of Standard Model Higgs Inflation](https://arxiv.org/abs/2612.15398v1) | John McDonald |
+| 2026-12-09 | [Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos](https://arxiv.org/abs/2612.15394v1) | Kamil K. Kalinowski et al. |
