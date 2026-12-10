@@ -6,18 +6,19 @@
 
 ## 📚 Peer-reviewed highlights (last 7 days)
 
-- **Nature** · [One-step azetidine synthesis by C(sp3)-H amination of free amines](https://doi.org/10.1038/s41586-026-11516-1) — _Lin YK et al._
-- **Nature** · [A universal log for medical AI](https://doi.org/10.1038/s41586-026-11510-7) — _Noori A et al._
+- **Nature** · [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) — _Menegas W et al._
+- **Nature** · [FGF induces reversible oligodendrocyte disease states and myelin damage](https://doi.org/10.1038/s41586-026-11415-5) — _Weigel MK et al._
 - **Science** · [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) — _Stock J et al._
 - **Science** · [A trove of antiviral TRIM family E3 ligases in reptiles](https://doi.org/10.1126/science.adz8341) — _Boys IN et al._
-- **Cell** · [Engineered T cells extensively populate the healthy brain via calibrated signaling](https://doi.org/10.1016/j.cell.2026.11.019) — _Xie WH et al._
-- **Cell** · [Targeting the methionine salvage pathway remodels the cardiac epigenome, rescues metabolism, and attenuates HFpEF](https://doi.org/10.1016/j.cell.2026.11.021) — _Sun Q et al._
+- **Cell** · [Cryo-EM structures of brain-derived metabotropic glutamate receptors](https://doi.org/10.1016/j.cell.2026.11.012) — _Wright NJ et al._
+- **Cell** · [Transposable element co-option drives transcription factor neofunctionalization](https://doi.org/10.1016/j.cell.2026.11.011) — _Rosspopoff O et al._
 - **The New England Journal of Medicine** · [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) — _Fan L et al._
-- **The New England Journal of Medicine** · [Bring Back the Storytellers](https://doi.org/10.1056/nejmp2610481) — _Kassirer JP et al._
-- **The Lancet** · [Pathway to harm: health effects of third-country removals](https://doi.org/10.1016/s0140-6736(26)02404-9) — _Lyons C et al._
-- **The Lancet** · [SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China](https://doi.org/10.1016/s0140-6736(26)02337-8) — _Li Z et al._
+- **The New England Journal of Medicine** · [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) — _Akter A et al._
+- **The Lancet** · [Ending violence against women: focusing on early intervention and prevention with boys and men](https://doi.org/10.1016/s0140-6736(26)02405-0) — _Flood M et al._
+- **The Lancet** · [Reforming the global health architecture for true country ownership](https://doi.org/10.1016/s0140-6736(26)02409-8) — _Merson M et al._
 - **Nature Medicine** · [Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial](https://doi.org/10.1038/s41591-026-04804-w) — _Bergamino Sirvén M et al._
-- **Nature Medicine** · [Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial](https://doi.org/10.1038/s41591-026-04763-2) — _Chen Y et al._
+- **Nature Medicine** · [A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial](https://doi.org/10.1038/s41591-026-04765-0) — _Chen H et al._
+- **Nature Biotechnology** · [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) — _Li J et al._
 - **PNAS** · [Structure-informed evolutionary analysis of the meiotic recombination machinery](https://doi.org/10.1073/pnas.2536189123) — _Arter M et al._
 - **PNAS** · [Decoding bispecific antibody developability: Design rules and predictive models from a 160-member library](https://doi.org/10.1073/pnas.2629543123) — _Ritter S et al._
 

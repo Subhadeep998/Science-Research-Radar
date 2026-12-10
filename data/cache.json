@@ -2,34 +2,52 @@
  "journals": {
   "Nature": [
    {
-    "date": "2026-12-08",
-    "title": "One-step azetidine synthesis by C(sp3)-H amination of free amines",
-    "link": "https://doi.org/10.1038/s41586-026-11516-1",
-    "who": "Lin YK et al."
+    "date": "2026-12-09",
+    "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+    "link": "https://doi.org/10.1038/s41586-026-11397-4",
+    "who": "Menegas W et al."
    },
    {
-    "date": "2026-12-08",
-    "title": "A universal log for medical AI",
-    "link": "https://doi.org/10.1038/s41586-026-11510-7",
-    "who": "Noori A et al."
+    "date": "2026-12-09",
+    "title": "FGF induces reversible oligodendrocyte disease states and myelin damage",
+    "link": "https://doi.org/10.1038/s41586-026-11415-5",
+    "who": "Weigel MK et al."
    },
    {
-    "date": "2026-12-07",
-    "title": "Modular, portable, high-end microscopy inside and outside the lab",
-    "link": "https://doi.org/10.1038/s41586-026-11504-5",
-    "who": "Weber M et al."
+    "date": "2026-12-09",
+    "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+    "link": "https://doi.org/10.1038/s41586-026-11131-0",
+    "who": "Zhu J et al."
    },
    {
-    "date": "2026-12-07",
-    "title": "Photochemical deconstruction of alkenes into alkylating reagents",
-    "link": "https://doi.org/10.1038/s41586-026-11502-7",
-    "who": "Luo X et al."
+    "date": "2026-12-09",
+    "title": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
+    "link": "https://doi.org/10.1038/s41586-026-11408-4",
+    "who": "Liu L et al."
    },
    {
-    "date": "2026-12-03",
-    "title": "Photochemical isomerization of alkyl pyridines",
-    "link": "https://doi.org/10.1038/s41586-026-11500-9",
-    "who": "Regli CC et al."
+    "date": "2026-12-09",
+    "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
+    "link": "https://doi.org/10.1038/s41586-026-11364-z",
+    "who": "Wang T et al."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+    "link": "https://doi.org/10.1038/s41586-026-11407-5",
+    "who": "Spisak N et al."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity",
+    "link": "https://doi.org/10.1038/s41586-026-11404-8",
+    "who": "Jiang A et al."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "The contribution of animal pollinators to world crops",
+    "link": "https://doi.org/10.1038/s41586-026-11389-4",
+    "who": "Obregon D et al."
    }
   ],
   "Science": [
@@ -84,6 +102,18 @@
   ],
   "Cell": [
    {
+    "date": "2026-12-09",
+    "title": "Cryo-EM structures of brain-derived metabotropic glutamate receptors",
+    "link": "https://doi.org/10.1016/j.cell.2026.11.012",
+    "who": "Wright NJ et al."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Transposable element co-option drives transcription factor neofunctionalization",
+    "link": "https://doi.org/10.1016/j.cell.2026.11.011",
+    "who": "Rosspopoff O et al."
+   },
+   {
     "date": "2026-12-07",
     "title": "Engineered T cells extensively populate the healthy brain via calibrated signaling",
     "link": "https://doi.org/10.1016/j.cell.2026.11.019",
@@ -128,6 +158,12 @@
     "who": "Fan L et al."
    },
    {
+    "date": "2026-12-09",
+    "title": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera",
+    "link": "https://doi.org/10.1056/nejmoa2600885",
+    "who": "Akter A et al."
+   },
+   {
     "date": "2026-12-05",
     "title": "Bring Back the Storytellers",
     "link": "https://doi.org/10.1056/nejmp2610481",
@@ -153,6 +189,18 @@
    }
   ],
   "The Lancet": [
+   {
+    "date": "2026-12-09",
+    "title": "Ending violence against women: focusing on early intervention and prevention with boys and men",
+    "link": "https://doi.org/10.1016/s0140-6736(26)02405-0",
+    "who": "Flood M et al."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Reforming the global health architecture for true country ownership",
+    "link": "https://doi.org/10.1016/s0140-6736(26)02409-8",
+    "who": "Merson M et al."
+   },
    {
     "date": "2026-12-07",
     "title": "Pathway to harm: health effects of third-country removals",
@@ -188,18 +236,6 @@
     "title": "Nature and health at the midpoint of the Global Biodiversity Framework",
     "link": "https://doi.org/10.1016/s0140-6736(26)02408-6",
     "who": "Willetts L et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial",
-    "link": "https://doi.org/10.1016/s0140-6736(26)01764-2",
-    "who": "Peyton PJ et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Oxytocin for induction of labour: when more is not better",
-    "link": "https://doi.org/10.1016/s0140-6736(26)02366-4",
-    "who": "Patabendige M et al."
    }
   ],
   "Nature Medicine": [
@@ -208,6 +244,12 @@
     "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial",
     "link": "https://doi.org/10.1038/s41591-026-04804-w",
     "who": "Bergamino Sirvén M et al."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+    "link": "https://doi.org/10.1038/s41591-026-04765-0",
+    "who": "Chen H et al."
    },
    {
     "date": "2026-12-07",
@@ -244,15 +286,16 @@
     "title": "Is medicine ready for agentic AI?",
     "link": "https://doi.org/10.1038/s41591-026-04795-8",
     "who": "Adam D."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment",
-    "link": "https://doi.org/10.1038/s41591-026-04764-1",
-    "who": "Indriani C et al."
    }
   ],
-  "Nature Biotechnology": [],
+  "Nature Biotechnology": [
+   {
+    "date": "2026-12-08",
+    "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+    "link": "https://doi.org/10.1038/s41587-026-03367-y",
+    "who": "Li J et al."
+   }
+  ],
   "PNAS": [
    {
     "date": "2026-12-08",
