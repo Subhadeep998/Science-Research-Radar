@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-11
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-09 | [An Excess of Gaia Giant Planets in Systems of Small Inner Planets](https://arxiv.org/abs/2612.15481v1) | Caleb Lammers et al. |
-| 2026-12-09 | [Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin](https://arxiv.org/abs/2612.15473v1) | Robert Reischke |
-| 2026-12-09 | [Optical spectropolarimetry of two $γ$-ray-emitting narrow-line Seyfert 1 galaxies: A probe of broad-line region geometry](https://arxiv.org/abs/2612.15471v1) | Bhoomika Rajput et al. |
-| 2026-12-09 | [Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping](https://arxiv.org/abs/2612.15469v1) | David Cerdeño et al. |
-| 2026-12-09 | [The environment and nature of MWC 656 in Gaia DR4](https://arxiv.org/abs/2612.15447v1) | P. Gandhi et al. |
-| 2026-12-09 | [Intertwined Substructures and Hub-Filament Systems Associated with Star Formation in the Massive Filament G351.77$-$0.53](https://arxiv.org/abs/2612.15442v1) | A. K. Maity et al. |
-| 2026-12-09 | [Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream](https://arxiv.org/abs/2612.15439v1) | R. H. Wechsler et al. |
-| 2026-12-09 | [On the Stability of Oscillons in the Presence of Direct Couplings](https://arxiv.org/abs/2612.15438v1) | J'sun Gardner et al. |
-| 2026-12-09 | [Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing](https://arxiv.org/abs/2612.15432v1) | Despoina Farakou et al. |
-| 2026-12-09 | [Ultramassive white dwarf models for asteroseismology](https://arxiv.org/abs/2612.15407v1) | Francisco C. De Gerónimo et al. |
-| 2026-12-09 | [The Scalar Spectral Index of Standard Model Higgs Inflation](https://arxiv.org/abs/2612.15398v1) | John McDonald |
-| 2026-12-09 | [Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos](https://arxiv.org/abs/2612.15394v1) | Kamil K. Kalinowski et al. |
+| 2026-12-10 | [How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks](https://arxiv.org/abs/2612.17332v1) | Ramadilen Moodelly et al. |
+| 2026-12-10 | [Cosmic Magnetogenesis from Population III.1 Flash Induction](https://arxiv.org/abs/2612.17327v1) | Jorie McDermott et al. |
+| 2026-12-10 | [Priming black hole perturbations for the strong field](https://arxiv.org/abs/2612.17318v1) | Julio Parra-Martinez et al. |
+| 2026-12-10 | [Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity](https://arxiv.org/abs/2612.17311v1) | Rachael C. Amaro et al. |
+| 2026-12-10 | [Data-driven Ionization-only Background Modeling and Mitigation in XENONnT](https://arxiv.org/abs/2612.17304v1) | E. Aprile et al. |
+| 2026-12-10 | [Novel constraints on dark-matter decays using COMAP line intensity mapping](https://arxiv.org/abs/2612.17302v1) | Delaney A. Dunne et al. |
+| 2026-12-10 | [Optimal Estimator for the Trispectrum Amplitude Given a Model in the Isotropic Basis](https://arxiv.org/abs/2612.17301v1) | William Ortolá Leonard et al. |
+| 2026-12-10 | [Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions](https://arxiv.org/abs/2612.17300v1) | Risa H. Wechsler |
+| 2026-12-10 | [The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections](https://arxiv.org/abs/2612.17295v1) | J. Stadler et al. |
+| 2026-12-10 | [Delayed soliton formation in fuzzy dark matter](https://arxiv.org/abs/2612.17281v1) | Wei-Ming Qin et al. |
+| 2026-12-10 | [Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty](https://arxiv.org/abs/2612.17280v1) | Diego Rios et al. |
+| 2026-12-10 | [Phase-Space Shells from the Milky Way's Last Major Merger](https://arxiv.org/abs/2612.17249v1) | Jacob Nibauer et al. |

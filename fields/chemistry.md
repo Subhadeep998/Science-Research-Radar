@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-11
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-09 | [MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems](https://arxiv.org/abs/2612.15435v1) | Henrik Stooß et al. |
-| 2026-12-09 | [Detonation Modeling of High-Energy Materials: Integration of Experimental Data, Quantum-Chemical Calculations, and Neural Networks](https://arxiv.org/abs/2612.15312v1) | Ouyang Dihua et al. |
-| 2026-12-09 | [Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials](https://arxiv.org/abs/2612.15193v1) | Aditya Karande et al. |
-| 2026-12-09 | [MEC-FIRES: Shape-Adaptive QM/MM Boundaries from Minimum-Volume Enclosing Convex Surfaces](https://arxiv.org/abs/2612.15188v1) | Anoop Ajaya Kumar Nair et al. |
-| 2026-12-09 | [Exact non-Gaussian charge fluctuations of confined electrolytes](https://arxiv.org/abs/2612.15154v1) | Pierre Illien et al. |
-| 2026-12-09 | [Minimizing Entropy Production at Fixed Transport Current via Force Geometry](https://arxiv.org/abs/2612.15089v1) | Erez Aghion et al. |
-| 2026-12-09 | [Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation](https://arxiv.org/abs/2612.15071v1) | Julia Santana-Andreo et al. |
-| 2026-12-09 | [Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes](https://arxiv.org/abs/2612.15054v1) | Antonia Gerstenberg et al. |
-| 2026-12-09 | [Electrolyte-mediated interaction between charged surfaces at constant electrolyte chemical potential: Effects of surface dielectric constant and reservoir salt concentration](https://arxiv.org/abs/2612.14999v1) | Alexandre P. dos Santos et al. |
-| 2026-12-09 | [Field-driven structure formation in colloidal polymers of magnetic nanoparticles](https://arxiv.org/abs/2612.14998v1) | Deniz Mostarac et al. |
-| 2026-12-09 | [Modified Poisson-Boltzmann theory for electrolytes confined between planar conductors](https://arxiv.org/abs/2612.14984v1) | Alexandre P. dos Santos et al. |
-| 2026-12-09 | [Molecules in Neutron-Star Magnetic Fields from a Magnetic Green's Function in Multiresolution Analysis](https://arxiv.org/abs/2612.14894v1) | Armen Harutyunyan et al. |
+| 2026-12-10 | [Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](https://arxiv.org/abs/2612.17340v1) | Alejandro J. Garza et al. |
+| 2026-12-10 | [Massively Parallel Simulation of Peptide Interactions](https://arxiv.org/abs/2612.17267v1) | Charlie B. Tan et al. |
+| 2026-12-10 | [oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model](https://arxiv.org/abs/2612.17236v1) | Andrea Bonato et al. |
+| 2026-12-10 | [Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark](https://arxiv.org/abs/2612.17205v1) | Gabriel S. Gusmão et al. |
+| 2026-12-10 | [Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics](https://arxiv.org/abs/2612.17116v1) | Alexander Reinauer et al. |
+| 2026-12-10 | [Exact natural orbitals and occupations of He, H$_2$ and HeH$^+$ from Hylleraas-like wave functions](https://arxiv.org/abs/2612.17078v1) | Valerio Olevano et al. |
+| 2026-12-10 | [Origins of Circular Dichroism from Chiral Molecules to Periodic Nanostructures](https://arxiv.org/abs/2612.17005v1) | Patricia Adeoye et al. |
+| 2026-12-10 | [DECIPHER: A Modular Pipeline for Quantifiable Spectral Unmixing in Vibrational Hyperspectral Imaging](https://arxiv.org/abs/2612.16965v1) | Mark Cherepashensky et al. |
+| 2026-12-10 | [Dynamical Reciprocity Links Mechanical and Motility Responses in Ideal Active Baths](https://arxiv.org/abs/2612.16937v1) | Chul-Ung Woo et al. |
+| 2026-12-10 | [Conformational Free Energies from Within-State Fluctuations](https://arxiv.org/abs/2612.16911v1) | Eli Eydlin et al. |
+| 2026-12-10 | [The geometry of Kohn-Sham convergence: An exact Hubbard triangle case study](https://arxiv.org/abs/2612.16848v1) | Janne Nevalaita et al. |
+| 2026-12-10 | [Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery](https://arxiv.org/abs/2612.16840v1) | Borna Zandkarimi et al. |

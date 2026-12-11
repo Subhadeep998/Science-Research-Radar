@@ -29,13 +29,12 @@
 | Journal | Paper | Published |
 |:--|:--|:--|
 | **Nature** | [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) | 2026-12-09 |
-| **Science** | [Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system](https://doi.org/10.1126/science.aee8374) | 2026-12-03 |
 | **Cell** | [Cryo-EM structures of brain-derived metabotropic glutamate receptors](https://doi.org/10.1016/j.cell.2026.11.012) | 2026-12-09 |
-| **The New England Journal of Medicine** | [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) | 2026-12-09 |
+| **The New England Journal of Medicine** | [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) | 2026-12-09 |
 | **The Lancet** | [Ending violence against women: focusing on early intervention and prevention with boys and men](https://doi.org/10.1016/s0140-6736(26)02405-0) | 2026-12-09 |
-| **Nature Medicine** | [Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial](https://doi.org/10.1038/s41591-026-04804-w) | 2026-12-09 |
+| **Nature Medicine** | [A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial](https://doi.org/10.1038/s41591-026-04765-0) | 2026-12-09 |
 | **Nature Biotechnology** | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | 2026-12-08 |
-| **PNAS** | [Structure-informed evolutionary analysis of the meiotic recombination machinery](https://doi.org/10.1073/pnas.2536189123) | 2026-12-08 |
+| **PNAS** | [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module](https://doi.org/10.1073/pnas.2615019123) | 2026-12-09 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

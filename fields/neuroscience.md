@@ -1,21 +1,21 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-10
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-11
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-09 | [Individual-level across-channel loudness suppression in normal-hearing and hearing-impaired listeners: Modeling and prediction of aided consonant-in-noise identification](https://www.biorxiv.org/content/10.64898/2026.12.05.771610v1) | Shen, Y. et al. |
-| 2026-12-09 | [Basic color categories structure color memory around their focal colors](https://www.biorxiv.org/content/10.64898/2026.12.05.771553v1) | Morimoto, T. et al. |
-| 2026-12-09 | [Spec2Track: Compiling Multimodal Specifications into Deterministic Behavior-Tracking Software](https://www.biorxiv.org/content/10.64898/2026.12.06.771725v1) | Chen, J.-K. et al. |
-| 2026-12-09 | [Effects of a Simulated Scotoma on Gaze Behavior during the Exploration of a Virtual City](https://www.biorxiv.org/content/10.64898/2026.12.07.771839v1) | Andac, S. et al. |
-| 2026-12-09 | [Shared functional organization of predictive and reactive control in human dexterous manipulation](https://www.biorxiv.org/content/10.64898/2026.12.05.771563v1) | Noll, W. P. et al. |
-| 2026-12-09 | [Neural entrainment, beat and metrical processing for multisensory rhythms](https://www.biorxiv.org/content/10.64898/2026.12.06.771772v1) | Zampini, T. et al. |
-| 2026-12-09 | [Fast and Slow Routes to Meaning: Reading Speed Reconfigures Neural Dynamics of Orthographic, Lexical, and Semantic Processing](https://www.biorxiv.org/content/10.64898/2026.12.06.771776v1) | Neklyudova, A. et al. |
-| 2026-12-09 | [Functional Architecture of Microstructurally Defined Cortical Communities](https://www.biorxiv.org/content/10.64898/2026.12.07.771831v1) | Singh, S. et al. |
-| 2026-12-09 | [Grooming-entrained theta-band activity in mouse prefrontal cortex and amygdala as a sensorimotor rhythm](https://www.biorxiv.org/content/10.64898/2026.12.07.771853v1) | Park, T.-H. et al. |
-| 2026-12-09 | [Spatial mapping reveals neuron-enriched circular RNAs in the human dorsal root ganglia](https://www.biorxiv.org/content/10.64898/2026.12.06.771733v1) | Koch, M. R. et al. |
-| 2026-12-09 | [Closed-loop brain stimulation using model-guided navigation of vast search spaces](https://www.biorxiv.org/content/10.64898/2026.12.06.770894v1) | Minai, Y. et al. |
-| 2026-12-09 | [An odour-defined low-dimensional receptor space for olfactory perception](https://www.biorxiv.org/content/10.64898/2026.12.05.771605v1) | Bast, W. G. et al. |
+| 2026-12-11 | [Individual-to-individual mapping of color similarity structures: Is my "red" relationally your "red"?](https://www.biorxiv.org/content/10.64898/2026.02.13.705699v3) | Togashi, Y. et al. |
+| 2026-12-11 | [Multiple coexisting pathways to synchronization shape seizure dynamics in a mesoscale mouse brain model](https://www.biorxiv.org/content/10.64898/2026.06.08.730931v2) | Kumar, N. et al. |
+| 2026-12-11 | [Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease](https://www.biorxiv.org/content/10.64898/2026.12.02.770918v2) | Ip, C. W. et al. |
+| 2026-12-11 | [Personalized smartphone notifications bias auditory salience across processing stages](https://www.biorxiv.org/content/10.64898/2026.01.26.701556v2) | Mishra, P. et al. |
+| 2026-12-10 | [DMT and breathwork have a shared neurophenomenology](https://www.biorxiv.org/content/10.64898/2026.12.08.772223v1) | Lewis-Healey, E. et al. |
+| 2026-12-10 | [Changes in visual attention towards landmarks during navigation with simulated peripheral vision loss](https://www.biorxiv.org/content/10.64898/2026.12.08.772186v1) | Beech, S. et al. |
+| 2026-12-10 | [Neural implementation of conceptual convergence in face-to-face dialogue](https://www.biorxiv.org/content/10.64898/2026.12.09.767635v1) | Leipold, S. et al. |
+| 2026-12-10 | [Temporal gating of neurogenesis by a fetal circadian clock](https://www.biorxiv.org/content/10.64898/2026.12.09.772552v1) | Fang, L. et al. |
+| 2026-12-10 | [Reelin regulates subtype-specific dendritic remodeling and connectivity of bipolar cells in the developing mouse retina](https://www.biorxiv.org/content/10.64898/2026.12.08.772262v1) | Venkatraman, R. et al. |
+| 2026-12-10 | [A Central Serotonergic Circuit Gates Social Auditory Integration and Promotes Social Behavior](https://www.biorxiv.org/content/10.64898/2026.12.08.772331v1) | Tang, Z.-Q. et al. |
+| 2026-12-10 | [Seeing time's arrow: A cerebello-cortical network distinct from duration timing in humans](https://www.biorxiv.org/content/10.64898/2026.12.09.771980v1) | Hanyu, N. et al. |
+| 2026-12-10 | [Expanded Inhibitory Signaling Shapes Neuronal Activity in a Human Cortical Organoid Model of Down Syndrome](https://www.biorxiv.org/content/10.64898/2026.12.09.772670v1) | Kharitonova, E. K. et al. |

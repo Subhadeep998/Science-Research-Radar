@@ -1,21 +1,21 @@
 # 🧬 Genomics & Genetics
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-10
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-11
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-09 | [Single-nucleus RNA sequencing of the human umbilical vein wall reveals coordinated suppression of translational programs in gestational diabetes](https://www.biorxiv.org/content/10.64898/2026.12.05.771573v1) | Zhu, Y. et al. |
-| 2026-12-09 | [How far are we from a Drosophila telomere-to-telomere assembly?](https://www.biorxiv.org/content/10.64898/2026.12.05.771616v1) | Carvalho, A. B. et al. |
-| 2026-12-09 | [Discovering functional networks from GWAS-derived genetic interactions](https://www.biorxiv.org/content/10.64898/2026.12.05.771607v1) | Hajiaghabozorgi, M. et al. |
-| 2026-12-09 | [LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes](https://www.biorxiv.org/content/10.64898/2026.12.05.771604v1) | Yang, L.-Y. et al. |
-| 2026-12-09 | [BurstKin: a local burst-model representation for RNA velocity](https://www.biorxiv.org/content/10.64898/2026.12.05.771564v1) | Li, Q. et al. |
-| 2026-12-09 | [SPICE: A Contrastive Embedding Framework for Patch-Wise Segmentation of Growth Plate Histology](https://www.biorxiv.org/content/10.64898/2026.12.06.771734v1) | Chung, Y. et al. |
-| 2026-12-09 | [Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect](https://www.biorxiv.org/content/10.64898/2026.12.05.771571v1) | Noor, D. H. et al. |
-| 2026-12-09 | [Do protein-level feature inputs improve post-translational modification prediction?](https://www.biorxiv.org/content/10.64898/2026.12.06.770618v1) | Li, J. et al. |
-| 2026-12-09 | [FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models](https://www.biorxiv.org/content/10.64898/2026.12.06.771728v1) | Rocha-Gomes et al. |
-| 2026-12-09 | [Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context](https://www.biorxiv.org/content/10.64898/2026.12.06.771805v1) | Zhang, H. et al. |
-| 2026-12-09 | [Adding new transcripts and fusion junctions to reference annotations from nanopore direct RNA reads with Autoref](https://www.biorxiv.org/content/10.64898/2026.12.06.771656v1) | Shirokikh, N. E. et al. |
-| 2026-12-09 | [Wide-scale genetic structure, diversity, and connectivity of Asian black bears (Ursus thibetanus) across the range of the Japanese subspecies](https://www.biorxiv.org/content/10.64898/2026.12.05.766387v1) | Koido, R. et al. |
+| 2026-12-11 | [Unifying molecular and reaction representations via bond-electron pretraining with LARK](https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4) | Qiao, J. et al. |
+| 2026-12-10 | [Multi-evidence Framework for Variant-to-Function Mapping at Lipid Trait GWAS Loci](https://www.biorxiv.org/content/10.64898/2026.12.07.772039v1) | Phan, Q. V. et al. |
+| 2026-12-10 | [Somatic variants in a pig model of early autosomal dominant polycystic kidney disease](https://www.biorxiv.org/content/10.64898/2026.12.07.772099v1) | Yu, A. S. L. et al. |
+| 2026-12-10 | [Rank correlation conceals the numerical instability of gene lists reported by virtual-cell models](https://www.biorxiv.org/content/10.64898/2026.12.05.771555v2) | Lee et al. |
+| 2026-12-10 | [Near perfect identification of half sibling versus niece/nephew avuncular pairs without pedigree information or genotyped relatives](https://www.biorxiv.org/content/10.64898/2026.01.06.697070v10) | Sapin, E. et al. |
+| 2026-12-10 | [Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics](https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1) | Igwezeke, F. O. et al. |
+| 2026-12-10 | [Learnings from Knowledge-Driven Gene Selection with Large Language Models for Cancer Research](https://www.biorxiv.org/content/10.64898/2026.12.08.772165v1) | Fröhlich, M. et al. |
+| 2026-12-10 | [CHISEL: Constructing Homology-Informed Splits for Evaluation and Learning](https://www.biorxiv.org/content/10.64898/2026.12.08.772287v1) | Krishnan, K. et al. |
+| 2026-12-10 | [AlphaGenome-Predicted Cis-Regulatory Variance Is Lower in Haploinsufficient Genes](https://www.biorxiv.org/content/10.64898/2026.12.08.772254v1) | Marandi, M. et al. |
+| 2026-12-10 | [Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer](https://www.biorxiv.org/content/10.64898/2026.12.07.771916v1) | Chernyavskaya, E. et al. |
+| 2026-12-10 | [Agentic AI for Historical Data Extraction: A Paradigm Shift in Herbarium Specimen Digitization](https://www.biorxiv.org/content/10.64898/2026.12.08.772182v1) | TOCQUIN, P. et al. |
+| 2026-12-10 | [SATIVA-epang: Rapid & Accurate Phylogeny-aware Taxonomic Annotation of Molecular Sequences via EPA-ng](https://www.biorxiv.org/content/10.64898/2026.12.08.772175v1) | Gardette, A. et al. |

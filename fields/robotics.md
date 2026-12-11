@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-11
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-09 | [RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479v1) | Pang-Chi Lo et al. |
-| 2026-12-09 | [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470v1) | Xvyuan Liu et al. |
-| 2026-12-09 | [Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics](https://arxiv.org/abs/2612.15420v1) | Aurora Rossi et al. |
-| 2026-12-09 | [Extended Learning Self-Tuning Regulator: Learning What Repeats and Robust to Changes](https://arxiv.org/abs/2612.15412v1) | Homayoon Beigi |
-| 2026-12-09 | [The Learning Self-Tuning Regulator Revived and Extended for Robot Tasks That Repeat but Not Exactly](https://arxiv.org/abs/2612.15397v1) | Homayoon Beigi |
-| 2026-12-09 | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352v1) | Jiaji Deng et al. |
-| 2026-12-09 | [Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351v1) | Fan Yang et al. |
-| 2026-12-09 | [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277v1) | Hanyang Yu et al. |
-| 2026-12-09 | [Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning](https://arxiv.org/abs/2612.15255v1) | Aabhash Bhandari et al. |
-| 2026-12-09 | [A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models](https://arxiv.org/abs/2612.15254v1) | Bingxi Liu et al. |
-| 2026-12-09 | [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247v1) | Fan Yang et al. |
-| 2026-12-09 | [Atosek: Visual-Inertial Tracking of Anonymous LED Constellations with Sub-Centimeter Accuracy](https://arxiv.org/abs/2612.15245v1) | Nikita Karpuks et al. |
+| 2026-12-10 | [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](https://arxiv.org/abs/2612.17334v1) | Elvis Hsieh et al. |
+| 2026-12-10 | [DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331v1) | Clinton Enwerem et al. |
+| 2026-12-10 | [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324v1) | Jieneng Chen et al. |
+| 2026-12-10 | [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322v1) | Yulun Zhang et al. |
+| 2026-12-10 | [CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](https://arxiv.org/abs/2612.17317v1) | Gaoxiang Zhao et al. |
+| 2026-12-10 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272v1) | Apurba Bose et al. |
+| 2026-12-10 | [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206v1) | Le Liu et al. |
+| 2026-12-10 | [Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195v1) | Noam Smilovich et al. |
+| 2026-12-10 | [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172v1) | Ruiyang Si et al. |
+| 2026-12-10 | [What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy](https://arxiv.org/abs/2612.17166v1) | Y. Isabel Liu et al. |
+| 2026-12-10 | [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](https://arxiv.org/abs/2612.17163v1) | Zijian Wu et al. |
+| 2026-12-10 | [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132v1) | Kangye Ji et al. |

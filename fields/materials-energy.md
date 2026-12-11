@@ -1,21 +1,21 @@
 # 🔋 Materials & Energy
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-10
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-11
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-09 | [Immersa.jl: an auto-differentiable 2D/3D fluid-structure interaction solver](https://arxiv.org/abs/2612.15431v1) | Nick O'Brien et al. |
-| 2026-12-09 | [Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework](https://arxiv.org/abs/2612.15430v1) | Haozhou Sun et al. |
-| 2026-12-09 | [\item Line-shaped heater reduces the dimensionality of heat flow](https://arxiv.org/abs/2612.15416v1) | Simon Freund et al. |
-| 2026-12-09 | [Thermal collapse and dynamical narrowing of a Th-229 nuclear clock transition in Calcium Fluoride](https://arxiv.org/abs/2612.15403v1) | Martin Pimon et al. |
-| 2026-12-09 | [Robust Phase Retrieval via Programmable Unitary Projections](https://arxiv.org/abs/2612.15349v1) | Kevin Zelaya et al. |
-| 2026-12-09 | [Same accuracy, different physics? Model multiplicity in machine-learned structure-property relations](https://arxiv.org/abs/2612.15341v1) | Mohammed Mahshook et al. |
-| 2026-12-09 | [When Does the Plasmon-Pole Approximation Work in GW? Insights from Doped and Defective Diamond](https://arxiv.org/abs/2612.15269v1) | Matúš Kaintz et al. |
-| 2026-12-09 | [Linear Scaling computation of Wannier functions: Applications to amorphous silicon, amorphous silica and Born effective charges](https://arxiv.org/abs/2612.15205v1) | D. A. Drabold |
-| 2026-12-09 | [Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials](https://arxiv.org/abs/2612.15193v1) | Aditya Karande et al. |
-| 2026-12-09 | [Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation](https://arxiv.org/abs/2612.15071v1) | Julia Santana-Andreo et al. |
-| 2026-12-09 | [Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes](https://arxiv.org/abs/2612.15054v1) | Antonia Gerstenberg et al. |
-| 2026-12-09 | [Aluminium, slip planarity, and notch fatigue performance in Ti alloys](https://arxiv.org/abs/2612.15053v1) | Oscar J. P. Langdon et al. |
+| 2026-12-10 | [Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots](https://arxiv.org/abs/2612.17341v1) | Lille Børresen et al. |
+| 2026-12-10 | [Metallic Thermoelectrics: Scattering back to the metal age](https://arxiv.org/abs/2612.17268v1) | Andrej Pustogow et al. |
+| 2026-12-10 | [MatterGen2: Inverse design of inorganic materials with up to 100 atoms](https://arxiv.org/abs/2612.17224v1) | Daniel Zügner et al. |
+| 2026-12-10 | [Tilted-Vat Photopolymerization for High-Density Heterogeneous Lattice Architectures with Functional Integration](https://arxiv.org/abs/2612.17221v1) | Yujie Shan et al. |
+| 2026-12-10 | [Field-induced shift and broadening of the superconducting transition in strained epitaxial V/Pd bilayers](https://arxiv.org/abs/2612.17190v1) | Sven Backlund et al. |
+| 2026-12-10 | [Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling](https://arxiv.org/abs/2612.17130v1) | Geng Niu et al. |
+| 2026-12-10 | [Quasi-one-dimensional adsorbate-induced refaceting and plasmon evolution mediated by gold atomic wires on Si(775)](https://arxiv.org/abs/2612.17105v1) | Zamin Mamiyev et al. |
+| 2026-12-10 | [Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling](https://arxiv.org/abs/2612.17102v1) | George D. Tsibidis |
+| 2026-12-10 | [All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics](https://arxiv.org/abs/2612.17082v1) | Philipp Kollenz et al. |
+| 2026-12-10 | [Performance Cost of Lateral Disorder in Photovoltaic Devices](https://arxiv.org/abs/2612.17041v1) | Caden S. Kennedy et al. |
+| 2026-12-10 | [Charge and spin Hall viscosities of light-driven monolayer jacutingaite Pt$_2$HgSe$_3$: Dirac-mass resolution beyond the Hall conductivity](https://arxiv.org/abs/2612.16970v1) | Tran C. Phong et al. |
+| 2026-12-10 | [Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity](https://arxiv.org/abs/2612.16885v1) | Ke Dong et al. |

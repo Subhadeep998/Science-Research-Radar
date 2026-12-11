@@ -50,56 +50,7 @@
     "who": "Obregon D et al."
    }
   ],
-  "Science": [
-   {
-    "date": "2026-12-03",
-    "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
-    "link": "https://doi.org/10.1126/science.aee8374",
-    "who": "Stock J et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "A trove of antiviral TRIM family E3 ligases in reptiles",
-    "link": "https://doi.org/10.1126/science.adz8341",
-    "who": "Boys IN et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Practical synthesis of chetomin-type alkaloids",
-    "link": "https://doi.org/10.1126/science.aei2385",
-    "who": "Liu J et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Engineered protein circuits for cancer therapy",
-    "link": "https://doi.org/10.1126/science.ady7257",
-    "who": "Lu AC et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Did CAR T cell therapies for blood cancer teach the wrong lesson?",
-    "link": "https://doi.org/10.1126/science.aem9861",
-    "who": "Brenner MK."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Science must resist casting the public as passive",
-    "link": "https://doi.org/10.1126/science.aem2610",
-    "who": "Poupardin E et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Chiral tertiary alcohols and epoxides from asymmetric C-H activation of α-oxy amides",
-    "link": "https://doi.org/10.1126/science.aeh7574",
-    "who": "Lu P et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance",
-    "link": "https://doi.org/10.1126/science.aei0263",
-    "who": "Shimomura M et al."
-   }
-  ],
+  "Science": [],
   "Cell": [
    {
     "date": "2026-12-09",
@@ -142,26 +93,20 @@
     "title": "PSTK governs redox-sensitive forms of cell death",
     "link": "https://doi.org/10.1016/j.cell.2026.11.013",
     "who": "Mishima E et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres",
-    "link": "https://doi.org/10.1016/j.cell.2026.11.010",
-    "who": "Dong S et al."
    }
   ],
   "The New England Journal of Medicine": [
    {
     "date": "2026-12-09",
-    "title": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer",
-    "link": "https://doi.org/10.1056/nejmoa2611997",
-    "who": "Fan L et al."
-   },
-   {
-    "date": "2026-12-09",
     "title": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera",
     "link": "https://doi.org/10.1056/nejmoa2600885",
     "who": "Akter A et al."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer",
+    "link": "https://doi.org/10.1056/nejmoa2611997",
+    "who": "Fan L et al."
    },
    {
     "date": "2026-12-05",
@@ -209,47 +154,29 @@
    },
    {
     "date": "2026-12-04",
-    "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China",
-    "link": "https://doi.org/10.1016/s0140-6736(26)02337-8",
-    "who": "Li Z et al."
-   },
-   {
-    "date": "2026-12-04",
     "title": "Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer",
     "link": "https://doi.org/10.1016/s0140-6736(26)02397-4",
     "who": "Bylicki O et al."
    },
    {
-    "date": "2026-12-03",
-    "title": "High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial",
-    "link": "https://doi.org/10.1016/s0140-6736(26)02024-6",
-    "who": "Parry-Smith W et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Ketamine for prevention of chronic post-surgical pain: what we learned from the ROCKet trial",
-    "link": "https://doi.org/10.1016/s0140-6736(26)01920-3",
-    "who": "Ong MC et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Nature and health at the midpoint of the Global Biodiversity Framework",
-    "link": "https://doi.org/10.1016/s0140-6736(26)02408-6",
-    "who": "Willetts L et al."
+    "date": "2026-12-04",
+    "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China",
+    "link": "https://doi.org/10.1016/s0140-6736(26)02337-8",
+    "who": "Li Z et al."
    }
   ],
   "Nature Medicine": [
    {
     "date": "2026-12-09",
-    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial",
-    "link": "https://doi.org/10.1038/s41591-026-04804-w",
-    "who": "Bergamino Sirvén M et al."
-   },
-   {
-    "date": "2026-12-09",
     "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
     "link": "https://doi.org/10.1038/s41591-026-04765-0",
     "who": "Chen H et al."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial",
+    "link": "https://doi.org/10.1038/s41591-026-04804-w",
+    "who": "Bergamino Sirvén M et al."
    },
    {
     "date": "2026-12-07",
@@ -274,18 +201,6 @@
     "title": "Don't leave public health leaders isolated and exposed",
     "link": "https://doi.org/10.1038/s41591-026-04778-9",
     "who": "Ige O."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Wolbachia adds to the growing evidence for dengue control",
-    "link": "https://doi.org/10.1038/s41591-026-04767-y",
-    "who": "Brady OJ et al."
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Is medicine ready for agentic AI?",
-    "link": "https://doi.org/10.1038/s41591-026-04795-8",
-    "who": "Adam D."
    }
   ],
   "Nature Biotechnology": [
@@ -298,871 +213,907 @@
   ],
   "PNAS": [
    {
-    "date": "2026-12-08",
-    "title": "Structure-informed evolutionary analysis of the meiotic recombination machinery",
-    "link": "https://doi.org/10.1073/pnas.2536189123",
-    "who": "Arter M et al."
+    "date": "2026-12-09",
+    "title": "The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module",
+    "link": "https://doi.org/10.1073/pnas.2615019123",
+    "who": "Guo S et al."
    },
    {
-    "date": "2026-12-08",
-    "title": "Decoding bispecific antibody developability: Design rules and predictive models from a 160-member library",
-    "link": "https://doi.org/10.1073/pnas.2629543123",
-    "who": "Ritter S et al."
+    "date": "2026-12-09",
+    "title": "Science diplomacy games help researchers prepare for an increasingly complex world",
+    "link": "https://doi.org/10.1073/pnas.2641327123",
+    "who": "Mann A."
    },
    {
-    "date": "2026-12-08",
-    "title": "Structural and functional consequences of two Leigh syndrome mutations in respiratory complex I",
-    "link": "https://doi.org/10.1073/pnas.2628855123",
-    "who": "Wohlwend D et al."
+    "date": "2026-12-09",
+    "title": "Digital literacy alters engagement with emotionally manipulative political content on social media",
+    "link": "https://doi.org/10.1073/pnas.2618942123",
+    "who": "Pedersen KA et al."
    },
    {
-    "date": "2026-12-08",
-    "title": "Hybrid human-AI societies balance creativity and diversity",
-    "link": "https://doi.org/10.1073/pnas.2610278123",
-    "who": "Shiiku S et al."
+    "date": "2026-12-09",
+    "title": "Programmable symbiotic 3D biointerfaces for volumetric tissue interrogation",
+    "link": "https://doi.org/10.1073/pnas.2615830123",
+    "who": "Wang J et al."
    },
    {
-    "date": "2026-12-08",
-    "title": "USP8 deubiquitinates Neuroligin 2 to control inhibitory synapse stability and autism-like behavior",
-    "link": "https://doi.org/10.1073/pnas.2616319123",
-    "who": "Li Z et al."
+    "date": "2026-12-09",
+    "title": "Exact online learning of deep spatiotemporal neural networks via decoupled and scalable dependency traces",
+    "link": "https://doi.org/10.1073/pnas.2617464123",
+    "who": "Wu Y et al."
    },
    {
-    "date": "2026-12-08",
-    "title": "Sulfide is a keystone metabolite for gut immunity and oral immunization",
-    "link": "https://doi.org/10.1073/pnas.2624745123",
-    "who": "Band VI et al."
+    "date": "2026-12-09",
+    "title": "A conserved type III effector protein modulates pathogen-associated organ abscission in apple and Arabidopsis",
+    "link": "https://doi.org/10.1073/pnas.2614794123",
+    "who": "Yuan X et al."
    },
    {
-    "date": "2026-12-08",
-    "title": "PRISM: A conserved transcription factor module diversifies plant phytoalexin metabolism",
-    "link": "https://doi.org/10.1073/pnas.2609981123",
-    "who": "Monsalvo I et al."
+    "date": "2026-12-09",
+    "title": "A plant virus-derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice",
+    "link": "https://doi.org/10.1073/pnas.2632785123",
+    "who": "Fan Y et al."
    },
    {
-    "date": "2026-12-08",
-    "title": "Giant magnetocaloric effect in a high-spin Shastry-Sutherland dipolar magnet",
-    "link": "https://doi.org/10.1073/pnas.2603196123",
-    "who": "Gong J et al."
+    "date": "2026-12-09",
+    "title": "Diet-induced MASH liver fibrosis promoted by EphB2 can be targeted by a small-molecule tetramerization inhibitor",
+    "link": "https://doi.org/10.1073/pnas.2608076123",
+    "who": "Kamdem SD et al."
    }
   ]
  },
  "fields": {
   "ai-computing": [
    {
-    "date": "2026-12-09",
-    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-    "link": "https://arxiv.org/abs/2612.15491v1",
-    "who": "Yunjae Won et al."
+    "date": "2026-12-10",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "link": "https://arxiv.org/abs/2612.17347v1",
+    "who": "Kartik Narayan et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "On the science of autonomous research and discovery I",
-    "link": "https://arxiv.org/abs/2612.15488v1",
-    "who": "Tianze Jiang et al."
+    "date": "2026-12-10",
+    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "link": "https://arxiv.org/abs/2612.17344v1",
+    "who": "Md Haider Zama et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-    "link": "https://arxiv.org/abs/2612.15487v1",
-    "who": "Congrong Xu et al."
+    "date": "2026-12-10",
+    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "link": "https://arxiv.org/abs/2612.17340v1",
+    "who": "Alejandro J. Garza et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
-    "link": "https://arxiv.org/abs/2612.15475v1",
-    "who": "Nidhal Jegham et al."
+    "date": "2026-12-10",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "link": "https://arxiv.org/abs/2612.17336v1",
+    "who": "Cheng-De Fan et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-    "link": "https://arxiv.org/abs/2612.15470v1",
-    "who": "Xvyuan Liu et al."
+    "date": "2026-12-10",
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "link": "https://arxiv.org/abs/2612.17333v1",
+    "who": "Jiacheng Zhu et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-    "link": "https://arxiv.org/abs/2612.15467v1",
-    "who": "Yongjun He et al."
+    "date": "2026-12-10",
+    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+    "link": "https://arxiv.org/abs/2612.17326v1",
+    "who": "Nataliya Kosmyna et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-    "link": "https://arxiv.org/abs/2612.15466v1",
-    "who": "Hongzhou Lin et al."
+    "date": "2026-12-10",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "link": "https://arxiv.org/abs/2612.17324v1",
+    "who": "Jieneng Chen et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
-    "link": "https://arxiv.org/abs/2612.15449v1",
-    "who": "Md Mizanur Rahaman Nayan et al."
+    "date": "2026-12-10",
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "link": "https://arxiv.org/abs/2612.17322v1",
+    "who": "Yulun Zhang et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
-    "link": "https://arxiv.org/abs/2612.15448v1",
-    "who": "Weibo Gao et al."
+    "date": "2026-12-10",
+    "title": "A reliable AI-powered Kaplan-Meier estimator",
+    "link": "https://arxiv.org/abs/2612.17321v1",
+    "who": "Rebecca Farina et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-    "link": "https://arxiv.org/abs/2612.15445v1",
-    "who": "Yuxiao Qu et al."
+    "date": "2026-12-10",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "link": "https://arxiv.org/abs/2612.17319v1",
+    "who": "Tommaso Green et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Can Language Models Learn from Failures Alone at Test Time?",
-    "link": "https://arxiv.org/abs/2612.15433v1",
-    "who": "Songtao Wang et al."
+    "date": "2026-12-10",
+    "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+    "link": "https://arxiv.org/abs/2612.17314v1",
+    "who": "Axel Huebl et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
-    "link": "https://arxiv.org/abs/2612.15428v1",
-    "who": "Yong-Hyun Park et al."
+    "date": "2026-12-10",
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "link": "https://arxiv.org/abs/2612.17312v1",
+    "who": "Soham Lahiri et al."
    }
   ],
   "robotics": [
    {
-    "date": "2026-12-09",
-    "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
-    "link": "https://arxiv.org/abs/2612.15479v1",
-    "who": "Pang-Chi Lo et al."
+    "date": "2026-12-10",
+    "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+    "link": "https://arxiv.org/abs/2612.17334v1",
+    "who": "Elvis Hsieh et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-    "link": "https://arxiv.org/abs/2612.15470v1",
-    "who": "Xvyuan Liu et al."
+    "date": "2026-12-10",
+    "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+    "link": "https://arxiv.org/abs/2612.17331v1",
+    "who": "Clinton Enwerem et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
-    "link": "https://arxiv.org/abs/2612.15420v1",
-    "who": "Aurora Rossi et al."
+    "date": "2026-12-10",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "link": "https://arxiv.org/abs/2612.17324v1",
+    "who": "Jieneng Chen et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Extended Learning Self-Tuning Regulator: Learning What Repeats and Robust to Changes",
-    "link": "https://arxiv.org/abs/2612.15412v1",
-    "who": "Homayoon Beigi"
+    "date": "2026-12-10",
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "link": "https://arxiv.org/abs/2612.17322v1",
+    "who": "Yulun Zhang et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The Learning Self-Tuning Regulator Revived and Extended for Robot Tasks That Repeat but Not Exactly",
-    "link": "https://arxiv.org/abs/2612.15397v1",
-    "who": "Homayoon Beigi"
+    "date": "2026-12-10",
+    "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+    "link": "https://arxiv.org/abs/2612.17317v1",
+    "who": "Gaoxiang Zhao et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
-    "link": "https://arxiv.org/abs/2612.15352v1",
-    "who": "Jiaji Deng et al."
+    "date": "2026-12-10",
+    "title": "FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong",
+    "link": "https://arxiv.org/abs/2612.17272v1",
+    "who": "Apurba Bose et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Efficient Real-World RL Post-Training in OOD Environments",
-    "link": "https://arxiv.org/abs/2612.15351v1",
-    "who": "Fan Yang et al."
+    "date": "2026-12-10",
+    "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+    "link": "https://arxiv.org/abs/2612.17206v1",
+    "who": "Le Liu et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-    "link": "https://arxiv.org/abs/2612.15277v1",
-    "who": "Hanyang Yu et al."
+    "date": "2026-12-10",
+    "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+    "link": "https://arxiv.org/abs/2612.17195v1",
+    "who": "Noam Smilovich et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning",
-    "link": "https://arxiv.org/abs/2612.15255v1",
-    "who": "Aabhash Bhandari et al."
+    "date": "2026-12-10",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "link": "https://arxiv.org/abs/2612.17172v1",
+    "who": "Ruiyang Si et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
-    "link": "https://arxiv.org/abs/2612.15254v1",
-    "who": "Bingxi Liu et al."
+    "date": "2026-12-10",
+    "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
+    "link": "https://arxiv.org/abs/2612.17166v1",
+    "who": "Y. Isabel Liu et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
-    "link": "https://arxiv.org/abs/2612.15247v1",
-    "who": "Fan Yang et al."
+    "date": "2026-12-10",
+    "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+    "link": "https://arxiv.org/abs/2612.17163v1",
+    "who": "Zijian Wu et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Atosek: Visual-Inertial Tracking of Anonymous LED Constellations with Sub-Centimeter Accuracy",
-    "link": "https://arxiv.org/abs/2612.15245v1",
-    "who": "Nikita Karpuks et al."
+    "date": "2026-12-10",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "link": "https://arxiv.org/abs/2612.17132v1",
+    "who": "Kangye Ji et al."
    }
   ],
   "physics": [
    {
-    "date": "2026-12-09",
-    "title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
-    "link": "https://arxiv.org/abs/2612.15478v1",
-    "who": "Pablo Figueroa et al."
+    "date": "2026-12-10",
+    "title": "Instantons in Two-dimensional Yang-Mills from D1-Branes in Dual String Theory",
+    "link": "https://arxiv.org/abs/2612.17330v1",
+    "who": "Pronobesh Maity"
    },
    {
-    "date": "2026-12-09",
-    "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
-    "link": "https://arxiv.org/abs/2612.15469v1",
-    "who": "David Cerdeño et al."
+    "date": "2026-12-10",
+    "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+    "link": "https://arxiv.org/abs/2612.17328v1",
+    "who": "Ana Đorđević et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Horizon Branches, Geometry, and Thermodynamics of GEVAG-Kerr Black Holes",
-    "link": "https://arxiv.org/abs/2612.15440v1",
-    "who": "Qiao Qin et al."
+    "date": "2026-12-10",
+    "title": "Priming black hole perturbations for the strong field",
+    "link": "https://arxiv.org/abs/2612.17318v1",
+    "who": "Julio Parra-Martinez et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Hyperons, trapped neutrinos and the fate of quark cores in isentropic proto-neutron stars",
-    "link": "https://arxiv.org/abs/2612.15414v1",
-    "who": "J. P. Carlomagno et al."
+    "date": "2026-12-10",
+    "title": "Dimension-Seven Two-Quark Contributions to Inclusive Nonleptonic \\(b\\)-Hadron Decays",
+    "link": "https://arxiv.org/abs/2612.17310v1",
+    "who": "Martin Lang et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "M2-brane $S^3/\\mathbb Z_k$ instantons in mass deformed ABJM",
-    "link": "https://arxiv.org/abs/2612.15410v1",
-    "who": "Zihan Wang"
+    "date": "2026-12-10",
+    "title": "Tachyonic Criticality and Exact Stability Thresholds of Einasto Dark Matter Black Holes",
+    "link": "https://arxiv.org/abs/2612.17308v1",
+    "who": "Erdem Sucu et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Screened massive expansion of Yang-Mills theory in first-order form",
-    "link": "https://arxiv.org/abs/2612.15406v1",
-    "who": "S. Martins-Filho et al."
+    "date": "2026-12-10",
+    "title": "Novel constraints on dark-matter decays using COMAP line intensity mapping",
+    "link": "https://arxiv.org/abs/2612.17302v1",
+    "who": "Delaney A. Dunne et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The Scalar Spectral Index of Standard Model Higgs Inflation",
-    "link": "https://arxiv.org/abs/2612.15398v1",
-    "who": "John McDonald"
+    "date": "2026-12-10",
+    "title": "Shifting small-$x$ Wilson lines to target rapidity",
+    "link": "https://arxiv.org/abs/2612.17298v1",
+    "who": "Zhong-Bo Kang et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The signature of the crossing matrix controls the chaos-integrability transition in multi-species double-scaled SYK",
-    "link": "https://arxiv.org/abs/2612.15385v1",
-    "who": "Hao Dai et al."
+    "date": "2026-12-10",
+    "title": "Delayed soliton formation in fuzzy dark matter",
+    "link": "https://arxiv.org/abs/2612.17281v1",
+    "who": "Wei-Ming Qin et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The C-parameter in $e^+e^-$ at N$^4$LL+$O(α_s^3)$",
-    "link": "https://arxiv.org/abs/2612.15376v1",
-    "who": "Samuel Abreu et al."
+    "date": "2026-12-10",
+    "title": "Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty",
+    "link": "https://arxiv.org/abs/2612.17280v1",
+    "who": "Diego Rios et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "On the Null-Cone Description of Gravity with Matter in Higher Dimensions",
-    "link": "https://arxiv.org/abs/2612.15375v1",
-    "who": "Dmitry S. Ageev"
+    "date": "2026-12-10",
+    "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
+    "link": "https://arxiv.org/abs/2612.17273v1",
+    "who": "Paulo F. Bedaque et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "$J^P = 2^{+}$ light hybrid meson from QCD Laplace sum rules at NLO",
-    "link": "https://arxiv.org/abs/2612.15366v1",
-    "who": "J. Ho et al."
+    "date": "2026-12-10",
+    "title": "Three tests for physically admissible nonlinear electromagnetic sources to the Einstein equations",
+    "link": "https://arxiv.org/abs/2612.17269v1",
+    "who": "Alfonso S. Acevedo et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Automatic Differentiation for Black Hole Spectroscopy",
-    "link": "https://arxiv.org/abs/2612.15361v1",
-    "who": "D. N. Garzon et al."
+    "date": "2026-12-10",
+    "title": "The Tropical Subtraction Scheme",
+    "link": "https://arxiv.org/abs/2612.17265v1",
+    "who": "Giulio Salvatori"
    }
   ],
   "quantum": [
    {
-    "date": "2026-12-09",
-    "title": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
-    "link": "https://arxiv.org/abs/2612.15480v1",
-    "who": "Debopriyo Ghosh et al."
+    "date": "2026-12-10",
+    "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+    "link": "https://arxiv.org/abs/2612.17341v1",
+    "who": "Lille Børresen et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
-    "link": "https://arxiv.org/abs/2612.15457v1",
-    "who": "Adrià Delhom et al."
+    "date": "2026-12-10",
+    "title": "Quantum dynamics of repeated Gutzwiller projection",
+    "link": "https://arxiv.org/abs/2612.17337v1",
+    "who": "Rui Wang et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Chiral tuning of the Tavis-Cummings model to protect geometric phases against dissipation",
-    "link": "https://arxiv.org/abs/2612.15454v1",
-    "who": "Ali Martin Zynda et al."
+    "date": "2026-12-10",
+    "title": "An efficient quantum Fourier transform over the symmetric group",
+    "link": "https://arxiv.org/abs/2612.17325v1",
+    "who": "Joel Rajakumar et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Unconditional quantum advantage at the Razborov-Smolensky frontier",
-    "link": "https://arxiv.org/abs/2612.15452v1",
-    "who": "Libor Caha et al."
+    "date": "2026-12-10",
+    "title": "Optimal Verification of Graph States with Minimal Measurement Settings",
+    "link": "https://arxiv.org/abs/2612.17315v1",
+    "who": "Chaoxu Li et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Classical algorithms for quantum many-body systems in equilibrium",
-    "link": "https://arxiv.org/abs/2612.15446v1",
-    "who": "Naixu Guo et al."
+    "date": "2026-12-10",
+    "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
+    "link": "https://arxiv.org/abs/2612.17313v1",
+    "who": "Yu-Cheng Duan et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Nonlinear sources of single photons at near-visible wavelengths using small cross-section silicon nitride waveguides",
-    "link": "https://arxiv.org/abs/2612.15429v1",
-    "who": "Matteo Sanna et al."
+    "date": "2026-12-10",
+    "title": "Coherent-core simulation for quantum dynamics",
+    "link": "https://arxiv.org/abs/2612.17309v1",
+    "who": "Pablo Bermejo et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Strong photon-magnon coupling with enhanced participation ratio of spiral resonators",
-    "link": "https://arxiv.org/abs/2612.15418v1",
-    "who": "Tarang Singh et al."
+    "date": "2026-12-10",
+    "title": "Universal local decoders for confined quantum LDPC codes",
+    "link": "https://arxiv.org/abs/2612.17305v1",
+    "who": "Siddhant Midha et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Sympathetic Cooling at an Exceptional Point",
-    "link": "https://arxiv.org/abs/2612.15413v1",
-    "who": "Duanyang Wang et al."
+    "date": "2026-12-10",
+    "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+    "link": "https://arxiv.org/abs/2612.17296v1",
+    "who": "Xinru Tang et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Tight error tolerance thresholds for quantum key distribution",
-    "link": "https://arxiv.org/abs/2612.15380v1",
-    "who": "Zhenghang Shi et al."
+    "date": "2026-12-10",
+    "title": "Provably stable quantum thermal phases of matter",
+    "link": "https://arxiv.org/abs/2612.17294v1",
+    "who": "Chao Yin et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Thermalisation and vibrationally assisted electron transfer on a digital quantum computer",
-    "link": "https://arxiv.org/abs/2612.15371v1",
-    "who": "Lewis. W. Anderson et al."
+    "date": "2026-12-10",
+    "title": "Edge-mediated quantum state transfer in Su-Schrieffer-Heeger chains: Resonance, scalability, and disorder compensation",
+    "link": "https://arxiv.org/abs/2612.17290v1",
+    "who": "João V. Cordeiro et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Modeling fast three-dimensional tweezer transport of neutral atoms with Hagedorn wave packets",
-    "link": "https://arxiv.org/abs/2612.15365v1",
-    "who": "Jackson C. Turner"
+    "date": "2026-12-10",
+    "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+    "link": "https://arxiv.org/abs/2612.17286v1",
+    "who": "Arnab Bachhar et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology",
-    "link": "https://arxiv.org/abs/2612.15363v1",
-    "who": "Ahmed Shokry et al."
+    "date": "2026-12-10",
+    "title": "Coherent-core simulation of out-of-time-order correlators",
+    "link": "https://arxiv.org/abs/2612.17283v1",
+    "who": "Pablo Bermejo et al."
    }
   ],
   "astronomy-space": [
    {
-    "date": "2026-12-09",
-    "title": "An Excess of Gaia Giant Planets in Systems of Small Inner Planets",
-    "link": "https://arxiv.org/abs/2612.15481v1",
-    "who": "Caleb Lammers et al."
+    "date": "2026-12-10",
+    "title": "How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks",
+    "link": "https://arxiv.org/abs/2612.17332v1",
+    "who": "Ramadilen Moodelly et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin",
-    "link": "https://arxiv.org/abs/2612.15473v1",
-    "who": "Robert Reischke"
+    "date": "2026-12-10",
+    "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
+    "link": "https://arxiv.org/abs/2612.17327v1",
+    "who": "Jorie McDermott et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Optical spectropolarimetry of two $γ$-ray-emitting narrow-line Seyfert 1 galaxies: A probe of broad-line region geometry",
-    "link": "https://arxiv.org/abs/2612.15471v1",
-    "who": "Bhoomika Rajput et al."
+    "date": "2026-12-10",
+    "title": "Priming black hole perturbations for the strong field",
+    "link": "https://arxiv.org/abs/2612.17318v1",
+    "who": "Julio Parra-Martinez et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
-    "link": "https://arxiv.org/abs/2612.15469v1",
-    "who": "David Cerdeño et al."
+    "date": "2026-12-10",
+    "title": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity",
+    "link": "https://arxiv.org/abs/2612.17311v1",
+    "who": "Rachael C. Amaro et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The environment and nature of MWC 656 in Gaia DR4",
-    "link": "https://arxiv.org/abs/2612.15447v1",
-    "who": "P. Gandhi et al."
+    "date": "2026-12-10",
+    "title": "Data-driven Ionization-only Background Modeling and Mitigation in XENONnT",
+    "link": "https://arxiv.org/abs/2612.17304v1",
+    "who": "E. Aprile et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Intertwined Substructures and Hub-Filament Systems Associated with Star Formation in the Massive Filament G351.77$-$0.53",
-    "link": "https://arxiv.org/abs/2612.15442v1",
-    "who": "A. K. Maity et al."
+    "date": "2026-12-10",
+    "title": "Novel constraints on dark-matter decays using COMAP line intensity mapping",
+    "link": "https://arxiv.org/abs/2612.17302v1",
+    "who": "Delaney A. Dunne et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream",
-    "link": "https://arxiv.org/abs/2612.15439v1",
-    "who": "R. H. Wechsler et al."
+    "date": "2026-12-10",
+    "title": "Optimal Estimator for the Trispectrum Amplitude Given a Model in the Isotropic Basis",
+    "link": "https://arxiv.org/abs/2612.17301v1",
+    "who": "William Ortolá Leonard et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "On the Stability of Oscillons in the Presence of Direct Couplings",
-    "link": "https://arxiv.org/abs/2612.15438v1",
-    "who": "J'sun Gardner et al."
+    "date": "2026-12-10",
+    "title": "Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions",
+    "link": "https://arxiv.org/abs/2612.17300v1",
+    "who": "Risa H. Wechsler"
    },
    {
-    "date": "2026-12-09",
-    "title": "Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing",
-    "link": "https://arxiv.org/abs/2612.15432v1",
-    "who": "Despoina Farakou et al."
+    "date": "2026-12-10",
+    "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+    "link": "https://arxiv.org/abs/2612.17295v1",
+    "who": "J. Stadler et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Ultramassive white dwarf models for asteroseismology",
-    "link": "https://arxiv.org/abs/2612.15407v1",
-    "who": "Francisco C. De Gerónimo et al."
+    "date": "2026-12-10",
+    "title": "Delayed soliton formation in fuzzy dark matter",
+    "link": "https://arxiv.org/abs/2612.17281v1",
+    "who": "Wei-Ming Qin et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The Scalar Spectral Index of Standard Model Higgs Inflation",
-    "link": "https://arxiv.org/abs/2612.15398v1",
-    "who": "John McDonald"
+    "date": "2026-12-10",
+    "title": "Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty",
+    "link": "https://arxiv.org/abs/2612.17280v1",
+    "who": "Diego Rios et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos",
-    "link": "https://arxiv.org/abs/2612.15394v1",
-    "who": "Kamil K. Kalinowski et al."
+    "date": "2026-12-10",
+    "title": "Phase-Space Shells from the Milky Way's Last Major Merger",
+    "link": "https://arxiv.org/abs/2612.17249v1",
+    "who": "Jacob Nibauer et al."
    }
   ],
   "materials-energy": [
    {
-    "date": "2026-12-09",
-    "title": "Immersa.jl: an auto-differentiable 2D/3D fluid-structure interaction solver",
-    "link": "https://arxiv.org/abs/2612.15431v1",
-    "who": "Nick O'Brien et al."
+    "date": "2026-12-10",
+    "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+    "link": "https://arxiv.org/abs/2612.17341v1",
+    "who": "Lille Børresen et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
-    "link": "https://arxiv.org/abs/2612.15430v1",
-    "who": "Haozhou Sun et al."
+    "date": "2026-12-10",
+    "title": "Metallic Thermoelectrics: Scattering back to the metal age",
+    "link": "https://arxiv.org/abs/2612.17268v1",
+    "who": "Andrej Pustogow et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "\\item Line-shaped heater reduces the dimensionality of heat flow",
-    "link": "https://arxiv.org/abs/2612.15416v1",
-    "who": "Simon Freund et al."
+    "date": "2026-12-10",
+    "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+    "link": "https://arxiv.org/abs/2612.17224v1",
+    "who": "Daniel Zügner et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Thermal collapse and dynamical narrowing of a Th-229 nuclear clock transition in Calcium Fluoride",
-    "link": "https://arxiv.org/abs/2612.15403v1",
-    "who": "Martin Pimon et al."
+    "date": "2026-12-10",
+    "title": "Tilted-Vat Photopolymerization for High-Density Heterogeneous Lattice Architectures with Functional Integration",
+    "link": "https://arxiv.org/abs/2612.17221v1",
+    "who": "Yujie Shan et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Robust Phase Retrieval via Programmable Unitary Projections",
-    "link": "https://arxiv.org/abs/2612.15349v1",
-    "who": "Kevin Zelaya et al."
+    "date": "2026-12-10",
+    "title": "Field-induced shift and broadening of the superconducting transition in strained epitaxial V/Pd bilayers",
+    "link": "https://arxiv.org/abs/2612.17190v1",
+    "who": "Sven Backlund et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Same accuracy, different physics? Model multiplicity in machine-learned structure-property relations",
-    "link": "https://arxiv.org/abs/2612.15341v1",
-    "who": "Mohammed Mahshook et al."
+    "date": "2026-12-10",
+    "title": "Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling",
+    "link": "https://arxiv.org/abs/2612.17130v1",
+    "who": "Geng Niu et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "When Does the Plasmon-Pole Approximation Work in GW? Insights from Doped and Defective Diamond",
-    "link": "https://arxiv.org/abs/2612.15269v1",
-    "who": "Matúš Kaintz et al."
+    "date": "2026-12-10",
+    "title": "Quasi-one-dimensional adsorbate-induced refaceting and plasmon evolution mediated by gold atomic wires on Si(775)",
+    "link": "https://arxiv.org/abs/2612.17105v1",
+    "who": "Zamin Mamiyev et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Linear Scaling computation of Wannier functions: Applications to amorphous silicon, amorphous silica and Born effective charges",
-    "link": "https://arxiv.org/abs/2612.15205v1",
-    "who": "D. A. Drabold"
+    "date": "2026-12-10",
+    "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
+    "link": "https://arxiv.org/abs/2612.17102v1",
+    "who": "George D. Tsibidis"
    },
    {
-    "date": "2026-12-09",
-    "title": "Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials",
-    "link": "https://arxiv.org/abs/2612.15193v1",
-    "who": "Aditya Karande et al."
+    "date": "2026-12-10",
+    "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+    "link": "https://arxiv.org/abs/2612.17082v1",
+    "who": "Philipp Kollenz et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation",
-    "link": "https://arxiv.org/abs/2612.15071v1",
-    "who": "Julia Santana-Andreo et al."
+    "date": "2026-12-10",
+    "title": "Performance Cost of Lateral Disorder in Photovoltaic Devices",
+    "link": "https://arxiv.org/abs/2612.17041v1",
+    "who": "Caden S. Kennedy et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes",
-    "link": "https://arxiv.org/abs/2612.15054v1",
-    "who": "Antonia Gerstenberg et al."
+    "date": "2026-12-10",
+    "title": "Charge and spin Hall viscosities of light-driven monolayer jacutingaite Pt$_2$HgSe$_3$: Dirac-mass resolution beyond the Hall conductivity",
+    "link": "https://arxiv.org/abs/2612.16970v1",
+    "who": "Tran C. Phong et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Aluminium, slip planarity, and notch fatigue performance in Ti alloys",
-    "link": "https://arxiv.org/abs/2612.15053v1",
-    "who": "Oscar J. P. Langdon et al."
+    "date": "2026-12-10",
+    "title": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
+    "link": "https://arxiv.org/abs/2612.16885v1",
+    "who": "Ke Dong et al."
    }
   ],
   "chemistry": [
    {
-    "date": "2026-12-09",
-    "title": "MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems",
-    "link": "https://arxiv.org/abs/2612.15435v1",
-    "who": "Henrik Stooß et al."
+    "date": "2026-12-10",
+    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "link": "https://arxiv.org/abs/2612.17340v1",
+    "who": "Alejandro J. Garza et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Detonation Modeling of High-Energy Materials: Integration of Experimental Data, Quantum-Chemical Calculations, and Neural Networks",
-    "link": "https://arxiv.org/abs/2612.15312v1",
-    "who": "Ouyang Dihua et al."
+    "date": "2026-12-10",
+    "title": "Massively Parallel Simulation of Peptide Interactions",
+    "link": "https://arxiv.org/abs/2612.17267v1",
+    "who": "Charlie B. Tan et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials",
-    "link": "https://arxiv.org/abs/2612.15193v1",
-    "who": "Aditya Karande et al."
+    "date": "2026-12-10",
+    "title": "oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model",
+    "link": "https://arxiv.org/abs/2612.17236v1",
+    "who": "Andrea Bonato et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "MEC-FIRES: Shape-Adaptive QM/MM Boundaries from Minimum-Volume Enclosing Convex Surfaces",
-    "link": "https://arxiv.org/abs/2612.15188v1",
-    "who": "Anoop Ajaya Kumar Nair et al."
+    "date": "2026-12-10",
+    "title": "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark",
+    "link": "https://arxiv.org/abs/2612.17205v1",
+    "who": "Gabriel S. Gusmão et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Exact non-Gaussian charge fluctuations of confined electrolytes",
-    "link": "https://arxiv.org/abs/2612.15154v1",
-    "who": "Pierre Illien et al."
+    "date": "2026-12-10",
+    "title": "Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics",
+    "link": "https://arxiv.org/abs/2612.17116v1",
+    "who": "Alexander Reinauer et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Minimizing Entropy Production at Fixed Transport Current via Force Geometry",
-    "link": "https://arxiv.org/abs/2612.15089v1",
-    "who": "Erez Aghion et al."
+    "date": "2026-12-10",
+    "title": "Exact natural orbitals and occupations of He, H$_2$ and HeH$^+$ from Hylleraas-like wave functions",
+    "link": "https://arxiv.org/abs/2612.17078v1",
+    "who": "Valerio Olevano et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation",
-    "link": "https://arxiv.org/abs/2612.15071v1",
-    "who": "Julia Santana-Andreo et al."
+    "date": "2026-12-10",
+    "title": "Origins of Circular Dichroism from Chiral Molecules to Periodic Nanostructures",
+    "link": "https://arxiv.org/abs/2612.17005v1",
+    "who": "Patricia Adeoye et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes",
-    "link": "https://arxiv.org/abs/2612.15054v1",
-    "who": "Antonia Gerstenberg et al."
+    "date": "2026-12-10",
+    "title": "DECIPHER: A Modular Pipeline for Quantifiable Spectral Unmixing in Vibrational Hyperspectral Imaging",
+    "link": "https://arxiv.org/abs/2612.16965v1",
+    "who": "Mark Cherepashensky et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Electrolyte-mediated interaction between charged surfaces at constant electrolyte chemical potential: Effects of surface dielectric constant and reservoir salt concentration",
-    "link": "https://arxiv.org/abs/2612.14999v1",
-    "who": "Alexandre P. dos Santos et al."
+    "date": "2026-12-10",
+    "title": "Dynamical Reciprocity Links Mechanical and Motility Responses in Ideal Active Baths",
+    "link": "https://arxiv.org/abs/2612.16937v1",
+    "who": "Chul-Ung Woo et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Field-driven structure formation in colloidal polymers of magnetic nanoparticles",
-    "link": "https://arxiv.org/abs/2612.14998v1",
-    "who": "Deniz Mostarac et al."
+    "date": "2026-12-10",
+    "title": "Conformational Free Energies from Within-State Fluctuations",
+    "link": "https://arxiv.org/abs/2612.16911v1",
+    "who": "Eli Eydlin et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Modified Poisson-Boltzmann theory for electrolytes confined between planar conductors",
-    "link": "https://arxiv.org/abs/2612.14984v1",
-    "who": "Alexandre P. dos Santos et al."
+    "date": "2026-12-10",
+    "title": "The geometry of Kohn-Sham convergence: An exact Hubbard triangle case study",
+    "link": "https://arxiv.org/abs/2612.16848v1",
+    "who": "Janne Nevalaita et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Molecules in Neutron-Star Magnetic Fields from a Magnetic Green's Function in Multiresolution Analysis",
-    "link": "https://arxiv.org/abs/2612.14894v1",
-    "who": "Armen Harutyunyan et al."
+    "date": "2026-12-10",
+    "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
+    "link": "https://arxiv.org/abs/2612.16840v1",
+    "who": "Borna Zandkarimi et al."
    }
   ],
   "earth-climate": [
    {
-    "date": "2026-12-09",
-    "title": "Neural network model for detecting auroral optical microbursts",
-    "link": "https://arxiv.org/abs/2612.14870v1",
-    "who": "K. D. Shchelkanov et al."
+    "date": "2026-12-10",
+    "title": "Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling",
+    "link": "https://arxiv.org/abs/2612.17130v1",
+    "who": "Geng Niu et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Ensemble Mean vs. Multiple Climates in Earth System Models: A Proof of Concept Based on the El Niño-Southern Oscillation",
+    "link": "https://arxiv.org/abs/2612.16966v1",
+    "who": "Dmitry Mukhin et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Observation-driven joint forecasts of urban weather and air pollution across China",
+    "link": "https://arxiv.org/abs/2612.16758v1",
+    "who": "Zhou Yang et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Enhancing initial impedance models for inversion using self-supervised seismic representations",
+    "link": "https://arxiv.org/abs/2612.16698v1",
+    "who": "Gen Li et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "SeisFlow: A Reusable Generative-Prior Framework for Unified Seismic Processing",
+    "link": "https://arxiv.org/abs/2612.16654v1",
+    "who": "Hao Zhang et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Spatial Bayesian Quantile Regression for Post-Processing Decadal Climate Forecasts of Extremes",
+    "link": "https://arxiv.org/abs/2612.16631v1",
+    "who": "Philipp Ertz et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction",
+    "link": "https://arxiv.org/abs/2612.16505v1",
+    "who": "Leonard Lupin-Jimenez et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Earthquake magnitude clustering revealed by information gain",
+    "link": "https://arxiv.org/abs/2612.16266v1",
+    "who": "Shuta Mikami et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
+    "link": "https://arxiv.org/abs/2612.16121v1",
+    "who": "Anran Xu et al."
+   },
+   {
+    "date": "2026-12-10",
+    "title": "How quickly can we know the final magnitude for large earthquakes?",
+    "link": "https://arxiv.org/abs/2612.15978v1",
+    "who": "Pablo Lara et al."
    },
    {
     "date": "2026-12-09",
-    "title": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
-    "link": "https://arxiv.org/abs/2612.14734v1",
-    "who": "Prajwal Khanal et al."
+    "title": "Modeling the salient physics of seismic site response: limits of current idealizations and an alternative prediction paradigm",
+    "link": "https://arxiv.org/abs/2612.15888v1",
+    "who": "Brendon A. Bradley et al."
    },
    {
     "date": "2026-12-09",
-    "title": "Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data",
-    "link": "https://arxiv.org/abs/2612.14729v1",
-    "who": "Shivanshi Singh et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Exponential decay of aftershocks following a strong earthquake: On the 10th anniversary of formulation of the inverse problem for aftershock dynamics",
-    "link": "https://arxiv.org/abs/2612.14612v1",
-    "who": "A. V. Guglielmi et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements",
-    "link": "https://arxiv.org/abs/2612.14578v1",
-    "who": "Johan Fredrik Agerup et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Free-surface effects on the slip stability of rate-and-state faults",
-    "link": "https://arxiv.org/abs/2612.14371v1",
-    "who": "Ari G. Silver et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Near-surface S-wave attenuation and its uncertainty from a ten-level vertical array",
-    "link": "https://arxiv.org/abs/2612.14307v1",
-    "who": "Harusato Kimura et al."
-   },
-   {
-    "date": "2026-12-08",
-    "title": "Matrix-free iterative solution of finite-difference frequency-domain controlled-source electromagnetic modelling",
-    "link": "https://arxiv.org/abs/2612.14057v1",
-    "who": "Pengliang Yang et al."
-   },
-   {
-    "date": "2026-12-08",
-    "title": "Atmospheric blocking steers atmospheric rivers poleward and fuels polar warm extremes",
-    "link": "https://arxiv.org/abs/2612.13574v1",
-    "who": "Yuan-Bing Zhao et al."
-   },
-   {
-    "date": "2026-12-08",
-    "title": "Approximate Bayesian inversion of geophysical data using flow maps",
-    "link": "https://arxiv.org/abs/2612.13490v1",
-    "who": "Lin Zhou et al."
-   },
-   {
-    "date": "2026-12-08",
-    "title": "Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry",
-    "link": "https://arxiv.org/abs/2612.13461v1",
-    "who": "Rixin Zhao et al."
-   },
-   {
-    "date": "2026-12-08",
-    "title": "Neural Operator-Assisted Full Waveform Inversion With Auxiliary Consistency Constraints and Its Application",
-    "link": "https://arxiv.org/abs/2612.13261v1",
-    "who": "Fansheng Xiong et al."
+    "title": "Identifying Sources of Predictability for Coastal Sea Surface Height using a High-Resolution Climate Model and Probabilistic Machine Learning",
+    "link": "https://arxiv.org/abs/2612.15754v1",
+    "who": "Laura Thapa et al."
    }
   ],
   "mathematics": [
    {
-    "date": "2026-12-09",
-    "title": "Strong edge coloring of bipartite graphs with restricted Ore-degree",
-    "link": "https://arxiv.org/abs/2612.15484v1",
-    "who": "Eshal Adnan et al."
+    "date": "2026-12-10",
+    "title": "Gaussian limit profiles for cut-and-paste processes",
+    "link": "https://arxiv.org/abs/2612.17338v1",
+    "who": "Ivan Z. Feng et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Flexibility of products of affine varieties",
-    "link": "https://arxiv.org/abs/2612.15476v1",
-    "who": "Sergei Gaifullin et al."
+    "date": "2026-12-10",
+    "title": "Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number",
+    "link": "https://arxiv.org/abs/2612.17329v1",
+    "who": "Roman Pervutinskiy et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Comparison of Lazard ring and diagonal of algebraic cobordism",
-    "link": "https://arxiv.org/abs/2612.15456v1",
-    "who": "Xuyang Chen et al."
+    "date": "2026-12-10",
+    "title": "Sparse halves above one third",
+    "link": "https://arxiv.org/abs/2612.17292v1",
+    "who": "Cesar Bispo et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Size-Ramsey for bounded-degree graphs via containers",
-    "link": "https://arxiv.org/abs/2612.15401v1",
-    "who": "Marcelo Campos et al."
+    "date": "2026-12-10",
+    "title": "Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11",
+    "link": "https://arxiv.org/abs/2612.17291v1",
+    "who": "Le Shen"
    },
    {
-    "date": "2026-12-09",
-    "title": "Weil divisors and accumulating jumping numbers",
-    "link": "https://arxiv.org/abs/2612.15378v1",
-    "who": "Christopher Hacon et al."
+    "date": "2026-12-10",
+    "title": "Gaussian Fluctuations of Measurable Observables of Stochastic Partial Differential Equations",
+    "link": "https://arxiv.org/abs/2612.17288v1",
+    "who": "Dionysis Milesis et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Quantum cohomology of quiver Schubert varieties",
-    "link": "https://arxiv.org/abs/2612.15374v1",
-    "who": "Linda Chen et al."
+    "date": "2026-12-10",
+    "title": "Nonvarying and varying strata of Abelian differentials",
+    "link": "https://arxiv.org/abs/2612.17279v1",
+    "who": "Dawei Chen"
    },
    {
-    "date": "2026-12-09",
-    "title": "Capacity, Optimal Inputs, and Support Transitions for the Peak-Constrained Discrete-Time Poisson Channel",
-    "link": "https://arxiv.org/abs/2612.15358v1",
-    "who": "Luyao Fan et al."
+    "date": "2026-12-10",
+    "title": "Integral of meromorphic modular forms via a two-variable kernel",
+    "link": "https://arxiv.org/abs/2612.17278v1",
+    "who": "Kam Cheong Au"
    },
    {
-    "date": "2026-12-09",
-    "title": "On projective varieties of degree less than their dimension",
-    "link": "https://arxiv.org/abs/2612.15357v1",
-    "who": "Timofey Fedorov"
+    "date": "2026-12-10",
+    "title": "Necessary and sufficient graphical conditions for front-door identification of interventional distributions",
+    "link": "https://arxiv.org/abs/2612.17270v1",
+    "who": "Francesco Freni et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Articulation-Based and Hybrid Algorithms for Enumerating Minimal s-t Cuts in Undirected Networks",
-    "link": "https://arxiv.org/abs/2612.15325v1",
-    "who": "Majid Forghani-elahabad et al."
+    "date": "2026-12-10",
+    "title": "Improved bilinear forms in the Fourier coefficients of half-integral weight cusp forms",
+    "link": "https://arxiv.org/abs/2612.17261v1",
+    "who": "Aritra Ghosh"
    },
    {
-    "date": "2026-12-09",
-    "title": "Effective Resistance in Random Hierarchical Networks",
-    "link": "https://arxiv.org/abs/2612.15319v1",
-    "who": "Ido Galis et al."
+    "date": "2026-12-10",
+    "title": "Reconfiguration of acyclic sets in tournaments",
+    "link": "https://arxiv.org/abs/2612.17245v1",
+    "who": "Manoj Belavadi et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Entanglement-assisted Shannon capacity can be smaller than the Lovász theta function",
-    "link": "https://arxiv.org/abs/2612.15316v1",
-    "who": "Yinan Li"
+    "date": "2026-12-10",
+    "title": "The source of the Riemann xi-function",
+    "link": "https://arxiv.org/abs/2612.17242v1",
+    "who": "Masatoshi Suzuki"
    },
    {
-    "date": "2026-12-09",
-    "title": "The Pairwise Competition Partition Process",
-    "link": "https://arxiv.org/abs/2612.15309v1",
-    "who": "Carlos Nosa et al."
+    "date": "2026-12-10",
+    "title": "Pathwise nonuniqueness among nonnegative solutions to the density SPDE of super-Brownian motion",
+    "link": "https://arxiv.org/abs/2612.17220v1",
+    "who": "Pei-Sen Li et al."
    }
   ],
   "genomics": [
    {
-    "date": "2026-12-09",
-    "title": "Single-nucleus RNA sequencing of the human umbilical vein wall reveals coordinated suppression of translational programs in gestational diabetes",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771573v1",
-    "who": "Zhu, Y. et al."
+    "date": "2026-12-11",
+    "title": "Unifying molecular and reaction representations via bond-electron pretraining with LARK",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4",
+    "who": "Qiao, J. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "How far are we from a Drosophila telomere-to-telomere assembly?",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771616v1",
-    "who": "Carvalho, A. B. et al."
+    "date": "2026-12-10",
+    "title": "Multi-evidence Framework for Variant-to-Function Mapping at Lipid Trait GWAS Loci",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772039v1",
+    "who": "Phan, Q. V. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Discovering functional networks from GWAS-derived genetic interactions",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771607v1",
-    "who": "Hajiaghabozorgi, M. et al."
+    "date": "2026-12-10",
+    "title": "Somatic variants in a pig model of early autosomal dominant polycystic kidney disease",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772099v1",
+    "who": "Yu, A. S. L. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771604v1",
-    "who": "Yang, L.-Y. et al."
+    "date": "2026-12-10",
+    "title": "Rank correlation conceals the numerical instability of gene lists reported by virtual-cell models",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771555v2",
+    "who": "Lee et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "BurstKin: a local burst-model representation for RNA velocity",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771564v1",
-    "who": "Li, Q. et al."
+    "date": "2026-12-10",
+    "title": "Near perfect identification of half sibling versus niece/nephew avuncular pairs without pedigree information or genotyped relatives",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.01.06.697070v10",
+    "who": "Sapin, E. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "SPICE: A Contrastive Embedding Framework for Patch-Wise Segmentation of Growth Plate Histology",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771734v1",
-    "who": "Chung, Y. et al."
+    "date": "2026-12-10",
+    "title": "Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1",
+    "who": "Igwezeke, F. O. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771571v1",
-    "who": "Noor, D. H. et al."
+    "date": "2026-12-10",
+    "title": "Learnings from Knowledge-Driven Gene Selection with Large Language Models for Cancer Research",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772165v1",
+    "who": "Fröhlich, M. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Do protein-level feature inputs improve post-translational modification prediction?",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.770618v1",
-    "who": "Li, J. et al."
+    "date": "2026-12-10",
+    "title": "CHISEL: Constructing Homology-Informed Splits for Evaluation and Learning",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772287v1",
+    "who": "Krishnan, K. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771728v1",
-    "who": "Rocha-Gomes et al."
+    "date": "2026-12-10",
+    "title": "AlphaGenome-Predicted Cis-Regulatory Variance Is Lower in Haploinsufficient Genes",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772254v1",
+    "who": "Marandi, M. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771805v1",
-    "who": "Zhang, H. et al."
+    "date": "2026-12-10",
+    "title": "Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771916v1",
+    "who": "Chernyavskaya, E. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Adding new transcripts and fusion junctions to reference annotations from nanopore direct RNA reads with Autoref",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771656v1",
-    "who": "Shirokikh, N. E. et al."
+    "date": "2026-12-10",
+    "title": "Agentic AI for Historical Data Extraction: A Paradigm Shift in Herbarium Specimen Digitization",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772182v1",
+    "who": "TOCQUIN, P. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Wide-scale genetic structure, diversity, and connectivity of Asian black bears (Ursus thibetanus) across the range of the Japanese subspecies",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.766387v1",
-    "who": "Koido, R. et al."
+    "date": "2026-12-10",
+    "title": "SATIVA-epang: Rapid & Accurate Phylogeny-aware Taxonomic Annotation of Molecular Sequences via EPA-ng",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772175v1",
+    "who": "Gardette, A. et al."
    }
   ],
   "neuroscience": [
    {
-    "date": "2026-12-09",
-    "title": "Individual-level across-channel loudness suppression in normal-hearing and hearing-impaired listeners: Modeling and prediction of aided consonant-in-noise identification",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771610v1",
-    "who": "Shen, Y. et al."
+    "date": "2026-12-11",
+    "title": "Individual-to-individual mapping of color similarity structures: Is my \"red\" relationally your \"red\"?",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.02.13.705699v3",
+    "who": "Togashi, Y. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Basic color categories structure color memory around their focal colors",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771553v1",
-    "who": "Morimoto, T. et al."
+    "date": "2026-12-11",
+    "title": "Multiple coexisting pathways to synchronization shape seizure dynamics in a mesoscale mouse brain model",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.06.08.730931v2",
+    "who": "Kumar, N. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Spec2Track: Compiling Multimodal Specifications into Deterministic Behavior-Tracking Software",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771725v1",
-    "who": "Chen, J.-K. et al."
+    "date": "2026-12-11",
+    "title": "Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770918v2",
+    "who": "Ip, C. W. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Effects of a Simulated Scotoma on Gaze Behavior during the Exploration of a Virtual City",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771839v1",
-    "who": "Andac, S. et al."
+    "date": "2026-12-11",
+    "title": "Personalized smartphone notifications bias auditory salience across processing stages",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.01.26.701556v2",
+    "who": "Mishra, P. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Shared functional organization of predictive and reactive control in human dexterous manipulation",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771563v1",
-    "who": "Noll, W. P. et al."
+    "date": "2026-12-10",
+    "title": "DMT and breathwork have a shared neurophenomenology",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772223v1",
+    "who": "Lewis-Healey, E. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Neural entrainment, beat and metrical processing for multisensory rhythms",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771772v1",
-    "who": "Zampini, T. et al."
+    "date": "2026-12-10",
+    "title": "Changes in visual attention towards landmarks during navigation with simulated peripheral vision loss",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772186v1",
+    "who": "Beech, S. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Fast and Slow Routes to Meaning: Reading Speed Reconfigures Neural Dynamics of Orthographic, Lexical, and Semantic Processing",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771776v1",
-    "who": "Neklyudova, A. et al."
+    "date": "2026-12-10",
+    "title": "Neural implementation of conceptual convergence in face-to-face dialogue",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.767635v1",
+    "who": "Leipold, S. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Functional Architecture of Microstructurally Defined Cortical Communities",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771831v1",
-    "who": "Singh, S. et al."
+    "date": "2026-12-10",
+    "title": "Temporal gating of neurogenesis by a fetal circadian clock",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772552v1",
+    "who": "Fang, L. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Grooming-entrained theta-band activity in mouse prefrontal cortex and amygdala as a sensorimotor rhythm",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771853v1",
-    "who": "Park, T.-H. et al."
+    "date": "2026-12-10",
+    "title": "Reelin regulates subtype-specific dendritic remodeling and connectivity of bipolar cells in the developing mouse retina",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772262v1",
+    "who": "Venkatraman, R. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Spatial mapping reveals neuron-enriched circular RNAs in the human dorsal root ganglia",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771733v1",
-    "who": "Koch, M. R. et al."
+    "date": "2026-12-10",
+    "title": "A Central Serotonergic Circuit Gates Social Auditory Integration and Promotes Social Behavior",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772331v1",
+    "who": "Tang, Z.-Q. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Closed-loop brain stimulation using model-guided navigation of vast search spaces",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.770894v1",
-    "who": "Minai, Y. et al."
+    "date": "2026-12-10",
+    "title": "Seeing time's arrow: A cerebello-cortical network distinct from duration timing in humans",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.771980v1",
+    "who": "Hanyu, N. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "An odour-defined low-dimensional receptor space for olfactory perception",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771605v1",
-    "who": "Bast, W. G. et al."
+    "date": "2026-12-10",
+    "title": "Expanded Inhibitory Signaling Shapes Neuronal Activity in a Human Cortical Organoid Model of Down Syndrome",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772670v1",
+    "who": "Kharitonova, E. K. et al."
    }
   ],
   "cell-molecular": [
+   {
+    "date": "2026-12-11",
+    "title": "An intrinsically disordered molecular switch controls SRC self-association, oncogenic signaling, and therapeutic vulnerability",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771836v1",
+    "who": "SEBA, K. et al."
+   },
+   {
+    "date": "2026-12-11",
+    "title": "DYNAMIN-RELATED PROTEIN 1A Interacts with SEIPIN and LDIP to Modulate Lipid Droplet Biogenesis",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.770361v1",
+    "who": "Cai, Y. et al."
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Native human kinetochore particles are discrete microtubule tip couplers",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.773019v1",
+    "who": "Frank, A. R. et al."
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Genome-scale cell surface crowding measurements identify regulators of plasma membrane accessibility",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772425v1",
+    "who": "Lee, D. S. W. et al."
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Drag racers and long haulers: the design space of myosin-V-like motor proteins",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.10.25.761746v2",
+    "who": "Holmes, J. et al."
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Interplay of mechanics, growth and viral infection dynamics in a spatially expanding bacterial colony",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.10.02.755697v2",
+    "who": "Stephenson, G. et al."
+   },
    {
     "date": "2026-12-10",
     "title": "SPIN90 is required for myofibre contraction and peripheral myonuclear positioning",
@@ -1198,119 +1149,89 @@
     "title": "Poly(A) polymerases active in reconstituted 3' processing of mammalian mRNA precursors",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771912v1",
     "who": "Kluge, F. et al."
-   },
-   {
-    "date": "2026-12-10",
-    "title": "A Pipeline for Efficient Room Temperature Fragment- Based Drug Discovery Using in situ X-ray Crystallography",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771690v1",
-    "who": "Lambert, M. et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Topologically orchestrated crRNA enables sequential activation and inactivation of CRISPR/Cas9 editing",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771681v1",
-    "who": "Lin, C.-L. et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Linoleic acid remodels apolipoprotein E towards a compact, non-aggregating state",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771826v1",
-    "who": "Marques, S. M. et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Collective coordination through delayed mechanical feedback in ant collectives",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771618v1",
-    "who": "Chatterjee, A. et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Biomolecular condensates can modulate local ion channel activity",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.766826v1",
-    "who": "Gurunian, A. et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Spatial distribution of FG repeats in the inner ring of the nuclear pore complex studied by molecular dynamics simulations",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771558v1",
-    "who": "Bao, X. et al."
    }
   ],
   "microbes-immunity": [
    {
-    "date": "2026-12-09",
-    "title": "Cross-population single-cell analysis identifies shared and subset-dependent monocyte transcriptional responses in asymptomatic falciparum malaria",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771525v1",
-    "who": "Mapp, A. K. et al."
+    "date": "2026-12-10",
+    "title": "Chronic antigen stimulation of peripheral CD8+ T cells: A longitudinal coculture platform for phenotyping exhaustion and testing ICI responsiveness",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772251v1",
+    "who": "Casalegno Garduno, R. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Limits of static multiplexed imaging in inferring how T cells infiltrate tumors from blood vessels",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771600v1",
-    "who": "Ju et al."
+    "date": "2026-12-10",
+    "title": "A Long Covid subtype characterized by monocyte dysfunction and systemic glucocorticoid resistance as a unifying disease mechanism",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771705v1",
+    "who": "Raymakers, R. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Conserved herpesvirus motifs converge on peripheral self-peptides across HLA diversity",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771810v1",
-    "who": "Asiaee, A. et al."
+    "date": "2026-12-10",
+    "title": "Strain-specific detection of Lactiplantibacillus plantarum by peripheral gustatory receptor neurons stimulates plasmatocyte differentiation in Drosophila larvae",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772272v1",
+    "who": "Sillon, L. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Histidine reprograms TCR-pMHC mechano-sensitivity through chemically versatile interactions",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771672v1",
-    "who": "Wu, S. et al."
+    "date": "2026-12-10",
+    "title": "CD38 redistribution protects natural killer cell from daratumumab-induced fratricide while enhancing anti-myeloma activity",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772200v1",
+    "who": "Choi, S. H. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Mechano-sensitized bispecific TCR targeting KRAS-G12D and G12C neoantigens elicits potent anti-tumor immunity",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771674v1",
-    "who": "Liu, J. et al."
+    "date": "2026-12-10",
+    "title": "A mitoproteomic profiling of flavivirus-infected cells unveils the proviral role of PLA2G15 by altering lysosomal dynamics and lipid metabolism",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772720v1",
+    "who": "Barragan Torres, V. A. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Mevalonate pathway inhibition sustains GSDMD-independent IL-1β release with limited macrophage lysis",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771764v1",
-    "who": "Cao, Y. et al."
+    "date": "2026-12-10",
+    "title": "Early gene expression during poliovirus infection and its dependence on inoculum preparation: A cautionary tale",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772717v1",
+    "who": "Nielsen, J. R. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Retron ADP-ribosyltransferases target translation release factors to defend against phages",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771716v1",
-    "who": "Corona, F. et al."
+    "date": "2026-12-10",
+    "title": "Insights into the functional and metabolic potential of Methylobacterium symbioticum SB0023/3 through integrated genomic and phenotypic analyses",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770245v2",
+    "who": "Villard, E. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Genetic Basis of Cefiderocol Polyclonal Heteroresistance in Pseudomonas aeruginosa",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771800v1",
-    "who": "Kang, D. et al."
+    "date": "2026-12-10",
+    "title": "Virome mining of public RNA sequencing data uncovers novel tick-borne virus-host associations",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772158v1",
+    "who": "Tsunoi, T. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Malpighian tubule endosymbionts drive tick blood digestion through revolving nitrogen toxicity",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771835v1",
-    "who": "Zeng, W. et al."
+    "date": "2026-12-10",
+    "title": "Precise phenotypic antimicrobial susceptibility testing against Mycobacterium abscessus",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772485v1",
+    "who": "Poonawala, H. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The Candida albicans transcription factor Bcr1 governs hyphal morphogenesis in human saliva",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771813v1",
-    "who": "Wakade, R. S. et al."
+    "date": "2026-12-10",
+    "title": "Charge-Dependent Sorption Controls the Bioavailability and Biotransformation of PFAA Precursors in AFFF-Impacted Solids",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.770974v1",
+    "who": "Schittich, A.-R. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Recognition of MGAT5-dependent glycan structures on target cells is required for antibody-enhanced trogocytosis and infection enhancement by anti-HIV broadly neutralizing antibodies",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771838v1",
-    "who": "Yang, H.-H. et al."
+    "date": "2026-12-10",
+    "title": "Detection of Coccidioides spp. on air filters installed on residential evaporative cooler intakes in the southern San Joaquin Valley, California",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772090v1",
+    "who": "Radosevich, M. T. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "IL-1 promotes GM-CSF production by group 3 innate lymphoid cells",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.770021v1",
-    "who": "Shanmugavadivu, A. et al."
+    "date": "2026-12-10",
+    "title": "Insights into Colonization Dynamics of Human Gut with C. auris and C. albicans",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772276v1",
+    "who": "Löwe, A. et al."
    }
   ],
   "cancer": [
+   {
+    "date": "2026-12-11",
+    "title": "The Red Blood Cell Surface Defines a Distinct Compartment for Tumor DNA",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.10.07.755430v3",
+    "who": "Elias, E. et al."
+   },
    {
     "date": "2026-12-10",
     "title": "Distinct Roles of AKT1 and AKT2 in Liver Tumorigenesis Driven by PTEN loss",
@@ -1318,147 +1239,147 @@
     "who": "Slarve, I. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Thermal Cycling Stimulation Enhances the Anticancer Effects of Erdafitinib and Attenuates FGFR1/AKT/ERK Signaling in Non-Small Cell Lung Cancer Cells",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771638v1",
-    "who": "Liu, H.-H. et al."
+    "date": "2026-12-10",
+    "title": "A redox-active aryl disulfide, 2,2'-disulfanediyldiphenol, demonstrates selective cytotoxicity against triple-negative breast cancer cells and enhances ionizing radiation response",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771930v1",
+    "who": "GHOSH, O. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Chromosome mis-segregation biases revealed by Micronucleus and same-cell Main nucleus genome analysis (MnM-Seq)",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771715v1",
-    "who": "Xu, R. et al."
+    "date": "2026-12-10",
+    "title": "APOL6 gates cGAS nuclear export to suppress anti-tumor immunity",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771720v1",
+    "who": "Prodromidou, K. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Targeting Aging-Associated GDF-15 Enhances Antitumor Immunity in Pancreatic Cancer",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.767341v1",
-    "who": "Kartalia, E. et al."
+    "date": "2026-12-10",
+    "title": "Patient-derived neuroendocrine tumour organoids reveal apoptotic vulnerabilities targeted by Cabozantinib and Pelcitoclax",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.769866v1",
+    "who": "Wang, Z. Z. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Mutant-Selective Covalent Targeting of Oncogenic K-Ras(Q61H)",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771698v1",
-    "who": "Pampel, J. et al."
+    "date": "2026-12-10",
+    "title": "Oncogenic KRAS Promotes Desmoplastic and Immune Suppressive Remodeling Through CD73-Adenosine Signaling in Intrahepatic Cholangiocarcinoma",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771986v1",
+    "who": "Turabi, K. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Stem Cell Admixture is a Major Determinant of Chemoradiotherapy Response in Rectal Cancer",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.07.15.736775v2",
-    "who": "Li, N. et al."
+    "date": "2026-12-10",
+    "title": "Quantitative transcriptomic benchmarking and establishment of a human mesenchymal stem cell model for EWS::FLI1 structure-function studies",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771971v1",
+    "who": "Selvanathan, S. P. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770233v3",
-    "who": "Sothyratnam, S. et al."
+    "date": "2026-12-10",
+    "title": "A Comparison of PAM50 Molecular Subtypes and IHC Subtypes in Breast Cancer",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772137v1",
+    "who": "Ito, E. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The Adenosine Derivative IFC-305 Induces Transcriptomic Reprogramming and Attenuates Wnt/β-catenin Activity in HepG2 cells",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772012v1",
-    "who": "Guerrero-Celis, N. et al."
+    "date": "2026-12-10",
+    "title": "Co-option of brain isoleucine flux to histone propionylation maintains glioma progenitor states",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772637v1",
+    "who": "Krug, B. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Targeting MDM2 and Thymidylate Synthesis Suppresses Neurofibromatosis Type 1 Premalignant Peripheral Nerve Sheath Tumors in Human and Murine Preclinical Models",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770819v2",
-    "who": "Draper, G. M. et al."
+    "date": "2026-12-10",
+    "title": "Wingless and Yorkie promote JNK signaling in Drosophila tumors with a shared transcriptional signature in human cancers",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772430v1",
+    "who": "Rai, A. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "SSCD: Improving Differential Expression and Survival Analyses with Sample Specific Compartment Deconvolution.",
-    "link": "https://www.biorxiv.org/content/10.1101/2025.06.04.657908v2",
-    "who": "Yurovsky, A. et al."
+    "date": "2026-12-10",
+    "title": "Wnt blockade eliminates Lgr6+ cells to render mammary tumors chemoresponsive",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772418v1",
+    "who": "Almagro, J. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Extracellular vesicle cross-linking coupled with solid-phase purification facilitates discovery of ribonucleoprotein complexes assembled on EV RNAs.",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.10.03.756357v2",
-    "who": "Dhyani, R. et al."
-   },
-   {
-    "date": "2026-12-08",
-    "title": "BRCA1 mutations drive conserved stromal remodeling and distinctive mesothelial enrichment in high-grade serous ovarian cancer",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770488v1",
-    "who": "Lavon, H. et al."
+    "date": "2026-12-10",
+    "title": "Inherited regulatory variation links enhancer dysfunction to cellular states in ER+ breast cancer",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772278v1",
+    "who": "Li, S. et al."
    }
   ],
   "synbio-bioeng": [
    {
-    "date": "2026-12-09",
-    "title": "ENZYME-RESPONSIVE MICROPARTICLES FOR NEAR-VASCULAR WALL DELIVERY OF NANOPARTICLES",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771596v1",
-    "who": "Akanbi, O. D. et al."
+    "date": "2026-12-11",
+    "title": "A lumbar spine-inspired multibody framework for sequential motion and passive dynamic stability: the stability-spot and buckling hypotheses",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772351v2",
+    "who": "Nematimoez, M. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "A droplet microfluidics platform for the ultrahigh-throughput evolution of photosynthesis",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771639v1",
-    "who": "Chakrabarti, A. et al."
+    "date": "2026-12-10",
+    "title": "Tandem gene architecture enables recurrent dosage adaptation during adaptive laboratory evolution",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771790v1",
+    "who": "Hsieh, P.-H. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "An Integrated Computational and Experimental Pipeline for Developing Porosome-Targeted Small Molecules and Engineered Peptide-Based Therapeutics for Alzheimers Disease",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771599v1",
-    "who": "Bhatia, S. et al."
+    "date": "2026-12-10",
+    "title": "Rationally Designed Targeted Degraders of Cyclin T1 Constrain Transcription Elongation and Cause Tumour Cell Apoptosis",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771840v1",
+    "who": "Blenkarn, L. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Peptide Nucleic Acid-Based Biomolecular Condensates Enable Enzyme-Resistant Cargo Retention",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.770542v1",
-    "who": "Beauchemin, L. W. et al."
+    "date": "2026-12-10",
+    "title": "Composition Without Grammar: Next-Token Models Miss Regulatory Structure in Bacterial DNA",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771825v1",
+    "who": "Amil, M. A. S. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Efficient search brings accessible protein design to the laptop",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771165v1",
-    "who": "Fryer, T. J. et al."
+    "date": "2026-12-10",
+    "title": "Synthetic 3' Untranslated Regions Derived from Endogenous Motifs Enhance Protein Expression in Mammalian Cells",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.770166v1",
+    "who": "Fernholz, M. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Quantitative phase imaging beyond 1 mm in bulk tissue with near-infrared scanning-qOBM and optical clearing",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771620v1",
-    "who": "Zhao, K. et al."
+    "date": "2026-12-10",
+    "title": "Engineering a generalist biosensor for medium-chain oleochemicals",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771908v1",
+    "who": "Talla, P. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "DynamicsNet: A generalizable neural network for estimating human motion dynamics from kinematics across daily and athletic activities",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771653v1",
-    "who": "Kaneda, J. M. et al."
+    "date": "2026-12-10",
+    "title": "EasyClone-Dh: Establishing Debaryomyces hansenii as a Chassis for Synthetic Biology and Industrial Bioproduction",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772188v1",
+    "who": "Hoch-Schneider, E. E. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771381v2",
-    "who": "Slabodkin, A. et al."
+    "date": "2026-12-10",
+    "title": "Multidimensional Modeling of Lymphatic Waveforms Links Transport Dysfunction to Tissue Remodeling in Lymphedema",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772108v1",
+    "who": "Cheon, H. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Modular Engineering of Saccharomyces boulardii toward Programmable Immunotherapy",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771087v1",
-    "who": "Son, J. et al."
+    "date": "2026-12-10",
+    "title": "DREAM: Doppler Ridges Enhancement and Accumulation Mapping for Ultrasound Imaging of Small Vessels",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772153v1",
+    "who": "Alix, C. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "PhyloCodon learns evolutionary constraints on synonymous codon choice",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771670v1",
-    "who": "Froehlich, P. et al."
+    "date": "2026-12-10",
+    "title": "From In Silico to In Vitro: Modelling a Direct Current Stimulation System for Motoneuron Cultures",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.771979v1",
+    "who": "de Oliveira Pires, L. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "DNA origami design controls intrinsic immunostimulatory activity",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771247v2",
-    "who": "Tseng, C. Y. et al."
+    "date": "2026-12-10",
+    "title": "A modular wearable platform for simultaneous biochemical, biophotonic, and bioelectronic sensing",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772381v1",
+    "who": "Ambagahawaththa, T. S. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Electrical stimulation enables single-cell and single-spike control of complete and intermixed neural populations",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.05.04.721188v2",
-    "who": "Phillips, A. J. et al."
+    "date": "2026-12-10",
+    "title": "Optical Assessment of Egg Nutritional Content from Carotenoid Green-Light Spectroscopy",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.771730v1",
+    "who": "Jin, Z. et al."
    }
   ],
   "ecology-evolution": [
+   {
+    "date": "2026-12-11",
+    "title": "Post-fire landscapes reshape the mating behaviors of dragonflies",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771737v1",
+    "who": "Nalley, S. E. et al."
+   },
    {
     "date": "2026-12-10",
     "title": "Mycorrhizal contribution to below-ground carbon stocks in forests is mediated by environmental conditions",
@@ -1472,140 +1393,134 @@
     "who": "Zydron, M. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Metabolic rate in relation to nest architecture and body mass in passerine birds: an exploratory analysis",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771590v1",
-    "who": "L'Herpiniere, K. et al."
+    "date": "2026-12-10",
+    "title": "Functional diversity of extant island bird endemics and the contribution of in situ radiations",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771945v1",
+    "who": "Kalusche, J. B. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Altitude-associated genetic variation is highly repeatable in 11 species of tropical butterflies",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.769174v1",
-    "who": "Sorkhabi, S. et al."
+    "date": "2026-12-10",
+    "title": "Predicting the function of synthetic microbial communities from their initial strain combination with limited screening",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771833v1",
+    "who": "Dupre, C. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Building the experimental foundations for rubber dandelion as a plant model system",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771388v1",
-    "who": "Burgis, M. et al."
+    "date": "2026-12-10",
+    "title": "Variation in Cryptobiosis Potential Among Free-Living Desert Nematode Taxa",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771317v1",
+    "who": "Mach, N. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Heat of the moment: Cascading effects of short-term temperature variation on flower-microbe-bee interactions",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771646v1",
-    "who": "Edge, K. N. et al."
+    "date": "2026-12-10",
+    "title": "Disentangling mutation and selection at the codon level enables forecasting of viral evolution",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772668v1",
+    "who": "MacLean, O. A. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Genomic insights into population structure and migratory connectivity in a Palearctic passerine,Blyth's reed warbler (Acrocephalus dumetorum)",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771630v1",
-    "who": "Ishtiaq, F. et al."
+    "date": "2026-12-10",
+    "title": "Contingency, parallelism, and polygenic adaptation underlie insecticide resistance in laboratory Drosophila populations",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772266v1",
+    "who": "Darwin, L. J. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Complex interactive effects of heat and hypoxia across life stages in a reef-building coral",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771717v1",
-    "who": "Glass, B. H. et al."
+    "date": "2026-12-10",
+    "title": "Complete HINTW arrays reveal lineage-associated structural haplotypes on the chicken W chromosome",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772139v1",
+    "who": "Shin, H. D. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Activation of endogenous retroviruses characterized the placental diversification across mammals",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771812v1",
-    "who": "Bi, X. et al."
+    "date": "2026-12-10",
+    "title": "Detecting constraints on mammalian gene order with a neutral model of genome evolution",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772239v1",
+    "who": "Moffett, A. S. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Uneven mutational input lowers the effective dimensionality of stabilizing selection",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771808v1",
-    "who": "Cai et al."
+    "date": "2026-12-10",
+    "title": "Abundant organellar DNA in angiosperm nuclear genomes, but little evidence of functional gene acquisition",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772299v1",
+    "who": "Kylmänen, A. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Revisiting the global phylogeography of Black-tailed Godwits Limosa limosa, with a new hypothesis for the origin of the islandica subspecies",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.06.771701v1",
-    "who": "Conklin, J. R. et al."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "How stochastic damage and juvenile growth shape Type I, II and III survivorship",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.05.771470v1",
-    "who": "Sangwan, J. et al."
+    "date": "2026-12-10",
+    "title": "Phylogenomic relationships and cytonuclear discordance in Lonicera section Nintooa (Caprifoliaceae), with implications for species delimitation in the Lonicera macrantha species complex",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.770435v1",
+    "who": "He, Y.-X. et al."
    }
   ],
   "medicine": [
    {
-    "date": "2026-12-09",
-    "title": "Processing Pipelines for Tracking Longitudinal -FDG PET Decline in Neurodegenerative Dementias",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369791v1",
-    "who": "Mak, E. et al."
+    "date": "2026-12-11",
+    "title": "Scale-Dependent Convergence of Individualized Functional Connectivity Deviations in Major Depressive Disorder",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369269v2",
+    "who": "Wang, X. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Evaluating the Clinical Impact of CYP2C19 and CYP2D6 on Amitriptyline Outcomes in a Real-World Chronic Pain Cohort",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.05.28.26354228v3",
-    "who": "Uckac, B. et al."
+    "date": "2026-12-11",
+    "title": "Right Atrial and Ventricular Strain/Area Mismatch and Clinical Outcomes in Secondary Tricuspid Regurgitation: An Automated Echocardiographic Analysis",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.05.28.26354377v2",
+    "who": "Park, J. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Epidemiology and Antimicrobial Resistance of Klebsiella pneumoniae at a Tertiary Oncology Centre in Astana, Kazakhstan: Retrospective Descriptive Surveillance, October 2022-March 2026",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.10.23.26366297v2",
-    "who": "Yessenbayeva, G. A. et al."
+    "date": "2026-12-11",
+    "title": "EchoLens: Expert-level localization of fine-grained cardiac structures across the transthoracic echocardiogram",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.11.10.26367643v3",
+    "who": "Mahmoudi, E. m. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Reported gastrointestinal medication use and incident depressive symptoms among middle-aged and older adults: a multicohort prospective study",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.10.26.26366451v2",
-    "who": "Wang, S. et al."
+    "date": "2026-12-11",
+    "title": "LUCID: Lipid-featured Urine Cytology with Intelligent Detection for Non-Invasive Early Diagnosis of Bladder Cancer",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.10.14.26365504v2",
+    "who": "Hao, Z. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Comparative Effects of Pilates, Cognitive Behavioral Therapy, and Their Combination on Serum Cortisol Levels among University Undergraduate Students: A Randomized Controlled Trial Protocol",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369890v2",
-    "who": "Egbumike, C. J. et al."
+    "date": "2026-12-10",
+    "title": "AI facial phenotyping informs variant classification in syndromic inborn errors of immunity",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369484v1",
+    "who": "Arlt, A. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369822v1",
-    "who": "Castellaz, A. et al."
+    "date": "2026-12-10",
+    "title": "AI Assistance and Visual Explanations in Electrocardiographic Differentiation of Takotsubo Syndrome from Anterior Myocardial Infarction -- A Four-Phase Reader Study",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.10.15.26365116v4",
+    "who": "Kagawa, E. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Endovascular Therapy versus in Best Medical Treatment for Acute Large Vessel Occlusion Stroke with Low NIHSS: protocol of a multicenter randomized trial",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.10.03.26364630v2",
-    "who": "Shang, X. et al."
+    "date": "2026-12-10",
+    "title": "Pregnant women's perceptions of an ICT-based reminder and monitoring system for antenatal care services in rural coastal Tanzania.",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.09.08.26362454v2",
+    "who": "Mshangila, J. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369905v1",
-    "who": "Qi, G. et al."
+    "date": "2026-12-10",
+    "title": "Plasma eMTBR-tau as a robust biomarker for Alzheimer's disease tangle pathology up to 10 years before death",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.09.29.26363951v2",
+    "who": "Shi, R. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The prevalence and determinants of silicosis among current and ex-gemstone miners in Mererani, northern Tanzania: a cross-sectional study",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369506v1",
-    "who": "Howlett, P. et al."
+    "date": "2026-12-10",
+    "title": "Caregiver Knowledge of Severe Acute Malnutrition and Its Association with Water, Sanitation, and Hygiene Practices in Selected Agrarian and Pastoralist Settings of Ethiopia",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.04.09.26350480v2",
+    "who": "Areb, M. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Ancestry-aware GWAS and functional annotation implicates novel Acute Lymphoblastic Leukemia risk genes",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369989v1",
-    "who": "Langie, J. et al."
+    "date": "2026-12-10",
+    "title": "The Impact of Non-coding G-quadruplex Variants on Human Traits and Disease Susceptibility",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.05.29.26354456v2",
+    "who": "Sharma, R. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "Associations between 20-year sleep duration trajectories from middle to early old age and risk of incident frailty",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369920v1",
-    "who": "Zhang, W. et al."
+    "date": "2026-12-10",
+    "title": "Adversarial Robustness of Capsule Networks for Medical Image Classification",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.03.09.26347900v4",
+    "who": "Srinivasan, A. et al."
    },
    {
-    "date": "2026-12-09",
-    "title": "The hidden cost of free care: catastrophic out-of-pocket expenditure for outpatient care at a public tertiary hospital in Pakistan",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369826v1",
-    "who": "Awan, P. et al."
+    "date": "2026-12-10",
+    "title": "Using fragmented data to characterize community healthcare utilization",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.07.13.26357976v2",
+    "who": "McCready, T. et al."
    }
   ]
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
