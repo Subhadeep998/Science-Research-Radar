@@ -29,12 +29,13 @@
 | Journal | Paper | Published |
 |:--|:--|:--|
 | **Nature** | [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) | 2026-12-09 |
-| **Cell** | [Cryo-EM structures of brain-derived metabotropic glutamate receptors](https://doi.org/10.1016/j.cell.2026.11.012) | 2026-12-09 |
+| **Science** | [Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics](https://doi.org/10.1126/science.aee1827) | 2026-12-10 |
+| **Cell** | [Catecholamines confer cuproptosis susceptibility for cancer therapy](https://doi.org/10.1016/j.cell.2026.11.024) | 2026-12-10 |
 | **The New England Journal of Medicine** | [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) | 2026-12-09 |
-| **The Lancet** | [Ending violence against women: focusing on early intervention and prevention with boys and men](https://doi.org/10.1016/s0140-6736(26)02405-0) | 2026-12-09 |
-| **Nature Medicine** | [A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial](https://doi.org/10.1038/s41591-026-04765-0) | 2026-12-09 |
+| **The Lancet** | [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) | 2026-12-10 |
+| **Nature Medicine** | [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://doi.org/10.1038/s41591-026-04780-1) | 2026-12-10 |
 | **Nature Biotechnology** | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | 2026-12-08 |
-| **PNAS** | [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module](https://doi.org/10.1073/pnas.2615019123) | 2026-12-09 |
+| **PNAS** | [A plant virus-derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice](https://doi.org/10.1073/pnas.2632785123) | 2026-12-09 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

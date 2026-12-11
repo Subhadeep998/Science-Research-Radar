@@ -8,17 +8,19 @@
 
 - **Nature** · [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) — _Menegas W et al._
 - **Nature** · [FGF induces reversible oligodendrocyte disease states and myelin damage](https://doi.org/10.1038/s41586-026-11415-5) — _Weigel MK et al._
-- **Cell** · [Cryo-EM structures of brain-derived metabotropic glutamate receptors](https://doi.org/10.1016/j.cell.2026.11.012) — _Wright NJ et al._
-- **Cell** · [Transposable element co-option drives transcription factor neofunctionalization](https://doi.org/10.1016/j.cell.2026.11.011) — _Rosspopoff O et al._
+- **Science** · [Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics](https://doi.org/10.1126/science.aee1827) — _Othman M et al._
+- **Science** · [A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers](https://doi.org/10.1126/science.aed1271) — _Yang X et al._
+- **Cell** · [Catecholamines confer cuproptosis susceptibility for cancer therapy](https://doi.org/10.1016/j.cell.2026.11.024) — _Xu Z et al._
+- **Cell** · [Learning patient similarity from tumor genomics for precision oncology](https://doi.org/10.1016/j.cell.2026.11.017) — _Shady M et al._
 - **The New England Journal of Medicine** · [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) — _Akter A et al._
 - **The New England Journal of Medicine** · [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) — _Fan L et al._
-- **The Lancet** · [Ending violence against women: focusing on early intervention and prevention with boys and men](https://doi.org/10.1016/s0140-6736(26)02405-0) — _Flood M et al._
-- **The Lancet** · [Reforming the global health architecture for true country ownership](https://doi.org/10.1016/s0140-6736(26)02409-8) — _Merson M et al._
-- **Nature Medicine** · [A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial](https://doi.org/10.1038/s41591-026-04765-0) — _Chen H et al._
-- **Nature Medicine** · [Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial](https://doi.org/10.1038/s41591-026-04804-w) — _Bergamino Sirvén M et al._
+- **The Lancet** · [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) — _Jamison DT et al._
+- **The Lancet** · [Global adoption of a new universal definition of myocardial infarction](https://doi.org/10.1016/s0140-6736(26)02414-1) — _Thurston AJF et al._
+- **Nature Medicine** · [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://doi.org/10.1038/s41591-026-04780-1) — _Hu X et al._
+- **Nature Medicine** · [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://doi.org/10.1038/s41591-026-04738-3) — _Steele L et al._
 - **Nature Biotechnology** · [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) — _Li J et al._
-- **PNAS** · [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module](https://doi.org/10.1073/pnas.2615019123) — _Guo S et al._
-- **PNAS** · [Science diplomacy games help researchers prepare for an increasingly complex world](https://doi.org/10.1073/pnas.2641327123) — _Mann A._
+- **PNAS** · [A plant virus-derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice](https://doi.org/10.1073/pnas.2632785123) — _Fan Y et al._
+- **PNAS** · [Diet-induced MASH liver fibrosis promoted by EphB2 can be targeted by a small-molecule tetramerization inhibitor](https://doi.org/10.1073/pnas.2608076123) — _Kamdem SD et al._
 
 ## 🤖 AI & Computing
 
@@ -104,9 +106,9 @@
 ## 🧬 Genomics & Genetics
 
 - 2026-12-11 · [Unifying molecular and reaction representations via bond-electron pretraining with LARK](https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4)
-- 2026-12-10 · [Multi-evidence Framework for Variant-to-Function Mapping at Lipid Trait GWAS Loci](https://www.biorxiv.org/content/10.64898/2026.12.07.772039v1)
-- 2026-12-10 · [Somatic variants in a pig model of early autosomal dominant polycystic kidney disease](https://www.biorxiv.org/content/10.64898/2026.12.07.772099v1)
-- 2026-12-10 · [Rank correlation conceals the numerical instability of gene lists reported by virtual-cell models](https://www.biorxiv.org/content/10.64898/2026.12.05.771555v2)
+- 2026-12-11 · [Mapping brain mitochondrial DNA ageing](https://www.biorxiv.org/content/10.64898/2026.12.09.772263v1)
+- 2026-12-11 · [Genetic mapping in sexual planarians identifies TRIP12 as a regulator of body size through intestinal metabolism and EGF signaling](https://www.biorxiv.org/content/10.64898/2026.12.08.772293v1)
+- 2026-12-11 · [A chromosome-level genome assembly and annotation of the swan mussel Anodonta cygnea (Bivalvia: Unionidae)](https://www.biorxiv.org/content/10.64898/2026.12.08.772208v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
@@ -130,37 +132,37 @@
 
 ## 🦠 Microbiology & Immunology
 
-- 2026-12-10 · [Chronic antigen stimulation of peripheral CD8+ T cells: A longitudinal coculture platform for phenotyping exhaustion and testing ICI responsiveness](https://www.biorxiv.org/content/10.64898/2026.12.08.772251v1)
-- 2026-12-10 · [A Long Covid subtype characterized by monocyte dysfunction and systemic glucocorticoid resistance as a unifying disease mechanism](https://www.biorxiv.org/content/10.64898/2026.12.06.771705v1)
-- 2026-12-10 · [Strain-specific detection of Lactiplantibacillus plantarum by peripheral gustatory receptor neurons stimulates plasmatocyte differentiation in Drosophila larvae](https://www.biorxiv.org/content/10.64898/2026.12.08.772272v1)
-- 2026-12-10 · [CD38 redistribution protects natural killer cell from daratumumab-induced fratricide while enhancing anti-myeloma activity](https://www.biorxiv.org/content/10.64898/2026.12.08.772200v1)
+- 2026-12-11 · [Organizing principles of shared antigen recognition by T cell and natural killer cell receptors](https://www.biorxiv.org/content/10.64898/2026.12.08.772445v1)
+- 2026-12-11 · [Commensal antigen transfer from keratinocytes to dendritic cells shapes CD8+ T cell responses](https://www.biorxiv.org/content/10.64898/2026.12.09.772625v1)
+- 2026-12-11 · [Microbiota disruption unleashes inflammatory immunity to dietary antigens through impaired short-chain fatty acid-GPCR signaling](https://www.biorxiv.org/content/10.64898/2026.12.09.772388v1)
+- 2026-12-11 · [Indoleamine-2,3-dioxygenase (IDO1) restricts protective immunity and reprograms lung lipid metabolic pathways during M. tuberculosis infection](https://www.biorxiv.org/content/10.64898/2026.12.09.772554v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
 - 2026-12-11 · [The Red Blood Cell Surface Defines a Distinct Compartment for Tumor DNA](https://www.biorxiv.org/content/10.64898/2026.10.07.755430v3)
-- 2026-12-10 · [Distinct Roles of AKT1 and AKT2 in Liver Tumorigenesis Driven by PTEN loss](https://www.biorxiv.org/content/10.64898/2026.12.07.771788v1)
-- 2026-12-10 · [A redox-active aryl disulfide, 2,2'-disulfanediyldiphenol, demonstrates selective cytotoxicity against triple-negative breast cancer cells and enhances ionizing radiation response](https://www.biorxiv.org/content/10.64898/2026.12.07.771930v1)
-- 2026-12-10 · [APOL6 gates cGAS nuclear export to suppress anti-tumor immunity](https://www.biorxiv.org/content/10.64898/2026.12.07.771720v1)
+- 2026-12-11 · [Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors](https://www.biorxiv.org/content/10.64898/2026.12.09.772646v1)
+- 2026-12-11 · [SNCA downregulation in glioblastoma: Stiffness-dependent regulation and association with proliferative signaling](https://www.biorxiv.org/content/10.64898/2026.12.09.772623v1)
+- 2026-12-11 · [CHEK2 haploinsufficiency drives immune responsiveness in meningiomas](https://www.biorxiv.org/content/10.64898/2026.12.09.771791v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
 - 2026-12-11 · [A lumbar spine-inspired multibody framework for sequential motion and passive dynamic stability: the stability-spot and buckling hypotheses](https://www.biorxiv.org/content/10.64898/2026.12.08.772351v2)
-- 2026-12-10 · [Tandem gene architecture enables recurrent dosage adaptation during adaptive laboratory evolution](https://www.biorxiv.org/content/10.64898/2026.12.06.771790v1)
-- 2026-12-10 · [Rationally Designed Targeted Degraders of Cyclin T1 Constrain Transcription Elongation and Cause Tumour Cell Apoptosis](https://www.biorxiv.org/content/10.64898/2026.12.07.771840v1)
-- 2026-12-10 · [Composition Without Grammar: Next-Token Models Miss Regulatory Structure in Bacterial DNA](https://www.biorxiv.org/content/10.64898/2026.12.07.771825v1)
+- 2026-12-11 · [RNA Hexamer Motifs Promote RNA-Binding Protein-Mediated Nuclear Shuttling of Oligonucleotide Therapeutics](https://www.biorxiv.org/content/10.64898/2026.12.09.772657v1)
+- 2026-12-11 · [Human bone marrow assembloids sustain hematopoietic progenitors within a dynamic stromal-vascular niche](https://www.biorxiv.org/content/10.64898/2026.12.09.772260v1)
+- 2026-12-11 · [Optimized method for deriving regionally discrete neuromesodermal progenitors with trilineage potential from human pluripotent stem cells](https://www.biorxiv.org/content/10.64898/2026.12.09.772575v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
 - 2026-12-11 · [Post-fire landscapes reshape the mating behaviors of dragonflies](https://www.biorxiv.org/content/10.64898/2026.12.06.771737v1)
-- 2026-12-10 · [Mycorrhizal contribution to below-ground carbon stocks in forests is mediated by environmental conditions](https://www.biorxiv.org/content/10.64898/2026.12.07.771883v1)
-- 2026-12-10 · [Continuous video and validated citizen science reveal limited cross-use of supplementary feeding stations by Griffon Vultures](https://www.biorxiv.org/content/10.64898/2026.12.07.771898v1)
-- 2026-12-10 · [Functional diversity of extant island bird endemics and the contribution of in situ radiations](https://www.biorxiv.org/content/10.64898/2026.12.07.771945v1)
+- 2026-12-11 · [MiniBiosphere: Design and Validation of Laboratory Scale Platform for Controlled Environment Plant Research](https://www.biorxiv.org/content/10.64898/2026.12.09.772504v1)
+- 2026-12-11 · [Temporal phenotyping reveals root and shoot growth dynamics QTLs in a barley recombinant population](https://www.biorxiv.org/content/10.64898/2026.12.09.772574v1)
+- 2026-12-11 · [Oxidative stress-induced mitochondrial protein degradation and peptide release](https://www.biorxiv.org/content/10.64898/2026.12.09.772524v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 

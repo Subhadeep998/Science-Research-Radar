@@ -13,9 +13,9 @@
 | 2026-12-11 | [Genome-scale cell surface crowding measurements identify regulators of plasma membrane accessibility](https://www.biorxiv.org/content/10.64898/2026.12.08.772425v1) | Lee, D. S. W. et al. |
 | 2026-12-11 | [Drag racers and long haulers: the design space of myosin-V-like motor proteins](https://www.biorxiv.org/content/10.64898/2026.10.25.761746v2) | Holmes, J. et al. |
 | 2026-12-11 | [Interplay of mechanics, growth and viral infection dynamics in a spatially expanding bacterial colony](https://www.biorxiv.org/content/10.64898/2026.10.02.755697v2) | Stephenson, G. et al. |
-| 2026-12-10 | [SPIN90 is required for myofibre contraction and peripheral myonuclear positioning](https://www.biorxiv.org/content/10.64898/2026.12.07.771927v1) | Faleiro, I. et al. |
-| 2026-12-10 | [Quality control of mitochondria by Renin-b: Priming cardiac metabolism towards resilience](https://www.biorxiv.org/content/10.64898/2026.12.07.770718v1) | Jahn, K. et al. |
-| 2026-12-10 | [Molecular basis and functional implications of calcium cooperativity of synaptic vesicle fusion in sensory hair cells](https://www.biorxiv.org/content/10.64898/2026.12.07.771878v1) | Babai, N. et al. |
-| 2026-12-10 | [Structural intermediates reveal long range crosstalk coupling base repair status with DNA release in a (6-4) photolyase](https://www.biorxiv.org/content/10.64898/2026.12.06.771792v1) | Wang, P.-H. et al. |
-| 2026-12-10 | [TFIID-dependent and Core-SAGA-dependent Transcription by RNA Polymerase II in Eukaryotes](https://www.biorxiv.org/content/10.64898/2026.12.07.771578v1) | Zhang, G. et al. |
-| 2026-12-10 | [Poly(A) polymerases active in reconstituted 3' processing of mammalian mRNA precursors](https://www.biorxiv.org/content/10.64898/2026.12.07.771912v1) | Kluge, F. et al. |
+| 2026-12-11 | [Probing Mitochondrial Bioenergetics Through Optical Fluctuations](https://www.biorxiv.org/content/10.64898/2026.12.09.772556v1) | Zorikova, E. O. et al. |
+| 2026-12-11 | [Direct binding of SLX4-XPF and SNM1A to FANCI promotes DNA interstrand crosslink repair](https://www.biorxiv.org/content/10.64898/2026.12.09.772667v1) | Harrison, B. A. et al. |
+| 2026-12-11 | [Stapled Peptides that Bind LRP1 and Block Tau Uptake](https://www.biorxiv.org/content/10.64898/2026.12.09.772533v1) | Osuji, A. O. et al. |
+| 2026-12-11 | [Nuclear geometry predicts local nuclear pore dilation through envelope tension](https://www.biorxiv.org/content/10.64898/2026.12.09.772547v1) | Fläschner, G. et al. |
+| 2026-12-11 | [SAmPull: Single-Molecule Amplified Pulldown for High-Throughput Detection of Neurodegenerative Disease Associated Protein Aggregates](https://www.biorxiv.org/content/10.64898/2026.12.09.772179v1) | Ferguson, R. et al. |
+| 2026-12-11 | [Mechanical regulation and mechanical response of astrocyte under inflammation](https://www.biorxiv.org/content/10.64898/2026.12.09.772777v1) | Huang, M. et al. |

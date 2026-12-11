@@ -8,14 +8,14 @@
 | Date | Paper | First author |
 |:--|:--|:--|
 | 2026-12-11 | [Unifying molecular and reaction representations via bond-electron pretraining with LARK](https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4) | Qiao, J. et al. |
-| 2026-12-10 | [Multi-evidence Framework for Variant-to-Function Mapping at Lipid Trait GWAS Loci](https://www.biorxiv.org/content/10.64898/2026.12.07.772039v1) | Phan, Q. V. et al. |
-| 2026-12-10 | [Somatic variants in a pig model of early autosomal dominant polycystic kidney disease](https://www.biorxiv.org/content/10.64898/2026.12.07.772099v1) | Yu, A. S. L. et al. |
-| 2026-12-10 | [Rank correlation conceals the numerical instability of gene lists reported by virtual-cell models](https://www.biorxiv.org/content/10.64898/2026.12.05.771555v2) | Lee et al. |
-| 2026-12-10 | [Near perfect identification of half sibling versus niece/nephew avuncular pairs without pedigree information or genotyped relatives](https://www.biorxiv.org/content/10.64898/2026.01.06.697070v10) | Sapin, E. et al. |
-| 2026-12-10 | [Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics](https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1) | Igwezeke, F. O. et al. |
-| 2026-12-10 | [Learnings from Knowledge-Driven Gene Selection with Large Language Models for Cancer Research](https://www.biorxiv.org/content/10.64898/2026.12.08.772165v1) | Fröhlich, M. et al. |
-| 2026-12-10 | [CHISEL: Constructing Homology-Informed Splits for Evaluation and Learning](https://www.biorxiv.org/content/10.64898/2026.12.08.772287v1) | Krishnan, K. et al. |
-| 2026-12-10 | [AlphaGenome-Predicted Cis-Regulatory Variance Is Lower in Haploinsufficient Genes](https://www.biorxiv.org/content/10.64898/2026.12.08.772254v1) | Marandi, M. et al. |
-| 2026-12-10 | [Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer](https://www.biorxiv.org/content/10.64898/2026.12.07.771916v1) | Chernyavskaya, E. et al. |
-| 2026-12-10 | [Agentic AI for Historical Data Extraction: A Paradigm Shift in Herbarium Specimen Digitization](https://www.biorxiv.org/content/10.64898/2026.12.08.772182v1) | TOCQUIN, P. et al. |
-| 2026-12-10 | [SATIVA-epang: Rapid & Accurate Phylogeny-aware Taxonomic Annotation of Molecular Sequences via EPA-ng](https://www.biorxiv.org/content/10.64898/2026.12.08.772175v1) | Gardette, A. et al. |
+| 2026-12-11 | [Mapping brain mitochondrial DNA ageing](https://www.biorxiv.org/content/10.64898/2026.12.09.772263v1) | Green, A. P. et al. |
+| 2026-12-11 | [Genetic mapping in sexual planarians identifies TRIP12 as a regulator of body size through intestinal metabolism and EGF signaling](https://www.biorxiv.org/content/10.64898/2026.12.08.772293v1) | Li, X. et al. |
+| 2026-12-11 | [A chromosome-level genome assembly and annotation of the swan mussel Anodonta cygnea (Bivalvia: Unionidae)](https://www.biorxiv.org/content/10.64898/2026.12.08.772208v1) | Lord, A. et al. |
+| 2026-12-11 | [DrugZip: A multimodal task-agnostic drug representation](https://www.biorxiv.org/content/10.64898/2026.12.09.772584v1) | Mahmoudi, M. M. et al. |
+| 2026-12-11 | [LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML](https://www.biorxiv.org/content/10.64898/2026.12.09.772087v1) | Bayindir et al. |
+| 2026-12-11 | [DuoSparse: Dual-agent-guided Sparse Multi-objective Optimization for Microbial Cell Factory Design](https://www.biorxiv.org/content/10.64898/2026.12.09.772503v1) | Liao, W. et al. |
+| 2026-12-11 | [PhosphoLink: a benchmarked AI-agent framework for evidence-traceable curation of kinase-substrate and phosphatase-substrate relationships](https://www.biorxiv.org/content/10.64898/2026.12.09.772746v1) | Zhang, Y. et al. |
+| 2026-12-11 | [Reliance on an Individuals Longitudinal Data Relative to Population Data in General Precision Health Settings](https://www.biorxiv.org/content/10.64898/2026.12.03.771194v1) | Schork, N. et al. |
+| 2026-12-11 | [Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations](https://www.biorxiv.org/content/10.64898/2026.12.08.772156v1) | Neavin, D. R. et al. |
+| 2026-12-11 | [A graph-connectivity framework for haplotype blocking in crop populations](https://www.biorxiv.org/content/10.64898/2026.12.09.772776v1) | Tong, J. et al. |
+| 2026-12-11 | [Mechanistic characterization of a Drosophila model of renal tubule carcinoma](https://www.biorxiv.org/content/10.64898/2026.12.09.772698v1) | Zhang, S. et al. |

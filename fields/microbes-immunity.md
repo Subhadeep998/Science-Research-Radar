@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-10 | [Chronic antigen stimulation of peripheral CD8+ T cells: A longitudinal coculture platform for phenotyping exhaustion and testing ICI responsiveness](https://www.biorxiv.org/content/10.64898/2026.12.08.772251v1) | Casalegno Garduno, R. et al. |
-| 2026-12-10 | [A Long Covid subtype characterized by monocyte dysfunction and systemic glucocorticoid resistance as a unifying disease mechanism](https://www.biorxiv.org/content/10.64898/2026.12.06.771705v1) | Raymakers, R. et al. |
-| 2026-12-10 | [Strain-specific detection of Lactiplantibacillus plantarum by peripheral gustatory receptor neurons stimulates plasmatocyte differentiation in Drosophila larvae](https://www.biorxiv.org/content/10.64898/2026.12.08.772272v1) | Sillon, L. et al. |
-| 2026-12-10 | [CD38 redistribution protects natural killer cell from daratumumab-induced fratricide while enhancing anti-myeloma activity](https://www.biorxiv.org/content/10.64898/2026.12.08.772200v1) | Choi, S. H. et al. |
-| 2026-12-10 | [A mitoproteomic profiling of flavivirus-infected cells unveils the proviral role of PLA2G15 by altering lysosomal dynamics and lipid metabolism](https://www.biorxiv.org/content/10.64898/2026.12.09.772720v1) | Barragan Torres, V. A. et al. |
-| 2026-12-10 | [Early gene expression during poliovirus infection and its dependence on inoculum preparation: A cautionary tale](https://www.biorxiv.org/content/10.64898/2026.12.09.772717v1) | Nielsen, J. R. et al. |
-| 2026-12-10 | [Insights into the functional and metabolic potential of Methylobacterium symbioticum SB0023/3 through integrated genomic and phenotypic analyses](https://www.biorxiv.org/content/10.64898/2026.12.01.770245v2) | Villard, E. et al. |
-| 2026-12-10 | [Virome mining of public RNA sequencing data uncovers novel tick-borne virus-host associations](https://www.biorxiv.org/content/10.64898/2026.12.08.772158v1) | Tsunoi, T. et al. |
-| 2026-12-10 | [Precise phenotypic antimicrobial susceptibility testing against Mycobacterium abscessus](https://www.biorxiv.org/content/10.64898/2026.12.09.772485v1) | Poonawala, H. et al. |
-| 2026-12-10 | [Charge-Dependent Sorption Controls the Bioavailability and Biotransformation of PFAA Precursors in AFFF-Impacted Solids](https://www.biorxiv.org/content/10.64898/2026.12.07.770974v1) | Schittich, A.-R. et al. |
-| 2026-12-10 | [Detection of Coccidioides spp. on air filters installed on residential evaporative cooler intakes in the southern San Joaquin Valley, California](https://www.biorxiv.org/content/10.64898/2026.12.07.772090v1) | Radosevich, M. T. et al. |
-| 2026-12-10 | [Insights into Colonization Dynamics of Human Gut with C. auris and C. albicans](https://www.biorxiv.org/content/10.64898/2026.12.08.772276v1) | Löwe, A. et al. |
+| 2026-12-11 | [Organizing principles of shared antigen recognition by T cell and natural killer cell receptors](https://www.biorxiv.org/content/10.64898/2026.12.08.772445v1) | Asiaee, A. et al. |
+| 2026-12-11 | [Commensal antigen transfer from keratinocytes to dendritic cells shapes CD8+ T cell responses](https://www.biorxiv.org/content/10.64898/2026.12.09.772625v1) | Kim, C. et al. |
+| 2026-12-11 | [Microbiota disruption unleashes inflammatory immunity to dietary antigens through impaired short-chain fatty acid-GPCR signaling](https://www.biorxiv.org/content/10.64898/2026.12.09.772388v1) | Usher, N. et al. |
+| 2026-12-11 | [Indoleamine-2,3-dioxygenase (IDO1) restricts protective immunity and reprograms lung lipid metabolic pathways during M. tuberculosis infection](https://www.biorxiv.org/content/10.64898/2026.12.09.772554v1) | Devi, A. et al. |
+| 2026-12-11 | [Dead Cell-derived Putrescine Instructs Dendritic Cell Efferocytosis](https://www.biorxiv.org/content/10.64898/2026.12.09.772076v1) | Moon, C. et al. |
+| 2026-12-11 | [Instrument-dependent resolution limits the transferability of high-parameter spectral flow cytometry panels and can be predicted by instrument characterization](https://www.biorxiv.org/content/10.64898/2026.12.08.772212v1) | Garcia-Garcia, S. et al. |
+| 2026-12-11 | [Insights into the glycobiology of Flavonifractor plautii PCM 3108 clinical isolate: from morphology to characterization of a rare rhamnofuranose-containing cell-associated polysaccharide](https://www.biorxiv.org/content/10.64898/2026.12.09.771959v1) | Artyszuk, D. et al. |
+| 2026-12-11 | [Gene transfer agent production is a conserved feature across the Caulobacterales](https://www.biorxiv.org/content/10.64898/2026.12.09.772651v1) | Zahrah, D. et al. |
+| 2026-12-11 | [Metagenome-assembled genomes reveal taxonomic turnover and functional stability in the Ascophyllum nodosum microbiome](https://www.biorxiv.org/content/10.64898/2026.12.08.772163v1) | Rousseau, C. et al. |
+| 2026-12-11 | [Ligation of Wall Teichoic Acids into the Staphylococcus aureus cell envelope, and the role of TcaA.](https://www.biorxiv.org/content/10.64898/2026.12.09.772542v1) | Fenn, S. et al. |
+| 2026-12-11 | [A function-dependent mutational atlas of EBV genomic variants associated with disease diversity](https://www.biorxiv.org/content/10.64898/2026.12.09.772480v1) | Wang, J. et al. |
+| 2026-12-11 | [Benchmarking oxygen-independent fluorescent reporters in Porphyromonas gingivalis: eUnaG2 and its tandem derivative enable single-cell and biofilm imaging](https://www.biorxiv.org/content/10.64898/2026.12.09.772482v1) | Abe, K. et al. |
