@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-12 | [Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna speciosa](https://www.biorxiv.org/content/10.64898/2026.12.07.771923v1) | Ransden, K. E. et al. |
+| 2026-12-12 | [Optimal control for modeling biological regulation in soil and plant systems](https://www.biorxiv.org/content/10.64898/2026.12.07.771466v1) | Chakrawal, A. et al. |
 | 2026-12-11 | [Post-fire landscapes reshape the mating behaviors of dragonflies](https://www.biorxiv.org/content/10.64898/2026.12.06.771737v1) | Nalley, S. E. et al. |
 | 2026-12-11 | [MiniBiosphere: Design and Validation of Laboratory Scale Platform for Controlled Environment Plant Research](https://www.biorxiv.org/content/10.64898/2026.12.09.772504v1) | Konert, G. et al. |
 | 2026-12-11 | [Temporal phenotyping reveals root and shoot growth dynamics QTLs in a barley recombinant population](https://www.biorxiv.org/content/10.64898/2026.12.09.772574v1) | Fiorani, F. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-11 | [Tree species and tissue-specific variation in methane dynamics and methane-cycling genetic potential across European forest trees](https://www.biorxiv.org/content/10.64898/2026.12.09.772250v1) | Thiyagarasaiyar, K. et al. |
 | 2026-12-11 | [Symbiosis shaped the genome and transcriptome of a highly ant associated Australian lycaenid, Jalmenus evagoras](https://www.biorxiv.org/content/10.64898/2026.12.09.771998v1) | Scott, T. J. et al. |
 | 2026-12-11 | [Direct Estimate of the Germline Mutation Rate in the European Spruce Bark Beetle](https://www.biorxiv.org/content/10.64898/2026.12.09.772475v1) | Mykhailenko, A. et al. |
-| 2026-12-11 | [Soil moisture affects plant reproductive fitness via effects on physiology, morphology, and phenology](https://www.biorxiv.org/content/10.64898/2026.12.09.772356v1) | Godtfredsen, E. et al. |
-| 2026-12-11 | [Geometric control of cell division patterns during early embryogenesis in Marchantia polymorpha](https://www.biorxiv.org/content/10.64898/2026.12.10.769399v1) | Wang, Y. et al. |

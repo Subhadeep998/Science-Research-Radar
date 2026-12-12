@@ -21,14 +21,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-10 | [Without a permission slip](https://doi.org/10.1126/science.aeo8540) | Saleh NB. |
+| 2026-12-10 | [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease](https://doi.org/10.1126/science.aej0828) | Okoh JT et al. |
+| 2026-12-10 | [Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes](https://doi.org/10.1126/science.aei5158) | Li M et al. |
 | 2026-12-10 | [Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics](https://doi.org/10.1126/science.aee1827) | Othman M et al. |
 | 2026-12-10 | [A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers](https://doi.org/10.1126/science.aed1271) | Yang X et al. |
 | 2026-12-10 | [Structural basis of CO2/HCO3- perception by plant protein kinase heterodimer](https://doi.org/10.1126/science.aei5238) | Hosaka T et al. |
 | 2026-12-10 | [Androgen deprivation induces prostate epithelial ferroptosis](https://doi.org/10.1126/science.aei8587) | Li W et al. |
 | 2026-12-10 | [Animating EarthThe Co-Creation Olivia Judson Penguin Press, 2026. 560 pp](https://doi.org/10.1126/science.aej0110) | Comfort N. |
-| 2026-12-10 | [Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity](https://doi.org/10.1126/science.aeg6262) | Fan J et al. |
-| 2026-12-10 | [Distinct tricarboxylic acid cycle dependencies in normal lung tissue and lung adenocarcinoma](https://doi.org/10.1126/science.ads2079) | Bosc C et al. |
-| 2026-12-10 | [Without a permission slip](https://doi.org/10.1126/science.aeo8540) | Saleh NB. |
 
 ## Cell
 
@@ -46,8 +46,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-09 | [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) | Akter A et al. |
 | 2026-12-09 | [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) | Fan L et al. |
+| 2026-12-09 | [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) | Akter A et al. |
 | 2026-12-05 | [Bring Back the Storytellers](https://doi.org/10.1056/nejmp2610481) | Kassirer JP et al. |
 | 2026-12-05 | [Covering Clinical Trial Costs - Challenging Proposed Boundaries](https://doi.org/10.1056/nejmp2612545) | Singhal U et al. |
 | 2026-12-05 | [Beyond a Single Tragedy - Rethinking Postpartum Care in the United States](https://doi.org/10.1056/nejmp2613252) | Sultan P. |
@@ -57,6 +57,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-11 | [Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02365-2) | Kumar S et al. |
+| 2026-12-11 | [Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy](https://doi.org/10.1016/s0140-6736(26)02445-1) | van de Donk NWCJ et al. |
 | 2026-12-10 | [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) | Jamison DT et al. |
 | 2026-12-10 | [Global adoption of a new universal definition of myocardial infarction](https://doi.org/10.1016/s0140-6736(26)02414-1) | Thurston AJF et al. |
 | 2026-12-09 | [Ending violence against women: focusing on early intervention and prevention with boys and men](https://doi.org/10.1016/s0140-6736(26)02405-0) | Flood M et al. |
@@ -67,13 +69,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-11 | [Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings](https://doi.org/10.1038/s41591-026-04766-z) | Abdulgader SM et al. |
+| 2026-12-11 | [Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial](https://doi.org/10.1038/s41591-026-04841-5) | Turner N et al. |
 | 2026-12-10 | [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://doi.org/10.1038/s41591-026-04780-1) | Hu X et al. |
 | 2026-12-10 | [Targeting inflammation to intercept lung precancers](https://doi.org/10.1038/s41591-026-04753-4) | Zitvogel L et al. |
 | 2026-12-10 | [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://doi.org/10.1038/s41591-026-04738-3) | Steele L et al. |
 | 2026-12-09 | [A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial](https://doi.org/10.1038/s41591-026-04765-0) | Chen H et al. |
 | 2026-12-09 | [Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial](https://doi.org/10.1038/s41591-026-04804-w) | Bergamino Sirvén M et al. |
 | 2026-12-07 | [Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial](https://doi.org/10.1038/s41591-026-04763-2) | Chen Y et al. |
-| 2026-12-07 | [Acute infections and long-term conditions](https://doi.org/10.1038/s41591-026-04779-8) | Hurst JR et al. |
 
 ## Nature Biotechnology
 
@@ -85,11 +88,11 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-10 | [Flapping wings amplify pitch stability: Insights from a robotic bird](https://doi.org/10.1073/pnas.2614647123) | Gissler R et al. |
-| 2026-12-10 | [Uncovering the cryptic dual-anchor mechanism underlying exceptional membrane stability of α-hemolysin](https://doi.org/10.1073/pnas.2621954123) | Wang Z et al. |
 | 2026-12-10 | [Federated attention for collective intelligence in large language models](https://doi.org/10.1073/pnas.2623763123) | Deng X et al. |
 | 2026-12-10 | [Novelty-driven explorer entry fuels the collective acceleration of innovation](https://doi.org/10.1073/pnas.2610358123) | Bellina A et al. |
 | 2026-12-10 | [A cluster-level rheological mechanism for flow-accelerated α-synuclein fibrillation](https://doi.org/10.1073/pnas.2617222123) | Mukai Y et al. |
 | 2026-12-10 | [Unlocking the potential of rice ratooning for sustainable global rice supply](https://doi.org/10.1073/pnas.2630328123) | Yu X et al. |
-| 2026-12-10 | [Arrested order propagation in amorphous assemblies of anisometric colloids](https://doi.org/10.1073/pnas.2620332123) | Joo Y et al. |
-| 2026-12-10 | [Synergistic action of tandem RRM domains directs tethered repetitive binding of hnRNPA1 on telomeric ssDNA for the RPA-to-POT1 switch](https://doi.org/10.1073/pnas.2612587123) | Chen L et al. |
+| 2026-12-10 | [Flapping wings amplify pitch stability: Insights from a robotic bird](https://doi.org/10.1073/pnas.2614647123) | Gissler R et al. |
+| 2026-12-10 | [Uncovering the cryptic dual-anchor mechanism underlying exceptional membrane stability of α-hemolysin](https://doi.org/10.1073/pnas.2621954123) | Wang Z et al. |
+| 2026-12-10 | [Global nonlinear thresholds and seasonal timing of urban vegetation cooling](https://doi.org/10.1073/pnas.2620906123) | Gui B et al. |
+| 2026-12-10 | [Activation of KCNQ4 reveals a peripheral inhibitory mechanism for visceral pain](https://doi.org/10.1073/pnas.2621107123) | Wang L et al. |

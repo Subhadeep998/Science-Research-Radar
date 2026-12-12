@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-12 | [Understanding eye care needs beyond vision loss across six countries: addressing distance and near visual impairment and other eye conditions](https://www.medrxiv.org/content/10.64898/2026.09.01.26360563v2) | Bastawrous, A. et al. |
 | 2026-12-11 | [Scale-Dependent Convergence of Individualized Functional Connectivity Deviations in Major Depressive Disorder](https://www.medrxiv.org/content/10.64898/2026.12.02.26369269v2) | Wang, X. et al. |
 | 2026-12-11 | [Right Atrial and Ventricular Strain/Area Mismatch and Clinical Outcomes in Secondary Tricuspid Regurgitation: An Automated Echocardiographic Analysis](https://www.medrxiv.org/content/10.64898/2026.05.28.26354377v2) | Park, J. et al. |
 | 2026-12-11 | [EchoLens: Expert-level localization of fine-grained cardiac structures across the transthoracic echocardiogram](https://www.medrxiv.org/content/10.64898/2026.11.10.26367643v3) | Mahmoudi, E. m. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-11 | [Shared normative brain morphometry across the psychosis spectrum and unaffected first-degree relatives](https://www.medrxiv.org/content/10.64898/2026.12.10.26370036v1) | Pasquini, A. et al. |
 | 2026-12-11 | [Estimating true prevalence and identifying climate drivers of intestinal parasites in Madagascar](https://www.medrxiv.org/content/10.64898/2026.12.09.26370059v1) | Bowers, R. et al. |
 | 2026-12-11 | [Advancing Scalable Dementia Prevention: Psychological Well-Being and Multidimensional Secondary Outcomes of the Online Arts- and Mindfulness-Based REMINDer Randomized Controlled Study](https://www.medrxiv.org/content/10.64898/2026.12.10.26370116v1) | Wirth, M. et al. |
-| 2026-12-11 | [Inequalities in mental health among adolescents in the North of England: A mixed methods and intersectional approach using I-MAIHDA](https://www.medrxiv.org/content/10.64898/2026.12.10.26370138v1) | Tinner, L. et al. |

@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-12 | [Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma](https://www.biorxiv.org/content/10.64898/2026.12.07.771990v1) | Karunanayake, C. et al. |
 | 2026-12-11 | [The Red Blood Cell Surface Defines a Distinct Compartment for Tumor DNA](https://www.biorxiv.org/content/10.64898/2026.10.07.755430v3) | Elias, E. et al. |
 | 2026-12-11 | [Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors](https://www.biorxiv.org/content/10.64898/2026.12.09.772646v1) | Pham, T. D. et al. |
 | 2026-12-11 | [SNCA downregulation in glioblastoma: Stiffness-dependent regulation and association with proliferative signaling](https://www.biorxiv.org/content/10.64898/2026.12.09.772623v1) | Inserra, G. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-10 | [A redox-active aryl disulfide, 2,2'-disulfanediyldiphenol, demonstrates selective cytotoxicity against triple-negative breast cancer cells and enhances ionizing radiation response](https://www.biorxiv.org/content/10.64898/2026.12.07.771930v1) | GHOSH, O. et al. |
 | 2026-12-10 | [APOL6 gates cGAS nuclear export to suppress anti-tumor immunity](https://www.biorxiv.org/content/10.64898/2026.12.07.771720v1) | Prodromidou, K. et al. |
 | 2026-12-10 | [Patient-derived neuroendocrine tumour organoids reveal apoptotic vulnerabilities targeted by Cabozantinib and Pelcitoclax](https://www.biorxiv.org/content/10.64898/2026.12.08.769866v1) | Wang, Z. Z. et al. |
-| 2026-12-10 | [Oncogenic KRAS Promotes Desmoplastic and Immune Suppressive Remodeling Through CD73-Adenosine Signaling in Intrahepatic Cholangiocarcinoma](https://www.biorxiv.org/content/10.64898/2026.12.07.771986v1) | Turabi, K. et al. |

@@ -8,19 +8,19 @@
 
 - **Nature** · [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) — _Menegas W et al._
 - **Nature** · [FGF induces reversible oligodendrocyte disease states and myelin damage](https://doi.org/10.1038/s41586-026-11415-5) — _Weigel MK et al._
-- **Science** · [Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics](https://doi.org/10.1126/science.aee1827) — _Othman M et al._
-- **Science** · [A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers](https://doi.org/10.1126/science.aed1271) — _Yang X et al._
+- **Science** · [Without a permission slip](https://doi.org/10.1126/science.aeo8540) — _Saleh NB._
+- **Science** · [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease](https://doi.org/10.1126/science.aej0828) — _Okoh JT et al._
 - **Cell** · [Catecholamines confer cuproptosis susceptibility for cancer therapy](https://doi.org/10.1016/j.cell.2026.11.024) — _Xu Z et al._
 - **Cell** · [Learning patient similarity from tumor genomics for precision oncology](https://doi.org/10.1016/j.cell.2026.11.017) — _Shady M et al._
-- **The New England Journal of Medicine** · [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) — _Akter A et al._
 - **The New England Journal of Medicine** · [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) — _Fan L et al._
-- **The Lancet** · [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) — _Jamison DT et al._
-- **The Lancet** · [Global adoption of a new universal definition of myocardial infarction](https://doi.org/10.1016/s0140-6736(26)02414-1) — _Thurston AJF et al._
-- **Nature Medicine** · [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://doi.org/10.1038/s41591-026-04780-1) — _Hu X et al._
-- **Nature Medicine** · [Targeting inflammation to intercept lung precancers](https://doi.org/10.1038/s41591-026-04753-4) — _Zitvogel L et al._
+- **The New England Journal of Medicine** · [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) — _Akter A et al._
+- **The Lancet** · [Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02365-2) — _Kumar S et al._
+- **The Lancet** · [Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy](https://doi.org/10.1016/s0140-6736(26)02445-1) — _van de Donk NWCJ et al._
+- **Nature Medicine** · [Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings](https://doi.org/10.1038/s41591-026-04766-z) — _Abdulgader SM et al._
+- **Nature Medicine** · [Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial](https://doi.org/10.1038/s41591-026-04841-5) — _Turner N et al._
 - **Nature Biotechnology** · [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) — _Li J et al._
-- **PNAS** · [Flapping wings amplify pitch stability: Insights from a robotic bird](https://doi.org/10.1073/pnas.2614647123) — _Gissler R et al._
-- **PNAS** · [Uncovering the cryptic dual-anchor mechanism underlying exceptional membrane stability of α-hemolysin](https://doi.org/10.1073/pnas.2621954123) — _Wang Z et al._
+- **PNAS** · [Federated attention for collective intelligence in large language models](https://doi.org/10.1073/pnas.2623763123) — _Deng X et al._
+- **PNAS** · [Novelty-driven explorer entry fuels the collective acceleration of innovation](https://doi.org/10.1073/pnas.2610358123) — _Bellina A et al._
 
 ## 🤖 AI & Computing
 
@@ -107,17 +107,17 @@
 
 - 2026-12-12 · [Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden](https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1)
 - 2026-12-12 · [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1)
+- 2026-12-12 · [Analysis of Epigenetic Clock Performance in Populations with Different Ethnicity](https://www.biorxiv.org/content/10.64898/2026.12.07.771844v1)
 - 2026-12-11 · [Unifying molecular and reaction representations via bond-electron pretraining with LARK](https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4)
-- 2026-12-11 · [Mapping brain mitochondrial DNA ageing](https://www.biorxiv.org/content/10.64898/2026.12.09.772263v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
-- 2026-12-11 · [Individual-to-individual mapping of color similarity structures: Is my "red" relationally your "red"?](https://www.biorxiv.org/content/10.64898/2026.02.13.705699v3)
-- 2026-12-11 · [Multiple coexisting pathways to synchronization shape seizure dynamics in a mesoscale mouse brain model](https://www.biorxiv.org/content/10.64898/2026.06.08.730931v2)
-- 2026-12-11 · [Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease](https://www.biorxiv.org/content/10.64898/2026.12.02.770918v2)
-- 2026-12-11 · [Personalized smartphone notifications bias auditory salience across processing stages](https://www.biorxiv.org/content/10.64898/2026.01.26.701556v2)
+- 2026-12-12 · [Expanded AIS in Large Human Cortical Pyramidal Neurons Accelerates Action Potentials](https://www.biorxiv.org/content/10.64898/2026.12.11.773196v1)
+- 2026-12-12 · [Aging induces expression of the innate immune regulator Irak3 in striatal D1 and D2 medium spiny neurons of mice: a single-cell transcriptomic analysis](https://www.biorxiv.org/content/10.64898/2026.12.09.772709v1)
+- 2026-12-12 · [Calibration of the human fear system: unmasking individual differences](https://www.biorxiv.org/content/10.64898/2026.12.11.773184v1)
+- 2026-12-12 · [Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study](https://www.biorxiv.org/content/10.64898/2026.12.09.772585v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
@@ -133,18 +133,18 @@
 ## 🦠 Microbiology & Immunology
 
 - 2026-12-12 · [SCO2835 is required for cellulose-like glycan secretion in Streptomyces coelicolor](https://www.biorxiv.org/content/10.64898/2026.12.10.773147v1)
+- 2026-12-12 · [APOE4 drives neutrophil immunometabolic dysfunction and bacterial infection susceptibility by impairing copper-glutathione homeostasis](https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1)
 - 2026-12-11 · [Organizing principles of shared antigen recognition by T cell and natural killer cell receptors](https://www.biorxiv.org/content/10.64898/2026.12.08.772445v1)
 - 2026-12-11 · [Commensal antigen transfer from keratinocytes to dendritic cells shapes CD8+ T cell responses](https://www.biorxiv.org/content/10.64898/2026.12.09.772625v1)
-- 2026-12-11 · [Microbiota disruption unleashes inflammatory immunity to dietary antigens through impaired short-chain fatty acid-GPCR signaling](https://www.biorxiv.org/content/10.64898/2026.12.09.772388v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
+- 2026-12-12 · [Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma](https://www.biorxiv.org/content/10.64898/2026.12.07.771990v1)
 - 2026-12-11 · [The Red Blood Cell Surface Defines a Distinct Compartment for Tumor DNA](https://www.biorxiv.org/content/10.64898/2026.10.07.755430v3)
 - 2026-12-11 · [Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors](https://www.biorxiv.org/content/10.64898/2026.12.09.772646v1)
 - 2026-12-11 · [SNCA downregulation in glioblastoma: Stiffness-dependent regulation and association with proliferative signaling](https://www.biorxiv.org/content/10.64898/2026.12.09.772623v1)
-- 2026-12-11 · [CHEK2 haploinsufficiency drives immune responsiveness in meningiomas](https://www.biorxiv.org/content/10.64898/2026.12.09.771791v1)
 
 [More Cancer Research →](fields/cancer.md)
 
@@ -159,19 +159,19 @@
 
 ## 🌿 Ecology & Evolution
 
+- 2026-12-12 · [Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna speciosa](https://www.biorxiv.org/content/10.64898/2026.12.07.771923v1)
+- 2026-12-12 · [Optimal control for modeling biological regulation in soil and plant systems](https://www.biorxiv.org/content/10.64898/2026.12.07.771466v1)
 - 2026-12-11 · [Post-fire landscapes reshape the mating behaviors of dragonflies](https://www.biorxiv.org/content/10.64898/2026.12.06.771737v1)
 - 2026-12-11 · [MiniBiosphere: Design and Validation of Laboratory Scale Platform for Controlled Environment Plant Research](https://www.biorxiv.org/content/10.64898/2026.12.09.772504v1)
-- 2026-12-11 · [Temporal phenotyping reveals root and shoot growth dynamics QTLs in a barley recombinant population](https://www.biorxiv.org/content/10.64898/2026.12.09.772574v1)
-- 2026-12-11 · [Oxidative stress-induced mitochondrial protein degradation and peptide release](https://www.biorxiv.org/content/10.64898/2026.12.09.772524v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
+- 2026-12-12 · [Understanding eye care needs beyond vision loss across six countries: addressing distance and near visual impairment and other eye conditions](https://www.medrxiv.org/content/10.64898/2026.09.01.26360563v2)
 - 2026-12-11 · [Scale-Dependent Convergence of Individualized Functional Connectivity Deviations in Major Depressive Disorder](https://www.medrxiv.org/content/10.64898/2026.12.02.26369269v2)
 - 2026-12-11 · [Right Atrial and Ventricular Strain/Area Mismatch and Clinical Outcomes in Secondary Tricuspid Regurgitation: An Automated Echocardiographic Analysis](https://www.medrxiv.org/content/10.64898/2026.05.28.26354377v2)
 - 2026-12-11 · [EchoLens: Expert-level localization of fine-grained cardiac structures across the transthoracic echocardiogram](https://www.medrxiv.org/content/10.64898/2026.11.10.26367643v3)
-- 2026-12-11 · [LUCID: Lipid-featured Urine Cytology with Intelligent Detection for Non-Invasive Early Diagnosis of Bladder Cancer](https://www.medrxiv.org/content/10.64898/2026.10.14.26365504v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

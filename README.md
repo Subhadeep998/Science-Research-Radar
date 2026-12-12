@@ -29,13 +29,13 @@
 | Journal | Paper | Published |
 |:--|:--|:--|
 | **Nature** | [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) | 2026-12-09 |
-| **Science** | [Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics](https://doi.org/10.1126/science.aee1827) | 2026-12-10 |
+| **Science** | [Without a permission slip](https://doi.org/10.1126/science.aeo8540) | 2026-12-10 |
 | **Cell** | [Catecholamines confer cuproptosis susceptibility for cancer therapy](https://doi.org/10.1016/j.cell.2026.11.024) | 2026-12-10 |
-| **The New England Journal of Medicine** | [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) | 2026-12-09 |
-| **The Lancet** | [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) | 2026-12-10 |
-| **Nature Medicine** | [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://doi.org/10.1038/s41591-026-04780-1) | 2026-12-10 |
+| **The New England Journal of Medicine** | [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) | 2026-12-09 |
+| **The Lancet** | [Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02365-2) | 2026-12-11 |
+| **Nature Medicine** | [Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings](https://doi.org/10.1038/s41591-026-04766-z) | 2026-12-11 |
 | **Nature Biotechnology** | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | 2026-12-08 |
-| **PNAS** | [Flapping wings amplify pitch stability: Insights from a robotic bird](https://doi.org/10.1073/pnas.2614647123) | 2026-12-10 |
+| **PNAS** | [Federated attention for collective intelligence in large language models](https://doi.org/10.1073/pnas.2623763123) | 2026-12-10 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 
