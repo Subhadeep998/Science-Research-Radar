@@ -1,6 +1,6 @@
 # 🌿 Ecology & Evolution
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-11
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-12
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -18,4 +18,4 @@
 | 2026-12-11 | [Symbiosis shaped the genome and transcriptome of a highly ant associated Australian lycaenid, Jalmenus evagoras](https://www.biorxiv.org/content/10.64898/2026.12.09.771998v1) | Scott, T. J. et al. |
 | 2026-12-11 | [Direct Estimate of the Germline Mutation Rate in the European Spruce Bark Beetle](https://www.biorxiv.org/content/10.64898/2026.12.09.772475v1) | Mykhailenko, A. et al. |
 | 2026-12-11 | [Soil moisture affects plant reproductive fitness via effects on physiology, morphology, and phenology](https://www.biorxiv.org/content/10.64898/2026.12.09.772356v1) | Godtfredsen, E. et al. |
-| 2026-12-10 | [Mycorrhizal contribution to below-ground carbon stocks in forests is mediated by environmental conditions](https://www.biorxiv.org/content/10.64898/2026.12.07.771883v1) | Suz, L. M. et al. |
+| 2026-12-11 | [Geometric control of cell division patterns during early embryogenesis in Marchantia polymorpha](https://www.biorxiv.org/content/10.64898/2026.12.10.769399v1) | Wang, Y. et al. |

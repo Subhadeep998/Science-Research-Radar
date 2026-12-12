@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 11 December 2026
+# 🛰️ Research digest — 12 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -17,10 +17,10 @@
 - **The Lancet** · [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) — _Jamison DT et al._
 - **The Lancet** · [Global adoption of a new universal definition of myocardial infarction](https://doi.org/10.1016/s0140-6736(26)02414-1) — _Thurston AJF et al._
 - **Nature Medicine** · [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://doi.org/10.1038/s41591-026-04780-1) — _Hu X et al._
-- **Nature Medicine** · [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://doi.org/10.1038/s41591-026-04738-3) — _Steele L et al._
+- **Nature Medicine** · [Targeting inflammation to intercept lung precancers](https://doi.org/10.1038/s41591-026-04753-4) — _Zitvogel L et al._
 - **Nature Biotechnology** · [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) — _Li J et al._
-- **PNAS** · [A plant virus-derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice](https://doi.org/10.1073/pnas.2632785123) — _Fan Y et al._
-- **PNAS** · [Diet-induced MASH liver fibrosis promoted by EphB2 can be targeted by a small-molecule tetramerization inhibitor](https://doi.org/10.1073/pnas.2608076123) — _Kamdem SD et al._
+- **PNAS** · [Flapping wings amplify pitch stability: Insights from a robotic bird](https://doi.org/10.1073/pnas.2614647123) — _Gissler R et al._
+- **PNAS** · [Uncovering the cryptic dual-anchor mechanism underlying exceptional membrane stability of α-hemolysin](https://doi.org/10.1073/pnas.2621954123) — _Wang Z et al._
 
 ## 🤖 AI & Computing
 
@@ -105,10 +105,10 @@
 
 ## 🧬 Genomics & Genetics
 
+- 2026-12-12 · [Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden](https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1)
+- 2026-12-12 · [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1)
 - 2026-12-11 · [Unifying molecular and reaction representations via bond-electron pretraining with LARK](https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4)
 - 2026-12-11 · [Mapping brain mitochondrial DNA ageing](https://www.biorxiv.org/content/10.64898/2026.12.09.772263v1)
-- 2026-12-11 · [Genetic mapping in sexual planarians identifies TRIP12 as a regulator of body size through intestinal metabolism and EGF signaling](https://www.biorxiv.org/content/10.64898/2026.12.08.772293v1)
-- 2026-12-11 · [A chromosome-level genome assembly and annotation of the swan mussel Anodonta cygnea (Bivalvia: Unionidae)](https://www.biorxiv.org/content/10.64898/2026.12.08.772208v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
@@ -123,19 +123,19 @@
 
 ## 🔬 Cell & Molecular Biology
 
+- 2026-12-12 · [Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair](https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1)
 - 2026-12-11 · [An intrinsically disordered molecular switch controls SRC self-association, oncogenic signaling, and therapeutic vulnerability](https://www.biorxiv.org/content/10.64898/2026.12.07.771836v1)
 - 2026-12-11 · [DYNAMIN-RELATED PROTEIN 1A Interacts with SEIPIN and LDIP to Modulate Lipid Droplet Biogenesis](https://www.biorxiv.org/content/10.64898/2026.12.07.770361v1)
 - 2026-12-11 · [Native human kinetochore particles are discrete microtubule tip couplers](https://www.biorxiv.org/content/10.64898/2026.12.10.773019v1)
-- 2026-12-11 · [Genome-scale cell surface crowding measurements identify regulators of plasma membrane accessibility](https://www.biorxiv.org/content/10.64898/2026.12.08.772425v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
+- 2026-12-12 · [SCO2835 is required for cellulose-like glycan secretion in Streptomyces coelicolor](https://www.biorxiv.org/content/10.64898/2026.12.10.773147v1)
 - 2026-12-11 · [Organizing principles of shared antigen recognition by T cell and natural killer cell receptors](https://www.biorxiv.org/content/10.64898/2026.12.08.772445v1)
 - 2026-12-11 · [Commensal antigen transfer from keratinocytes to dendritic cells shapes CD8+ T cell responses](https://www.biorxiv.org/content/10.64898/2026.12.09.772625v1)
 - 2026-12-11 · [Microbiota disruption unleashes inflammatory immunity to dietary antigens through impaired short-chain fatty acid-GPCR signaling](https://www.biorxiv.org/content/10.64898/2026.12.09.772388v1)
-- 2026-12-11 · [Indoleamine-2,3-dioxygenase (IDO1) restricts protective immunity and reprograms lung lipid metabolic pathways during M. tuberculosis infection](https://www.biorxiv.org/content/10.64898/2026.12.09.772554v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
@@ -150,10 +150,10 @@
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
+- 2026-12-12 · [In Vivo Spatiotemporal Reprogramming of Solid Tumors for Targeted CAR-T Therapy](https://www.biorxiv.org/content/10.64898/2026.12.10.773015v1)
 - 2026-12-11 · [A lumbar spine-inspired multibody framework for sequential motion and passive dynamic stability: the stability-spot and buckling hypotheses](https://www.biorxiv.org/content/10.64898/2026.12.08.772351v2)
 - 2026-12-11 · [RNA Hexamer Motifs Promote RNA-Binding Protein-Mediated Nuclear Shuttling of Oligonucleotide Therapeutics](https://www.biorxiv.org/content/10.64898/2026.12.09.772657v1)
 - 2026-12-11 · [Human bone marrow assembloids sustain hematopoietic progenitors within a dynamic stromal-vascular niche](https://www.biorxiv.org/content/10.64898/2026.12.09.772260v1)
-- 2026-12-11 · [Optimized method for deriving regionally discrete neuromesodermal progenitors with trilineage potential from human pluripotent stem cells](https://www.biorxiv.org/content/10.64898/2026.12.09.772575v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 

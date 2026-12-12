@@ -35,7 +35,7 @@
 | **The Lancet** | [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) | 2026-12-10 |
 | **Nature Medicine** | [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://doi.org/10.1038/s41591-026-04780-1) | 2026-12-10 |
 | **Nature Biotechnology** | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | 2026-12-08 |
-| **PNAS** | [A plant virus-derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice](https://doi.org/10.1073/pnas.2632785123) | 2026-12-09 |
+| **PNAS** | [Flapping wings amplify pitch stability: Insights from a robotic bird](https://doi.org/10.1073/pnas.2614647123) | 2026-12-10 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

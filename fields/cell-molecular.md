@@ -1,12 +1,13 @@
 # 🔬 Cell & Molecular Biology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-11
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-12
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-12 | [Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair](https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1) | Bonny, A. R. et al. |
 | 2026-12-11 | [An intrinsically disordered molecular switch controls SRC self-association, oncogenic signaling, and therapeutic vulnerability](https://www.biorxiv.org/content/10.64898/2026.12.07.771836v1) | SEBA, K. et al. |
 | 2026-12-11 | [DYNAMIN-RELATED PROTEIN 1A Interacts with SEIPIN and LDIP to Modulate Lipid Droplet Biogenesis](https://www.biorxiv.org/content/10.64898/2026.12.07.770361v1) | Cai, Y. et al. |
 | 2026-12-11 | [Native human kinetochore particles are discrete microtubule tip couplers](https://www.biorxiv.org/content/10.64898/2026.12.10.773019v1) | Frank, A. R. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-11 | [Stapled Peptides that Bind LRP1 and Block Tau Uptake](https://www.biorxiv.org/content/10.64898/2026.12.09.772533v1) | Osuji, A. O. et al. |
 | 2026-12-11 | [Nuclear geometry predicts local nuclear pore dilation through envelope tension](https://www.biorxiv.org/content/10.64898/2026.12.09.772547v1) | Fläschner, G. et al. |
 | 2026-12-11 | [SAmPull: Single-Molecule Amplified Pulldown for High-Throughput Detection of Neurodegenerative Disease Associated Protein Aggregates](https://www.biorxiv.org/content/10.64898/2026.12.09.772179v1) | Ferguson, R. et al. |
-| 2026-12-11 | [Mechanical regulation and mechanical response of astrocyte under inflammation](https://www.biorxiv.org/content/10.64898/2026.12.09.772777v1) | Huang, M. et al. |
