@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-12
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-13
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -48,10 +48,6 @@
 |:--|:--|:--|
 | 2026-12-09 | [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) | Fan L et al. |
 | 2026-12-09 | [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) | Akter A et al. |
-| 2026-12-05 | [Bring Back the Storytellers](https://doi.org/10.1056/nejmp2610481) | Kassirer JP et al. |
-| 2026-12-05 | [Covering Clinical Trial Costs - Challenging Proposed Boundaries](https://doi.org/10.1056/nejmp2612545) | Singhal U et al. |
-| 2026-12-05 | [Beyond a Single Tragedy - Rethinking Postpartum Care in the United States](https://doi.org/10.1056/nejmp2613252) | Sultan P. |
-| 2026-12-05 | [Chemical Ocular Injury from Acid](https://doi.org/10.1056/nejmicm2609707) | Han S et al. |
 
 ## The Lancet
 
@@ -88,11 +84,11 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-10 | [Federated attention for collective intelligence in large language models](https://doi.org/10.1073/pnas.2623763123) | Deng X et al. |
-| 2026-12-10 | [Novelty-driven explorer entry fuels the collective acceleration of innovation](https://doi.org/10.1073/pnas.2610358123) | Bellina A et al. |
-| 2026-12-10 | [A cluster-level rheological mechanism for flow-accelerated α-synuclein fibrillation](https://doi.org/10.1073/pnas.2617222123) | Mukai Y et al. |
-| 2026-12-10 | [Unlocking the potential of rice ratooning for sustainable global rice supply](https://doi.org/10.1073/pnas.2630328123) | Yu X et al. |
-| 2026-12-10 | [Flapping wings amplify pitch stability: Insights from a robotic bird](https://doi.org/10.1073/pnas.2614647123) | Gissler R et al. |
-| 2026-12-10 | [Uncovering the cryptic dual-anchor mechanism underlying exceptional membrane stability of α-hemolysin](https://doi.org/10.1073/pnas.2621954123) | Wang Z et al. |
-| 2026-12-10 | [Global nonlinear thresholds and seasonal timing of urban vegetation cooling](https://doi.org/10.1073/pnas.2620906123) | Gui B et al. |
-| 2026-12-10 | [Activation of KCNQ4 reveals a peripheral inhibitory mechanism for visceral pain](https://doi.org/10.1073/pnas.2621107123) | Wang L et al. |
+| 2026-12-11 | [Random hydrophobic-polar chains collapse and catalyze: Implications for origins of life](https://doi.org/10.1073/pnas.2624518123) | Owoso SD et al. |
+| 2026-12-11 | [Heterogeneity of immune escape mechanisms in adult de novo acute myeloid leukemia](https://doi.org/10.1073/pnas.2631923123) | Yin T et al. |
+| 2026-12-11 | [Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands](https://doi.org/10.1073/pnas.2627298123) | Wang Z et al. |
+| 2026-12-11 | [Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer's disease mouse model](https://doi.org/10.1073/pnas.2626088123) | Boskovic P et al. |
+| 2026-12-11 | [Wind farms as sensor arrays of turbulent boundary layer spatiotemporal flow structure](https://doi.org/10.1073/pnas.2623677123) | Ayala M et al. |
+| 2026-12-11 | [An ancestral mitochondrial DNA insertion disrupts RNAi and enables persistence of a novel mycovirus in Cryptococcus neoformans](https://doi.org/10.1073/pnas.2632969123) | Huang J et al. |
+| 2026-12-11 | [Phenotypic noise drives evolutionary dynamics in adapting populations](https://doi.org/10.1073/pnas.2623381123) | Mohanty V et al. |
+| 2026-12-11 | [Combinatorial small matrix path integral: Exciton-vibration dynamics with thousands of coupled molecular units](https://doi.org/10.1073/pnas.2637488123) | Makri N. |

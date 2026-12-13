@@ -35,7 +35,7 @@
 | **The Lancet** | [Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02365-2) | 2026-12-11 |
 | **Nature Medicine** | [Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings](https://doi.org/10.1038/s41591-026-04766-z) | 2026-12-11 |
 | **Nature Biotechnology** | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | 2026-12-08 |
-| **PNAS** | [Federated attention for collective intelligence in large language models](https://doi.org/10.1073/pnas.2623763123) | 2026-12-10 |
+| **PNAS** | [Random hydrophobic-polar chains collapse and catalyze: Implications for origins of life](https://doi.org/10.1073/pnas.2624518123) | 2026-12-11 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

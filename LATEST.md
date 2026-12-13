@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 12 December 2026
+# 🛰️ Research digest — 13 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -19,8 +19,8 @@
 - **Nature Medicine** · [Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings](https://doi.org/10.1038/s41591-026-04766-z) — _Abdulgader SM et al._
 - **Nature Medicine** · [Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial](https://doi.org/10.1038/s41591-026-04841-5) — _Turner N et al._
 - **Nature Biotechnology** · [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) — _Li J et al._
-- **PNAS** · [Federated attention for collective intelligence in large language models](https://doi.org/10.1073/pnas.2623763123) — _Deng X et al._
-- **PNAS** · [Novelty-driven explorer entry fuels the collective acceleration of innovation](https://doi.org/10.1073/pnas.2610358123) — _Bellina A et al._
+- **PNAS** · [Random hydrophobic-polar chains collapse and catalyze: Implications for origins of life](https://doi.org/10.1073/pnas.2624518123) — _Owoso SD et al._
+- **PNAS** · [Heterogeneity of immune escape mechanisms in adult de novo acute myeloid leukemia](https://doi.org/10.1073/pnas.2631923123) — _Yin T et al._
 
 ## 🤖 AI & Computing
 
@@ -108,7 +108,7 @@
 - 2026-12-12 · [Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden](https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1)
 - 2026-12-12 · [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1)
 - 2026-12-12 · [Analysis of Epigenetic Clock Performance in Populations with Different Ethnicity](https://www.biorxiv.org/content/10.64898/2026.12.07.771844v1)
-- 2026-12-11 · [Unifying molecular and reaction representations via bond-electron pretraining with LARK](https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4)
+- 2026-12-12 · [Beyond gene identity: annotation granularity, coding-length constraints and vector capacity in the assessment of gene therapy requirements](https://www.biorxiv.org/content/10.64898/2026.12.09.772782v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
@@ -124,9 +124,9 @@
 ## 🔬 Cell & Molecular Biology
 
 - 2026-12-12 · [Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair](https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1)
-- 2026-12-11 · [An intrinsically disordered molecular switch controls SRC self-association, oncogenic signaling, and therapeutic vulnerability](https://www.biorxiv.org/content/10.64898/2026.12.07.771836v1)
-- 2026-12-11 · [DYNAMIN-RELATED PROTEIN 1A Interacts with SEIPIN and LDIP to Modulate Lipid Droplet Biogenesis](https://www.biorxiv.org/content/10.64898/2026.12.07.770361v1)
-- 2026-12-11 · [Native human kinetochore particles are discrete microtubule tip couplers](https://www.biorxiv.org/content/10.64898/2026.12.10.773019v1)
+- 2026-12-12 · [Ether lipids control lysosomal lipid storage through V-ATPase-dependent lipid influx](https://www.biorxiv.org/content/10.64898/2026.12.09.771051v1)
+- 2026-12-12 · [Mitochondrial tryparedoxin peroxidase promotes stress adaptation and infectivity in Trypanosoma cruzi: insights from CRISPR/Cas9-generated deficient lines](https://www.biorxiv.org/content/10.64898/2026.12.09.772783v1)
+- 2026-12-12 · [Nuclear-Mitochondrial DNA Mismatch Induces Depot-Specific Gene Expression in White Adipose Tissue of Male Mice](https://www.biorxiv.org/content/10.64898/2026.12.10.772275v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
@@ -142,18 +142,18 @@
 ## 🎯 Cancer Research
 
 - 2026-12-12 · [Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma](https://www.biorxiv.org/content/10.64898/2026.12.07.771990v1)
-- 2026-12-11 · [The Red Blood Cell Surface Defines a Distinct Compartment for Tumor DNA](https://www.biorxiv.org/content/10.64898/2026.10.07.755430v3)
-- 2026-12-11 · [Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors](https://www.biorxiv.org/content/10.64898/2026.12.09.772646v1)
-- 2026-12-11 · [SNCA downregulation in glioblastoma: Stiffness-dependent regulation and association with proliferative signaling](https://www.biorxiv.org/content/10.64898/2026.12.09.772623v1)
+- 2026-12-12 · [Adaptive Resistance to EGFR Inhibition Reveals a SMARCA4 Dependency in Glioblastoma](https://www.biorxiv.org/content/10.64898/2026.12.10.773013v1)
+- 2026-12-12 · [Myc activity is essential in G2 to maintain mitotic commitment](https://www.biorxiv.org/content/10.64898/2026.12.10.772931v1)
+- 2026-12-12 · [Blocking oncogenic protein synthesis creates an adaptive dependency on mitotic translation](https://www.biorxiv.org/content/10.64898/2026.12.10.773067v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
 - 2026-12-12 · [In Vivo Spatiotemporal Reprogramming of Solid Tumors for Targeted CAR-T Therapy](https://www.biorxiv.org/content/10.64898/2026.12.10.773015v1)
-- 2026-12-11 · [A lumbar spine-inspired multibody framework for sequential motion and passive dynamic stability: the stability-spot and buckling hypotheses](https://www.biorxiv.org/content/10.64898/2026.12.08.772351v2)
-- 2026-12-11 · [RNA Hexamer Motifs Promote RNA-Binding Protein-Mediated Nuclear Shuttling of Oligonucleotide Therapeutics](https://www.biorxiv.org/content/10.64898/2026.12.09.772657v1)
-- 2026-12-11 · [Human bone marrow assembloids sustain hematopoietic progenitors within a dynamic stromal-vascular niche](https://www.biorxiv.org/content/10.64898/2026.12.09.772260v1)
+- 2026-12-12 · [Angiogenic embryonic endothelial progenitor cell exosomes improve blood perfusion in hindlimb ischemia model](https://www.biorxiv.org/content/10.64898/2026.12.10.772942v1)
+- 2026-12-12 · [Computational modelling reveals differential engagement of arterial wall constituents between different ex vivo biomechanical testing setups](https://www.biorxiv.org/content/10.64898/2026.12.10.772928v1)
+- 2026-12-12 · [Automated Deep-Learning Analysis of Preclinical 4D Echocardiography for Cardiac Functional Assessment in Dystrophic Mice](https://www.biorxiv.org/content/10.64898/2026.12.10.772703v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
@@ -161,17 +161,17 @@
 
 - 2026-12-12 · [Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna speciosa](https://www.biorxiv.org/content/10.64898/2026.12.07.771923v1)
 - 2026-12-12 · [Optimal control for modeling biological regulation in soil and plant systems](https://www.biorxiv.org/content/10.64898/2026.12.07.771466v1)
-- 2026-12-11 · [Post-fire landscapes reshape the mating behaviors of dragonflies](https://www.biorxiv.org/content/10.64898/2026.12.06.771737v1)
-- 2026-12-11 · [MiniBiosphere: Design and Validation of Laboratory Scale Platform for Controlled Environment Plant Research](https://www.biorxiv.org/content/10.64898/2026.12.09.772504v1)
+- 2026-12-12 · [Light pollution and the flexible predator: Coyote habitat selection across illuminated landscapes](https://www.biorxiv.org/content/10.64898/2026.12.10.772961v1)
+- 2026-12-12 · [Biogeography and intraspecific trait variation shape differences in bumblebee functional diversity despite similar richness in Japan](https://www.biorxiv.org/content/10.64898/2026.12.09.771834v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
 - 2026-12-12 · [Understanding eye care needs beyond vision loss across six countries: addressing distance and near visual impairment and other eye conditions](https://www.medrxiv.org/content/10.64898/2026.09.01.26360563v2)
-- 2026-12-11 · [Scale-Dependent Convergence of Individualized Functional Connectivity Deviations in Major Depressive Disorder](https://www.medrxiv.org/content/10.64898/2026.12.02.26369269v2)
-- 2026-12-11 · [Right Atrial and Ventricular Strain/Area Mismatch and Clinical Outcomes in Secondary Tricuspid Regurgitation: An Automated Echocardiographic Analysis](https://www.medrxiv.org/content/10.64898/2026.05.28.26354377v2)
-- 2026-12-11 · [EchoLens: Expert-level localization of fine-grained cardiac structures across the transthoracic echocardiogram](https://www.medrxiv.org/content/10.64898/2026.11.10.26367643v3)
+- 2026-12-12 · [Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum](https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v2)
+- 2026-12-12 · [Parent-report Nationwide Quality of Life Scale (P-NQLS): Psychometric Properties and Normative Benchmarks](https://www.medrxiv.org/content/10.64898/2026.04.16.26350886v2)
+- 2026-12-12 · [MERIT: Multi-agent EHR-grounded Risk Identification and Tailored Care for Early Cognitive Decline in Primary Care](https://www.medrxiv.org/content/10.64898/2026.11.02.26367125v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

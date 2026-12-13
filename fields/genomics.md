@@ -1,6 +1,6 @@
 # 🧬 Genomics & Genetics
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-12
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-13
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -10,12 +10,12 @@
 | 2026-12-12 | [Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden](https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1) | King, G. A. et al. |
 | 2026-12-12 | [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1) | Feller, A. L. et al. |
 | 2026-12-12 | [Analysis of Epigenetic Clock Performance in Populations with Different Ethnicity](https://www.biorxiv.org/content/10.64898/2026.12.07.771844v1) | Kalyakulina, A. et al. |
-| 2026-12-11 | [Unifying molecular and reaction representations via bond-electron pretraining with LARK](https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4) | Qiao, J. et al. |
-| 2026-12-11 | [Mapping brain mitochondrial DNA ageing](https://www.biorxiv.org/content/10.64898/2026.12.09.772263v1) | Green, A. P. et al. |
-| 2026-12-11 | [Genetic mapping in sexual planarians identifies TRIP12 as a regulator of body size through intestinal metabolism and EGF signaling](https://www.biorxiv.org/content/10.64898/2026.12.08.772293v1) | Li, X. et al. |
-| 2026-12-11 | [A chromosome-level genome assembly and annotation of the swan mussel Anodonta cygnea (Bivalvia: Unionidae)](https://www.biorxiv.org/content/10.64898/2026.12.08.772208v1) | Lord, A. et al. |
-| 2026-12-11 | [DrugZip: A multimodal task-agnostic drug representation](https://www.biorxiv.org/content/10.64898/2026.12.09.772584v1) | Mahmoudi, M. M. et al. |
-| 2026-12-11 | [LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML](https://www.biorxiv.org/content/10.64898/2026.12.09.772087v1) | Bayindir et al. |
-| 2026-12-11 | [DuoSparse: Dual-agent-guided Sparse Multi-objective Optimization for Microbial Cell Factory Design](https://www.biorxiv.org/content/10.64898/2026.12.09.772503v1) | Liao, W. et al. |
-| 2026-12-11 | [PhosphoLink: a benchmarked AI-agent framework for evidence-traceable curation of kinase-substrate and phosphatase-substrate relationships](https://www.biorxiv.org/content/10.64898/2026.12.09.772746v1) | Zhang, Y. et al. |
-| 2026-12-11 | [Reliance on an Individuals Longitudinal Data Relative to Population Data in General Precision Health Settings](https://www.biorxiv.org/content/10.64898/2026.12.03.771194v1) | Schork, N. et al. |
+| 2026-12-12 | [Beyond gene identity: annotation granularity, coding-length constraints and vector capacity in the assessment of gene therapy requirements](https://www.biorxiv.org/content/10.64898/2026.12.09.772782v1) | Achab-Awelana, E. et al. |
+| 2026-12-12 | [An Evolutionarily Conserved Cardiomyocyte State Enables Heart Regeneration](https://www.biorxiv.org/content/10.64898/2026.12.10.772045v1) | Berg, K. et al. |
+| 2026-12-12 | [The novel role of lncRNAs in prediabetic patients from Durban, South Africa and their potential use as biomarkers in the pathophysiology and prognosis of prediabetes.](https://www.biorxiv.org/content/10.64898/2026.12.10.772829v1) | Mzimela, N. C. et al. |
+| 2026-12-12 | [Dynamic Notch signaling regulates the temporal control of endocycling in the Drosophila proventriculus](https://www.biorxiv.org/content/10.64898/2026.12.10.772957v1) | Ewen-Campen, B. et al. |
+| 2026-12-12 | [KINGS-OWL: a browser-native suite for RNA-seq analysis and biological interpretation enabled by the lightweight sequence-mapping algorithm CHUMA](https://www.biorxiv.org/content/10.64898/2026.12.11.773238v1) | Tsugama, D. et al. |
+| 2026-12-12 | [Towards routine telomere-to-telomere plant genomes from Oxford Nanopore Q20+ reads](https://www.biorxiv.org/content/10.64898/2026.12.10.772844v1) | De Vega, J. J. et al. |
+| 2026-12-12 | [Evidence-weighted taxonomic classification of ancient metagenomes with TackleBox: Fillet](https://www.biorxiv.org/content/10.64898/2026.12.09.771494v1) | Murchie, T. J. et al. |
+| 2026-12-12 | [Comprehensive Performance Evaluation of Emerging Long-Read Sequencing Technologies](https://www.biorxiv.org/content/10.64898/2026.12.11.773206v1) | Wang, Y. et al. |
+| 2026-12-12 | [The genome of the reef-building coral Pocillopora tuahiniensis from Mo'orea, French Polynesia](https://www.biorxiv.org/content/10.64898/2026.12.10.772932v1) | Ashey, J. et al. |
