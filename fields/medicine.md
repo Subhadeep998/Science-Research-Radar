@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-13 | [Atherosclerosis, Intracranial Aneurysms, and Intermediate Biomarkers: Real-World Observational and Mendelian Randomization Research](https://www.medrxiv.org/content/10.1101/2025.04.11.25325705v3) | Liu, W. et al. |
 | 2026-12-12 | [Understanding eye care needs beyond vision loss across six countries: addressing distance and near visual impairment and other eye conditions](https://www.medrxiv.org/content/10.64898/2026.09.01.26360563v2) | Bastawrous, A. et al. |
 | 2026-12-12 | [Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum](https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v2) | Kowada et al. |
 | 2026-12-12 | [Parent-report Nationwide Quality of Life Scale (P-NQLS): Psychometric Properties and Normative Benchmarks](https://www.medrxiv.org/content/10.64898/2026.04.16.26350886v2) | Liu, Y. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-11 | [WITHDRAWN: Risk-Based Cardiovascular-Kidney-Metabolic Staging Identifies a Population With Mortality Comparable to Established Cardiovascular Disease: Disability-Adjusted Life Years Across AHA Stages, 2005 to 2023](https://www.medrxiv.org/content/10.64898/2026.11.05.26367395v5) | Wang, X. et al. |
 | 2026-12-11 | [Mind the Gaps: A physical basis for species validation in clinical metagenomics](https://www.medrxiv.org/content/10.64898/2026.09.23.26363603v2) | Behruznia, M. et al. |
 | 2026-12-11 | [Vascular and valvular calcification in high-risk Kenyan adults: correlates and an inverse HIV association driven by descending aortic calcium](https://www.medrxiv.org/content/10.64898/2026.12.09.26369912v1) | Chillakanti, M. et al. |
-| 2026-12-11 | [Integrating analysis of both rest-activity rhythms and sleep enriches associations between actigraphy and psychiatric symptoms in idiopathic autism and 22q11.2 deletion syndrome](https://www.medrxiv.org/content/10.64898/2026.12.09.26369974v1) | Saka, A. et al. |

@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-13 | [Inferring robust gene expression variation in eukaryotic metatranscriptomes](https://www.biorxiv.org/content/10.64898/2026.12.11.773202v1) | Auladell, A. et al. |
+| 2026-12-13 | [A single pheromone causes interspecific mate discrimination in Drosophila virilis](https://www.biorxiv.org/content/10.64898/2026.12.11.773080v1) | Ahmed-Braimah, Y. H. et al. |
 | 2026-12-12 | [Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna speciosa](https://www.biorxiv.org/content/10.64898/2026.12.07.771923v1) | Ransden, K. E. et al. |
 | 2026-12-12 | [Optimal control for modeling biological regulation in soil and plant systems](https://www.biorxiv.org/content/10.64898/2026.12.07.771466v1) | Chakrawal, A. et al. |
 | 2026-12-12 | [Light pollution and the flexible predator: Coyote habitat selection across illuminated landscapes](https://www.biorxiv.org/content/10.64898/2026.12.10.772961v1) | Serieys, L. E. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-12 | [Accessible and inaccessible routes to tipping evasion on dispersal networks](https://www.biorxiv.org/content/10.64898/2026.12.10.772876v1) | Hu, Z. et al. |
 | 2026-12-12 | [Introducing an R package for time-ordered network analysis: ecoTemporalNet](https://www.biorxiv.org/content/10.64898/2026.12.10.773044v1) | John, A. et al. |
 | 2026-12-12 | [Effects of pH Variation on Crithidia Bombi Infection in Osmia Lignaria](https://www.biorxiv.org/content/10.64898/2026.12.08.772385v1) | Alkhunder, A. et al. |
-| 2026-12-12 | [Urbanisation stabilises Aedes aegypti density and increases human blood-feeding, raising arbovirus transmission risk in coastal Kenya](https://www.biorxiv.org/content/10.64898/2026.12.10.772885v1) | Ochieng, D. O. et al. |
-| 2026-12-12 | [How are phytopathogenic fungi distributed across hosts and ontogeny? Implications for their role in forest diversity maintenance](https://www.biorxiv.org/content/10.64898/2026.12.09.771904v1) | Spear, E. R. et al. |

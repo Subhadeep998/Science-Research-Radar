@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-13 | [Diabetes Associated Immune Proteomic Signatures among Ghanaian, African American, and European American men](https://www.biorxiv.org/content/10.64898/2026.12.07.771935v1) | Wamble, E. et al. |
 | 2026-12-12 | [Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair](https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1) | Bonny, A. R. et al. |
 | 2026-12-12 | [Ether lipids control lysosomal lipid storage through V-ATPase-dependent lipid influx](https://www.biorxiv.org/content/10.64898/2026.12.09.771051v1) | Khazeeva, E. et al. |
 | 2026-12-12 | [Mitochondrial tryparedoxin peroxidase promotes stress adaptation and infectivity in Trypanosoma cruzi: insights from CRISPR/Cas9-generated deficient lines](https://www.biorxiv.org/content/10.64898/2026.12.09.772783v1) | Specker, G. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-12 | [Profilin 1 regulates the endoplasmic reticulum through distinct actin-dependent and innate immune signaling mechanisms](https://www.biorxiv.org/content/10.64898/2026.12.10.773009v1) | Lindamood, H. L. et al. |
 | 2026-12-12 | [Mapping Stem Cell Extracellular Vesicle Recipients Reveals Age-Dependent Retargeting](https://www.biorxiv.org/content/10.64898/2026.12.10.772984v1) | Thomas, N. T. et al. |
 | 2026-12-12 | [Bottom-up glycomics of marine sponge polysaccharides reveal key role in early animal tissue organization.](https://www.biorxiv.org/content/10.64898/2026.12.09.772610v1) | Duran-Nyers, S. et al. |
-| 2026-12-12 | [A developmentally programmed CELF2/PUS7 regulatory axis tunes mRNA specific translation and tRNA pseudouridine](https://www.biorxiv.org/content/10.64898/2026.12.10.773041v1) | Cater, T. et al. |

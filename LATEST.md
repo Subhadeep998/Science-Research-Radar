@@ -14,8 +14,8 @@
 - **Cell** · [Learning patient similarity from tumor genomics for precision oncology](https://doi.org/10.1016/j.cell.2026.11.017) — _Shady M et al._
 - **The New England Journal of Medicine** · [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) — _Fan L et al._
 - **The New England Journal of Medicine** · [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) — _Akter A et al._
-- **The Lancet** · [Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02365-2) — _Kumar S et al._
-- **The Lancet** · [Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy](https://doi.org/10.1016/s0140-6736(26)02445-1) — _van de Donk NWCJ et al._
+- **The Lancet** · [Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02411-6) — _Dimopoulos MA et al._
+- **The Lancet** · [Iberdomide charts a novel path to approval in multiple myeloma](https://doi.org/10.1016/s0140-6736(26)02535-3) — _Kapoor P et al._
 - **Nature Medicine** · [Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings](https://doi.org/10.1038/s41591-026-04766-z) — _Abdulgader SM et al._
 - **Nature Medicine** · [Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial](https://doi.org/10.1038/s41591-026-04841-5) — _Turner N et al._
 - **Nature Biotechnology** · [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) — _Li J et al._
@@ -123,28 +123,28 @@
 
 ## 🔬 Cell & Molecular Biology
 
+- 2026-12-13 · [Diabetes Associated Immune Proteomic Signatures among Ghanaian, African American, and European American men](https://www.biorxiv.org/content/10.64898/2026.12.07.771935v1)
 - 2026-12-12 · [Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair](https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1)
 - 2026-12-12 · [Ether lipids control lysosomal lipid storage through V-ATPase-dependent lipid influx](https://www.biorxiv.org/content/10.64898/2026.12.09.771051v1)
 - 2026-12-12 · [Mitochondrial tryparedoxin peroxidase promotes stress adaptation and infectivity in Trypanosoma cruzi: insights from CRISPR/Cas9-generated deficient lines](https://www.biorxiv.org/content/10.64898/2026.12.09.772783v1)
-- 2026-12-12 · [Nuclear-Mitochondrial DNA Mismatch Induces Depot-Specific Gene Expression in White Adipose Tissue of Male Mice](https://www.biorxiv.org/content/10.64898/2026.12.10.772275v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
+- 2026-12-13 · [Structural characterization of the serotype-converting, temperate Shigella phage SfV](https://www.biorxiv.org/content/10.64898/2026.12.10.773055v1)
 - 2026-12-12 · [SCO2835 is required for cellulose-like glycan secretion in Streptomyces coelicolor](https://www.biorxiv.org/content/10.64898/2026.12.10.773147v1)
 - 2026-12-12 · [APOE4 drives neutrophil immunometabolic dysfunction and bacterial infection susceptibility by impairing copper-glutathione homeostasis](https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1)
-- 2026-12-11 · [Organizing principles of shared antigen recognition by T cell and natural killer cell receptors](https://www.biorxiv.org/content/10.64898/2026.12.08.772445v1)
-- 2026-12-11 · [Commensal antigen transfer from keratinocytes to dendritic cells shapes CD8+ T cell responses](https://www.biorxiv.org/content/10.64898/2026.12.09.772625v1)
+- 2026-12-12 · [Immunomodulatory effects of single legacy PFAS and their real-life mixture: integrating epidemiological and high-dimensional cytometry evidence into hazard assessment](https://www.biorxiv.org/content/10.64898/2026.12.10.772993v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
+- 2026-12-13 · [GABRP loss and OXTR/INHBA gain mark a functional-resistance-associated state in progestin-insensitive endometrial lesions](https://www.biorxiv.org/content/10.64898/2026.12.08.772187v1)
+- 2026-12-13 · [The influence of Polθ and DNAPK inhibitors on the generation of BRCA1/2 reversion mutations](https://www.biorxiv.org/content/10.64898/2026.12.08.772226v1)
+- 2026-12-13 · [Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing](https://www.biorxiv.org/content/10.64898/2026.12.07.772109v1)
 - 2026-12-12 · [Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma](https://www.biorxiv.org/content/10.64898/2026.12.07.771990v1)
-- 2026-12-12 · [Adaptive Resistance to EGFR Inhibition Reveals a SMARCA4 Dependency in Glioblastoma](https://www.biorxiv.org/content/10.64898/2026.12.10.773013v1)
-- 2026-12-12 · [Myc activity is essential in G2 to maintain mitotic commitment](https://www.biorxiv.org/content/10.64898/2026.12.10.772931v1)
-- 2026-12-12 · [Blocking oncogenic protein synthesis creates an adaptive dependency on mitotic translation](https://www.biorxiv.org/content/10.64898/2026.12.10.773067v1)
 
 [More Cancer Research →](fields/cancer.md)
 
@@ -159,19 +159,19 @@
 
 ## 🌿 Ecology & Evolution
 
+- 2026-12-13 · [Inferring robust gene expression variation in eukaryotic metatranscriptomes](https://www.biorxiv.org/content/10.64898/2026.12.11.773202v1)
+- 2026-12-13 · [A single pheromone causes interspecific mate discrimination in Drosophila virilis](https://www.biorxiv.org/content/10.64898/2026.12.11.773080v1)
 - 2026-12-12 · [Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna speciosa](https://www.biorxiv.org/content/10.64898/2026.12.07.771923v1)
 - 2026-12-12 · [Optimal control for modeling biological regulation in soil and plant systems](https://www.biorxiv.org/content/10.64898/2026.12.07.771466v1)
-- 2026-12-12 · [Light pollution and the flexible predator: Coyote habitat selection across illuminated landscapes](https://www.biorxiv.org/content/10.64898/2026.12.10.772961v1)
-- 2026-12-12 · [Biogeography and intraspecific trait variation shape differences in bumblebee functional diversity despite similar richness in Japan](https://www.biorxiv.org/content/10.64898/2026.12.09.771834v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
+- 2026-12-13 · [Atherosclerosis, Intracranial Aneurysms, and Intermediate Biomarkers: Real-World Observational and Mendelian Randomization Research](https://www.medrxiv.org/content/10.1101/2025.04.11.25325705v3)
 - 2026-12-12 · [Understanding eye care needs beyond vision loss across six countries: addressing distance and near visual impairment and other eye conditions](https://www.medrxiv.org/content/10.64898/2026.09.01.26360563v2)
 - 2026-12-12 · [Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum](https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v2)
 - 2026-12-12 · [Parent-report Nationwide Quality of Life Scale (P-NQLS): Psychometric Properties and Normative Benchmarks](https://www.medrxiv.org/content/10.64898/2026.04.16.26350886v2)
-- 2026-12-12 · [MERIT: Multi-agent EHR-grounded Risk Identification and Tailored Care for Early Cognitive Decline in Primary Care](https://www.medrxiv.org/content/10.64898/2026.11.02.26367125v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

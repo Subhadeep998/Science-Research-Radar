@@ -53,13 +53,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-12 | [Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02411-6) | Dimopoulos MA et al. |
+| 2026-12-12 | [Iberdomide charts a novel path to approval in multiple myeloma](https://doi.org/10.1016/s0140-6736(26)02535-3) | Kapoor P et al. |
 | 2026-12-11 | [Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02365-2) | Kumar S et al. |
 | 2026-12-11 | [Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy](https://doi.org/10.1016/s0140-6736(26)02445-1) | van de Donk NWCJ et al. |
 | 2026-12-10 | [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) | Jamison DT et al. |
 | 2026-12-10 | [Global adoption of a new universal definition of myocardial infarction](https://doi.org/10.1016/s0140-6736(26)02414-1) | Thurston AJF et al. |
 | 2026-12-09 | [Ending violence against women: focusing on early intervention and prevention with boys and men](https://doi.org/10.1016/s0140-6736(26)02405-0) | Flood M et al. |
 | 2026-12-09 | [Reforming the global health architecture for true country ownership](https://doi.org/10.1016/s0140-6736(26)02409-8) | Merson M et al. |
-| 2026-12-07 | [Pathway to harm: health effects of third-country removals](https://doi.org/10.1016/s0140-6736(26)02404-9) | Lyons C et al. |
 
 ## Nature Medicine
 
