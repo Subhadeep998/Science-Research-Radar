@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-13
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-14
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-10 | [Gaussian limit profiles for cut-and-paste processes](https://arxiv.org/abs/2612.17338v1) | Ivan Z. Feng et al. |
-| 2026-12-10 | [Two-distance embeddings in $\mathbb{R}^d$ with fixed clique covering number](https://arxiv.org/abs/2612.17329v1) | Roman Pervutinskiy et al. |
-| 2026-12-10 | [Sparse halves above one third](https://arxiv.org/abs/2612.17292v1) | Cesar Bispo et al. |
-| 2026-12-10 | [Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11](https://arxiv.org/abs/2612.17291v1) | Le Shen |
-| 2026-12-10 | [Gaussian Fluctuations of Measurable Observables of Stochastic Partial Differential Equations](https://arxiv.org/abs/2612.17288v1) | Dionysis Milesis et al. |
-| 2026-12-10 | [Nonvarying and varying strata of Abelian differentials](https://arxiv.org/abs/2612.17279v1) | Dawei Chen |
-| 2026-12-10 | [Integral of meromorphic modular forms via a two-variable kernel](https://arxiv.org/abs/2612.17278v1) | Kam Cheong Au |
-| 2026-12-10 | [Necessary and sufficient graphical conditions for front-door identification of interventional distributions](https://arxiv.org/abs/2612.17270v1) | Francesco Freni et al. |
-| 2026-12-10 | [Improved bilinear forms in the Fourier coefficients of half-integral weight cusp forms](https://arxiv.org/abs/2612.17261v1) | Aritra Ghosh |
-| 2026-12-10 | [Reconfiguration of acyclic sets in tournaments](https://arxiv.org/abs/2612.17245v1) | Manoj Belavadi et al. |
-| 2026-12-10 | [The source of the Riemann xi-function](https://arxiv.org/abs/2612.17242v1) | Masatoshi Suzuki |
-| 2026-12-10 | [Pathwise nonuniqueness among nonnegative solutions to the density SPDE of super-Brownian motion](https://arxiv.org/abs/2612.17220v1) | Pei-Sen Li et al. |
+| 2026-12-11 | [Algebraic families of non-conjugate maximal tori](https://arxiv.org/abs/2612.19016v1) | Sergei Gaifullin |
+| 2026-12-11 | [Retract rationality, $R$-equivalence and weak approximation in semisimple simply connected groups](https://arxiv.org/abs/2612.19010v1) | Anand Sawant |
+| 2026-12-11 | [A Rank-Based Diagonal-Off-Diagonal Test of Independence for Continuous Random Variables](https://arxiv.org/abs/2612.19005v1) | Sergio Luis Mercado Londoño et al. |
+| 2026-12-11 | [Additive Combinatorics and Quantum Information Theory](https://arxiv.org/abs/2612.18993v1) | Jop Briët et al. |
+| 2026-12-11 | [Tau functions in the dimer model](https://arxiv.org/abs/2612.18992v1) | Tomas Berggren et al. |
+| 2026-12-11 | [Why $\sqrt{2}$ has no Ford circle](https://arxiv.org/abs/2612.18982v1) | Oleg N. Kirillov |
+| 2026-12-11 | [Graphs with large fractional chromatic number and tiny Hall ratio](https://arxiv.org/abs/2612.18967v1) | James Davies et al. |
+| 2026-12-11 | [Quantitative Particle Approximation of Equilibrium for Density-Dependent Diffusions](https://arxiv.org/abs/2612.18962v1) | Denis Belomestny et al. |
+| 2026-12-11 | [Smooth Monge-Ampère solutions in big cohomology classes](https://arxiv.org/abs/2612.18955v1) | Antonio Trusiani |
+| 2026-12-11 | [Stability theorems for subsequence sum sets](https://arxiv.org/abs/2612.18945v1) | Jagannath Bhanja |
+| 2026-12-11 | [Exotic affine varieties and SYZ mirror symmetry](https://arxiv.org/abs/2612.18924v1) | Denis Auroux et al. |
+| 2026-12-11 | [Connecting orbits in spherical varieties over arbitrary fields via one-parameter subgroups](https://arxiv.org/abs/2612.18919v1) | Dmitry A. Timashev et al. |
