@@ -7,6 +7,11 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-14 | [Development of a direct-ink-write bioelectronic fabrication platform enabling high-fidelity cortical recordings from human patients](https://www.biorxiv.org/content/10.64898/2026.12.08.772393v1) | Averbeck, S. R. et al. |
+| 2026-12-14 | [Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity](https://www.biorxiv.org/content/10.64898/2026.12.10.771778v1) | Muratspahic, E. et al. |
+| 2026-12-14 | [Circulating immune cells from anti-PD-L1-treated tumor-bearing mice show altered engagement with tumor spheroids in a perfused ex vivo microfluidic system](https://www.biorxiv.org/content/10.64898/2026.12.08.772401v1) | Heo, H. et al. |
+| 2026-12-14 | [Rapid CHO Batch Culture Optimization Enabled by High-Throughput Media Formulation](https://www.biorxiv.org/content/10.64898/2026.12.09.772488v1) | Planchestainer, M. et al. |
+| 2026-12-14 | [Reversible kilohertz-frequency nerve block slows tumor growth in a mouse model of pancreatic cancer](https://www.biorxiv.org/content/10.64898/2026.12.11.773207v1) | Brunton, E. K. et al. |
 | 2026-12-13 | [Patient-Specific Acetabular Anatomy Defines an Admissible Cup-Placement Region and Geometric Trade-Offs in Total Hip Arthroplasty](https://www.biorxiv.org/content/10.64898/2026.12.08.772344v1) | Han, X. et al. |
 | 2026-12-13 | [Fabrication of a Heart-on-a-Chip Platform for Scalable Cardiomyocyte Functional Analysis](https://www.biorxiv.org/content/10.64898/2026.12.08.772190v1) | Fleermann, M. et al. |
 | 2026-12-13 | [Native Iliopsoas-Bone Contact and Excursion Across Hip Postures and Anatomical Variation: A CT-Based Finite Element Study of 200 Hips](https://www.biorxiv.org/content/10.64898/2026.12.08.772335v1) | Han, X. et al. |
@@ -14,8 +19,3 @@
 | 2026-12-13 | [A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays](https://www.biorxiv.org/content/10.64898/2026.12.11.773358v1) | Jarvis, E. et al. |
 | 2026-12-13 | [Time-resolved Luminal Cross-Sectional Area Waveform Reconstruction in Arteries and Veins using Physics-Informed Neural Networks: From In-Silico Benchmarks to In-Vivo Echo-Doppler Data](https://www.biorxiv.org/content/10.64898/2026.12.01.770424v2) | Orera, J. et al. |
 | 2026-12-12 | [In Vivo Spatiotemporal Reprogramming of Solid Tumors for Targeted CAR-T Therapy](https://www.biorxiv.org/content/10.64898/2026.12.10.773015v1) | Cui, J. et al. |
-| 2026-12-12 | [Angiogenic embryonic endothelial progenitor cell exosomes improve blood perfusion in hindlimb ischemia model](https://www.biorxiv.org/content/10.64898/2026.12.10.772942v1) | Marini, A. X. et al. |
-| 2026-12-12 | [Computational modelling reveals differential engagement of arterial wall constituents between different ex vivo biomechanical testing setups](https://www.biorxiv.org/content/10.64898/2026.12.10.772928v1) | Giudici, A. et al. |
-| 2026-12-12 | [Automated Deep-Learning Analysis of Preclinical 4D Echocardiography for Cardiac Functional Assessment in Dystrophic Mice](https://www.biorxiv.org/content/10.64898/2026.12.10.772703v1) | Qi, B. et al. |
-| 2026-12-12 | [Experimental Data-Driven Deep Learning for Phase Aberration Correction in Transcranial Ultrasound Localization Microscopy](https://www.biorxiv.org/content/10.64898/2026.12.10.772999v1) | Yi, M. et al. |
-| 2026-12-12 | [Calcium-activated protein secretion for controlled delivery with synthetic cells](https://www.biorxiv.org/content/10.64898/2026.12.10.773038v1) | Chen, S. J. et al. |

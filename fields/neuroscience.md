@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-13 | [A lung-brain pathway coordinates cardiorespiratory regulation and limits organ stress during exercise](https://www.biorxiv.org/content/10.64898/2026.12.08.771580v1) | Li, J. et al. |
-| 2026-12-13 | [Ryanodine receptor leak impairs subicular neuron excitability and signal integration in a Fragile X mouse model](https://www.biorxiv.org/content/10.64898/2026.12.08.772366v1) | Deng, P.-Y. et al. |
-| 2026-12-13 | [Latent neural network representations of the brain reflect broad-scale adolescent phenotypic variation](https://www.biorxiv.org/content/10.64898/2026.04.16.718661v2) | Dahl, A. et al. |
-| 2026-12-13 | [RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing](https://www.biorxiv.org/content/10.64898/2026.12.04.771423v2) | Li, Z. et al. |
-| 2026-12-13 | [Widespread AAV-mediated CSPG digestion impairs functional recovery after cervical spinal cord injury](https://www.biorxiv.org/content/10.64898/2026.05.22.727165v2) | Metcalfe, M. et al. |
-| 2026-12-13 | [Structured Compression of Narrative Memory through Extractive Selection and Heterogeneous Chunking](https://www.biorxiv.org/content/10.64898/2026.12.09.772721v2) | Zhu et al. |
-| 2026-12-13 | [Spatially-resolved molecular profiling reveals region-specific and TDP-43-independent senescence-associated signatures in ALS motor neurons](https://www.biorxiv.org/content/10.64898/2026.08.28.747944v2) | Doyle, P. H. et al. |
-| 2026-12-13 | [Tract-explainable and underexplained synchrony play complementary roles in the functional organization of the brain](https://www.biorxiv.org/content/10.64898/2026.03.19.712967v4) | Luo, J. et al. |
-| 2026-12-13 | [Alpha-synuclein and neuromelanin converge to promote Parkinsons disease pathology](https://www.biorxiv.org/content/10.64898/2026.10.19.760151v3) | Nicolau-Vera, A. et al. |
-| 2026-12-13 | [Traveling waves in attention networks inherit the rhythms of sensory systems](https://www.biorxiv.org/content/10.64898/2026.11.04.763906v2) | Kong, Y. et al. |
-| 2026-12-13 | [Dynamic Neural Encoding of Prior Expectations and Auditory Evidence Drive Perceptual Decision-Making](https://www.biorxiv.org/content/10.1101/2025.08.11.669640v2) | Tune, S. et al. |
-| 2026-12-13 | [PINN-ing the Balloon: A Physically Informed Neural Network Modelling the Nonlinear Haemodynamic Response Function in MRI](https://www.biorxiv.org/content/10.64898/2026.04.04.716499v3) | Avaria-Saldias, R. H. et al. |
+| 2026-12-14 | [A dimensional link between gain-loss economic preferences and psychopathology](https://www.biorxiv.org/content/10.64898/2026.09.09.750300v2) | Feng, Y.-Y. et al. |
+| 2026-12-14 | [Learning Single-Cell Connectomes by Bridging Anatomy and Dynamics](https://www.biorxiv.org/content/10.64898/2026.12.08.772462v1) | Yuan, L. et al. |
+| 2026-12-14 | [Longitudinal MR angiographic evaluation of experimentally induced cerebral aneurysms in rats](https://www.biorxiv.org/content/10.64898/2026.12.08.772104v1) | Hwang, S. et al. |
+| 2026-12-14 | [Personalized functional networks scale with brain size beyond anatomy and are reorganized in 22q11.2 deletion syndrome](https://www.biorxiv.org/content/10.64898/2026.11.16.767099v4) | Sun, K. Y. et al. |
+| 2026-12-14 | [Neural speech tracking across adulthood: Effects of background noise and associations with auditory and cognitive abilities](https://www.biorxiv.org/content/10.64898/2026.12.12.773544v1) | Ay, E. et al. |
+| 2026-12-14 | [Striatal stroke in mice causes orofacial and swallowing deficits that recover through compensation rather than restitution](https://www.biorxiv.org/content/10.64898/2026.12.12.772431v1) | Srikanth, P. et al. |
+| 2026-12-14 | [Hitting the right pitch: Cortical coupling to speech fundamental frequency in auditory and somatomotor regions](https://www.biorxiv.org/content/10.1101/2025.03.18.644060v5) | Mantilla-Ramos, Y.-J. et al. |
+| 2026-12-14 | [Cognitive engagement and psychological well-being predict cognitive functioning across the lifespan: quantifying shared variance with multimodal MRI and age](https://www.biorxiv.org/content/10.64898/2026.12.10.773086v1) | Konopkina, K. et al. |
+| 2026-12-14 | [Depolarization block in mesolimbic dopamine neurons promotes behavioral efficiency in chronic pain](https://www.biorxiv.org/content/10.1101/2025.10.06.680596v2) | Thompson, J. M. et al. |
+| 2026-12-14 | [AI agents can edit a simulated biological brain connectome](https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1) | Shirzadeh Barough, S. et al. |
+| 2026-12-14 | [Deciphering auditory neuroprogenitor stemness for large-scale neuronal screening](https://www.biorxiv.org/content/10.64898/2026.10.09.757611v2) | Rousset, F. et al. |
+| 2026-12-14 | [Autoencoders that process MT motion signals promote neural alignment with MSTd](https://www.biorxiv.org/content/10.64898/2026.03.23.713701v2) | Layton, O. W. et al. |

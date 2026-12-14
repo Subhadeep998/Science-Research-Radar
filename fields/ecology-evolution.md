@@ -8,14 +8,14 @@
 | Date | Paper | First author |
 |:--|:--|:--|
 | 2026-12-14 | [Variation in Fungal Microbiome Composition of the Tar Spot of Corn Complex Across Geographical Locations and Lesion Phenotypes](https://www.biorxiv.org/content/10.1101/2025.02.07.637150v2) | Sic-Hernandez, W. R. et al. |
-| 2026-12-13 | [Inferring robust gene expression variation in eukaryotic metatranscriptomes](https://www.biorxiv.org/content/10.64898/2026.12.11.773202v1) | Auladell, A. et al. |
-| 2026-12-13 | [A single pheromone causes interspecific mate discrimination in Drosophila virilis](https://www.biorxiv.org/content/10.64898/2026.12.11.773080v1) | Ahmed-Braimah, Y. H. et al. |
-| 2026-12-13 | [OMICS-DRIVEN IDENTIFICATION OF CANDIDATE GENES AND MARKERS FOR TRANSGRESSIVE HEADING TIME VARIATION IN RICE](https://www.biorxiv.org/content/10.1101/2025.03.25.645207v3) | Rao, D. et al. |
-| 2026-12-13 | [Mycorrhizal contribution to below-ground carbon stocks in forests is mediated by environmental conditions](https://www.biorxiv.org/content/10.64898/2026.12.07.771883v3) | Weeks, T. L. et al. |
-| 2026-12-13 | [A pilot-passengers LINE system generates chromatin and cis-regulatory variation in a fungal pathogen](https://www.biorxiv.org/content/10.64898/2026.12.07.771817v2) | Glavincheska, I. et al. |
-| 2026-12-13 | [Host diversity shapes rice blast populations: the case study of Yuanyang Terraces](https://www.biorxiv.org/content/10.64898/2026.06.16.726802v2) | Marty, P.-M. et al. |
-| 2026-12-13 | [Phylogenomics and Systematics of the Neotropical Genus Stanhopea (Orchidaceae)](https://www.biorxiv.org/content/10.64898/2026.11.29.769946v2) | Mollenhauer, M. et al. |
-| 2026-12-13 | [Temporal genomics reveals rapid parallel adaptation in experimental populations of Trinidadian guppies (Poecilia reticulata)](https://www.biorxiv.org/content/10.64898/2026.06.15.731539v2) | Hudson, A. et al. |
-| 2026-12-13 | [The Conversation: Bidirectional Signaling Between Plants and Microbes under Environmental Stress](https://www.biorxiv.org/content/10.64898/2026.12.09.772645v1) | Hamek, L. et al. |
-| 2026-12-13 | [Haplotype network-based clustering uncovers spatially structured Arcellinida assemblages beyond hydrographic boundaries](https://www.biorxiv.org/content/10.64898/2026.12.13.773681v1) | Soler-Zamora, C. et al. |
-| 2026-12-13 | [Hybrid ancestry predicts survival, growth allocation, and ectomycorrhizal colonization of cottonwood cuttings under drought and well-watered conditions](https://www.biorxiv.org/content/10.64898/2026.12.12.773538v1) | Bock, B. M. et al. |
+| 2026-12-14 | [Early post-fire detections and site use of medium- to large-sized mammals across burn-severity classes after the 2025 Gyeongbuk megafire, South Korea](https://www.biorxiv.org/content/10.64898/2026.12.10.773093v1) | Kim, J. et al. |
+| 2026-12-14 | [Stimulus-dependent redundancy between jasmonoyl-L-isoleucine receptors, OsCOI1b and OsCOI2, in the early jasmonate response of rice](https://www.biorxiv.org/content/10.64898/2026.12.10.772423v1) | Takahashi, R. et al. |
+| 2026-12-14 | [In vitro Time-resolved FRET-based Quantitative Profiling of Candidate KAI2 Ligands](https://www.biorxiv.org/content/10.64898/2026.12.10.773096v1) | Nishiyama, K. et al. |
+| 2026-12-14 | [Particle-based representation of phytoplankton modulates emergent coexistence and biogeography in a model ocean](https://www.biorxiv.org/content/10.64898/2026.10.30.763182v2) | Fremont, P. et al. |
+| 2026-12-14 | [Carbon-source specialization does not confer physiological independence in microbial communities](https://www.biorxiv.org/content/10.64898/2026.12.10.773032v1) | Tiwari, S. et al. |
+| 2026-12-14 | [Rye stem rust is a reservoir of diversity and virulence for wheat stem rust](https://www.biorxiv.org/content/10.64898/2026.10.12.758526v2) | Ingram, T. W. et al. |
+| 2026-12-14 | [LINKING EARLY ROOT SYSTEM ARCHITECTURE TRAITS TO DROUGHT TOLERANCE IN PEA](https://www.biorxiv.org/content/10.64898/2026.12.10.773072v1) | Coulon, M. et al. |
+| 2026-12-14 | [Iron speciation and bioaccessibility of soy flour enriched white bread: insights from synchrotron XAS, INFOGEST 2.0 digestion and the Gallus gallus intra-amniotic model](https://www.biorxiv.org/content/10.64898/2026.12.10.772763v1) | Patil, R. et al. |
+| 2026-12-14 | [When and why do individuals share resources for reproduction? The impact of ecological and intrinsic factors on group breeding in burying beetles](https://www.biorxiv.org/content/10.64898/2026.12.10.773127v1) | Ma, L. et al. |
+| 2026-12-14 | [Threshold responses of aquatic microbial diversity to terrestrial land use across Mediterranean catchments](https://www.biorxiv.org/content/10.64898/2026.08.07.743446v2) | Soler-Zamora, C. et al. |
+| 2026-12-14 | [The impact of breeding experience and body size on group interactions and fitness in a facultatively co-breeding species](https://www.biorxiv.org/content/10.64898/2026.12.10.773119v1) | Ma, L. et al. |
