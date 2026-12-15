@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-14
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-15
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-11 | [Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control](https://arxiv.org/abs/2612.18995v1) | Juan E. Arias-Martinez et al. |
-| 2026-12-11 | [CC2/3: A practical alternative to CC3 for excited-state calculations and benchmarking](https://arxiv.org/abs/2612.18957v1) | Jasmine Bone et al. |
-| 2026-12-11 | [Emergent trade-offs between expansion and separation phases for orientational order of proliferating disks](https://arxiv.org/abs/2612.18932v1) | Tobias Büchner et al. |
-| 2026-12-11 | [AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset](https://arxiv.org/abs/2612.18880v1) | Jannis Born et al. |
-| 2026-12-11 | [A Size-precision Admissibility Criterion for Quantum Advantage in Quantum Linear Solvers](https://arxiv.org/abs/2612.18831v1) | Julien Baglio |
-| 2026-12-11 | [Interfacial vitrification dominates plant-protein adsorption at air-water interfaces: a paradigm shift with implications for the protein transition](https://arxiv.org/abs/2612.18830v1) | Wanting Yin et al. |
-| 2026-12-11 | [MixIsoBench: An Open Library of Mixture Isotherm Models for Automated and Reproducible Prediction of Binary Gas Adsorption](https://arxiv.org/abs/2612.18801v1) | Yongchul G. Chung et al. |
-| 2026-12-11 | [Machine-learned molecular dynamics on a photonic processor](https://arxiv.org/abs/2612.18783v1) | Pascal Friederich |
-| 2026-12-11 | [Shape Switching and Bistability in Freely-Jointed Magneto-Responsive Colloidal Structures](https://arxiv.org/abs/2612.18779v1) | Julio Melio et al. |
-| 2026-12-11 | [Emergence of Lognormal and Power-Law Distributions in Avalanche Processes in Liquid Foams](https://arxiv.org/abs/2612.18770v1) | Supreeth Sundar et al. |
-| 2026-12-11 | [Polymer-tail-regulated self-assembly and collective dynamics of active colloids](https://arxiv.org/abs/2612.18758v1) | Minakshi Jangir et al. |
-| 2026-12-11 | [How Coupling Symmetry Shapes Collective Dynamics in Phase Variables](https://arxiv.org/abs/2612.18717v1) | Albert von Kenne et al. |
+| 2026-12-14 | [A counterexample to the total-current Hohenberg-Kohn conjecture with bounded potentials and full Coulomb coupling](https://arxiv.org/abs/2612.22943v1) | Andre Laestadius |
+| 2026-12-14 | [Hidden thermostat resonance in nonequilibrium bulk viscosity](https://arxiv.org/abs/2612.22778v1) | Hesam Arabzadeh et al. |
+| 2026-12-14 | [Machine learned semilocal model for exact exchange: Energies and optimized effective potentials](https://arxiv.org/abs/2612.22603v1) | Qihao Cheng et al. |
+| 2026-12-14 | [Twist Redistribution and Mechanical Work Driven by Traveling Growth in a Pre-Twisted Self-Oscillating Gel](https://arxiv.org/abs/2612.22590v1) | Shunsuke Kobayashi et al. |
+| 2026-12-14 | [Nuclear spins as coherent references for molecular chirality](https://arxiv.org/abs/2612.22432v1) | Andrey Yachmenev |
+| 2026-12-14 | [Coupling diffusing particles through surface encounters](https://arxiv.org/abs/2612.22429v1) | Denis S. Grebenkov |
+| 2026-12-14 | [PeptSol: An Open Benchmark for Organic-Solvent Solubility of Protected Peptide Intermediates](https://arxiv.org/abs/2612.22369v1) | Alexander Arjun Lobo et al. |
+| 2026-12-14 | [Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides](https://arxiv.org/abs/2612.22082v1) | Daniel S. Lambert et al. |
+| 2026-12-14 | [Scaling Electronic Structure Prediction via Chemistry-Aware Graph Parallelism](https://arxiv.org/abs/2612.22080v1) | Chanhui Lee et al. |
+| 2026-12-14 | [Constraint counting and rigidity in dense suspensions across friction coefficients](https://arxiv.org/abs/2612.21998v1) | Naveen Kumar Agrawal et al. |
+| 2026-12-14 | [Analytic Orbital-Relaxed CCSD(T) One-Electron Properties in a Relativistic Framework: Parity Violation in Chiral Molecules](https://arxiv.org/abs/2612.21943v1) | Gabriele Fabbro |
+| 2026-12-14 | [From electrofreezing to quantum destabilization of MB-pol water under electric fields](https://arxiv.org/abs/2612.21819v1) | Richa Rashmi et al. |

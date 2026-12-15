@@ -1,21 +1,21 @@
 # ⚛️ Physics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-14
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-15
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-11 | [The Three Fates of the Proton in Minimal Unified Theories](https://arxiv.org/abs/2612.19036v1) | Seth Koren et al. |
-| 2026-12-11 | [Isolated $\mathcal{N}=1$, $D=4$ Minkowski Vacua](https://arxiv.org/abs/2612.19035v1) | G. Bruno De Luca et al. |
-| 2026-12-11 | [Landau model of the electroweak phase transition](https://arxiv.org/abs/2612.19020v1) | Johann Rafelski et al. |
-| 2026-12-11 | [Dark Radiation from a Dynamical Radial Mode](https://arxiv.org/abs/2612.19014v1) | Miriam Bulliri et al. |
-| 2026-12-11 | [Symmetry Breaking in QED$_3$ from Anti-de Sitter Space](https://arxiv.org/abs/2612.19013v1) | Lorenzo Di Pietro et al. |
-| 2026-12-11 | [Stringy Reggeons and High Energy Scattering](https://arxiv.org/abs/2612.19011v1) | Chiara Cantoni et al. |
-| 2026-12-11 | [Spinors on conformal Patterson-Walker spaces](https://arxiv.org/abs/2612.19009v1) | Arman Taghavi-Chabert |
-| 2026-12-11 | [All-order motivic solutions to the Fishnet Quantum Spectral Curve via Knizhnik--Zamolodchikov equations and the single-valuedness of the spectrum](https://arxiv.org/abs/2612.19008v1) | Mehregan Doroudiani et al. |
-| 2026-12-11 | [Support for structure near $20\,M_\odot$ and $60\,M_\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses](https://arxiv.org/abs/2612.19004v1) | Sofia Alvarez-Lopez et al. |
-| 2026-12-11 | [Summing up superstring scattering](https://arxiv.org/abs/2612.19003v1) | Lorenz Eberhardt et al. |
-| 2026-12-11 | [The OpenPhysics Research Environment](https://arxiv.org/abs/2612.18991v1) | Ruben Monten et al. |
-| 2026-12-11 | [No baryogenesis from Callan--Rubakov processes in the Standard Model](https://arxiv.org/abs/2612.18980v1) | Rodrigo Alonso et al. |
+| 2026-12-14 | [A composite worldsheet axion in holographic QCD](https://arxiv.org/abs/2612.22961v1) | Edwan Préau |
+| 2026-12-14 | [Giant three-point functions from supersymmetric D3-branes](https://arxiv.org/abs/2612.22957v1) | Prokopii Anempodistov et al. |
+| 2026-12-14 | [Yang-Mills Lagrangians Manifesting Color-Kinematics Duality](https://arxiv.org/abs/2612.22944v1) | Gareth Mansfield |
+| 2026-12-14 | [$N$-jettiness soft functions at N$^3$LO: the dipole contributions](https://arxiv.org/abs/2612.22928v1) | Luca Buonocore et al. |
+| 2026-12-14 | [The high-energy SMEFT fit](https://arxiv.org/abs/2612.22927v1) | Sourav Bera et al. |
+| 2026-12-14 | [Can One Hear an Emergent Singularity in Cold Holographic Matter?](https://arxiv.org/abs/2612.22906v1) | Kazem Bitaghsir Fadafan |
+| 2026-12-14 | [Corrections to the $B_{(s)}\toπ(K)$ form factor $f_+(q^2)$ in light-cone sum rules at $\mathcal{O}(α_s^2β_0)$](https://arxiv.org/abs/2612.22882v1) | Aoife Bharucha et al. |
+| 2026-12-14 | [Revisiting Quark Yukawa Couplings with Exact Magnitude Democracy](https://arxiv.org/abs/2612.22874v1) | Sean Fraser et al. |
+| 2026-12-14 | [Massive Spectator Loops in the Primordial Tensor Spectrum](https://arxiv.org/abs/2612.22868v1) | Hassan Firouzjahi et al. |
+| 2026-12-14 | [LROM: Learned Reduced Order Model for single-neutron Optical Potentials](https://arxiv.org/abs/2612.22865v1) | Daniel Shiu et al. |
+| 2026-12-14 | [We Keep, We Lose, We Gain: Scale Separation along Holographic RG Flows](https://arxiv.org/abs/2612.22860v1) | Steven Weilong Hsia et al. |
+| 2026-12-14 | [Love numbers of the AdS soliton and corrections to the confinement/deconfinement phase transition](https://arxiv.org/abs/2612.22853v1) | Lucía Castells-Tiestos et al. |

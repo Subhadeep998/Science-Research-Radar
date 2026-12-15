@@ -1,21 +1,21 @@
 # 🌍 Earth & Climate
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-14
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-15
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-11 | [Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation](https://arxiv.org/abs/2612.18269v1) | Sencan Sun et al. |
-| 2026-12-11 | [Generating extreme-preserving Actual Meteorological Year weather files (AMYs): an open, quality-controlled method for building performance simulation](https://arxiv.org/abs/2612.18188v1) | Nada Tarkhan et al. |
-| 2026-12-11 | [Depth-Domain Automatic Seismic-well Tying via Constrained Soft Dynamic Time Warping](https://arxiv.org/abs/2612.18161v1) | Cong Wang et al. |
-| 2026-12-11 | [Context-Conditioned Multimodal Transformer With Water-Balance Dynamics for Multi-Depth Soil Moisture Estimation on a 10-m Grid](https://arxiv.org/abs/2612.18136v1) | Nuo Xu et al. |
-| 2026-12-11 | [FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution](https://arxiv.org/abs/2612.17825v1) | Liu Zai et al. |
-| 2026-12-10 | [Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling](https://arxiv.org/abs/2612.17130v1) | Geng Niu et al. |
-| 2026-12-10 | [Ensemble Mean vs. Multiple Climates in Earth System Models: A Proof of Concept Based on the El Niño-Southern Oscillation](https://arxiv.org/abs/2612.16966v1) | Dmitry Mukhin et al. |
-| 2026-12-10 | [Observation-driven joint forecasts of urban weather and air pollution across China](https://arxiv.org/abs/2612.16758v1) | Zhou Yang et al. |
-| 2026-12-10 | [Enhancing initial impedance models for inversion using self-supervised seismic representations](https://arxiv.org/abs/2612.16698v1) | Gen Li et al. |
-| 2026-12-10 | [SeisFlow: A Reusable Generative-Prior Framework for Unified Seismic Processing](https://arxiv.org/abs/2612.16654v1) | Hao Zhang et al. |
-| 2026-12-10 | [Spatial Bayesian Quantile Regression for Post-Processing Decadal Climate Forecasts of Extremes](https://arxiv.org/abs/2612.16631v1) | Philipp Ertz et al. |
-| 2026-12-10 | [Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction](https://arxiv.org/abs/2612.16505v1) | Leonard Lupin-Jimenez et al. |
+| 2026-12-14 | [A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis](https://arxiv.org/abs/2612.22963v1) | Xin Shao et al. |
+| 2026-12-14 | [A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention](https://arxiv.org/abs/2612.22729v1) | Niraj K. Inamdar |
+| 2026-12-14 | [Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise](https://arxiv.org/abs/2612.22169v1) | Oph{é}lia Miralles et al. |
+| 2026-12-14 | [The Influence of Sulfur on the Elastic Properties of the Martian Core](https://arxiv.org/abs/2612.22034v1) | Lianjie Man et al. |
+| 2026-12-14 | [A systematic study of semi-convection in the unit ball I. Internal gravity modes](https://arxiv.org/abs/2612.21971v1) | Sonja Zhou Wahlgren et al. |
+| 2026-12-14 | [Multiphase tides in a solidifying Hadean Earth rapidly drive the Moon beyond 20 Earth radii](https://arxiv.org/abs/2612.21882v1) | Marijn R. van Dijk et al. |
+| 2026-12-13 | [Thermal-time-aligned GeoAI for season-long branched broomrape risk mapping in processing tomato using Sentinel-2 time series](https://arxiv.org/abs/2612.21239v1) | Mohammadreza Narimani et al. |
+| 2026-12-13 | [Regional Validation of the Surface Water and Ocean Topography Mission from a Global Community](https://arxiv.org/abs/2612.21173v1) | Jinbo Wang et al. |
+| 2026-12-13 | [Differential Seismogenic Models of Moderate-to-Strong Earthquakes in the Southwestern South China Block: Evidence from Deep Electrical Structure Imaging of Three Typical Earthquakes in Guangxi](https://arxiv.org/abs/2612.20792v1) | Xiaoyu Lou et al. |
+| 2026-12-13 | [Tidally driven elliptical instability of the core and basal magma ocean in cylindrical geometry](https://arxiv.org/abs/2612.20765v1) | Richard F. Katz |
+| 2026-12-13 | [How icy-world seafloor volcanoes take shape over geological time](https://arxiv.org/abs/2612.20594v1) | Nahiz Hestaphin |
+| 2026-12-13 | [Multiscale delineation of candidate residual-hill footprints from elevation data in western Kalimantan, Indonesia](https://arxiv.org/abs/2612.20470v1) | Faisal |

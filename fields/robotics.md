@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-14
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-15
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-11 | [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034v1) | Sara Pieri et al. |
-| 2026-12-11 | [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.19032v1) | Juncheng Mu et al. |
-| 2026-12-11 | [Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing](https://arxiv.org/abs/2612.19001v1) | Rodrigo Da-Silva-Gomez et al. |
-| 2026-12-11 | [PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints](https://arxiv.org/abs/2612.18951v1) | Seokju Lee et al. |
-| 2026-12-11 | [Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search](https://arxiv.org/abs/2612.18940v1) | Yi Wang et al. |
-| 2026-12-11 | [Simulation and Planning of Soft Growing Robots with Movable Objects](https://arxiv.org/abs/2612.18926v1) | Derek D. McTume et al. |
-| 2026-12-11 | [Autonomous Blood Suction in Robot-Assisted Minimally Invasive Surgery via a Continuum Robot](https://arxiv.org/abs/2612.18894v1) | Chang Zhou et al. |
-| 2026-12-11 | [DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids](https://arxiv.org/abs/2612.18819v1) | Gilbert Tanner et al. |
-| 2026-12-11 | [Reinforcement Learning of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems](https://arxiv.org/abs/2612.18815v1) | Harsha Karunanayaka et al. |
-| 2026-12-11 | [When Does a Learned Residual Help a Physics-Based EKF? A Leak-Free Study on NCLT](https://arxiv.org/abs/2612.18814v1) | Vishnu Rudrasamudram et al. |
-| 2026-12-11 | [SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning](https://arxiv.org/abs/2612.18798v1) | Karyna Volokhatiuk et al. |
-| 2026-12-11 | [Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting](https://arxiv.org/abs/2612.18778v1) | Nicholas Adrian et al. |
+| 2026-12-14 | [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://arxiv.org/abs/2612.22962v1) | Sangli Teng et al. |
+| 2026-12-14 | [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959v1) | Wenrui Bao et al. |
+| 2026-12-14 | [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954v1) | Wenxuan Hu et al. |
+| 2026-12-14 | [Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment](https://arxiv.org/abs/2612.22941v1) | Manyuan Zhang et al. |
+| 2026-12-14 | [PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation](https://arxiv.org/abs/2612.22936v1) | Yuanzhe Ni et al. |
+| 2026-12-14 | [ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting](https://arxiv.org/abs/2612.22931v1) | Yuemin Mao et al. |
+| 2026-12-14 | [Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation](https://arxiv.org/abs/2612.22905v1) | Shin-Fang Chng et al. |
+| 2026-12-14 | [Reins: Agentic Autonomous Driving](https://arxiv.org/abs/2612.22840v1) | Ellington Kirby et al. |
+| 2026-12-14 | [Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities](https://arxiv.org/abs/2612.22832v1) | Xialin He et al. |
+| 2026-12-14 | [Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks](https://arxiv.org/abs/2612.22822v1) | Sai Sandeep Damera et al. |
+| 2026-12-14 | [Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](https://arxiv.org/abs/2612.22791v1) | Xiaojun Wu et al. |
+| 2026-12-14 | [KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners](https://arxiv.org/abs/2612.22782v1) | Lechen Hu et al. |

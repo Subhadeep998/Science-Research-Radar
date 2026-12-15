@@ -1,21 +1,21 @@
 # 🔬 Cell & Molecular Biology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-14
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-15
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-14 | [A Potent Lariat Peptide that Selectively Inhibits the SARS-CoV-2 Papain-Like Protease](https://www.biorxiv.org/content/10.64898/2026.12.09.772549v1) | Ullrich, S. et al. |
-| 2026-12-14 | [Membrane Lipids and Phosphorylation Barcodes Synergistically Control Arrestin Activation](https://www.biorxiv.org/content/10.64898/2026.04.13.718317v3) | Aydin, Y. et al. |
-| 2026-12-14 | [State-specific binding thermodynamics predicts ligand efficacy across ion-channel families.](https://www.biorxiv.org/content/10.64898/2026.09.22.753602v2) | Vögele, M. et al. |
-| 2026-12-14 | [Modelling cell growth under mechanical constraints](https://www.biorxiv.org/content/10.64898/2026.12.10.773104v1) | David, G. et al. |
-| 2026-12-14 | [Motional Models of Flexibly-Linked Fab2 Antibody Fragment from Long-Range EPR Distance Measurements and X-Ray Solution Scattering](https://www.biorxiv.org/content/10.64898/2026.12.10.773129v1) | Singh, K. et al. |
-| 2026-12-14 | [Divergent Oxgr1a succinate receptors mark ionocyte and myogenic compartments in zebrafish](https://www.biorxiv.org/content/10.64898/2026.12.11.772893v1) | Hanna, S. et al. |
-| 2026-12-14 | [Insulin is predominantly anti-catabolic, not anabolic, for circulating nutrient stores](https://www.biorxiv.org/content/10.64898/2026.12.07.772023v1) | Doxsey, W. G. et al. |
-| 2026-12-14 | [Deep mutational scanning identifies individual residue contributions to SURF4 cargo receptor function](https://www.biorxiv.org/content/10.64898/2026.12.11.770608v1) | Wang, J. et al. |
-| 2026-12-14 | [Actomyosin extracts cleaved collagen IV to preserve basement membrane integrity during branching morphogenesis](https://www.biorxiv.org/content/10.64898/2026.12.10.772448v1) | Morales, E. A. et al. |
-| 2026-12-14 | [The emergence of procollagen-specific molecular chaperone HSP47 during animal evolution](https://www.biorxiv.org/content/10.64898/2026.12.10.773164v1) | Inoue, H. et al. |
-| 2026-12-14 | [Cellular contractility regulates permeability and formation of human blood-brain barrier](https://www.biorxiv.org/content/10.64898/2026.12.11.772755v1) | Huang, M. et al. |
-| 2026-12-14 | [A Conformationally Gated Hydrophobic Patch in HIV-1 Protease Flaps: Implications for Condensate-Like Assembly](https://www.biorxiv.org/content/10.64898/2026.12.07.771957v1) | Fanucci, G. E. et al. |
+| 2026-12-15 | [A cyclic nucleotide-binding receiver domain protein regulates ion transport for antiphage defence](https://www.biorxiv.org/content/10.64898/2026.12.11.773269v1) | Schneberger, N. et al. |
+| 2026-12-15 | [GPCR-GRK molecular glues for G protein-independent control of β-arrestin and receptor fate](https://www.biorxiv.org/content/10.64898/2026.12.12.773549v1) | Moore, M. N. et al. |
+| 2026-12-15 | [Notch restrains ERK pulse frequency, and ERK maintains Notch ligands in primary human keratinocytes](https://www.biorxiv.org/content/10.64898/2026.12.12.773542v1) | Gadre, P. et al. |
+| 2026-12-15 | [Local sequence information predicts the conformational organization of disordered proteins](https://www.biorxiv.org/content/10.64898/2026.03.13.711260v3) | Abyzov, A. et al. |
+| 2026-12-15 | [DeepFusion3D: A Noise-Aware Multimodal Deep Learning Framework for Detection of Transitions between States in 3D Single-Particle Tracking](https://www.biorxiv.org/content/10.64898/2026.12.12.773559v1) | Chatterjee, J. et al. |
+| 2026-12-15 | [DBT kinase is acetylated and its interaction with HDAC6 regulates circadian rhythms](https://www.biorxiv.org/content/10.64898/2026.12.13.773667v1) | Fan, J.-Y. et al. |
+| 2026-12-15 | [Structural Vulnerability of the Mediator Complex Uncovered by Dominant-negative MED30 mutants](https://www.biorxiv.org/content/10.64898/2026.12.12.773575v1) | Jin, C. et al. |
+| 2026-12-15 | [Linker histone H1.X Interacts with Non-Homologous End Joining and Promotes DNA Double Strand Break Repair](https://www.biorxiv.org/content/10.64898/2026.12.13.773664v1) | Arbon, D. et al. |
+| 2026-12-15 | [Surface-Aware Deep Learning of Hydration Thermodynamics Across Antibody Conformations](https://www.biorxiv.org/content/10.64898/2026.12.12.773618v1) | Kim, N. et al. |
+| 2026-12-15 | [Particle curation based on self-consistency across stochastic refinement runs](https://www.biorxiv.org/content/10.64898/2026.12.12.773611v1) | Peck, A. et al. |
+| 2026-12-15 | [The essential molecular components for cellular CO2 sensing via connexins](https://www.biorxiv.org/content/10.64898/2026.06.17.732653v2) | Pelletier, J. et al. |
+| 2026-12-15 | [A ubiquitin switch sensor communicates amino acid availability to mitochondria](https://www.biorxiv.org/content/10.64898/2026.12.12.773590v1) | Sherriff, R. et al. |

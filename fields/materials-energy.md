@@ -1,21 +1,21 @@
 # 🔋 Materials & Energy
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-14
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-15
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-11 | [Accelerating elastoplastic property characterization under manufacturing-induced variability through stochastic inverse modeling of indentation data](https://arxiv.org/abs/2612.19006v1) | Ridwan Olabiyi et al. |
-| 2026-12-11 | [An average-atom formulation of angular-dependent potentials for random alloys](https://arxiv.org/abs/2612.18981v1) | Joni Kaipainen et al. |
-| 2026-12-11 | [Inverse design of graphen-based subwavelength photothermoelectric detectors](https://arxiv.org/abs/2612.18961v1) | Mikhail Lukianov et al. |
-| 2026-12-11 | [Homogeneity of the mixed-state microwave surface impedance and vortex physics in REBCO coated conductors](https://arxiv.org/abs/2612.18941v1) | Alessandro Magalotti et al. |
-| 2026-12-11 | [Surface $p$-wave magnetism in Mn$_5$Si$_3$](https://arxiv.org/abs/2612.18929v1) | Jaafar N. Ansari et al. |
-| 2026-12-11 | [$^{229}$Th Nuclear Transition in CaF$_2$: Inhomogeneous Broadening, Linear Quadrupole Stark Effect and Site Symmetry Identification](https://arxiv.org/abs/2612.18905v1) | Alexey A. Radekvich et al. |
-| 2026-12-11 | [MixIsoBench: An Open Library of Mixture Isotherm Models for Automated and Reproducible Prediction of Binary Gas Adsorption](https://arxiv.org/abs/2612.18801v1) | Yongchul G. Chung et al. |
-| 2026-12-11 | [Unveiling the ultrafast multicomponent decay dynamics of Frenkel excitons at an organic semiconductor/metal interface](https://arxiv.org/abs/2612.18786v1) | Wibke Bronsch et al. |
-| 2026-12-11 | [Machine-learned molecular dynamics on a photonic processor](https://arxiv.org/abs/2612.18783v1) | Pascal Friederich |
-| 2026-12-11 | [Tuning Strain Resolution in Dark-Field X-ray Microscopy with a Back Focal Plane Aperture](https://arxiv.org/abs/2612.18782v1) | Steffen Staeck et al. |
-| 2026-12-11 | [Insights into critical conditions for failure of neck-forming electromigrated nanowires](https://arxiv.org/abs/2612.18761v1) | Mikhail Khenner |
-| 2026-12-11 | [Quantitative mapping of light-induced charge redistribution by differential electron holography](https://arxiv.org/abs/2612.18680v1) | Walter J. Schaap et al. |
+| 2026-12-14 | [Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning](https://arxiv.org/abs/2612.22908v1) | Finn Boyer et al. |
+| 2026-12-14 | [Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy](https://arxiv.org/abs/2612.22808v1) | Karolina Łempicka-Mirek et al. |
+| 2026-12-14 | [Direct Detection of Light Dark Matter via Nitrogen-Vacancy Spin Transitions](https://arxiv.org/abs/2612.22651v1) | Kai Ma |
+| 2026-12-14 | [Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures](https://arxiv.org/abs/2612.22643v1) | Heisam Moustafa et al. |
+| 2026-12-14 | [From Altermagnetic Multipoles to Charge and Pairing Order](https://arxiv.org/abs/2612.22615v1) | Ludovica Zullo et al. |
+| 2026-12-14 | [Machine learned semilocal model for exact exchange: Energies and optimized effective potentials](https://arxiv.org/abs/2612.22603v1) | Qihao Cheng et al. |
+| 2026-12-14 | [Polyconvex quantum constitutive networks: Physics-constrained learning of hyperelastic material behaviour](https://arxiv.org/abs/2612.22582v1) | Ameya Rege |
+| 2026-12-14 | [Rich Charge Density Wave Landscape in the Kagome Metals $A\mathrm{Nb}_6X_6$](https://arxiv.org/abs/2612.22559v1) | Hojae Lim et al. |
+| 2026-12-14 | [Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs](https://arxiv.org/abs/2612.22539v1) | Daosheng Tang et al. |
+| 2026-12-14 | [A programmable acoustic analogue of stochastic measurement](https://arxiv.org/abs/2612.22520v1) | Wai Chun Wong et al. |
+| 2026-12-14 | [Information Thermodynamics of Electronic Frequency and Phase Synchronization](https://arxiv.org/abs/2612.22490v1) | Donhee Ham |
+| 2026-12-14 | [Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se](https://arxiv.org/abs/2612.22484v1) | Jing Jiang et al. |
