@@ -29,13 +29,13 @@
 | Journal | Paper | Published |
 |:--|:--|:--|
 | **Nature** | [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) | 2026-12-09 |
-| **Science** | [Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics](https://doi.org/10.1126/science.aee1827) | 2026-12-10 |
-| **Cell** | [Catecholamines confer cuproptosis susceptibility for cancer therapy](https://doi.org/10.1016/j.cell.2026.11.024) | 2026-12-10 |
-| **The New England Journal of Medicine** | [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) | 2026-12-09 |
-| **The Lancet** | [Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02410-4) | 2026-12-13 |
-| **Nature Medicine** | [Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial](https://doi.org/10.1038/s41591-026-04841-5) | 2026-12-11 |
+| **Science** | [Without a permission slip](https://doi.org/10.1126/science.aeo8540) | 2026-12-10 |
+| **Cell** | [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) | 2026-12-14 |
+| **The New England Journal of Medicine** | [Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia](https://doi.org/10.1056/nejmoa2612594) | 2026-12-13 |
+| **The Lancet** | [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02412-8) | 2026-12-14 |
+| **Nature Medicine** | [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) | 2026-12-15 |
 | **Nature Biotechnology** | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | 2026-12-08 |
-| **PNAS** | [Random hydrophobic-polar chains collapse and catalyze: Implications for origins of life](https://doi.org/10.1073/pnas.2624518123) | 2026-12-11 |
+| **PNAS** | [Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands](https://doi.org/10.1073/pnas.2627298123) | 2026-12-11 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

@@ -8,19 +8,19 @@
 
 - **Nature** · [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) — _Menegas W et al._
 - **Nature** · [FGF induces reversible oligodendrocyte disease states and myelin damage](https://doi.org/10.1038/s41586-026-11415-5) — _Weigel MK et al._
-- **Science** · [Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics](https://doi.org/10.1126/science.aee1827) — _Othman M et al._
-- **Science** · [A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers](https://doi.org/10.1126/science.aed1271) — _Yang X et al._
+- **Science** · [Without a permission slip](https://doi.org/10.1126/science.aeo8540) — _Saleh NB._
+- **Science** · [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease](https://doi.org/10.1126/science.aej0828) — _Okoh JT et al._
+- **Cell** · [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) — _Yesian AR et al._
 - **Cell** · [Catecholamines confer cuproptosis susceptibility for cancer therapy](https://doi.org/10.1016/j.cell.2026.11.024) — _Xu Z et al._
-- **Cell** · [Learning patient similarity from tumor genomics for precision oncology](https://doi.org/10.1016/j.cell.2026.11.017) — _Shady M et al._
-- **The New England Journal of Medicine** · [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) — _Fan L et al._
-- **The New England Journal of Medicine** · [Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera](https://doi.org/10.1056/nejmoa2600885) — _Akter A et al._
-- **The Lancet** · [Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02410-4) — _Williams TN et al._
-- **The Lancet** · [Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02411-6) — _Dimopoulos MA et al._
-- **Nature Medicine** · [Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial](https://doi.org/10.1038/s41591-026-04841-5) — _Turner N et al._
-- **Nature Medicine** · [Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings](https://doi.org/10.1038/s41591-026-04766-z) — _Abdulgader SM et al._
+- **The New England Journal of Medicine** · [Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia](https://doi.org/10.1056/nejmoa2612594) — _Wouters BJ et al._
+- **The New England Journal of Medicine** · [Accelerating Early-Phase Clinical Trials - Lessons from Australia for U.S. Regulatory Reform](https://doi.org/10.1056/nejmp2608888) — _Cliff ERS et al._
+- **The Lancet** · [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02412-8) — _Sanchez O et al._
+- **The Lancet** · [Protecting children with sickle cell anaemia from malaria](https://doi.org/10.1016/s0140-6736(26)02536-5) — _Colombatti R et al._
+- **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) — _Locatelli F et al._
+- **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) — _Frangoul H et al._
 - **Nature Biotechnology** · [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) — _Li J et al._
+- **PNAS** · [Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands](https://doi.org/10.1073/pnas.2627298123) — _Wang Z et al._
 - **PNAS** · [Random hydrophobic-polar chains collapse and catalyze: Implications for origins of life](https://doi.org/10.1073/pnas.2624518123) — _Owoso SD et al._
-- **PNAS** · [Heterogeneity of immune escape mechanisms in adult de novo acute myeloid leukemia](https://doi.org/10.1073/pnas.2631923123) — _Yin T et al._
 
 ## 🤖 AI & Computing
 
@@ -153,7 +153,7 @@
 - 2026-12-15 · [Non-destructive tree volume estimation using mobile laser scanning: Impact of the tree shape on measurement error.](https://www.biorxiv.org/content/10.64898/2026.08.11.744158v3)
 - 2026-12-15 · [Parylene coating as a versatile strategy for biocompatible 3D printed microfluidics](https://www.biorxiv.org/content/10.64898/2026.12.13.773692v1)
 - 2026-12-15 · [Quantitative PCR detection of AsCas12a crRNA in cells and virus-like particles](https://www.biorxiv.org/content/10.64898/2026.12.12.773490v1)
-- 2026-12-14 · [Development of a direct-ink-write bioelectronic fabrication platform enabling high-fidelity cortical recordings from human patients](https://www.biorxiv.org/content/10.64898/2026.12.08.772393v1)
+- 2026-12-15 · [FIRE Plotting Studio links experimental design and statistical results to inspectable scientific figures](https://www.biorxiv.org/content/10.64898/2026.12.11.773400v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
