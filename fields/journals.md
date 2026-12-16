@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-15
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-16
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -25,10 +25,10 @@
 | 2026-12-10 | [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease](https://doi.org/10.1126/science.aej0828) | Okoh JT et al. |
 | 2026-12-10 | [Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes](https://doi.org/10.1126/science.aei5158) | Li M et al. |
 | 2026-12-10 | [Androgen deprivation induces prostate epithelial ferroptosis](https://doi.org/10.1126/science.aei8587) | Li W et al. |
-| 2026-12-10 | [Animating EarthThe Co-Creation Olivia Judson Penguin Press, 2026. 560 pp](https://doi.org/10.1126/science.aej0110) | Comfort N. |
 | 2026-12-10 | [Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity](https://doi.org/10.1126/science.aeg6262) | Fan J et al. |
 | 2026-12-10 | [Distinct tricarboxylic acid cycle dependencies in normal lung tissue and lung adenocarcinoma](https://doi.org/10.1126/science.ads2079) | Bosc C et al. |
 | 2026-12-10 | [Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics](https://doi.org/10.1126/science.aee1827) | Othman M et al. |
+| 2026-12-10 | [A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers](https://doi.org/10.1126/science.aed1271) | Yang X et al. |
 
 ## Cell
 
@@ -44,14 +44,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-15 | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | Yeung AK et al. |
+| 2026-12-15 | [Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy](https://doi.org/10.1056/nejmoa2613294) | Landgren O et al. |
 | 2026-12-13 | [Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia](https://doi.org/10.1056/nejmoa2612594) | Wouters BJ et al. |
 | 2026-12-12 | [Accelerating Early-Phase Clinical Trials - Lessons from Australia for U.S. Regulatory Reform](https://doi.org/10.1056/nejmp2608888) | Cliff ERS et al. |
 | 2026-12-12 | [Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease](https://doi.org/10.1056/nejmoa2606549) | Gladwin MT et al. |
 | 2026-12-12 | [Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma](https://doi.org/10.1056/nejmoa2610754) | Smith SD et al. |
 | 2026-12-12 | [MASLD at a Crossroads - Rethinking the Boundaries of Specialty Care](https://doi.org/10.1056/nejmp2612437) | Baffy G et al. |
 | 2026-12-12 | [Medicaid Work Requirements - A Catch-22 for Patients with Cancer](https://doi.org/10.1056/nejmp2613982) | Santos PMG et al. |
-| 2026-12-12 | [Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma](https://doi.org/10.1056/nejmoa2610130) | Freeman CL et al. |
-| 2026-12-12 | [Metoclopramide-Induced Parkinsonism](https://doi.org/10.1056/nejmicm2607939) | Khoo A. |
 
 ## The Lancet
 

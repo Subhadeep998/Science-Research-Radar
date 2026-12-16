@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-15
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-16
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-14 | [Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample](https://arxiv.org/abs/2612.22891v1) | Xian-Yu Wang |
-| 2026-12-14 | [Breaking Nuisance Degeneracies in the High-Redshift Growth Rate with Three-Tracer Power Spectra](https://arxiv.org/abs/2612.22888v1) | Simthembile Dlamini |
-| 2026-12-14 | [Observational Evidence for Magnetohydrodynamic Rossby Waves in the Sun](https://arxiv.org/abs/2612.22887v1) | Krishnendu Mandal et al. |
-| 2026-12-14 | [Massive Spectator Loops in the Primordial Tensor Spectrum](https://arxiv.org/abs/2612.22868v1) | Hassan Firouzjahi et al. |
-| 2026-12-14 | [Quiescent Maximus: A first look at the most massive quiescent galaxies with Roman](https://arxiv.org/abs/2612.22850v1) | William M. Baker et al. |
-| 2026-12-14 | [Can we see the end-of-the-world?](https://arxiv.org/abs/2612.22846v1) | Vivian Ford et al. |
-| 2026-12-14 | [Redshift dependence of baryonic feedback from kinematic Sunyaev-Zel'dovich profiles and X-ray gas fractions](https://arxiv.org/abs/2612.22829v1) | Aurel Schneider et al. |
-| 2026-12-14 | [Starspots reveal spin-orbit alignment in binaries](https://arxiv.org/abs/2612.22823v1) | Sabina Sagynbayeva et al. |
-| 2026-12-14 | [Consistent Covariant Scale-Bridging for Relativistic Astrophysics: From Kinetic Theory to Radiation Magnetohydrodynamics](https://arxiv.org/abs/2612.22816v1) | Hyerin Cho et al. |
-| 2026-12-14 | [$γ$-ray detection from occasional flares in T Tauri stars of NGC\,2071 -- II. A model for the energetics](https://arxiv.org/abs/2612.22813v1) | A. Filócomo et al. |
-| 2026-12-14 | [Hydrogen-rich Superluminous Supernovae from Accretion-induced Collapse of White Dwarfs Powered by a Magnetar-Star Binary Engine](https://arxiv.org/abs/2612.22805v1) | Jin-Ping Zhu et al. |
-| 2026-12-14 | [Early Warning and Dynamical Tuning for Cosmic Explorer](https://arxiv.org/abs/2612.22777v1) | Aleyna Akyüz et al. |
+| 2026-12-15 | [Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks](https://arxiv.org/abs/2612.25147v1) | Aislyn Bell et al. |
+| 2026-12-15 | [A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy](https://arxiv.org/abs/2612.25143v1) | Lukas J. Furtak et al. |
+| 2026-12-15 | [An End-to-End Framework for Architecture Trades for the LIFE Space Mission](https://arxiv.org/abs/2612.25120v1) | Philipp A. Huber et al. |
+| 2026-12-15 | [Direct detection of ultraheavy dark matter through strong gravitational scattering in large extra dimensions](https://arxiv.org/abs/2612.25101v1) | Dionysios P. Theodosopoulos et al. |
+| 2026-12-15 | [Learning AGN Properties from Redshift to Black Hole Mass with Low-Resolution Gaia XP Spectra](https://arxiv.org/abs/2612.25090v1) | Paul Gontard et al. |
+| 2026-12-15 | [CMB cosmology with simulation-based inference](https://arxiv.org/abs/2612.25086v1) | Xing Li et al. |
+| 2026-12-15 | [Orbital eccentricity or detector noise? The case of GW191204_171526](https://arxiv.org/abs/2612.25082v1) | Unai Razkin-Zufiaur et al. |
+| 2026-12-15 | [Cosmic birefringence tomography with radio galaxies II: Constraints on dark energy induced birefringence and its frequency independence](https://arxiv.org/abs/2612.25071v1) | Fumihiro Naokawa et al. |
+| 2026-12-15 | [Optical Emission-Line Monitoring of the CGCG 077-102 Pair: Gas Dynamics and the AGN Spectral Imprint of NED02](https://arxiv.org/abs/2612.25067v1) | J. T. Harry et al. |
+| 2026-12-15 | [Evolving perturbations in the cosmic photoionizing ultraviolet background](https://arxiv.org/abs/2612.25055v1) | Sankalan Bhattacharyya et al. |
+| 2026-12-15 | [A Handful of Supernovae Cannot Close the Hubble Tension](https://arxiv.org/abs/2612.25044v1) | Alessandro Melchiorri |
+| 2026-12-15 | [A Varying Electron-Mass Solution to the $H_0$ and Neutrino-Mass Tensions](https://arxiv.org/abs/2612.25042v1) | Hanyu Cheng et al. |

@@ -1,12 +1,13 @@
 # 🎯 Cancer Research
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-15
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-16
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-16 | [Small-molecule translation initiation inhibitors as chemical probes to study the eIF4E-regulated translatome in BRAFV600E melanoma cells](https://www.biorxiv.org/content/10.64898/2026.12.14.773867v1) | O'Rourke, R. L. et al. |
 | 2026-12-15 | [A stem cell-derived IGF niche program protects muscles from cancer cachexia](https://www.biorxiv.org/content/10.64898/2026.12.13.773650v1) | Murolo, M. et al. |
 | 2026-12-15 | [Wild-type SPOP promotes AR-V7 expression via SFPQ and is targetable with SPOP inhibition](https://www.biorxiv.org/content/10.64898/2026.12.12.773523v1) | Gicobi, J. K. et al. |
 | 2026-12-15 | [Dystroglycan-1 (DAG-1) restoration suppresses pancreatic cancer and remodels the tumor microenvironment](https://www.biorxiv.org/content/10.64898/2026.12.12.773569v1) | Olaoba, O. T. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-15 | [Galectin-9Δ5 links breast cancer radioresistance to immunosuppressive microenvironment](https://www.biorxiv.org/content/10.64898/2026.12.09.772237v1) | Kotaich, N. et al. |
 | 2026-12-15 | [What do published prognostic signatures measure in intrahepatic cholangiocarcinoma? A head-to-head benchmark](https://www.biorxiv.org/content/10.64898/2026.12.09.771787v1) | Wang, W. et al. |
 | 2026-12-15 | [External state programs shape the structure and trajectory of metastatic melanoma](https://www.biorxiv.org/content/10.64898/2026.12.09.772114v1) | Weir, J. A. et al. |
-| 2026-12-15 | [A dual-metabolic chromaffin state dictates angiocrine and ECM communication in SDHB-deficient pheochromocytoma/paraganglioma](https://www.biorxiv.org/content/10.64898/2026.12.09.772522v1) | Cui, D. et al. |

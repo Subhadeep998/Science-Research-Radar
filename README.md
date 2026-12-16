@@ -31,7 +31,7 @@
 | **Nature** | [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) | 2026-12-09 |
 | **Science** | [Without a permission slip](https://doi.org/10.1126/science.aeo8540) | 2026-12-10 |
 | **Cell** | [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) | 2026-12-14 |
-| **The New England Journal of Medicine** | [Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia](https://doi.org/10.1056/nejmoa2612594) | 2026-12-13 |
+| **The New England Journal of Medicine** | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | 2026-12-15 |
 | **The Lancet** | [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02412-8) | 2026-12-14 |
 | **Nature Medicine** | [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) | 2026-12-15 |
 | **Nature Biotechnology** | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | 2026-12-08 |

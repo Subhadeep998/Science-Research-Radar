@@ -1,21 +1,21 @@
 # ⚛️ Physics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-15
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-16
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-14 | [A composite worldsheet axion in holographic QCD](https://arxiv.org/abs/2612.22961v1) | Edwan Préau |
-| 2026-12-14 | [Giant three-point functions from supersymmetric D3-branes](https://arxiv.org/abs/2612.22957v1) | Prokopii Anempodistov et al. |
-| 2026-12-14 | [Yang-Mills Lagrangians Manifesting Color-Kinematics Duality](https://arxiv.org/abs/2612.22944v1) | Gareth Mansfield |
-| 2026-12-14 | [$N$-jettiness soft functions at N$^3$LO: the dipole contributions](https://arxiv.org/abs/2612.22928v1) | Luca Buonocore et al. |
-| 2026-12-14 | [The high-energy SMEFT fit](https://arxiv.org/abs/2612.22927v1) | Sourav Bera et al. |
-| 2026-12-14 | [Can One Hear an Emergent Singularity in Cold Holographic Matter?](https://arxiv.org/abs/2612.22906v1) | Kazem Bitaghsir Fadafan |
-| 2026-12-14 | [Corrections to the $B_{(s)}\toπ(K)$ form factor $f_+(q^2)$ in light-cone sum rules at $\mathcal{O}(α_s^2β_0)$](https://arxiv.org/abs/2612.22882v1) | Aoife Bharucha et al. |
-| 2026-12-14 | [Revisiting Quark Yukawa Couplings with Exact Magnitude Democracy](https://arxiv.org/abs/2612.22874v1) | Sean Fraser et al. |
-| 2026-12-14 | [Massive Spectator Loops in the Primordial Tensor Spectrum](https://arxiv.org/abs/2612.22868v1) | Hassan Firouzjahi et al. |
-| 2026-12-14 | [LROM: Learned Reduced Order Model for single-neutron Optical Potentials](https://arxiv.org/abs/2612.22865v1) | Daniel Shiu et al. |
-| 2026-12-14 | [We Keep, We Lose, We Gain: Scale Separation along Holographic RG Flows](https://arxiv.org/abs/2612.22860v1) | Steven Weilong Hsia et al. |
-| 2026-12-14 | [Love numbers of the AdS soliton and corrections to the confinement/deconfinement phase transition](https://arxiv.org/abs/2612.22853v1) | Lucía Castells-Tiestos et al. |
+| 2026-12-15 | [Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit](https://arxiv.org/abs/2612.25150v1) | Madhur Mehta |
+| 2026-12-15 | [Shockwaves in type IIB warped compactifications and graviton mediated amplitudes](https://arxiv.org/abs/2612.25146v1) | Naman Agarwal et al. |
+| 2026-12-15 | [Single-valued iterated K3 integrals and double-copy of spectra in lower-dimensional Fishnet Theories](https://arxiv.org/abs/2612.25129v1) | Mehregan Doroudiani et al. |
+| 2026-12-15 | [Four-manifolds and 2d CFTs, part I: towards a functorial AGT correspondence](https://arxiv.org/abs/2612.25121v1) | Cyril Closset et al. |
+| 2026-12-15 | [Krylov Complexity of Wilson Loops: From Scalar Fields to Yang-Mills Theory](https://arxiv.org/abs/2612.25118v1) | Tomer Hadad |
+| 2026-12-15 | [NNLL resummation of Sudakov Shoulder logarithms in the distribution of the C-parameter](https://arxiv.org/abs/2612.25110v1) | Andrea Banfi et al. |
+| 2026-12-15 | [Replica entanglement equals entanglement cost](https://arxiv.org/abs/2612.25104v1) | Giulia Mazzola et al. |
+| 2026-12-15 | [Direct detection of ultraheavy dark matter through strong gravitational scattering in large extra dimensions](https://arxiv.org/abs/2612.25101v1) | Dionysios P. Theodosopoulos et al. |
+| 2026-12-15 | [Quantum computing of scalar field cosmology](https://arxiv.org/abs/2612.25098v1) | Babak Vakili |
+| 2026-12-15 | [Completing the Leading Stringy Corrections to Type II Supergravity](https://arxiv.org/abs/2612.25096v1) | Aidan Herderschee et al. |
+| 2026-12-15 | [Let's Twist Again: Arbitrary Cyclic Shifts and Irrational Decay Rates](https://arxiv.org/abs/2612.25085v1) | Olalla A. Castro-Alvaredo |
+| 2026-12-15 | [Orbital eccentricity or detector noise? The case of GW191204_171526](https://arxiv.org/abs/2612.25082v1) | Unai Razkin-Zufiaur et al. |
