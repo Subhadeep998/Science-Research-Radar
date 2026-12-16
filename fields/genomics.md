@@ -12,10 +12,10 @@
 | 2026-12-16 | [LORIS: learning from non-coding RNA reduces reading frame bias and improves splice-variant prediction](https://www.biorxiv.org/content/10.64898/2026.12.14.773968v1) | Chen, K. et al. |
 | 2026-12-16 | [Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles](https://www.biorxiv.org/content/10.64898/2026.12.14.773876v1) | Sanchez Fragoso, J. S. et al. |
 | 2026-12-16 | [Multi-parametric MRI encodes signals that predict spatial gene expression in the mouse brain](https://www.biorxiv.org/content/10.64898/2026.12.14.773995v1) | Xu, B. et al. |
-| 2026-12-15 | [empiROAR: a next-generation toolkit for biobank-scale genetic studies.](https://www.biorxiv.org/content/10.64898/2026.12.11.773385v1) | Jakubosky, D. et al. |
-| 2026-12-15 | [Monotremes provide insights into evolution of the DMRT gene family in vertebrates](https://www.biorxiv.org/content/10.64898/2026.07.14.738559v2) | van der Ploeg, R. et al. |
-| 2026-12-15 | [Recalibrating expectations for GWAS and genomic prediction of heat tolerance in corals](https://www.biorxiv.org/content/10.64898/2026.12.13.773648v1) | Denis, H. et al. |
-| 2026-12-15 | [Toward Bounded Recursive Self-Improvement in Protein Design](https://www.biorxiv.org/content/10.64898/2026.12.01.770703v7) | Zhang, H. et al. |
-| 2026-12-15 | [Mutation-agnostic HBB replacement and erythroid selection drive functional correction of β-hemoglobinopathies](https://www.biorxiv.org/content/10.64898/2026.12.12.773461v1) | Afangbedji, N. et al. |
-| 2026-12-15 | [Patient-identified variant models of Coffin-Siris syndrome in Caenorhabditis elegans reveal reproductive and developmental phenotypes](https://www.biorxiv.org/content/10.64898/2026.12.12.773577v1) | Marble, E. L. et al. |
-| 2026-12-15 | [Regulatory INDEL Prioritization in SNV-Dominated Immune-Associated GWAS Loci](https://www.biorxiv.org/content/10.64898/2026.12.12.773111v1) | Chugh, V. et al. |
+| 2026-12-16 | [Haplotype-based analyses reveal fine-scale population structure and candidate signatures of selection among ethnolinguistic groups in The Gambia](https://www.biorxiv.org/content/10.64898/2026.12.13.773704v1) | Dibbasey, M. et al. |
+| 2026-12-16 | [Statistical tests of arbitrary genetic structure at individual loci](https://www.biorxiv.org/content/10.64898/2026.12.14.773890v1) | Chung, N. C. et al. |
+| 2026-12-16 | [Exploring Gene Expression Regulation Through cis and trans Variations in Drosophila serrata Males and Females](https://www.biorxiv.org/content/10.64898/2026.12.14.774058v1) | Allen, S. L. et al. |
+| 2026-12-16 | [Over-representation of functional genomic regions in runs of homozygosity](https://www.biorxiv.org/content/10.64898/2026.12.14.773983v1) | Taylor, R. S. et al. |
+| 2026-12-16 | [EpiHydra : Robust Multi-Clock Epigenetic Age Estimation via Foundation Model Adaptation](https://www.biorxiv.org/content/10.64898/2026.12.08.771391v2) | Ryan, B. et al. |
+| 2026-12-16 | [Improving Generative Molecular Design with On-the-Fly Diversity Metrics](https://www.biorxiv.org/content/10.64898/2026.12.14.773882v1) | Winkler, J. M. et al. |
+| 2026-12-16 | [Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer](https://www.biorxiv.org/content/10.64898/2026.10.19.760131v3) | Hossan, M. S. et al. |

@@ -60,8 +60,8 @@
 | 2026-12-14 | [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02412-8) | Sanchez O et al. |
 | 2026-12-14 | [Protecting children with sickle cell anaemia from malaria](https://doi.org/10.1016/s0140-6736(26)02536-5) | Colombatti R et al. |
 | 2026-12-13 | [Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02410-4) | Williams TN et al. |
-| 2026-12-12 | [Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02411-6) | Dimopoulos MA et al. |
 | 2026-12-12 | [Iberdomide charts a novel path to approval in multiple myeloma](https://doi.org/10.1016/s0140-6736(26)02535-3) | Kapoor P et al. |
+| 2026-12-12 | [Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02411-6) | Dimopoulos MA et al. |
 | 2026-12-11 | [Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial](https://doi.org/10.1016/s0140-6736(26)02365-2) | Kumar S et al. |
 | 2026-12-11 | [Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy](https://doi.org/10.1016/s0140-6736(26)02445-1) | van de Donk NWCJ et al. |
 | 2026-12-10 | [From surviving to thriving: fourth report of the Lancet Commission on Investing in Health](https://doi.org/10.1016/s0140-6736(26)02355-x) | Jamison DT et al. |
@@ -81,19 +81,17 @@
 
 ## Nature Biotechnology
 
-| Date | Paper | First author |
-|:--|:--|:--|
-| 2026-12-08 | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | Li J et al. |
+_The feed fills on the next daily run._
 
 ## PNAS
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-11 | [Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands](https://doi.org/10.1073/pnas.2627298123) | Wang Z et al. |
-| 2026-12-11 | [Random hydrophobic-polar chains collapse and catalyze: Implications for origins of life](https://doi.org/10.1073/pnas.2624518123) | Owoso SD et al. |
-| 2026-12-11 | [Heterogeneity of immune escape mechanisms in adult de novo acute myeloid leukemia](https://doi.org/10.1073/pnas.2631923123) | Yin T et al. |
-| 2026-12-11 | [Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer's disease mouse model](https://doi.org/10.1073/pnas.2626088123) | Boskovic P et al. |
-| 2026-12-11 | [Wind farms as sensor arrays of turbulent boundary layer spatiotemporal flow structure](https://doi.org/10.1073/pnas.2623677123) | Ayala M et al. |
-| 2026-12-11 | [An ancestral mitochondrial DNA insertion disrupts RNAi and enables persistence of a novel mycovirus in Cryptococcus neoformans](https://doi.org/10.1073/pnas.2632969123) | Huang J et al. |
-| 2026-12-11 | [Combinatorial small matrix path integral: Exciton-vibration dynamics with thousands of coupled molecular units](https://doi.org/10.1073/pnas.2637488123) | Makri N. |
-| 2026-12-11 | [Field-controlled dissipationless transport in bilayer M2X3: A route to topological transistors](https://doi.org/10.1073/pnas.2619494123) | Yan J et al. |
+| 2026-12-14 | [Food additives in the US food supply: Regulatory divergence, market concentration, and exposure patterns](https://doi.org/10.1073/pnas.2615759123) | Sariman SB et al. |
+| 2026-12-14 | [North American forest dieback simulated in response to mid-Holocene spring and summer drying](https://doi.org/10.1073/pnas.2616010123) | Wilson AJ et al. |
+| 2026-12-14 | [Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income](https://doi.org/10.1073/pnas.2616111123) | Koide J et al. |
+| 2026-12-14 | [A conserved helical filament architecture of DMC1 underlies meiotic recombination](https://doi.org/10.1073/pnas.2625530123) | Liu X et al. |
+| 2026-12-14 | [New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan](https://doi.org/10.1073/pnas.2614965123) | Fabbri M et al. |
+| 2026-12-14 | [Intraannual dietary variability in early hominins](https://doi.org/10.1073/pnas.2617141123) | Blumenthal SA et al. |
+| 2026-12-14 | [Evolutionary emergence and turnover of the sex-determining locus](https://doi.org/10.1073/pnas.2635232123) | Sakamoto T et al. |
+| 2026-12-14 | [Coupled atmospheric and abyssal ocean oxygenation during the Phanerozoic](https://doi.org/10.1073/pnas.2622012123) | Wang Y et al. |

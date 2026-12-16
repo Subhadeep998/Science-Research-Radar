@@ -34,8 +34,7 @@
 | **The New England Journal of Medicine** | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | 2026-12-15 |
 | **The Lancet** | [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02412-8) | 2026-12-14 |
 | **Nature Medicine** | [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) | 2026-12-15 |
-| **Nature Biotechnology** | [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) | 2026-12-08 |
-| **PNAS** | [Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands](https://doi.org/10.1073/pnas.2627298123) | 2026-12-11 |
+| **PNAS** | [Food additives in the US food supply: Regulatory divergence, market concentration, and exposure patterns](https://doi.org/10.1073/pnas.2615759123) | 2026-12-14 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

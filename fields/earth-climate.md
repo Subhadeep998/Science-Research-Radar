@@ -14,7 +14,7 @@
 | 2026-12-14 | [Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives](https://arxiv.org/abs/2612.23292v1) | Qingsong Xu et al. |
 | 2026-12-14 | [Isolating Predictable Subduction Dynamics from Noise using Physics-Based Filtering](https://arxiv.org/abs/2612.23277v1) | Victoria Keane et al. |
 | 2026-12-14 | [A Crustal-Avalanche Mechanism for Repeating Fast Radio Bursts Lacking Earthquake-Like Productivity](https://arxiv.org/abs/2612.23264v1) | Yoshiyuki Inoue et al. |
-| 2026-12-14 | [AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains](https://arxiv.org/abs/2612.23252v1) | Oph{é}lia Miralles et al. |
+| 2026-12-14 | [AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains](https://arxiv.org/abs/2612.23252v1) | Ophélia Miralles et al. |
 | 2026-12-14 | [A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis](https://arxiv.org/abs/2612.22963v1) | Xin Shao et al. |
 | 2026-12-14 | [A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention](https://arxiv.org/abs/2612.22729v1) | Niraj K. Inamdar |
 | 2026-12-14 | [Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise](https://arxiv.org/abs/2612.22169v1) | Oph{é}lia Miralles et al. |

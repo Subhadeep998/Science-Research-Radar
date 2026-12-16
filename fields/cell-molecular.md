@@ -11,11 +11,11 @@
 | 2026-12-16 | [Rapid prediction of DNA origami structure by staged energy minimization](https://www.biorxiv.org/content/10.64898/2026.12.14.773481v1) | Aksel, T. et al. |
 | 2026-12-16 | [Copper center parameterization of particulate methane monooxygenase reveals plasticity in CuD coordination](https://www.biorxiv.org/content/10.64898/2026.12.14.773990v1) | Peterson, J. W. et al. |
 | 2026-12-16 | [Three-dimensional single-molecule tracking in living cells with isotropic precision of 15 nm](https://www.biorxiv.org/content/10.64898/2026.12.14.771029v1) | Gaugutz, A. et al. |
-| 2026-12-15 | [A cyclic nucleotide-binding receiver domain protein regulates ion transport for antiphage defence](https://www.biorxiv.org/content/10.64898/2026.12.11.773269v1) | Schneberger, N. et al. |
-| 2026-12-15 | [GPCR-GRK molecular glues for G protein-independent control of β-arrestin and receptor fate](https://www.biorxiv.org/content/10.64898/2026.12.12.773549v1) | Moore, M. N. et al. |
-| 2026-12-15 | [Notch restrains ERK pulse frequency, and ERK maintains Notch ligands in primary human keratinocytes](https://www.biorxiv.org/content/10.64898/2026.12.12.773542v1) | Gadre, P. et al. |
-| 2026-12-15 | [Local sequence information predicts the conformational organization of disordered proteins](https://www.biorxiv.org/content/10.64898/2026.03.13.711260v3) | Abyzov, A. et al. |
-| 2026-12-15 | [DeepFusion3D: A Noise-Aware Multimodal Deep Learning Framework for Detection of Transitions between States in 3D Single-Particle Tracking](https://www.biorxiv.org/content/10.64898/2026.12.12.773559v1) | Chatterjee, J. et al. |
-| 2026-12-15 | [DBT kinase is acetylated and its interaction with HDAC6 regulates circadian rhythms](https://www.biorxiv.org/content/10.64898/2026.12.13.773667v1) | Fan, J.-Y. et al. |
-| 2026-12-15 | [Structural Vulnerability of the Mediator Complex Uncovered by Dominant-negative MED30 mutants](https://www.biorxiv.org/content/10.64898/2026.12.12.773575v1) | Jin, C. et al. |
-| 2026-12-15 | [Linker histone H1.X Interacts with Non-Homologous End Joining and Promotes DNA Double Strand Break Repair](https://www.biorxiv.org/content/10.64898/2026.12.13.773664v1) | Arbon, D. et al. |
+| 2026-12-16 | [Divergent Abdominal Subcutaneous Adipose Tissue Inflammatory Signatures Across Knee Osteoarthritis Pain States: The Study of Muscle, Mobility and Aging (SOMMA)](https://www.biorxiv.org/content/10.64898/2026.12.14.773999v1) | Wagner, J. G. et al. |
+| 2026-12-16 | [Characterization of Biomarker Expression Profiles in Aged Mice Following Radiation Exposure](https://www.biorxiv.org/content/10.64898/2026.12.14.773899v1) | SPROULL, M. et al. |
+| 2026-12-16 | [VE-cadherin and N-cadherin partition stability and plasticity at endothelial cell-cell junctions](https://www.biorxiv.org/content/10.64898/2026.12.15.773869v1) | Lin, Q. et al. |
+| 2026-12-16 | [ALS-associated mutations in the TDP-43 C-terminal domain alter in vitro aggregation kinetics but not prion-like seeding in a cell model](https://www.biorxiv.org/content/10.64898/2026.12.14.773743v1) | Rice, L. J. et al. |
+| 2026-12-16 | [Cations modify interactions between the glycosaminoglycans hyaluronic acid, chondroitin and dermatan sulfate, and fibroblast growth factors](https://www.biorxiv.org/content/10.64898/2026.12.14.773910v1) | Li, Y. et al. |
+| 2026-12-16 | [Multiplexed Quantum Imaging of NV Nanodiamonds with a Light Sheet Microscope](https://www.biorxiv.org/content/10.64898/2026.12.14.773735v1) | Zaffar, M. et al. |
+| 2026-12-16 | [Modern Protein Structure Predictors Show Inconsistent Recovery of Alternative Conformations](https://www.biorxiv.org/content/10.64898/2026.07.10.737860v2) | Ye, M. et al. |
+| 2026-12-16 | [Human SNORA55 forms multiple interactions with precursor rRNA to support its site-specific pseudouridylation and efficient processing](https://www.biorxiv.org/content/10.64898/2026.12.15.774108v1) | Moulis, D. et al. |

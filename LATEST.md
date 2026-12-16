@@ -18,9 +18,8 @@
 - **The Lancet** · [Protecting children with sickle cell anaemia from malaria](https://doi.org/10.1016/s0140-6736(26)02536-5) — _Colombatti R et al._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) — _Locatelli F et al._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) — _Frangoul H et al._
-- **Nature Biotechnology** · [Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing](https://doi.org/10.1038/s41587-026-03367-y) — _Li J et al._
-- **PNAS** · [Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands](https://doi.org/10.1073/pnas.2627298123) — _Wang Z et al._
-- **PNAS** · [Random hydrophobic-polar chains collapse and catalyze: Implications for origins of life](https://doi.org/10.1073/pnas.2624518123) — _Owoso SD et al._
+- **PNAS** · [Food additives in the US food supply: Regulatory divergence, market concentration, and exposure patterns](https://doi.org/10.1073/pnas.2615759123) — _Sariman SB et al._
+- **PNAS** · [North American forest dieback simulated in response to mid-Holocene spring and summer drying](https://doi.org/10.1073/pnas.2616010123) — _Wilson AJ et al._
 
 ## 🤖 AI & Computing
 
@@ -117,7 +116,7 @@
 - 2026-12-16 · [XSoma3D a large scale neuronal dataset revealing cross species generalization in label free microscopy](https://www.biorxiv.org/content/10.64898/2026.12.14.773853v1)
 - 2026-12-16 · [EEG and fMRI reveal convergent neural signatures of motor fatigue within and across contractions](https://www.biorxiv.org/content/10.64898/2026.12.14.773879v1)
 - 2026-12-16 · [Convergent Neuromodulatory Signalling Through the α3 Na+/K+-ATPase Stabilises Motor Network Activity](https://www.biorxiv.org/content/10.64898/2026.12.14.773881v1)
-- 2026-12-15 · [Temporal Organization of ERP Incongruency Effects Across Algebraic, Graphical, and Lexical Sequences](https://www.biorxiv.org/content/10.64898/2026.12.13.773737v1)
+- 2026-12-16 · [A neuromodulated mixture-of-experts model learns reusable strategies for flexible decision making](https://www.biorxiv.org/content/10.64898/2026.12.14.773937v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
@@ -133,18 +132,18 @@
 ## 🦠 Microbiology & Immunology
 
 - 2026-12-16 · [Gut Microbiome Dynamics in Wistar and Sprague Dawley Rats Under High-Fat High Sucrose Diet in an osteoarthritis model](https://www.biorxiv.org/content/10.64898/2026.12.14.773873v1)
-- 2026-12-15 · [Late-life acceleration of liver ageing signatures is largely a change in myeloid content: implications for intervention readouts](https://www.biorxiv.org/content/10.64898/2026.12.07.771890v3)
-- 2026-12-15 · [The conserved transmembrane protein HigX rewires aerobic respiration pathways in Caulobacter crescentus](https://www.biorxiv.org/content/10.64898/2026.12.12.773539v1)
-- 2026-12-15 · [Identification of a CD36-family protein required for the CmpL4 mycomembrane assembly pathway in Corynebacterium glutamicum](https://www.biorxiv.org/content/10.64898/2026.12.12.773571v1)
+- 2026-12-16 · [Itk deficiency reveals essential roles for IL-2 for metabolic reprogramming, effector function and global CD4+ T-cell activation](https://www.biorxiv.org/content/10.64898/2026.12.14.773915v1)
+- 2026-12-16 · [Longitudinal tracking of SARS-CoV-2 seroconversion in a patient cohort with a new single molecule quantification technology.](https://www.biorxiv.org/content/10.64898/2026.12.14.772895v1)
+- 2026-12-16 · [Host-directed CFTR therapy remodels epithelial host responses and control of persistent bacterial infection](https://www.biorxiv.org/content/10.64898/2026.12.14.773898v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
 - 2026-12-16 · [Small-molecule translation initiation inhibitors as chemical probes to study the eIF4E-regulated translatome in BRAFV600E melanoma cells](https://www.biorxiv.org/content/10.64898/2026.12.14.773867v1)
-- 2026-12-15 · [A stem cell-derived IGF niche program protects muscles from cancer cachexia](https://www.biorxiv.org/content/10.64898/2026.12.13.773650v1)
-- 2026-12-15 · [Wild-type SPOP promotes AR-V7 expression via SFPQ and is targetable with SPOP inhibition](https://www.biorxiv.org/content/10.64898/2026.12.12.773523v1)
-- 2026-12-15 · [Dystroglycan-1 (DAG-1) restoration suppresses pancreatic cancer and remodels the tumor microenvironment](https://www.biorxiv.org/content/10.64898/2026.12.12.773569v1)
+- 2026-12-16 · [A Monte Carlo Framework for Cellular S-value Calculations in 2D In Vitro Radiopharmaceutical Dosimetry Across Therapeutic Radionuclides.](https://www.biorxiv.org/content/10.64898/2026.12.14.773788v1)
+- 2026-12-16 · [Lineage-specific retinoic acid responses link epithelial plasticity at the gastroesophageal junction to Barrett's esophagus](https://www.biorxiv.org/content/10.64898/2026.12.14.773974v1)
+- 2026-12-16 · [A Decade in Anti-Cancer Drug Sensitivity Prediction: An in-depth Analysis of Published Deep Learning Models](https://www.biorxiv.org/content/10.64898/2026.12.14.773927v1)
 
 [More Cancer Research →](fields/cancer.md)
 
@@ -162,16 +161,16 @@
 - 2026-12-16 · [Soft corals consistently outcompete hard corals in direct benthic interactions on Indonesian reefs](https://www.biorxiv.org/content/10.64898/2026.12.14.773901v1)
 - 2026-12-16 · [Tracking public perspective towards reintroduced brown bears over time and space: a case of quantifying irregular survey data](https://www.biorxiv.org/content/10.64898/2026.12.14.774028v1)
 - 2026-12-16 · [Mitochondrial genomes place Strepsiptera with an aphid while nuclear genes place them with beetles: two new Xenos mitogenomes and a test of the conflict](https://www.biorxiv.org/content/10.64898/2026.12.14.773877v1)
-- 2026-12-15 · [Natural selection and life history shape the evolution of the vertebrate mutation spectrum](https://www.biorxiv.org/content/10.64898/2026.12.12.773582v1)
+- 2026-12-16 · [Skin microbiomes in Neotropical lizards reflect local habitat yet are distinct from the environment](https://www.biorxiv.org/content/10.64898/2026.12.14.773970v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
-- 2026-12-15 · [Interventions to improve retention in HIV care: a systematic review and network meta-analysis of randomised controlled trials](https://www.medrxiv.org/content/10.64898/2026.04.18.26351146v2)
-- 2026-12-15 · [An Oral Heat-Inactivated Postbiotic Increases Endogenous GLP-1 and Promotes Weight Loss in Adults with Overweight or Obesity: A Randomized Placebo-Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.07.23.26358809v3)
-- 2026-12-15 · [Mitochondrial Heteroplasmy and Haplogroup Inference from Shotgun Metagenomic Host Reads: Error Model and Detection Limits](https://www.medrxiv.org/content/10.64898/2026.10.05.26364752v2)
-- 2026-12-15 · [Comparative Effects of Pilates, Cognitive Behavioral Therapy, and Their Combination on Serum Cortisol Levels among University Undergraduate Students: A Randomized Controlled Trial Protocol](https://www.medrxiv.org/content/10.64898/2026.12.07.26369890v3)
+- 2026-12-16 · [ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes](https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2)
+- 2026-12-16 · [Ethnic inequalities in respiratory virus epidemics in England: a mathematical modelling study](https://www.medrxiv.org/content/10.64898/2026.04.18.26350858v2)
+- 2026-12-16 · [From Brain Forecasts to Symptom Prediction: A Case Study in Video-Based Rehabilitation for Post-Concussive Vestibular Dysfunction](https://www.medrxiv.org/content/10.64898/2026.12.11.26370283v2)
+- 2026-12-16 · [Influencing Factors, Predictability, Prevention, and Treatment of Depressive Symptoms (DEPRESS): Study Protocol](https://www.medrxiv.org/content/10.64898/2026.12.15.26370141v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 
