@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-16
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-17
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-15 | [Euler zigzag numbers in symmetry-reduced min-plus evaluation trees](https://arxiv.org/abs/2612.25142v1) | J. R. G. Mendonça |
-| 2026-12-15 | [The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree](https://arxiv.org/abs/2612.25134v1) | Sean Jaffe et al. |
-| 2026-12-15 | [A tight lower bound for the Ramsey number $r(4,t)$](https://arxiv.org/abs/2612.25127v1) | Chong Shangguan |
-| 2026-12-15 | [Stably $\mathbb A^1$-connected varieties that are not $\mathbb A^1$-connected](https://arxiv.org/abs/2612.25123v1) | Elia Fiammengo et al. |
-| 2026-12-15 | [Log abundance via pluricanonical nonvanishing](https://arxiv.org/abs/2612.25116v1) | Zhengyu Hu et al. |
-| 2026-12-15 | [Global log canonical thresholds and basepoint-freeness thresholds on abelian varieties](https://arxiv.org/abs/2612.25107v1) | Lei Song |
-| 2026-12-15 | [Mahler measures and vacuum determinants](https://arxiv.org/abs/2612.25106v1) | Yajun Zhou |
-| 2026-12-15 | [Number of Distinct Trees Displayed by a Tree-Child Network](https://arxiv.org/abs/2612.25105v1) | Yukihiro Murakami |
-| 2026-12-15 | [Sampling independent sets on random regular graphs throughout non-reconstruction](https://arxiv.org/abs/2612.25081v1) | Andreas Galanis et al. |
-| 2026-12-15 | [Uniform indices and effective Iitaka fibrations](https://arxiv.org/abs/2612.25064v1) | Zhengyu Hu et al. |
-| 2026-12-15 | [Iitaka subadditivity for log-general-type fibers via fixed-point metrics](https://arxiv.org/abs/2612.25061v1) | Jixiang Fu et al. |
-| 2026-12-15 | [Explicit nonvanishing of Poincaré series](https://arxiv.org/abs/2612.25054v1) | Nickolas Andersen et al. |
+| 2026-12-16 | [Learning Robust Allocations from Incomplete Payoff Matrices](https://arxiv.org/abs/2612.25824v1) | Li Chen et al. |
+| 2026-12-16 | [A 17/13-Approximation for the Subcubic Graphic TSP](https://arxiv.org/abs/2612.25813v1) | Michael Wigal et al. |
+| 2026-12-16 | [A proof of Lovász's conjecture on minimal bricks](https://arxiv.org/abs/2612.25806v1) | Guantao Chen et al. |
+| 2026-12-16 | [Functorial divisor rules and moduli of polarised varieties](https://arxiv.org/abs/2612.25799v1) | Caucher Birkar |
+| 2026-12-16 | [Domination versus packing in $P_5$-free graphs and related classes](https://arxiv.org/abs/2612.25776v1) | Abias L. P. Vidal et al. |
+| 2026-12-16 | [Sharp dependence conditions for Komlós--Major--Tusnády approximation of stationary processes](https://arxiv.org/abs/2612.25775v1) | Xiaoli Li et al. |
+| 2026-12-16 | [A super-Brownian scaling limit for a self-avoiding branching random walk in four or more dimensions](https://arxiv.org/abs/2612.25752v1) | Ziyi Chen et al. |
+| 2026-12-16 | [Linear independence of Dirichlet $L$-functions at the zeros of an automorphic $L$-function on $\mathrm{GL}(n)$](https://arxiv.org/abs/2612.25738v1) | William D. Banks |
+| 2026-12-16 | [Strict convexity of hive surface tension](https://arxiv.org/abs/2612.25733v1) | Hariharan Narayanan et al. |
+| 2026-12-16 | [A three-entry approach to real Hadamard matrices](https://arxiv.org/abs/2612.25699v1) | Tibor Burdette et al. |
+| 2026-12-16 | [A converse theorem for $\mathrm{GL}(2)$ with unramified twists](https://arxiv.org/abs/2612.25674v1) | Shenghao Li et al. |
+| 2026-12-16 | [On the Ramsey number $r(4,t)$](https://arxiv.org/abs/2612.25670v1) | Kaizhe Chen |

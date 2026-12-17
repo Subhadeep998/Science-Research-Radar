@@ -1,6 +1,6 @@
 # 🛠️ Synthetic Biology & Bioengineering
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-16
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-17
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -15,7 +15,7 @@
 | 2026-12-16 | [Reliability of Theia3D-derived kinematics within and between four non-laboratory locations](https://www.biorxiv.org/content/10.64898/2026.12.14.773919v1) | Sandelands, E. et al. |
 | 2026-12-16 | [SynBioCrow: provenance-preserving integration of complementary retrosynthesis engines for biosynthetic pathway design](https://www.biorxiv.org/content/10.64898/2026.10.06.756997v2) | Heiman et al. |
 | 2026-12-16 | [Time-Resolved Monitoring of mAb-Producing Chinese Hamster Ovary Cells Metabolism Using Real-Time Metabolomics](https://www.biorxiv.org/content/10.64898/2026.12.15.774121v1) | Zhao, Y. et al. |
-| 2026-12-15 | [Non-destructive tree volume estimation using mobile laser scanning: Impact of the tree shape on measurement error.](https://www.biorxiv.org/content/10.64898/2026.08.11.744158v3) | Holvoet, J. et al. |
-| 2026-12-15 | [Parylene coating as a versatile strategy for biocompatible 3D printed microfluidics](https://www.biorxiv.org/content/10.64898/2026.12.13.773692v1) | Janssen, D. et al. |
-| 2026-12-15 | [Quantitative PCR detection of AsCas12a crRNA in cells and virus-like particles](https://www.biorxiv.org/content/10.64898/2026.12.12.773490v1) | Borovikova, S. et al. |
-| 2026-12-15 | [FIRE Plotting Studio links experimental design and statistical results to inspectable scientific figures](https://www.biorxiv.org/content/10.64898/2026.12.11.773400v1) | Maestas, D. R. et al. |
+| 2026-12-16 | [Exploring Action Words as a control strategy for Brain-Computer Interfaces (BCIs): Electrophysiological, Decoding, and Usability Benchmarking Against Motor Imagery and Motor Observation](https://www.biorxiv.org/content/10.64898/2026.12.14.774081v1) | Riascos Salas, J. A. et al. |
+| 2026-12-16 | [A Sensory Neuron-Incorporated Human Skin Equivalent for Evaluating Needle-Free Jet Injection of Neuroactive Compounds](https://www.biorxiv.org/content/10.64898/2026.12.15.773858v1) | Wu, H. et al. |
+| 2026-12-16 | [Modeling Degradation of the Capillary Blood-Brain Barrier and Perivascular Space in Glioblastoma](https://www.biorxiv.org/content/10.64898/2026.12.09.772611v2) | Dutta, A. B. et al. |
+| 2026-12-16 | [Minimally mutated high-affinity TCRs yield potent and specific T cell engagers](https://www.biorxiv.org/content/10.64898/2026.12.15.774306v1) | Sakharkar, M. et al. |

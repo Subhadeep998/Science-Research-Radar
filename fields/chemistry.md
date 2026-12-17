@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-16
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-17
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-16 | [Unitary Coupled-Cluster (UCC) Approaches for Core Ionization: Core-Valence-Separated UCC-Based Electron Propagator Theory and $Δ$UCC Methods](https://arxiv.org/abs/2612.25818v1) | Yu Zhang et al. |
+| 2026-12-16 | [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761v1) | Andrew Salij et al. |
+| 2026-12-16 | [Equivariant learning of mean-field, correlated, and transition density matrices](https://arxiv.org/abs/2612.25712v1) | Kecai Xuan et al. |
+| 2026-12-16 | [Viscoelastic description of Langmuir mode and its negative dispersion in one-component plasma](https://arxiv.org/abs/2612.25676v1) | Sergey Khrapak |
+| 2026-12-16 | [An Algebraic Approach to Cheminformatics with the umol Library](https://arxiv.org/abs/2612.25665v1) | Dmitrij Rappoport |
+| 2026-12-15 | [fix substrate: any periodic or quasiperiodic landscape for particles in LAMMPS](https://arxiv.org/abs/2612.25618v1) | Andrea Silva |
+| 2026-12-15 | [Fast All-Electron Periodic Exact Exchange via Dual-Grid Tensor Hypercontraction](https://arxiv.org/abs/2612.25600v1) | Hieu Q. Dinh et al. |
+| 2026-12-15 | [A growth number controls topological defect states in dense assemblies of semiflexible polymers](https://arxiv.org/abs/2612.25588v1) | Deb Sankar Banerjee et al. |
+| 2026-12-15 | [Committor-Guided Discovery of Physically Interpretable Collective Variables](https://arxiv.org/abs/2612.25418v1) | Cheng Giuseppe Chen et al. |
+| 2026-12-15 | [Anisotropic wetting on uniaxial wrinkled surfaces: drop deformation scaling with roughness and intrinsic fluid wettability](https://arxiv.org/abs/2612.25408v1) | Hisay Lama et al. |
+| 2026-12-15 | [UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme](https://arxiv.org/abs/2612.25298v1) | Ludwig Nützel et al. |
 | 2026-12-15 | [One Microstructure, Two Memories: How Repulsive Kicks and Noise Encode Amplitude and Directional Memory in Sheared Suspensions via Self-Organization](https://arxiv.org/abs/2612.24984v1) | Surendra Padamata et al. |
-| 2026-12-15 | [Large-photon-energy asymptotics of the Bethe logarithm for arbitrary Coulomb systems](https://arxiv.org/abs/2612.24941v1) | Michał Siłkowski |
-| 2026-12-15 | [Kohn-Sham Density Functional Theory on a Grid Is Ordinary Calculus: From Quadrature Weights to Nuclear Forces](https://arxiv.org/abs/2612.24821v1) | Shadan Ghassemi Tabrizi |
-| 2026-12-15 | [Large-deformation thermoviscoelastic constitutive response of an open-cell polymeric foam material](https://arxiv.org/abs/2612.24793v1) | Xiangyu Sun et al. |
-| 2026-12-15 | [ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4](https://arxiv.org/abs/2612.24774v1) | Junyi Gong et al. |
-| 2026-12-15 | [Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends](https://arxiv.org/abs/2612.24743v1) | Sri Maddukuri et al. |
-| 2026-12-15 | [Computational cost reduction strategies for all-electron fully self-consistent $GW$ in molecules and solids](https://arxiv.org/abs/2612.24632v1) | Antoine Marie et al. |
-| 2026-12-15 | [Statistical mechanics of structure formation from anisotropic components](https://arxiv.org/abs/2612.24582v1) | Maximilian C. Hübl et al. |
-| 2026-12-15 | [Learning free-energy equations of state from energy-based diffusion models](https://arxiv.org/abs/2612.24550v1) | Gerrit Gerhartz et al. |
-| 2026-12-15 | [Spatiotemporal observation of quantum coherent energy transfer in a single donor-acceptor molecular pair](https://arxiv.org/abs/2612.24529v1) | Caiyun Chen et al. |
-| 2026-12-15 | [Stochastic thermodynamics of a particle in Burgers' flow](https://arxiv.org/abs/2612.24522v1) | Yasheel Sharma et al. |
-| 2026-12-15 | [Symmetry breaking and directed motion of vesicle-based modular microswimmers](https://arxiv.org/abs/2612.24461v1) | Niklas Glatthorn et al. |

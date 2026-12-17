@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 16 December 2026
+# 🛰️ Research digest — 17 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -32,73 +32,73 @@
 
 ## 🦾 Robotics
 
-- 2026-12-15 · [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](https://arxiv.org/abs/2612.25144v1)
-- 2026-12-15 · [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122v1)
-- 2026-12-15 · [Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.25046v1)
-- 2026-12-15 · [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045v1)
+- 2026-12-16 · [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825v1)
+- 2026-12-16 · [RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents](https://arxiv.org/abs/2612.25795v1)
+- 2026-12-16 · [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](https://arxiv.org/abs/2612.25782v1)
+- 2026-12-16 · [Realistic Composite Fabrics](https://arxiv.org/abs/2612.25751v1)
 
 [More Robotics →](fields/robotics.md)
 
 ## ⚛️ Physics
 
-- 2026-12-15 · [Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit](https://arxiv.org/abs/2612.25150v1)
-- 2026-12-15 · [Shockwaves in type IIB warped compactifications and graviton mediated amplitudes](https://arxiv.org/abs/2612.25146v1)
-- 2026-12-15 · [Single-valued iterated K3 integrals and double-copy of spectra in lower-dimensional Fishnet Theories](https://arxiv.org/abs/2612.25129v1)
-- 2026-12-15 · [Four-manifolds and 2d CFTs, part I: towards a functorial AGT correspondence](https://arxiv.org/abs/2612.25121v1)
+- 2026-12-16 · [Satellite-based quantum steering with continuous variables](https://arxiv.org/abs/2612.25793v1)
+- 2026-12-16 · [Collective neutrino flavor conversions in 2D supernova models: Reversed explosion outcomes, higher energies, and more neutron-rich ejecta](https://arxiv.org/abs/2612.25791v1)
+- 2026-12-16 · [Three-Body Structure and Decay of the $\pidt$ Molecular Ground State](https://arxiv.org/abs/2612.25771v1)
+- 2026-12-16 · [Coherence-assisted discrimination of Hartle-Hawking and Unruh vacua with two detectors](https://arxiv.org/abs/2612.25769v1)
 
 [More Physics →](fields/physics.md)
 
 ## 🌀 Quantum Science
 
-- 2026-12-15 · [Classical Verification of Quantum Computation without Structure](https://arxiv.org/abs/2612.25138v1)
-- 2026-12-15 · [Bulk Strong Zero Modes at Infinite-Randomness Criticality](https://arxiv.org/abs/2612.25126v1)
-- 2026-12-15 · [Krylov Complexity of Wilson Loops: From Scalar Fields to Yang-Mills Theory](https://arxiv.org/abs/2612.25118v1)
-- 2026-12-15 · [Replica entanglement equals entanglement cost](https://arxiv.org/abs/2612.25104v1)
+- 2026-12-16 · [Critical charges and zero-energy level crossings of the Coulomb--Dirac problem with an anomalous magnetic moment](https://arxiv.org/abs/2612.25807v1)
+- 2026-12-16 · [Satellite-based quantum steering with continuous variables](https://arxiv.org/abs/2612.25793v1)
+- 2026-12-16 · [Trained IQP Born machines are classically sampleable at their training precision](https://arxiv.org/abs/2612.25784v1)
+- 2026-12-16 · [Coherence-assisted discrimination of Hartle-Hawking and Unruh vacua with two detectors](https://arxiv.org/abs/2612.25769v1)
 
 [More Quantum Science →](fields/quantum.md)
 
 ## 🔭 Astronomy & Space
 
-- 2026-12-15 · [Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks](https://arxiv.org/abs/2612.25147v1)
-- 2026-12-15 · [A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy](https://arxiv.org/abs/2612.25143v1)
-- 2026-12-15 · [An End-to-End Framework for Architecture Trades for the LIFE Space Mission](https://arxiv.org/abs/2612.25120v1)
-- 2026-12-15 · [Direct detection of ultraheavy dark matter through strong gravitational scattering in large extra dimensions](https://arxiv.org/abs/2612.25101v1)
+- 2026-12-16 · [Multi-band Extended Emission in CEERS Little Red Dots](https://arxiv.org/abs/2612.25810v1)
+- 2026-12-16 · [Morphology of Helium Reionization via the kSZ Effect](https://arxiv.org/abs/2612.25803v1)
+- 2026-12-16 · [Searching for High-Energy Neutrinos in Stripped-Envelope Supernova Light-Curve Space](https://arxiv.org/abs/2612.25802v1)
+- 2026-12-16 · [A Radio Source Near Dyson Sphere Candidate D](https://arxiv.org/abs/2612.25796v1)
 
 [More Astronomy & Space →](fields/astronomy-space.md)
 
 ## 🔋 Materials & Energy
 
-- 2026-12-15 · [Doppler-induced frequency anticorrelation and temporal extrabunching in holographic thermal light](https://arxiv.org/abs/2612.25073v1)
-- 2026-12-15 · [Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models](https://arxiv.org/abs/2612.24987v1)
-- 2026-12-15 · [Enhancement of exchange interactions and spin-driven polarization at iodine vacancies in monolayer NiI$_2$](https://arxiv.org/abs/2612.24955v1)
-- 2026-12-15 · [Topology Optimization of Air-Cooled Heat Sinks: Design Strategies, Numerical Simulation, and Experimental Validation](https://arxiv.org/abs/2612.24937v1)
+- 2026-12-16 · [Interface and bulk models for band alignment in disordered rocksalt MgZnO](https://arxiv.org/abs/2612.25786v1)
+- 2026-12-16 · [Anomalous Diffraction in Highly Delithiated LiNiO2: Evidence for H2/H3 Interstratification](https://arxiv.org/abs/2612.25783v1)
+- 2026-12-16 · [Topological charge of acoustic chiral phonons in structurally chiral media](https://arxiv.org/abs/2612.25774v1)
+- 2026-12-16 · [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761v1)
 
 [More Materials & Energy →](fields/materials-energy.md)
 
 ## 🧪 Chemistry
 
-- 2026-12-15 · [One Microstructure, Two Memories: How Repulsive Kicks and Noise Encode Amplitude and Directional Memory in Sheared Suspensions via Self-Organization](https://arxiv.org/abs/2612.24984v1)
-- 2026-12-15 · [Large-photon-energy asymptotics of the Bethe logarithm for arbitrary Coulomb systems](https://arxiv.org/abs/2612.24941v1)
-- 2026-12-15 · [Kohn-Sham Density Functional Theory on a Grid Is Ordinary Calculus: From Quadrature Weights to Nuclear Forces](https://arxiv.org/abs/2612.24821v1)
-- 2026-12-15 · [Large-deformation thermoviscoelastic constitutive response of an open-cell polymeric foam material](https://arxiv.org/abs/2612.24793v1)
+- 2026-12-16 · [Unitary Coupled-Cluster (UCC) Approaches for Core Ionization: Core-Valence-Separated UCC-Based Electron Propagator Theory and $Δ$UCC Methods](https://arxiv.org/abs/2612.25818v1)
+- 2026-12-16 · [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761v1)
+- 2026-12-16 · [Equivariant learning of mean-field, correlated, and transition density matrices](https://arxiv.org/abs/2612.25712v1)
+- 2026-12-16 · [Viscoelastic description of Langmuir mode and its negative dispersion in one-component plasma](https://arxiv.org/abs/2612.25676v1)
 
 [More Chemistry →](fields/chemistry.md)
 
 ## 🌍 Earth & Climate
 
+- 2026-12-16 · [Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators](https://arxiv.org/abs/2612.25808v1)
+- 2026-12-15 · [A cloud-based scientific agentic system for geophysics analysis](https://arxiv.org/abs/2612.25607v1)
+- 2026-12-15 · [Fine-Tuning Deep-Learning Phase Pickers for Seismic Event Detection and Location in Industrial Settings](https://arxiv.org/abs/2612.25376v1)
 - 2026-12-15 · [De-noising and Signal Separation in GRACE-type Temporal Gravity Data Using Deep Learning](https://arxiv.org/abs/2612.24248v1)
-- 2026-12-15 · [Weighting Method of Ensemble Experiments in Forecasting Aviation Turbulence](https://arxiv.org/abs/2612.23564v1)
-- 2026-12-15 · [Alteration of nonlinear cascade topology of turbulence in shear flows: the two-dimensional case](https://arxiv.org/abs/2612.23480v1)
-- 2026-12-14 · [Quantum Finite Element Method for the 3D Heterogeneous Poisson Equation Applied to Fracture Flow](https://arxiv.org/abs/2612.23397v1)
 
 [More Earth & Climate →](fields/earth-climate.md)
 
 ## ➗ Mathematics
 
-- 2026-12-15 · [Euler zigzag numbers in symmetry-reduced min-plus evaluation trees](https://arxiv.org/abs/2612.25142v1)
-- 2026-12-15 · [The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree](https://arxiv.org/abs/2612.25134v1)
-- 2026-12-15 · [A tight lower bound for the Ramsey number $r(4,t)$](https://arxiv.org/abs/2612.25127v1)
-- 2026-12-15 · [Stably $\mathbb A^1$-connected varieties that are not $\mathbb A^1$-connected](https://arxiv.org/abs/2612.25123v1)
+- 2026-12-16 · [Learning Robust Allocations from Incomplete Payoff Matrices](https://arxiv.org/abs/2612.25824v1)
+- 2026-12-16 · [A 17/13-Approximation for the Subcubic Graphic TSP](https://arxiv.org/abs/2612.25813v1)
+- 2026-12-16 · [A proof of Lovász's conjecture on minimal bricks](https://arxiv.org/abs/2612.25806v1)
+- 2026-12-16 · [Functorial divisor rules and moduli of polarised varieties](https://arxiv.org/abs/2612.25799v1)
 
 [More Mathematics →](fields/mathematics.md)
 

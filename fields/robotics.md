@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-16
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-17
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-15 | [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](https://arxiv.org/abs/2612.25144v1) | Yuze Cai et al. |
-| 2026-12-15 | [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122v1) | Weiye Hu et al. |
-| 2026-12-15 | [Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.25046v1) | Fabian Konstantinidis et al. |
-| 2026-12-15 | [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045v1) | Zeyu Jiang et al. |
-| 2026-12-15 | [Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios](https://arxiv.org/abs/2612.25028v1) | Fabian Konstantinidis et al. |
-| 2026-12-15 | [Grounding Dexterous World Action Models in Physical Representations](https://arxiv.org/abs/2612.24998v1) | Chaojian Shi et al. |
-| 2026-12-15 | [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](https://arxiv.org/abs/2612.24999v1) | Yunsong Zhou et al. |
-| 2026-12-15 | [Weight-Space In-Context Reinforcement Learning](https://arxiv.org/abs/2612.24990v1) | Dan Qiao |
-| 2026-12-15 | [Mixed-Dimensional Graph Coordination for Resource-Constrained Ground-Aerial Agricultural Teams](https://arxiv.org/abs/2612.24982v1) | Sajad Ahmadi et al. |
-| 2026-12-15 | [Space-Time Robustness and Synthesis for Event-Based Signal Temporal Logic](https://arxiv.org/abs/2612.24940v1) | Bo-Ruei Huang et al. |
-| 2026-12-15 | [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](https://arxiv.org/abs/2612.24939v1) | Jixin Yan et al. |
-| 2026-12-15 | [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](https://arxiv.org/abs/2612.24933v1) | Xinjiang Wang et al. |
+| 2026-12-16 | [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825v1) | Yusei Koen et al. |
+| 2026-12-16 | [RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents](https://arxiv.org/abs/2612.25795v1) | Ziyang Sun et al. |
+| 2026-12-16 | [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](https://arxiv.org/abs/2612.25782v1) | Yixuan Zhou et al. |
+| 2026-12-16 | [Realistic Composite Fabrics](https://arxiv.org/abs/2612.25751v1) | Zixuan Lu et al. |
+| 2026-12-16 | [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745v1) | Feng Jiang et al. |
+| 2026-12-16 | [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](https://arxiv.org/abs/2612.25728v1) | Litao Liu et al. |
+| 2026-12-16 | [Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning](https://arxiv.org/abs/2612.25726v1) | Daniel Zhao et al. |
+| 2026-12-16 | [PACE: Planning-aware curvature regularization with exemptions for long-horizon planning](https://arxiv.org/abs/2612.25724v1) | Xiao Zhang et al. |
+| 2026-12-16 | [SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization](https://arxiv.org/abs/2612.25719v1) | Guohao Huo et al. |
+| 2026-12-16 | [DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design](https://arxiv.org/abs/2612.25718v1) | Litao Liu et al. |
+| 2026-12-16 | [RoboQuiz 1.0: Towards General Physical Agents](https://arxiv.org/abs/2612.25717v1) | Xiaobao Wei et al. |
+| 2026-12-16 | [Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact](https://arxiv.org/abs/2612.25707v1) | Manu Pareek et al. |
