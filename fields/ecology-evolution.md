@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-17 | [Exometabolomics-transcriptomics reveals plant transporter-exudate associations](https://www.biorxiv.org/content/10.64898/2026.12.16.774508v1) | Niu, F. et al. |
+| 2026-12-17 | [Core and specialized root exudates define chemical niches for microbiome assembly across plant functional groups](https://www.biorxiv.org/content/10.64898/2026.12.02.770803v2) | Fremont, A. et al. |
 | 2026-12-16 | [Soft corals consistently outcompete hard corals in direct benthic interactions on Indonesian reefs](https://www.biorxiv.org/content/10.64898/2026.12.14.773901v1) | Blyth, M. R. et al. |
 | 2026-12-16 | [Tracking public perspective towards reintroduced brown bears over time and space: a case of quantifying irregular survey data](https://www.biorxiv.org/content/10.64898/2026.12.14.774028v1) | Stephens, S. R. et al. |
 | 2026-12-16 | [Mitochondrial genomes place Strepsiptera with an aphid while nuclear genes place them with beetles: two new Xenos mitogenomes and a test of the conflict](https://www.biorxiv.org/content/10.64898/2026.12.14.773877v1) | Park, B. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-16 | [Prediction, Classification and Clustering of Copepod Community Responses to Heavy Metal Contamination in A Tropical Lake Using Self Organization Maps, Multilayer Perceptron and Naive Bayes](https://www.biorxiv.org/content/10.64898/2026.12.14.773796v1) | Aideyan, G. I. et al. |
 | 2026-12-16 | [Sugar beet supports higher survival and reproduction of the SBR disease vector Pentastiridius leporinus L. (Hemiptera: Cixiidae) than three alternative host plants](https://www.biorxiv.org/content/10.64898/2026.12.14.773816v1) | Koffi, D. et al. |
 | 2026-12-16 | [Diffusion-Based Synthetic Pretraining for Segmenting Roots in Soil from Rhizotron Images](https://www.biorxiv.org/content/10.64898/2026.10.30.763050v2) | Lu, F. et al. |
-| 2026-12-16 | [Unified bifactorial gradients reveal conserved response programs of divergent zygnematophytes](https://www.biorxiv.org/content/10.64898/2026.12.15.774119v1) | Goldbecker, E. S. et al. |
-| 2026-12-16 | [Duplicate gene retention is partly repeatable across independent whole-genome duplications](https://www.biorxiv.org/content/10.64898/2026.08.29.748011v5) | Sinha, K. et al. |

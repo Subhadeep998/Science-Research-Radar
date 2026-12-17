@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Unitary Coupled-Cluster (UCC) Approaches for Core Ionization: Core-Valence-Separated UCC-Based Electron Propagator Theory and $Δ$UCC Methods](https://arxiv.org/abs/2612.25818v1) | Yu Zhang et al. |
-| 2026-12-16 | [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761v1) | Andrew Salij et al. |
-| 2026-12-16 | [Equivariant learning of mean-field, correlated, and transition density matrices](https://arxiv.org/abs/2612.25712v1) | Kecai Xuan et al. |
-| 2026-12-16 | [Viscoelastic description of Langmuir mode and its negative dispersion in one-component plasma](https://arxiv.org/abs/2612.25676v1) | Sergey Khrapak |
-| 2026-12-16 | [An Algebraic Approach to Cheminformatics with the umol Library](https://arxiv.org/abs/2612.25665v1) | Dmitrij Rappoport |
-| 2026-12-15 | [fix substrate: any periodic or quasiperiodic landscape for particles in LAMMPS](https://arxiv.org/abs/2612.25618v1) | Andrea Silva |
-| 2026-12-15 | [Fast All-Electron Periodic Exact Exchange via Dual-Grid Tensor Hypercontraction](https://arxiv.org/abs/2612.25600v1) | Hieu Q. Dinh et al. |
-| 2026-12-15 | [A growth number controls topological defect states in dense assemblies of semiflexible polymers](https://arxiv.org/abs/2612.25588v1) | Deb Sankar Banerjee et al. |
-| 2026-12-15 | [Committor-Guided Discovery of Physically Interpretable Collective Variables](https://arxiv.org/abs/2612.25418v1) | Cheng Giuseppe Chen et al. |
-| 2026-12-15 | [Anisotropic wetting on uniaxial wrinkled surfaces: drop deformation scaling with roughness and intrinsic fluid wettability](https://arxiv.org/abs/2612.25408v1) | Hisay Lama et al. |
-| 2026-12-15 | [UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme](https://arxiv.org/abs/2612.25298v1) | Ludwig Nützel et al. |
-| 2026-12-15 | [One Microstructure, Two Memories: How Repulsive Kicks and Noise Encode Amplitude and Directional Memory in Sheared Suspensions via Self-Organization](https://arxiv.org/abs/2612.24984v1) | Surendra Padamata et al. |
+| 2026-12-16 | [Efficient Nonorthogonal Configuration Interaction via Active-Space Hamiltonian Precontraction and Polynomial Determinant-Derivative Contraction](https://arxiv.org/abs/2612.27168v1) | Teng-Shuo Zhang et al. |
+| 2026-12-16 | [Environment-Aware Partial Charges for Relative Binding Free Energy Calculations](https://arxiv.org/abs/2612.27101v1) | Mathias Hilfiker et al. |
+| 2026-12-16 | [From Enzyme Modeling to Fault-Tolerant Quantum Computing: A Case Study of Warfarin Metabolism by CYP2C9](https://arxiv.org/abs/2612.26986v1) | Janko Čivić et al. |
+| 2026-12-16 | [Improved efficiency for bosonic and fermionic open-quantum calculations: further exploitation of radius-of-gyration fitting](https://arxiv.org/abs/2612.26915v1) | Andrew C. Hunt et al. |
+| 2026-12-16 | [Stereodynamics of hydrogen atoms scattering off hydrogen-covered tungsten surfaces](https://arxiv.org/abs/2612.26876v1) | Raidel Martin-Barrios et al. |
+| 2026-12-16 | [Structure-Based Prediction of Jamming in Binary Hard-Sphere Mixtures](https://arxiv.org/abs/2612.26823v1) | Kenneth W. Desmond et al. |
+| 2026-12-16 | [Bose-Einstein-like condensation of fuel-limited swimmers in random landscapes](https://arxiv.org/abs/2612.26635v1) | Jonas Berx et al. |
+| 2026-12-16 | [Interpretive Approach to Transfer Learning Molecular Potential Energy Surfaces](https://arxiv.org/abs/2612.26559v1) | Kham Lek Chaton et al. |
+| 2026-12-16 | [Photoelectron Helical Dichroism in Multiphoton and Strong-field Ionization of Chiral Molecules](https://arxiv.org/abs/2612.26499v1) | Debobrata Rajak et al. |
+| 2026-12-16 | [Accelerating polymer self-consistent field theory iteration with a Fourier neural operator](https://arxiv.org/abs/2612.26482v1) | Yongjin Lee et al. |
+| 2026-12-16 | [Universal machine-learning potentials for solvation chemistry with r$^2$SCAN accuracy](https://arxiv.org/abs/2612.26332v1) | Markus Fasching et al. |
+| 2026-12-16 | [Active Fluids with Renewal Regulated by Relative Signal Changes](https://arxiv.org/abs/2612.26253v1) | Karsten Kruse |

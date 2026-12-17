@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Critical charges and zero-energy level crossings of the Coulomb--Dirac problem with an anomalous magnetic moment](https://arxiv.org/abs/2612.25807v1) | C. A. S. Almeida |
-| 2026-12-16 | [Satellite-based quantum steering with continuous variables](https://arxiv.org/abs/2612.25793v1) | Qianqian Liu et al. |
-| 2026-12-16 | [Trained IQP Born machines are classically sampleable at their training precision](https://arxiv.org/abs/2612.25784v1) | Jian Xu et al. |
-| 2026-12-16 | [Coherence-assisted discrimination of Hartle-Hawking and Unruh vacua with two detectors](https://arxiv.org/abs/2612.25769v1) | Qianqian Liu et al. |
-| 2026-12-16 | [Quantum-Assisted Session Authentication in Quantum-Augmented Networks](https://arxiv.org/abs/2612.25737v1) | Nitin Jha et al. |
-| 2026-12-16 | [Order by interference in the strong-Ising triangular antiferromagnet](https://arxiv.org/abs/2612.25734v1) | Zhihao Shen et al. |
-| 2026-12-16 | [Rabi-beat characterization of minimal Kitaev chains and Su-Schrieffer-Heeger chains toward non-Abelian braiding](https://arxiv.org/abs/2612.25703v1) | Tianyu Huang et al. |
-| 2026-12-15 | [Generation of Bell facets and exact quantum bounds](https://arxiv.org/abs/2612.25647v1) | Yang-Guang Yang et al. |
-| 2026-12-15 | [The monotonicity conjecture for multi-party entanglement is false](https://arxiv.org/abs/2612.25622v1) | Abel Jansma |
-| 2026-12-15 | [Magneto-Optical Trapping with a Magnetically Insensitive Excited State](https://arxiv.org/abs/2612.25609v1) | Forouzan Forouharmanesh et al. |
-| 2026-12-15 | [Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings](https://arxiv.org/abs/2612.25597v1) | Sebastian Egginger et al. |
-| 2026-12-15 | [Tame distributions and iterative solutions to quantum master equations](https://arxiv.org/abs/2612.25587v1) | Rohan Wassink et al. |
+| 2026-12-16 | [Quantum simulation of monopole dynamics in three-dimensional spin ice](https://arxiv.org/abs/2612.27222v1) | Julian Boesl et al. |
+| 2026-12-16 | [Experimental advantages from tunable space-time tradeoffs in quantum circuits](https://arxiv.org/abs/2612.27216v1) | David T. Stephen et al. |
+| 2026-12-16 | [Per-event quantum state tomography at particle colliders](https://arxiv.org/abs/2612.27204v1) | Radoslaw Piotr Grabarczyk et al. |
+| 2026-12-16 | [The Anticommuting Candidate for Unclonable Encryption Is Insecure](https://arxiv.org/abs/2612.27196v1) | Pierre Botteron |
+| 2026-12-16 | [Disproving the PPT$^k$ Conjecture for Every $k$: No Fixed Power Breaks Entanglement for All PPT Channels](https://arxiv.org/abs/2612.27195v1) | Tomás Correia et al. |
+| 2026-12-16 | [All about entanglement cost](https://arxiv.org/abs/2612.27193v1) | Marco Parentin et al. |
+| 2026-12-16 | [Two-way quantum and secret-key capacities of bosonic channels](https://arxiv.org/abs/2612.27191v1) | Stefano Pirandola et al. |
+| 2026-12-16 | [Fermion network entanglement and its Gaussian solution](https://arxiv.org/abs/2612.27185v1) | William Witczak-Krempa |
+| 2026-12-16 | [On the Power of Unentanglement with LOCC Measurements](https://arxiv.org/abs/2612.27178v1) | Ainesh Bakshi et al. |
+| 2026-12-16 | [Spin coherent eigenstates in anisotropic Heisenberg models](https://arxiv.org/abs/2612.27165v1) | Felix Gerken et al. |
+| 2026-12-16 | [Integrability of the Floquet-PXP model](https://arxiv.org/abs/2612.27138v1) | Thomas M. Edge et al. |
+| 2026-12-16 | [Magic gates below the color code threshold](https://arxiv.org/abs/2612.27134v1) | Sivaprasad Omanakuttan et al. |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Multi-band Extended Emission in CEERS Little Red Dots](https://arxiv.org/abs/2612.25810v1) | Xiaohan Zhao et al. |
-| 2026-12-16 | [Morphology of Helium Reionization via the kSZ Effect](https://arxiv.org/abs/2612.25803v1) | Amalia Madden et al. |
-| 2026-12-16 | [Searching for High-Energy Neutrinos in Stripped-Envelope Supernova Light-Curve Space](https://arxiv.org/abs/2612.25802v1) | Sheng Yang |
-| 2026-12-16 | [A Radio Source Near Dyson Sphere Candidate D](https://arxiv.org/abs/2612.25796v1) | Luis F. Rodriguez |
-| 2026-12-16 | [Collective neutrino flavor conversions in 2D supernova models: Reversed explosion outcomes, higher energies, and more neutron-rich ejecta](https://arxiv.org/abs/2612.25791v1) | Jakob Ehring et al. |
-| 2026-12-16 | [Hypervelocity Stars in Gaia DR4: A Closer Look at RVS Spectra, Epoch Astrometry, and Galactic Center Origin](https://arxiv.org/abs/2612.25759v1) | Haozhu Fu et al. |
-| 2026-12-16 | [Logarithmic non-Gaussianity in non-attractor constant-roll inflation](https://arxiv.org/abs/2612.25739v1) | Yaobin Yang et al. |
-| 2026-12-16 | [A Relativistic Velocity Aberration-Free Window into Measuring Gravitational Waves with Astrometry](https://arxiv.org/abs/2612.25715v1) | Christopher Anderson et al. |
-| 2026-12-16 | [Support for sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST](https://arxiv.org/abs/2612.25669v1) | Laura Flagg et al. |
-| 2026-12-16 | [LISA as a continuous early-warning instrument for massive black-hole binary mergers](https://arxiv.org/abs/2612.25668v1) | Argyro Sasli et al. |
-| 2026-12-16 | [Circularization by Limit Cycle and Stream Destruction in Tidal Disruption Events](https://arxiv.org/abs/2612.25652v1) | Zachary L. Andalman et al. |
-| 2026-12-15 | [Significance of periodicity in AGN light curves with the Karhunen-Loeve Expansion](https://arxiv.org/abs/2612.25642v1) | Alberto Diaz Hernandez et al. |
+| 2026-12-16 | [Hierarchical Clustering in a Simulated NGC 628 Galaxy](https://arxiv.org/abs/2612.27223v1) | Tamara R. Koletic et al. |
+| 2026-12-16 | [JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields](https://arxiv.org/abs/2612.27221v1) | Daniel K. Magee et al. |
+| 2026-12-16 | [A dark matter halo in NGC 6397? The role of tides and stellar distances](https://arxiv.org/abs/2612.27219v1) | Tariq Yasin et al. |
+| 2026-12-16 | [Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators](https://arxiv.org/abs/2612.27218v1) | Janosz W. Dewberry et al. |
+| 2026-12-16 | [A New Window on Cosmic Dawn: UV-Bright Galaxies in the First Roman Observations](https://arxiv.org/abs/2612.27213v1) | Vasily Kokorev et al. |
+| 2026-12-16 | [From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift](https://arxiv.org/abs/2612.27207v1) | Maulik Bhatt et al. |
+| 2026-12-16 | [Close-in planets are more common around stars with Gaia DR4 giant planets](https://arxiv.org/abs/2612.27197v1) | Kaiming Cui et al. |
+| 2026-12-16 | [Coronal Magnetic Field Measurements of Solar Flare Loops](https://arxiv.org/abs/2612.27177v1) | Ryan J. French et al. |
+| 2026-12-16 | [Depth-resolved characterization of charge-cloud transport in a CdTe-Timepix3 detector for Compton imaging and gamma-ray polarimetry](https://arxiv.org/abs/2612.27164v1) | D. S. Rodrigues et al. |
+| 2026-12-16 | [Complete four-loop pressure of cold and dense quark matter](https://arxiv.org/abs/2612.27161v1) | Tyler Gorda et al. |
+| 2026-12-16 | [Probing Baryonic Feedback with Fast Radio Bursts: Forward Modeling Dispersion Measures across Hydrodynamical Simulations](https://arxiv.org/abs/2612.27156v1) | Ralf M. Konietzka et al. |
+| 2026-12-16 | [Storms are Brewing in Orion: A Search for Additional Transiting Companions to Young Substellar Hosts in JWST Monitoring of the ONC](https://arxiv.org/abs/2612.27142v1) | Brooke Kotten et al. |

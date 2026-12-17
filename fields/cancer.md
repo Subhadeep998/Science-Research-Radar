@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-17 | [A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion](https://www.biorxiv.org/content/10.64898/2026.12.11.772805v1) | Nabti, I. et al. |
+| 2026-12-17 | [Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer](https://www.biorxiv.org/content/10.64898/2025.12.20.695703v2) | Nguyen, H. C. B. et al. |
 | 2026-12-16 | [Small-molecule translation initiation inhibitors as chemical probes to study the eIF4E-regulated translatome in BRAFV600E melanoma cells](https://www.biorxiv.org/content/10.64898/2026.12.14.773867v1) | O'Rourke, R. L. et al. |
 | 2026-12-16 | [A Monte Carlo Framework for Cellular S-value Calculations in 2D In Vitro Radiopharmaceutical Dosimetry Across Therapeutic Radionuclides.](https://www.biorxiv.org/content/10.64898/2026.12.14.773788v1) | Margis, S. et al. |
 | 2026-12-16 | [Lineage-specific retinoic acid responses link epithelial plasticity at the gastroesophageal junction to Barrett's esophagus](https://www.biorxiv.org/content/10.64898/2026.12.14.773974v1) | Kumar, N. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-16 | [MGAT5-mediated N-glycan branching promotes prostate cancer progression](https://www.biorxiv.org/content/10.64898/2026.12.15.774156v1) | Blencoe, L. et al. |
 | 2026-12-16 | [Cholinergic signaling promotes neuroendocrine features and tumorigenesis of small cell lung cancer](https://www.biorxiv.org/content/10.64898/2026.12.10.773016v1) | Davis, R. A. et al. |
 | 2026-12-16 | [Effects of Proton Dose and Linear Energy Transfer on Human Peripheral Blood Lymphocyte Viability](https://www.biorxiv.org/content/10.64898/2026.12.15.774216v1) | Grayson, M. E. et al. |
-| 2026-12-16 | [DCAF7 Negatively Regulates DYRK1A Activity to Promote Cell-Cycle Progression](https://www.biorxiv.org/content/10.64898/2026.12.15.774310v1) | Membreno, M. W. et al. |
-| 2026-12-16 | [Metabolic Reprogramming via Plasma Membrane Depolarization Complements Paclitaxel-induced Cytotoxicity in Triple-Negative Breast Cancer Cells](https://www.biorxiv.org/content/10.64898/2026.12.16.774557v1) | Zhang, C. et al. |

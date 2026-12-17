@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Satellite-based quantum steering with continuous variables](https://arxiv.org/abs/2612.25793v1) | Qianqian Liu et al. |
-| 2026-12-16 | [Collective neutrino flavor conversions in 2D supernova models: Reversed explosion outcomes, higher energies, and more neutron-rich ejecta](https://arxiv.org/abs/2612.25791v1) | Jakob Ehring et al. |
-| 2026-12-16 | [Three-Body Structure and Decay of the $\pidt$ Molecular Ground State](https://arxiv.org/abs/2612.25771v1) | Qian-Hui Li et al. |
-| 2026-12-16 | [Coherence-assisted discrimination of Hartle-Hawking and Unruh vacua with two detectors](https://arxiv.org/abs/2612.25769v1) | Qianqian Liu et al. |
-| 2026-12-16 | [Global Analysis of Nuclear Parton Distribution Functions](https://arxiv.org/abs/2612.25767v1) | Tomas Ježo et al. |
-| 2026-12-16 | [Spin polarization in Breit-Wheeler pair production by linearly polarized vortex photons](https://arxiv.org/abs/2612.25741v1) | Ji-Yuan Liu |
-| 2026-12-16 | [Logarithmic non-Gaussianity in non-attractor constant-roll inflation](https://arxiv.org/abs/2612.25739v1) | Yaobin Yang et al. |
-| 2026-12-16 | [Stationary non-ideal cylindrical flux ropes: orthogonal decomposition, Maxwell locking and magnetic helicity](https://arxiv.org/abs/2612.25683v1) | Hyeong-Chan Kim |
-| 2026-12-16 | [Bilinear Ernst equations: Projective structure and Pfaffian solutions](https://arxiv.org/abs/2612.25680v1) | Arsen R. Melikyan et al. |
-| 2026-12-16 | [LISA as a continuous early-warning instrument for massive black-hole binary mergers](https://arxiv.org/abs/2612.25668v1) | Argyro Sasli et al. |
-| 2026-12-15 | [A precomputed spectral characteristic Green function for the scalar self-force in Schwarzschild spacetime](https://arxiv.org/abs/2612.25644v1) | Joseph Balsells et al. |
-| 2026-12-15 | [Adaptive gravitational-wave inference and decision-making at catalogue scale](https://arxiv.org/abs/2612.25627v1) | Nikhil Sarin et al. |
+| 2026-12-16 | [Per-event quantum state tomography at particle colliders](https://arxiv.org/abs/2612.27204v1) | Radoslaw Piotr Grabarczyk et al. |
+| 2026-12-16 | [The QCD Phase Diagram: chiral crossover and deconfinement](https://arxiv.org/abs/2612.27188v1) | Frithjof Karsch et al. |
+| 2026-12-16 | [Nonlocal integrable equations from string worldsheet symmetries](https://arxiv.org/abs/2612.27183v1) | Ilmar Gahramanov et al. |
+| 2026-12-16 | [Complete four-loop pressure of cold and dense quark matter](https://arxiv.org/abs/2612.27161v1) | Tyler Gorda et al. |
+| 2026-12-16 | [The full four-loop contribution to the pressure of cold and dense QCD](https://arxiv.org/abs/2612.27160v1) | Aapeli Kärkkäinen et al. |
+| 2026-12-16 | [Soft-photon resummation with leading-logarithmic collinear accuracy to all orders](https://arxiv.org/abs/2612.27148v1) | Alan Price |
+| 2026-12-16 | [High-redshift cosmic voids traced by DESI quasars: Statistical and CMB lensing analysis](https://arxiv.org/abs/2612.27141v1) | Martín G. Richarte et al. |
+| 2026-12-16 | [Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario](https://arxiv.org/abs/2612.27135v1) | Jinheung Kim et al. |
+| 2026-12-16 | [Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows](https://arxiv.org/abs/2612.27124v1) | Joseph David Quinn-Vitabile et al. |
+| 2026-12-16 | [From the balcony to the stage: 3d $D_{k+2}$ two-node dualities](https://arxiv.org/abs/2612.27121v1) | Antonio Amariti et al. |
+| 2026-12-16 | [A first look at the two-loop QCD amplitudes for $t\bar{t}H$ production in the gluon channel](https://arxiv.org/abs/2612.27112v1) | Alessandro Porcari et al. |
+| 2026-12-16 | [Discovery Reach and Spin Identification of Magnetic Monopoles at a Muon Collider](https://arxiv.org/abs/2612.27080v1) | M. Tayyab Javaid et al. |

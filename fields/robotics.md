@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825v1) | Yusei Koen et al. |
-| 2026-12-16 | [RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents](https://arxiv.org/abs/2612.25795v1) | Ziyang Sun et al. |
-| 2026-12-16 | [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](https://arxiv.org/abs/2612.25782v1) | Yixuan Zhou et al. |
-| 2026-12-16 | [Realistic Composite Fabrics](https://arxiv.org/abs/2612.25751v1) | Zixuan Lu et al. |
-| 2026-12-16 | [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745v1) | Feng Jiang et al. |
-| 2026-12-16 | [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](https://arxiv.org/abs/2612.25728v1) | Litao Liu et al. |
-| 2026-12-16 | [Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning](https://arxiv.org/abs/2612.25726v1) | Daniel Zhao et al. |
-| 2026-12-16 | [PACE: Planning-aware curvature regularization with exemptions for long-horizon planning](https://arxiv.org/abs/2612.25724v1) | Xiao Zhang et al. |
-| 2026-12-16 | [SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization](https://arxiv.org/abs/2612.25719v1) | Guohao Huo et al. |
-| 2026-12-16 | [DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design](https://arxiv.org/abs/2612.25718v1) | Litao Liu et al. |
-| 2026-12-16 | [RoboQuiz 1.0: Towards General Physical Agents](https://arxiv.org/abs/2612.25717v1) | Xiaobao Wei et al. |
-| 2026-12-16 | [Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact](https://arxiv.org/abs/2612.25707v1) | Manu Pareek et al. |
+| 2026-12-16 | [Cardea: Learning How Much Robot Policies Should Rely on Imagination](https://arxiv.org/abs/2612.27229v1) | Xiuyu Yang et al. |
+| 2026-12-16 | [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](https://arxiv.org/abs/2612.27226v1) | Tingyi Yang et al. |
+| 2026-12-16 | [You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models](https://arxiv.org/abs/2612.27170v1) | Haodong Li et al. |
+| 2026-12-16 | [Act to See: Evolving Articulated Memory for Vision-Language Manipulation](https://arxiv.org/abs/2612.27082v1) | Yifeng Liu et al. |
+| 2026-12-16 | [Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems](https://arxiv.org/abs/2612.27056v1) | Milan Ganai et al. |
+| 2026-12-16 | [Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations](https://arxiv.org/abs/2612.27036v1) | Nuo Chen et al. |
+| 2026-12-16 | [Efficient Graph-based Tactile Processing with Canonical Marker Coding](https://arxiv.org/abs/2612.26967v1) | Kaichen Shi et al. |
+| 2026-12-16 | [MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand](https://arxiv.org/abs/2612.26945v1) | Xiyue Dong et al. |
+| 2026-12-16 | [EtherWM: Large Video Models for Minute-Long Robot World Modeling](https://arxiv.org/abs/2612.26939v1) | Shiqin Nie et al. |
+| 2026-12-16 | [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26920v1) | Zeyi Liu et al. |
+| 2026-12-16 | [Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies](https://arxiv.org/abs/2612.26913v1) | Momen Khalil et al. |
+| 2026-12-16 | [Combining Adequate Symmetry Choices with Unscented Equivariant Filtering](https://arxiv.org/abs/2612.26910v1) | Martin Scheiber et al. |

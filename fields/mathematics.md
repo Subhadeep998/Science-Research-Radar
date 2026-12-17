@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Learning Robust Allocations from Incomplete Payoff Matrices](https://arxiv.org/abs/2612.25824v1) | Li Chen et al. |
-| 2026-12-16 | [A 17/13-Approximation for the Subcubic Graphic TSP](https://arxiv.org/abs/2612.25813v1) | Michael Wigal et al. |
-| 2026-12-16 | [A proof of Lovász's conjecture on minimal bricks](https://arxiv.org/abs/2612.25806v1) | Guantao Chen et al. |
-| 2026-12-16 | [Functorial divisor rules and moduli of polarised varieties](https://arxiv.org/abs/2612.25799v1) | Caucher Birkar |
-| 2026-12-16 | [Domination versus packing in $P_5$-free graphs and related classes](https://arxiv.org/abs/2612.25776v1) | Abias L. P. Vidal et al. |
-| 2026-12-16 | [Sharp dependence conditions for Komlós--Major--Tusnády approximation of stationary processes](https://arxiv.org/abs/2612.25775v1) | Xiaoli Li et al. |
-| 2026-12-16 | [A super-Brownian scaling limit for a self-avoiding branching random walk in four or more dimensions](https://arxiv.org/abs/2612.25752v1) | Ziyi Chen et al. |
-| 2026-12-16 | [Linear independence of Dirichlet $L$-functions at the zeros of an automorphic $L$-function on $\mathrm{GL}(n)$](https://arxiv.org/abs/2612.25738v1) | William D. Banks |
-| 2026-12-16 | [Strict convexity of hive surface tension](https://arxiv.org/abs/2612.25733v1) | Hariharan Narayanan et al. |
-| 2026-12-16 | [A three-entry approach to real Hadamard matrices](https://arxiv.org/abs/2612.25699v1) | Tibor Burdette et al. |
-| 2026-12-16 | [A converse theorem for $\mathrm{GL}(2)$ with unramified twists](https://arxiv.org/abs/2612.25674v1) | Shenghao Li et al. |
-| 2026-12-16 | [On the Ramsey number $r(4,t)$](https://arxiv.org/abs/2612.25670v1) | Kaizhe Chen |
+| 2026-12-16 | [Planted measures and planar Ising interfaces: Reconstruction, random-field limits, and quenched singularity](https://arxiv.org/abs/2612.27205v1) | Fenglin Huang et al. |
+| 2026-12-16 | [Conformal uniformization of the CLE carpet](https://arxiv.org/abs/2612.27200v1) | Juhan Aru et al. |
+| 2026-12-16 | [A rank on order-$4$ tensors and exponentially small density for subsets of $\mathbb{Z}_4^n$ without 4-term progressions](https://arxiv.org/abs/2612.27199v1) | Thomas Karam |
+| 2026-12-16 | [On the Erdős matching conjecture and its rainbow version](https://arxiv.org/abs/2612.27190v1) | Zhi Ling |
+| 2026-12-16 | [Clique Aggregation in Hereditary Graph Classes](https://arxiv.org/abs/2612.27179v1) | Romain Bourneuf et al. |
+| 2026-12-16 | [Directed 4-Cycle Decompositions of Eulerian Bipartite Tournaments](https://arxiv.org/abs/2612.27174v1) | Danni Li et al. |
+| 2026-12-16 | [A proof of the Frankl--Tokushige product conjecture for $r$-cross-intersecting families of subspaces](https://arxiv.org/abs/2612.27169v1) | Jiang-Chao Wan et al. |
+| 2026-12-16 | [Sums of three and four squarefull numbers](https://arxiv.org/abs/2612.27163v1) | Christian Bernert et al. |
+| 2026-12-16 | [Minimal dynamical degrees on projective hyper-Kähler manifolds](https://arxiv.org/abs/2612.27159v1) | Gebhard Martin et al. |
+| 2026-12-16 | [Fluctuations of the lattice point enumerator of Gaussian polytopes](https://arxiv.org/abs/2612.27146v1) | Javier Martín Goñi et al. |
+| 2026-12-16 | [Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability](https://arxiv.org/abs/2612.27143v1) | Mauricio Gonzalez-Soto |
+| 2026-12-16 | [An unconditional $5/12$ saving for Fourier coefficients of Siegel cusp forms of degree two](https://arxiv.org/abs/2612.27136v1) | Haowu Wang et al. |

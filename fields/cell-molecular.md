@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-17 | [Non-catalytic role for MLL2 in controlling chromatin organisation and mobility during priming of pluripotent cells for differentiation](https://www.biorxiv.org/content/10.1101/2025.02.21.639010v4) | Steindel, M. et al. |
+| 2026-12-17 | [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://www.biorxiv.org/content/10.64898/2026.06.10.731383v2) | Teng, D. et al. |
 | 2026-12-16 | [Conformational heterogeneity and sequence-specific requirements in a compact plant viral exoribonuclease-resistant RNA](https://www.biorxiv.org/content/10.64898/2026.12.14.773012v1) | Langeberg, C. J. et al. |
 | 2026-12-16 | [Rapid prediction of DNA origami structure by staged energy minimization](https://www.biorxiv.org/content/10.64898/2026.12.14.773481v1) | Aksel, T. et al. |
 | 2026-12-16 | [Copper center parameterization of particulate methane monooxygenase reveals plasticity in CuD coordination](https://www.biorxiv.org/content/10.64898/2026.12.14.773990v1) | Peterson, J. W. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-16 | [ALS-associated mutations in the TDP-43 C-terminal domain alter in vitro aggregation kinetics but not prion-like seeding in a cell model](https://www.biorxiv.org/content/10.64898/2026.12.14.773743v1) | Rice, L. J. et al. |
 | 2026-12-16 | [Cations modify interactions between the glycosaminoglycans hyaluronic acid, chondroitin and dermatan sulfate, and fibroblast growth factors](https://www.biorxiv.org/content/10.64898/2026.12.14.773910v1) | Li, Y. et al. |
 | 2026-12-16 | [Multiplexed Quantum Imaging of NV Nanodiamonds with a Light Sheet Microscope](https://www.biorxiv.org/content/10.64898/2026.12.14.773735v1) | Zaffar, M. et al. |
-| 2026-12-16 | [Modern Protein Structure Predictors Show Inconsistent Recovery of Alternative Conformations](https://www.biorxiv.org/content/10.64898/2026.07.10.737860v2) | Ye, M. et al. |
-| 2026-12-16 | [Human SNORA55 forms multiple interactions with precursor rRNA to support its site-specific pseudouridylation and efficient processing](https://www.biorxiv.org/content/10.64898/2026.12.15.774108v1) | Moulis, D. et al. |

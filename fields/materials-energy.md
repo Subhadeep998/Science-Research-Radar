@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Interface and bulk models for band alignment in disordered rocksalt MgZnO](https://arxiv.org/abs/2612.25786v1) | Yuichi Ota et al. |
-| 2026-12-16 | [Anomalous Diffraction in Highly Delithiated LiNiO2: Evidence for H2/H3 Interstratification](https://arxiv.org/abs/2612.25783v1) | Ian Monchesky et al. |
-| 2026-12-16 | [Topological charge of acoustic chiral phonons in structurally chiral media](https://arxiv.org/abs/2612.25774v1) | Hidetoshi Wada et al. |
-| 2026-12-16 | [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761v1) | Andrew Salij et al. |
-| 2026-12-16 | [Orbital-Altermagnetic Sliding Multiferroics for Nonvolatile Orbitronics](https://arxiv.org/abs/2612.25757v1) | Jianhua Wang et al. |
-| 2026-12-16 | [Molecule-to-film discovery of hosts for n-type charge-generation layers in tandem OLEDs](https://arxiv.org/abs/2612.25754v1) | Jaehoon Kim et al. |
-| 2026-12-16 | [Order by interference in the strong-Ising triangular antiferromagnet](https://arxiv.org/abs/2612.25734v1) | Zhihao Shen et al. |
-| 2026-12-16 | [Electronic Screening, Interfacial Bond Softening, and Thermal Transport in Al(111)/AlN(0001) and SiC(111)/AlN(0001) Heterostructures](https://arxiv.org/abs/2612.25720v1) | Raid Mohammed et al. |
-| 2026-12-16 | [Fourier-space discovery of symmetries in crystals and quasicrystals with physics-informed learning](https://arxiv.org/abs/2612.25714v1) | Jarosław Pawłowski et al. |
-| 2026-12-16 | [phono3py-gpu: GPU-accelerated phonon thermal transport for materials screening and complex crystals](https://arxiv.org/abs/2612.25708v1) | Denan Li et al. |
-| 2026-12-16 | [Stacking order dependence of interfacial spin transmission and spin-orbit torque in CoFe-IrO$_{2}$ bilayers](https://arxiv.org/abs/2612.25702v1) | Daigo Takafuji et al. |
-| 2026-12-16 | [A Two-Dimensional Phase-Field Model for Josephson-Junction Fabrication: Grain Morphology, Oxide Growth, and Interface Evolution](https://arxiv.org/abs/2612.25701v1) | Sourav Ghosh et al. |
+| 2026-12-16 | [A Low-Anisotropy Optically Polarizable Vacancy Defect in Diamond for Nuclear Hyperpolarization](https://arxiv.org/abs/2612.27013v1) | Yuliya Mindarava et al. |
+| 2026-12-16 | [2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design](https://arxiv.org/abs/2612.26931v1) | Yi-Chun Hung et al. |
+| 2026-12-16 | [Short-Range Correlated Disorder Revealed by X-ray Diffuse Scattering in Magnetoplumbite Gallate Single Crystals](https://arxiv.org/abs/2612.26927v1) | Hsiu-Kai Yang et al. |
+| 2026-12-16 | [Stereodynamics of hydrogen atoms scattering off hydrogen-covered tungsten surfaces](https://arxiv.org/abs/2612.26876v1) | Raidel Martin-Barrios et al. |
+| 2026-12-16 | [Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning](https://arxiv.org/abs/2612.26868v1) | Yichen Yang et al. |
+| 2026-12-16 | [An optically pumped spin hexadecapole in diamond](https://arxiv.org/abs/2612.26790v1) | S. J. Smith et al. |
+| 2026-12-16 | [Nonlinear electronic stopping power of a classical electron in LiF](https://arxiv.org/abs/2612.26765v1) | Nuria Santervás-Arranz et al. |
+| 2026-12-16 | [Optical and theoretical study of NaCr(P2O7): a look through the Neuhauser model and Racah theory](https://arxiv.org/abs/2612.26752v1) | Hajer Souissi et al. |
+| 2026-12-16 | [Learning to forecast time series independently of the observer](https://arxiv.org/abs/2612.26736v1) | Divyansh Gupta et al. |
+| 2026-12-16 | [Vibrational spectroscopy and microscopic identity of hydrogen-related defects in rutile GeO$_2$](https://arxiv.org/abs/2612.26705v1) | F. Herklotz et al. |
+| 2026-12-16 | [2DTo3D: An Automated Machine-Learning Workflow for Exploring Compression-Induced Transformations of Layered Materials](https://arxiv.org/abs/2612.26576v1) | Jhionathan de Lima et al. |
+| 2026-12-16 | [Impact of thermal expansion and phonon anharmonicity on the phonon-limited mobility of CsSnI$_3$ from first principles](https://arxiv.org/abs/2612.26558v1) | Ao Wang et al. |
