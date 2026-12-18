@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Planted measures and planar Ising interfaces: Reconstruction, random-field limits, and quenched singularity](https://arxiv.org/abs/2612.27205v1) | Fenglin Huang et al. |
-| 2026-12-16 | [Conformal uniformization of the CLE carpet](https://arxiv.org/abs/2612.27200v1) | Juhan Aru et al. |
-| 2026-12-16 | [A rank on order-$4$ tensors and exponentially small density for subsets of $\mathbb{Z}_4^n$ without 4-term progressions](https://arxiv.org/abs/2612.27199v1) | Thomas Karam |
-| 2026-12-16 | [On the Erdős matching conjecture and its rainbow version](https://arxiv.org/abs/2612.27190v1) | Zhi Ling |
-| 2026-12-16 | [Clique Aggregation in Hereditary Graph Classes](https://arxiv.org/abs/2612.27179v1) | Romain Bourneuf et al. |
-| 2026-12-16 | [Directed 4-Cycle Decompositions of Eulerian Bipartite Tournaments](https://arxiv.org/abs/2612.27174v1) | Danni Li et al. |
-| 2026-12-16 | [A proof of the Frankl--Tokushige product conjecture for $r$-cross-intersecting families of subspaces](https://arxiv.org/abs/2612.27169v1) | Jiang-Chao Wan et al. |
-| 2026-12-16 | [Sums of three and four squarefull numbers](https://arxiv.org/abs/2612.27163v1) | Christian Bernert et al. |
-| 2026-12-16 | [Minimal dynamical degrees on projective hyper-Kähler manifolds](https://arxiv.org/abs/2612.27159v1) | Gebhard Martin et al. |
-| 2026-12-16 | [Fluctuations of the lattice point enumerator of Gaussian polytopes](https://arxiv.org/abs/2612.27146v1) | Javier Martín Goñi et al. |
-| 2026-12-16 | [Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability](https://arxiv.org/abs/2612.27143v1) | Mauricio Gonzalez-Soto |
-| 2026-12-16 | [An unconditional $5/12$ saving for Fourier coefficients of Siegel cusp forms of degree two](https://arxiv.org/abs/2612.27136v1) | Haowu Wang et al. |
+| 2026-12-17 | [Spectral discriminants and webs](https://arxiv.org/abs/2612.29423v1) | Thomas Lam et al. |
+| 2026-12-17 | [The Weisfeiler--Leman dimension of strongly regular graphs](https://arxiv.org/abs/2612.29404v1) | Tomáš Novotný |
+| 2026-12-17 | [Arbitrarily long geometric progressions in the shifted primes](https://arxiv.org/abs/2612.29402v1) | Florian K. Richter et al. |
+| 2026-12-17 | [Local statistical adaptation of the nonparametric maximum likelihood estimator in mixture models](https://arxiv.org/abs/2612.29396v1) | Yanjun Han et al. |
+| 2026-12-17 | [Proof of the Weighted Permanent Conjecture](https://arxiv.org/abs/2612.29378v1) | Hehui Wu et al. |
+| 2026-12-17 | [Distinct sums and arithmetic means of powers](https://arxiv.org/abs/2612.29376v1) | André Hisatsuga et al. |
+| 2026-12-17 | [A High-Dimensional Theory of PCA in Spatial Population Genetics](https://arxiv.org/abs/2612.29368v1) | Michael J. Feldman et al. |
+| 2026-12-17 | [Contractive orbit closures and the classification of totally geodesic submanifolds of Teichmuller space](https://arxiv.org/abs/2612.29359v1) | Paul Apisa et al. |
+| 2026-12-17 | [The pro-$p$ anabelian geometry of number fields with a complex prime](https://arxiv.org/abs/2612.29355v1) | Ryoji Shimizu |
+| 2026-12-17 | [Certified mirror randomized benchmarking without assuming exponential decay](https://arxiv.org/abs/2612.29350v1) | Nicolo Colombo |
+| 2026-12-17 | [New thoughts on stochastic maximal regularity: a harmonic analytic approach](https://arxiv.org/abs/2612.29345v1) | Emiel Lorist et al. |
+| 2026-12-17 | [Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes](https://arxiv.org/abs/2612.29324v1) | Lukas Haller et al. |

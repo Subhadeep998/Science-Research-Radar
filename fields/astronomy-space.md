@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Hierarchical Clustering in a Simulated NGC 628 Galaxy](https://arxiv.org/abs/2612.27223v1) | Tamara R. Koletic et al. |
-| 2026-12-16 | [JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields](https://arxiv.org/abs/2612.27221v1) | Daniel K. Magee et al. |
-| 2026-12-16 | [A dark matter halo in NGC 6397? The role of tides and stellar distances](https://arxiv.org/abs/2612.27219v1) | Tariq Yasin et al. |
-| 2026-12-16 | [Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators](https://arxiv.org/abs/2612.27218v1) | Janosz W. Dewberry et al. |
-| 2026-12-16 | [A New Window on Cosmic Dawn: UV-Bright Galaxies in the First Roman Observations](https://arxiv.org/abs/2612.27213v1) | Vasily Kokorev et al. |
-| 2026-12-16 | [From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift](https://arxiv.org/abs/2612.27207v1) | Maulik Bhatt et al. |
-| 2026-12-16 | [Close-in planets are more common around stars with Gaia DR4 giant planets](https://arxiv.org/abs/2612.27197v1) | Kaiming Cui et al. |
-| 2026-12-16 | [Coronal Magnetic Field Measurements of Solar Flare Loops](https://arxiv.org/abs/2612.27177v1) | Ryan J. French et al. |
-| 2026-12-16 | [Depth-resolved characterization of charge-cloud transport in a CdTe-Timepix3 detector for Compton imaging and gamma-ray polarimetry](https://arxiv.org/abs/2612.27164v1) | D. S. Rodrigues et al. |
-| 2026-12-16 | [Complete four-loop pressure of cold and dense quark matter](https://arxiv.org/abs/2612.27161v1) | Tyler Gorda et al. |
-| 2026-12-16 | [Probing Baryonic Feedback with Fast Radio Bursts: Forward Modeling Dispersion Measures across Hydrodynamical Simulations](https://arxiv.org/abs/2612.27156v1) | Ralf M. Konietzka et al. |
-| 2026-12-16 | [Storms are Brewing in Orion: A Search for Additional Transiting Companions to Young Substellar Hosts in JWST Monitoring of the ONC](https://arxiv.org/abs/2612.27142v1) | Brooke Kotten et al. |
+| 2026-12-17 | [The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets](https://arxiv.org/abs/2612.29439v1) | Stefan Pelletier et al. |
+| 2026-12-17 | [Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597](https://arxiv.org/abs/2612.29438v1) | Osase Omoruyi et al. |
+| 2026-12-17 | [Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$](https://arxiv.org/abs/2612.29432v1) | Helena Treiber et al. |
+| 2026-12-17 | [Secular Parallax beyond the Local Group from Resolved Stars in Gaia DR4](https://arxiv.org/abs/2612.29414v1) | Tianqing Zhang et al. |
+| 2026-12-17 | [Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys](https://arxiv.org/abs/2612.29401v1) | Tariq Yasin et al. |
+| 2026-12-17 | [Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints](https://arxiv.org/abs/2612.29400v1) | Giorgio Tolomelli et al. |
+| 2026-12-17 | [From renormalization group flows to inflation in quadratic gravity](https://arxiv.org/abs/2612.29383v1) | Carlos Pastor-Marcos et al. |
+| 2026-12-17 | [New highly plausible black holes with luminous companions in Gaia DR4](https://arxiv.org/abs/2612.29369v1) | Tatiana Mouzykantskii et al. |
+| 2026-12-17 | [Investigating the Relationship Between Supernovae Types and Host Galaxy Morphology using Galaxy Zoo](https://arxiv.org/abs/2612.29352v1) | Keir Maloney et al. |
+| 2026-12-17 | [A Higher Precision Distance to a z>2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization](https://arxiv.org/abs/2612.29326v1) | Anousha Greiveldinger et al. |
+| 2026-12-17 | [A first look at galaxy-scale strong lenses with Roman](https://arxiv.org/abs/2612.29317v1) | Natalie E. P. Lines |
+| 2026-12-17 | [From dynamo to equilibrium: The Landscape of Stable Magnetic Configurations Locked in Stellar Interiors](https://arxiv.org/abs/2612.29302v1) | Semih Tuna et al. |

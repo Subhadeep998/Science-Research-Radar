@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [When is a Hawkes process a Cox process?](https://arxiv.org/abs/2612.26908v1) | Giuseppe Petrillo |
-| 2026-12-16 | [Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 2.0 (global deterministic)](https://arxiv.org/abs/2612.26768v1) | Evangeline Corcoran et al. |
-| 2026-12-16 | [An Email-Based Marine Data-Science Agent](https://arxiv.org/abs/2612.26727v1) | Willi Rath et al. |
-| 2026-12-16 | [Subdaily geopotential sensing with paired optical lattice clocks](https://arxiv.org/abs/2612.26534v1) | Ichiro Ushijima et al. |
-| 2026-12-16 | [Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising](https://arxiv.org/abs/2612.26420v1) | Huanhuan Tang et al. |
-| 2026-12-16 | [Forecasting rapid intensity changes and inner-core evolution in tropical cyclones](https://arxiv.org/abs/2612.26315v1) | Xinhai Han et al. |
-| 2026-12-16 | [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](https://arxiv.org/abs/2612.26174v1) | Moein Darman et al. |
-| 2026-12-16 | [Information Flow within Infinite-Dimensional Systems](https://arxiv.org/abs/2612.25895v1) | Kewei Huang et al. |
-| 2026-12-16 | [Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators](https://arxiv.org/abs/2612.25808v1) | Mouad Bakhkhakh et al. |
-| 2026-12-15 | [A cloud-based scientific agentic system for geophysics analysis](https://arxiv.org/abs/2612.25607v1) | Chao Zeng |
-| 2026-12-15 | [Fine-Tuning Deep-Learning Phase Pickers for Seismic Event Detection and Location in Industrial Settings](https://arxiv.org/abs/2612.25376v1) | Chengping Chai et al. |
-| 2026-12-15 | [De-noising and Signal Separation in GRACE-type Temporal Gravity Data Using Deep Learning](https://arxiv.org/abs/2612.24248v1) | Betty Heller-Kaikov et al. |
+| 2026-12-17 | [Coherence of AMOC resilience across a model hierarchy](https://arxiv.org/abs/2612.29312v1) | Andreas Morr et al. |
+| 2026-12-17 | [Disentangling endogenous and exogenous drivers of landslide clustering](https://arxiv.org/abs/2612.29184v1) | Vincenzo Citro et al. |
+| 2026-12-17 | [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](https://arxiv.org/abs/2612.29183v1) | Hao Chen et al. |
+| 2026-12-17 | [Dynamos Driven by Thermohaline Convection: Application to White Dwarfs and Terrestrial Planetary Cores](https://arxiv.org/abs/2612.28984v1) | Celine Guervilly et al. |
+| 2026-12-17 | [Improved resilience estimates show diverging trends in tropical forest properties](https://arxiv.org/abs/2612.28638v1) | Hoong Chen Teo et al. |
+| 2026-12-17 | [An Observation-Constrained Flow-Matching Solver for 3D Seismic Data Reconstruction](https://arxiv.org/abs/2612.28541v1) | Xinyang Wang et al. |
+| 2026-12-17 | [Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11](https://arxiv.org/abs/2612.28434v1) | Jakob Torben et al. |
+| 2026-12-17 | [Marine cloud brightening can reorganize the global teleconnection network](https://arxiv.org/abs/2612.28296v1) | Eran Vos et al. |
+| 2026-12-17 | [Error Estimates for Line Integrals of Mimetically Interpolated Vector Fields on Two-Dimensional Quadrilateral Meshes](https://arxiv.org/abs/2612.27771v1) | Alexander Pletzer et al. |
+| 2026-12-16 | [Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2](https://arxiv.org/abs/2612.27511v1) | James P. C. Duncan et al. |
+| 2026-12-16 | [First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets](https://arxiv.org/abs/2612.27503v1) | Roger Hart |
+| 2026-12-16 | [A normal-vector formulation of the invariant-imbedding T-matrix method](https://arxiv.org/abs/2612.27435v1) | Lei Bi et al. |

@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-18 | [kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9](https://www.biorxiv.org/content/10.1101/869115v3) | Hera, M. R. et al. |
 | 2026-12-17 | [Reconstructing clone-resolved transcriptional programs from bulk tumor sequencing](https://www.biorxiv.org/content/10.64898/2026.01.15.699695v4) | Lai, J. et al. |
 | 2026-12-17 | [Phylogenetic detection of protein sites associated with continuous traits](https://www.biorxiv.org/content/10.1101/2025.07.22.665918v8) | Duchemin, L. et al. |
 | 2026-12-17 | [m6A enhances spliceosomal vulnerability and innate immune activation in MYC-driven Triple Negative Breast Cancer](https://www.biorxiv.org/content/10.64898/2026.12.16.774198v1) | Coscujuela Tarrero, L. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-17 | [Probata: benchmarking protein language models for protein retrieval using experimentally supported activities](https://www.biorxiv.org/content/10.64898/2026.12.16.774509v1) | Vaaben, T. H. et al. |
 | 2026-12-17 | [Revisiting the founding IS110 element reveals molecular diversification and pairing-register plasticity in bridge recombination](https://www.biorxiv.org/content/10.64898/2026.12.16.774488v1) | Zhong, Z. et al. |
 | 2026-12-17 | [Intrinsic limitations of telomere maintenance promote subtelomeric recombination and diversification in Saccharomyces cerevisiae](https://www.biorxiv.org/content/10.64898/2026.12.15.774266v1) | Avrutis, A. et al. |
-| 2026-12-17 | [Decoding universal principles of codon-mediated regulation of gene expression](https://www.biorxiv.org/content/10.64898/2026.05.27.728126v3) | Tsugama, D. et al. |

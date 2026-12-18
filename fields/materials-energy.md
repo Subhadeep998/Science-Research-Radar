@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [A Low-Anisotropy Optically Polarizable Vacancy Defect in Diamond for Nuclear Hyperpolarization](https://arxiv.org/abs/2612.27013v1) | Yuliya Mindarava et al. |
-| 2026-12-16 | [2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design](https://arxiv.org/abs/2612.26931v1) | Yi-Chun Hung et al. |
-| 2026-12-16 | [Short-Range Correlated Disorder Revealed by X-ray Diffuse Scattering in Magnetoplumbite Gallate Single Crystals](https://arxiv.org/abs/2612.26927v1) | Hsiu-Kai Yang et al. |
-| 2026-12-16 | [Stereodynamics of hydrogen atoms scattering off hydrogen-covered tungsten surfaces](https://arxiv.org/abs/2612.26876v1) | Raidel Martin-Barrios et al. |
-| 2026-12-16 | [Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning](https://arxiv.org/abs/2612.26868v1) | Yichen Yang et al. |
-| 2026-12-16 | [An optically pumped spin hexadecapole in diamond](https://arxiv.org/abs/2612.26790v1) | S. J. Smith et al. |
-| 2026-12-16 | [Nonlinear electronic stopping power of a classical electron in LiF](https://arxiv.org/abs/2612.26765v1) | Nuria Santervás-Arranz et al. |
-| 2026-12-16 | [Optical and theoretical study of NaCr(P2O7): a look through the Neuhauser model and Racah theory](https://arxiv.org/abs/2612.26752v1) | Hajer Souissi et al. |
-| 2026-12-16 | [Learning to forecast time series independently of the observer](https://arxiv.org/abs/2612.26736v1) | Divyansh Gupta et al. |
-| 2026-12-16 | [Vibrational spectroscopy and microscopic identity of hydrogen-related defects in rutile GeO$_2$](https://arxiv.org/abs/2612.26705v1) | F. Herklotz et al. |
-| 2026-12-16 | [2DTo3D: An Automated Machine-Learning Workflow for Exploring Compression-Induced Transformations of Layered Materials](https://arxiv.org/abs/2612.26576v1) | Jhionathan de Lima et al. |
-| 2026-12-16 | [Impact of thermal expansion and phonon anharmonicity on the phonon-limited mobility of CsSnI$_3$ from first principles](https://arxiv.org/abs/2612.26558v1) | Ao Wang et al. |
+| 2026-12-17 | [Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization](https://arxiv.org/abs/2612.29406v1) | Nikhil Kodali et al. |
+| 2026-12-17 | [First-principles dielectric response and energetic-electron transport in the Fe-Cr-Nb-Zr high-entropy alloy: The role of configurational disorder](https://arxiv.org/abs/2612.29220v1) | Matteo Reggiani et al. |
+| 2026-12-17 | [Parametric Amplification in Time-Varying Split-Ring Resonators via Exceptional Points of Degeneracy](https://arxiv.org/abs/2612.29197v1) | Theocharis T. Manassis et al. |
+| 2026-12-17 | [Hidden Order Near the Spin-1/2 Honeycomb Lifshitz Point in Metallic Ce2Zn17](https://arxiv.org/abs/2612.29188v1) | Emily J. Chambers et al. |
+| 2026-12-17 | [Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy](https://arxiv.org/abs/2612.29128v1) | A. Bhardwaj et al. |
+| 2026-12-17 | [Chiral Phonons Revealed by Scattering Intensity Asymmetry](https://arxiv.org/abs/2612.29114v1) | Abdelmajid Elmahjoubi et al. |
+| 2026-12-17 | [Using gauge freedom to remove spurious resonances in path-integral simulations of vibrational spectra in condensed-phase systems](https://arxiv.org/abs/2612.29098v1) | J. Amira Geuther et al. |
+| 2026-12-17 | [Topological magnetization and the energetics of spin skyrmions in moiré Chern bands](https://arxiv.org/abs/2612.29097v1) | Jeyong Park et al. |
+| 2026-12-17 | [Micromorphic Theory for Wave Propagation in One-Dimensional Chiral Beams Incorporating Higher-Order Inertial Terms](https://arxiv.org/abs/2612.29094v1) | Mohsen Farsiani et al. |
+| 2026-12-17 | [Coherent-core simulation of interacting fermionic dynamics](https://arxiv.org/abs/2612.29058v1) | Pablo Bermejo et al. |
+| 2026-12-17 | [Electric and magnetic control of proximity coupling in WSe$_2$/CrI$_3$ heterostructures](https://arxiv.org/abs/2612.29056v1) | Felix Hellenkamp et al. |
+| 2026-12-17 | [Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians](https://arxiv.org/abs/2612.29050v1) | Mingran Kong et al. |

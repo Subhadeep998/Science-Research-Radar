@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-18 | [Early State-Dependent Sensory Gating in the Olfactory System](https://www.biorxiv.org/content/10.1101/2025.11.04.686664v3) | Serantes, D. et al. |
 | 2026-12-17 | [Hippocampal conditioning code dominates and disrupts the place code](https://www.biorxiv.org/content/10.64898/2026.02.17.706430v4) | Wirtshafter, H. S. et al. |
 | 2026-12-17 | [Dynamic re-tuning of visual feature selectivity along the mouse retinocollicular pathway](https://www.biorxiv.org/content/10.64898/2026.12.15.774336v1) | Zemmouri, F. et al. |
 | 2026-12-17 | [Witnessing trauma links brain network reconfiguration to monocyte transcriptional responses](https://www.biorxiv.org/content/10.64898/2026.01.05.697785v2) | Lux, B. K. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-17 | [Incorporating violation events into decision models reveals structured behavioral dynamics and improves prediction](https://www.biorxiv.org/content/10.64898/2026.12.15.774391v1) | Breda, J. et al. |
 | 2026-12-17 | [Hyperbaric Oxygen Therapy Protects Against Neuroinflammation-Mediated Pain Chronification in a Rat Model of Provoked Vulvodynia](https://www.biorxiv.org/content/10.64898/2026.12.16.774482v1) | Abu-ata, S. et al. |
 | 2026-12-17 | [Preserved sustained attention and salience network recruitment during tonic mechanical pain](https://www.biorxiv.org/content/10.64898/2026.12.15.774332v1) | Kelleher, E. et al. |
-| 2026-12-17 | [Comparing principles of temporal lobe organization across humans and chimpanzees using connectivity gradients](https://www.biorxiv.org/content/10.64898/2026.12.15.774346v1) | Blazquez Freches, G. et al. |
