@@ -1,6 +1,6 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-17
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-18
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -8,14 +8,14 @@
 | Date | Paper | First author |
 |:--|:--|:--|
 | 2026-12-17 | [Hippocampal conditioning code dominates and disrupts the place code](https://www.biorxiv.org/content/10.64898/2026.02.17.706430v4) | Wirtshafter, H. S. et al. |
-| 2026-12-16 | [XSoma3D a large scale neuronal dataset revealing cross species generalization in label free microscopy](https://www.biorxiv.org/content/10.64898/2026.12.14.773853v1) | Pal, V. et al. |
-| 2026-12-16 | [EEG and fMRI reveal convergent neural signatures of motor fatigue within and across contractions](https://www.biorxiv.org/content/10.64898/2026.12.14.773879v1) | Matta, P.-M. et al. |
-| 2026-12-16 | [Convergent Neuromodulatory Signalling Through the α3 Na+/K+-ATPase Stabilises Motor Network Activity](https://www.biorxiv.org/content/10.64898/2026.12.14.773881v1) | Nisbet, S. J. et al. |
-| 2026-12-16 | [A neuromodulated mixture-of-experts model learns reusable strategies for flexible decision making](https://www.biorxiv.org/content/10.64898/2026.12.14.773937v1) | Mohanta, S. et al. |
-| 2026-12-16 | [Facial morphometric shift in Cuban men with Parkinson's disease: a pilot case-reference study](https://www.biorxiv.org/content/10.64898/2026.12.14.773939v1) | Dominguez, A. et al. |
-| 2026-12-16 | [Estradiol causally reduces loss aversion in human risky decision-making](https://www.biorxiv.org/content/10.64898/2026.12.14.773685v1) | Losecaat Vermeer, A. B. et al. |
-| 2026-12-16 | [Inter-Individual Differences in Combined Top-Down Influences on Visual Perception](https://www.biorxiv.org/content/10.64898/2026.12.14.774076v1) | Bhattacharjee, G. et al. |
-| 2026-12-16 | [Characterization and application of nrf2 mutants and redox sensors to study oxidative stress in retinal photoreceptors](https://www.biorxiv.org/content/10.64898/2026.12.14.773941v1) | Sullivan, A. R. et al. |
-| 2026-12-16 | [White Matter Tracts of All Great Apes Reveal Remodeling of Ancestral Circuits for Human Language](https://www.biorxiv.org/content/10.64898/2026.12.15.774118v1) | Becker, Y. et al. |
-| 2026-12-16 | [HCN channels contribute to activity-dependent plasticity of electrical synapses between primary afferents](https://www.biorxiv.org/content/10.64898/2026.12.14.774009v1) | Davoine, F. et al. |
-| 2026-12-16 | [Developmental loss of Schwann cell ErbB receptor signaling causes auditory nerve hypomyelination, heminodal disorganization, and hidden hearing loss](https://www.biorxiv.org/content/10.64898/2026.12.14.773949v1) | Cassinotti, L. R. et al. |
+| 2026-12-17 | [Dynamic re-tuning of visual feature selectivity along the mouse retinocollicular pathway](https://www.biorxiv.org/content/10.64898/2026.12.15.774336v1) | Zemmouri, F. et al. |
+| 2026-12-17 | [Witnessing trauma links brain network reconfiguration to monocyte transcriptional responses](https://www.biorxiv.org/content/10.64898/2026.01.05.697785v2) | Lux, B. K. et al. |
+| 2026-12-17 | [Shared spatial patterns of glutamate- and GABA-enriched functional connectivity alterations in autism](https://www.biorxiv.org/content/10.64898/2026.12.16.774458v1) | Vairam, A. et al. |
+| 2026-12-17 | [Patient-specific digital brain twins support the therapeutic potential of psilocybin in disorders of consciousness](https://www.biorxiv.org/content/10.64898/2026.12.15.774331v1) | Milinkovic, B. et al. |
+| 2026-12-17 | [Linking connectome structure to transient brain dynamics](https://www.biorxiv.org/content/10.64898/2026.12.16.774499v1) | Torres-Hugas, L. et al. |
+| 2026-12-17 | [Prenatal THC exposure disrupts mitochondrial respiratory programs and medium spiny neuron maturation trajectories in the nucleus accumbens](https://www.biorxiv.org/content/10.64898/2026.04.26.720961v3) | Chen, Z. et al. |
+| 2026-12-17 | [Patterns of neuronal evolution revealed by examining the monoaminergic system of the predatory nematode Pristionchus pacificus](https://www.biorxiv.org/content/10.1101/2025.10.16.682888v2) | Loer, C. M. et al. |
+| 2026-12-17 | [Incorporating violation events into decision models reveals structured behavioral dynamics and improves prediction](https://www.biorxiv.org/content/10.64898/2026.12.15.774391v1) | Breda, J. et al. |
+| 2026-12-17 | [Hyperbaric Oxygen Therapy Protects Against Neuroinflammation-Mediated Pain Chronification in a Rat Model of Provoked Vulvodynia](https://www.biorxiv.org/content/10.64898/2026.12.16.774482v1) | Abu-ata, S. et al. |
+| 2026-12-17 | [Preserved sustained attention and salience network recruitment during tonic mechanical pain](https://www.biorxiv.org/content/10.64898/2026.12.15.774332v1) | Kelleher, E. et al. |
+| 2026-12-17 | [Comparing principles of temporal lobe organization across humans and chimpanzees using connectivity gradients](https://www.biorxiv.org/content/10.64898/2026.12.15.774346v1) | Blazquez Freches, G. et al. |

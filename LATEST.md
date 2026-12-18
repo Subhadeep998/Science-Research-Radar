@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 17 December 2026
+# 🛰️ Research digest — 18 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -6,20 +6,18 @@
 
 ## 📚 Peer-reviewed highlights (last 7 days)
 
-- **Nature** · [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) — _Menegas W et al._
-- **Nature** · [FGF induces reversible oligodendrocyte disease states and myelin damage](https://doi.org/10.1038/s41586-026-11415-5) — _Weigel MK et al._
-- **Science** · [Without a permission slip](https://doi.org/10.1126/science.aeo8540) — _Saleh NB._
-- **Science** · [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease](https://doi.org/10.1126/science.aej0828) — _Okoh JT et al._
+- **Nature** · [Computational design of a zero-radius proximity labelling enzyme](https://doi.org/10.1038/s41586-026-11398-3) — _Dai SA et al._
+- **Nature** · [A shortcut in Atlantic overturning](https://doi.org/10.1038/s41586-026-11426-2) — _Messias MJ et al._
+- **Cell** · [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) — _Jiang B et al._
 - **Cell** · [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) — _Yesian AR et al._
-- **Cell** · [Catecholamines confer cuproptosis susceptibility for cancer therapy](https://doi.org/10.1016/j.cell.2026.11.024) — _Xu Z et al._
 - **The New England Journal of Medicine** · [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) — _Yeung AK et al._
 - **The New England Journal of Medicine** · [Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy](https://doi.org/10.1056/nejmoa2613294) — _Landgren O et al._
-- **The Lancet** · [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02412-8) — _Sanchez O et al._
-- **The Lancet** · [Protecting children with sickle cell anaemia from malaria](https://doi.org/10.1016/s0140-6736(26)02536-5) — _Colombatti R et al._
+- **The Lancet** · [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02283-x) — _Hemmingsen MN et al._
+- **The Lancet** · [Local antibiotics to prevent breast implant loss](https://doi.org/10.1016/s0140-6736(26)02576-6) — _Fitzal F et al._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) — _Locatelli F et al._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) — _Frangoul H et al._
-- **PNAS** · [Food additives in the US food supply: Regulatory divergence, market concentration, and exposure patterns](https://doi.org/10.1073/pnas.2615759123) — _Sariman SB et al._
-- **PNAS** · [North American forest dieback simulated in response to mid-Holocene spring and summer drying](https://doi.org/10.1073/pnas.2616010123) — _Wilson AJ et al._
+- **PNAS** · [A catalyst for 50 y of research on clathrin-coated vesicles](https://doi.org/10.1073/pnas.2633880123) — _Brodsky FM._
+- **PNAS** · [RNA-binding protein HNRNPK-K60la enhances uptake of cysteine in TME via DNA-binding capacity to promote HCC immune escape](https://doi.org/10.1073/pnas.2615807123) — _Han H et al._
 
 ## 🤖 AI & Computing
 
@@ -106,17 +104,17 @@
 
 - 2026-12-17 · [Reconstructing clone-resolved transcriptional programs from bulk tumor sequencing](https://www.biorxiv.org/content/10.64898/2026.01.15.699695v4)
 - 2026-12-17 · [Phylogenetic detection of protein sites associated with continuous traits](https://www.biorxiv.org/content/10.1101/2025.07.22.665918v8)
-- 2026-12-16 · [Comparative genomics of extreme chromosomal rearrangements in Microtus voles](https://www.biorxiv.org/content/10.64898/2026.12.14.774021v1)
-- 2026-12-16 · [Protein language models do not share a universal latent space geometry](https://www.biorxiv.org/content/10.64898/2026.12.14.773857v1)
+- 2026-12-17 · [m6A enhances spliceosomal vulnerability and innate immune activation in MYC-driven Triple Negative Breast Cancer](https://www.biorxiv.org/content/10.64898/2026.12.16.774198v1)
+- 2026-12-17 · [Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis](https://www.biorxiv.org/content/10.64898/2026.12.16.774678v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
 - 2026-12-17 · [Hippocampal conditioning code dominates and disrupts the place code](https://www.biorxiv.org/content/10.64898/2026.02.17.706430v4)
-- 2026-12-16 · [XSoma3D a large scale neuronal dataset revealing cross species generalization in label free microscopy](https://www.biorxiv.org/content/10.64898/2026.12.14.773853v1)
-- 2026-12-16 · [EEG and fMRI reveal convergent neural signatures of motor fatigue within and across contractions](https://www.biorxiv.org/content/10.64898/2026.12.14.773879v1)
-- 2026-12-16 · [Convergent Neuromodulatory Signalling Through the α3 Na+/K+-ATPase Stabilises Motor Network Activity](https://www.biorxiv.org/content/10.64898/2026.12.14.773881v1)
+- 2026-12-17 · [Dynamic re-tuning of visual feature selectivity along the mouse retinocollicular pathway](https://www.biorxiv.org/content/10.64898/2026.12.15.774336v1)
+- 2026-12-17 · [Witnessing trauma links brain network reconfiguration to monocyte transcriptional responses](https://www.biorxiv.org/content/10.64898/2026.01.05.697785v2)
+- 2026-12-17 · [Shared spatial patterns of glutamate- and GABA-enriched functional connectivity alterations in autism](https://www.biorxiv.org/content/10.64898/2026.12.16.774458v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
@@ -124,17 +122,17 @@
 
 - 2026-12-17 · [Non-catalytic role for MLL2 in controlling chromatin organisation and mobility during priming of pluripotent cells for differentiation](https://www.biorxiv.org/content/10.1101/2025.02.21.639010v4)
 - 2026-12-17 · [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://www.biorxiv.org/content/10.64898/2026.06.10.731383v2)
-- 2026-12-16 · [Conformational heterogeneity and sequence-specific requirements in a compact plant viral exoribonuclease-resistant RNA](https://www.biorxiv.org/content/10.64898/2026.12.14.773012v1)
-- 2026-12-16 · [Rapid prediction of DNA origami structure by staged energy minimization](https://www.biorxiv.org/content/10.64898/2026.12.14.773481v1)
+- 2026-12-17 · [Programmed Double-stranded RNA Formation Enables Meiotic Stage Transitions](https://www.biorxiv.org/content/10.64898/2026.01.20.700650v2)
+- 2026-12-17 · [A G2 Checkpoint Arrests Cryptococcus neoformans Cell Division in Response to Hypoxia](https://www.biorxiv.org/content/10.64898/2026.06.30.735586v2)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
-- 2026-12-16 · [Gut Microbiome Dynamics in Wistar and Sprague Dawley Rats Under High-Fat High Sucrose Diet in an osteoarthritis model](https://www.biorxiv.org/content/10.64898/2026.12.14.773873v1)
-- 2026-12-16 · [Itk deficiency reveals essential roles for IL-2 for metabolic reprogramming, effector function and global CD4+ T-cell activation](https://www.biorxiv.org/content/10.64898/2026.12.14.773915v1)
-- 2026-12-16 · [Longitudinal tracking of SARS-CoV-2 seroconversion in a patient cohort with a new single molecule quantification technology.](https://www.biorxiv.org/content/10.64898/2026.12.14.772895v1)
-- 2026-12-16 · [Host-directed CFTR therapy remodels epithelial host responses and control of persistent bacterial infection](https://www.biorxiv.org/content/10.64898/2026.12.14.773898v1)
+- 2026-12-17 · [Anti-PD-L1 restores blast- and infection-induced immune paralysis in mice with acute myeloid leukemia and mold pneumonia](https://www.biorxiv.org/content/10.64898/2026.12.15.774353v1)
+- 2026-12-17 · [Beyond ESX-1 and PDIM: host response via interferon-stimulated genes acts against phagosomal membrane disruption by Mycobacterium tuberculosis](https://www.biorxiv.org/content/10.64898/2026.12.16.774268v1)
+- 2026-12-17 · [An Organotypic Human Skin Model for Arbovirus Infection](https://www.biorxiv.org/content/10.64898/2026.12.16.774479v1)
+- 2026-12-17 · [Engineering the AMA1-RON2 interface reveals functional plasticity and demonstrates vaccine-mediated protection against lethal blood-stage malaria](https://www.biorxiv.org/content/10.64898/2026.12.15.774131v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
@@ -142,8 +140,8 @@
 
 - 2026-12-17 · [A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion](https://www.biorxiv.org/content/10.64898/2026.12.11.772805v1)
 - 2026-12-17 · [Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer](https://www.biorxiv.org/content/10.64898/2025.12.20.695703v2)
-- 2026-12-16 · [Small-molecule translation initiation inhibitors as chemical probes to study the eIF4E-regulated translatome in BRAFV600E melanoma cells](https://www.biorxiv.org/content/10.64898/2026.12.14.773867v1)
-- 2026-12-16 · [A Monte Carlo Framework for Cellular S-value Calculations in 2D In Vitro Radiopharmaceutical Dosimetry Across Therapeutic Radionuclides.](https://www.biorxiv.org/content/10.64898/2026.12.14.773788v1)
+- 2026-12-17 · [P2X7R promotes solid tumor growth and immune evasion through PS externalization and macrophage polarization](https://www.biorxiv.org/content/10.64898/2026.12.15.774148v1)
+- 2026-12-17 · [Spatial multi-omics reveals a spatial-temporal maturation model of cancer nests and stratifies clinical outcomes in triple-negative breast cancer](https://www.biorxiv.org/content/10.64898/2026.12.15.774210v1)
 
 [More Cancer Research →](fields/cancer.md)
 
@@ -151,8 +149,8 @@
 
 - 2026-12-17 · [Comparison of antibody-targeted and cancer cell membrane-coated nanoparticles for doxorubicin delivery to triple-negative breast cancer](https://www.biorxiv.org/content/10.64898/2026.12.10.772908v2)
 - 2026-12-17 · [STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion](https://www.biorxiv.org/content/10.1101/2025.11.20.689577v2)
-- 2026-12-16 · [De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation](https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1)
-- 2026-12-16 · [Automated Optimisation of Bioprocesses Using Machine Learning and Sequential Steady States in Perfusion Culture](https://www.biorxiv.org/content/10.64898/2026.12.14.773998v1)
+- 2026-12-17 · [BRIDGE: an open-source framework for processing trabecular bone micro-CT scans, strain data and quantum data encoding](https://www.biorxiv.org/content/10.64898/2026.12.16.774478v1)
+- 2026-12-17 · [Structural and functional insight into how the RNA aptamer Nap1 activates transcription of NagR-controlled gene expression](https://www.biorxiv.org/content/10.64898/2026.12.16.774481v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
@@ -160,17 +158,17 @@
 
 - 2026-12-17 · [Exometabolomics-transcriptomics reveals plant transporter-exudate associations](https://www.biorxiv.org/content/10.64898/2026.12.16.774508v1)
 - 2026-12-17 · [Core and specialized root exudates define chemical niches for microbiome assembly across plant functional groups](https://www.biorxiv.org/content/10.64898/2026.12.02.770803v2)
-- 2026-12-16 · [Soft corals consistently outcompete hard corals in direct benthic interactions on Indonesian reefs](https://www.biorxiv.org/content/10.64898/2026.12.14.773901v1)
-- 2026-12-16 · [Tracking public perspective towards reintroduced brown bears over time and space: a case of quantifying irregular survey data](https://www.biorxiv.org/content/10.64898/2026.12.14.774028v1)
+- 2026-12-17 · [Testing optical embolism tracking against cumulative water loss using mass conservation](https://www.biorxiv.org/content/10.64898/2026.12.12.773606v2)
+- 2026-12-17 · [A flexible modelling framework for estimating thermal tolerance and sensitivity](https://www.biorxiv.org/content/10.64898/2026.07.16.738378v2)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
-- 2026-12-16 · [ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes](https://www.medrxiv.org/content/10.64898/2026.11.16.26368224v2)
-- 2026-12-16 · [Ethnic inequalities in respiratory virus epidemics in England: a mathematical modelling study](https://www.medrxiv.org/content/10.64898/2026.04.18.26350858v2)
-- 2026-12-16 · [From Brain Forecasts to Symptom Prediction: A Case Study in Video-Based Rehabilitation for Post-Concussive Vestibular Dysfunction](https://www.medrxiv.org/content/10.64898/2026.12.11.26370283v2)
-- 2026-12-16 · [Influencing Factors, Predictability, Prevention, and Treatment of Depressive Symptoms (DEPRESS): Study Protocol](https://www.medrxiv.org/content/10.64898/2026.12.15.26370141v2)
+- 2026-12-17 · [Epigenomic restriction of FGFR4 in human heart muscle](https://www.medrxiv.org/content/10.64898/2026.12.08.26370006v2)
+- 2026-12-17 · [AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study](https://www.medrxiv.org/content/10.64898/2026.12.13.26370340v2)
+- 2026-12-17 · [Integrating Large Language Models and Machine Learning for Venous Thromboembolism Phenotyping Using Notes and Claims](https://www.medrxiv.org/content/10.64898/2026.12.15.26370566v1)
+- 2026-12-17 · [Integrated Multi-omics reveal a Pericyte-centered Molecular Signature in Diabetic Microangiopathy](https://www.medrxiv.org/content/10.64898/2026.12.15.26370564v1)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

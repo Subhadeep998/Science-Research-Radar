@@ -28,13 +28,12 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) | 2026-12-09 |
-| **Science** | [Without a permission slip](https://doi.org/10.1126/science.aeo8540) | 2026-12-10 |
-| **Cell** | [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) | 2026-12-14 |
+| **Nature** | [Computational design of a zero-radius proximity labelling enzyme](https://doi.org/10.1038/s41586-026-11398-3) | 2026-12-16 |
+| **Cell** | [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) | 2026-12-16 |
 | **The New England Journal of Medicine** | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | 2026-12-15 |
-| **The Lancet** | [Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02412-8) | 2026-12-14 |
+| **The Lancet** | [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02283-x) | 2026-12-16 |
 | **Nature Medicine** | [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) | 2026-12-15 |
-| **PNAS** | [Food additives in the US food supply: Regulatory divergence, market concentration, and exposure patterns](https://doi.org/10.1073/pnas.2615759123) | 2026-12-14 |
+| **PNAS** | [A catalyst for 50 y of research on clathrin-coated vesicles](https://doi.org/10.1073/pnas.2633880123) | 2026-12-16 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

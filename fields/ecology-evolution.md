@@ -1,6 +1,6 @@
 # 🌿 Ecology & Evolution
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-17
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-18
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -9,13 +9,13 @@
 |:--|:--|:--|
 | 2026-12-17 | [Exometabolomics-transcriptomics reveals plant transporter-exudate associations](https://www.biorxiv.org/content/10.64898/2026.12.16.774508v1) | Niu, F. et al. |
 | 2026-12-17 | [Core and specialized root exudates define chemical niches for microbiome assembly across plant functional groups](https://www.biorxiv.org/content/10.64898/2026.12.02.770803v2) | Fremont, A. et al. |
-| 2026-12-16 | [Soft corals consistently outcompete hard corals in direct benthic interactions on Indonesian reefs](https://www.biorxiv.org/content/10.64898/2026.12.14.773901v1) | Blyth, M. R. et al. |
-| 2026-12-16 | [Tracking public perspective towards reintroduced brown bears over time and space: a case of quantifying irregular survey data](https://www.biorxiv.org/content/10.64898/2026.12.14.774028v1) | Stephens, S. R. et al. |
-| 2026-12-16 | [Mitochondrial genomes place Strepsiptera with an aphid while nuclear genes place them with beetles: two new Xenos mitogenomes and a test of the conflict](https://www.biorxiv.org/content/10.64898/2026.12.14.773877v1) | Park, B. et al. |
-| 2026-12-16 | [Skin microbiomes in Neotropical lizards reflect local habitat yet are distinct from the environment](https://www.biorxiv.org/content/10.64898/2026.12.14.773970v1) | Donohue, M. et al. |
-| 2026-12-16 | [Microbiome variation in European insectivorous bats is shaped by host identity and seasonal diet shifts, not by co-roosting](https://www.biorxiv.org/content/10.64898/2026.12.14.774077v1) | Vescera, C. et al. |
-| 2026-12-16 | [Vectorised tree search for evolutionary inference of millions of sequences](https://www.biorxiv.org/content/10.64898/2026.12.14.773891v1) | Bhatt, S. et al. |
-| 2026-12-16 | [popgen: efficient methods for population genetic analysis using the Rust programming language](https://www.biorxiv.org/content/10.64898/2026.12.14.773904v1) | Thornton, K. et al. |
-| 2026-12-16 | [Prediction, Classification and Clustering of Copepod Community Responses to Heavy Metal Contamination in A Tropical Lake Using Self Organization Maps, Multilayer Perceptron and Naive Bayes](https://www.biorxiv.org/content/10.64898/2026.12.14.773796v1) | Aideyan, G. I. et al. |
-| 2026-12-16 | [Sugar beet supports higher survival and reproduction of the SBR disease vector Pentastiridius leporinus L. (Hemiptera: Cixiidae) than three alternative host plants](https://www.biorxiv.org/content/10.64898/2026.12.14.773816v1) | Koffi, D. et al. |
-| 2026-12-16 | [Diffusion-Based Synthetic Pretraining for Segmenting Roots in Soil from Rhizotron Images](https://www.biorxiv.org/content/10.64898/2026.10.30.763050v2) | Lu, F. et al. |
+| 2026-12-17 | [Testing optical embolism tracking against cumulative water loss using mass conservation](https://www.biorxiv.org/content/10.64898/2026.12.12.773606v2) | Wang, Z. et al. |
+| 2026-12-17 | [A flexible modelling framework for estimating thermal tolerance and sensitivity](https://www.biorxiv.org/content/10.64898/2026.07.16.738378v2) | Noble, D. W. A. et al. |
+| 2026-12-17 | [Unveiling the impact of sociality on the evolution of longevity](https://www.biorxiv.org/content/10.64898/2026.12.16.774503v1) | Lin, S. et al. |
+| 2026-12-17 | [A highly constrained and repeated motif mediates programmed DNA elimination in Mesorhabditis nematodes](https://www.biorxiv.org/content/10.64898/2026.12.16.774489v1) | Letcher, B. et al. |
+| 2026-12-17 | [Hybridization and Recombination Shape a Mosaic Phylogenetic History in New World Ratsnakes (Serpentes: Colubridae: Lampropeltini)](https://www.biorxiv.org/content/10.64898/2026.12.15.774175v2) | Weinell, J. L. et al. |
+| 2026-12-17 | [Accessible and inaccessible routes to tipping evasion on dispersal networks](https://www.biorxiv.org/content/10.64898/2026.12.10.772876v2) | Hu, Z. et al. |
+| 2026-12-17 | [Gene duplication shaped the origin and evolution of the vertebrate olfactory combinatorial code](https://www.biorxiv.org/content/10.64898/2026.08.31.747588v2) | Zirdeli, I. et al. |
+| 2026-12-17 | [Inferring robust gene expression variation in eukaryotic metatranscriptomes](https://www.biorxiv.org/content/10.64898/2026.12.11.773202v2) | Auladell, A. et al. |
+| 2026-12-17 | [Blood-meal analysis reveals host sharing between humans and non-commensal rodents by Culex pipiens in Tanzania](https://www.biorxiv.org/content/10.64898/2026.11.10.765634v2) | De Kesel, W. et al. |
+| 2026-12-17 | [Estimation of Eastern Migratory Cape Churchill caribou reproductive success using a minimally invasive camera trap method in Wapusk National Park](https://www.biorxiv.org/content/10.64898/2026.12.15.774385v1) | Lebel, K. et al. |

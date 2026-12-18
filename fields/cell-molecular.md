@@ -1,6 +1,6 @@
 # 🔬 Cell & Molecular Biology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-17
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-18
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -9,13 +9,13 @@
 |:--|:--|:--|
 | 2026-12-17 | [Non-catalytic role for MLL2 in controlling chromatin organisation and mobility during priming of pluripotent cells for differentiation](https://www.biorxiv.org/content/10.1101/2025.02.21.639010v4) | Steindel, M. et al. |
 | 2026-12-17 | [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://www.biorxiv.org/content/10.64898/2026.06.10.731383v2) | Teng, D. et al. |
-| 2026-12-16 | [Conformational heterogeneity and sequence-specific requirements in a compact plant viral exoribonuclease-resistant RNA](https://www.biorxiv.org/content/10.64898/2026.12.14.773012v1) | Langeberg, C. J. et al. |
-| 2026-12-16 | [Rapid prediction of DNA origami structure by staged energy minimization](https://www.biorxiv.org/content/10.64898/2026.12.14.773481v1) | Aksel, T. et al. |
-| 2026-12-16 | [Copper center parameterization of particulate methane monooxygenase reveals plasticity in CuD coordination](https://www.biorxiv.org/content/10.64898/2026.12.14.773990v1) | Peterson, J. W. et al. |
-| 2026-12-16 | [Three-dimensional single-molecule tracking in living cells with isotropic precision of 15 nm](https://www.biorxiv.org/content/10.64898/2026.12.14.771029v1) | Gaugutz, A. et al. |
-| 2026-12-16 | [Divergent Abdominal Subcutaneous Adipose Tissue Inflammatory Signatures Across Knee Osteoarthritis Pain States: The Study of Muscle, Mobility and Aging (SOMMA)](https://www.biorxiv.org/content/10.64898/2026.12.14.773999v1) | Wagner, J. G. et al. |
-| 2026-12-16 | [Characterization of Biomarker Expression Profiles in Aged Mice Following Radiation Exposure](https://www.biorxiv.org/content/10.64898/2026.12.14.773899v1) | SPROULL, M. et al. |
-| 2026-12-16 | [VE-cadherin and N-cadherin partition stability and plasticity at endothelial cell-cell junctions](https://www.biorxiv.org/content/10.64898/2026.12.15.773869v1) | Lin, Q. et al. |
-| 2026-12-16 | [ALS-associated mutations in the TDP-43 C-terminal domain alter in vitro aggregation kinetics but not prion-like seeding in a cell model](https://www.biorxiv.org/content/10.64898/2026.12.14.773743v1) | Rice, L. J. et al. |
-| 2026-12-16 | [Cations modify interactions between the glycosaminoglycans hyaluronic acid, chondroitin and dermatan sulfate, and fibroblast growth factors](https://www.biorxiv.org/content/10.64898/2026.12.14.773910v1) | Li, Y. et al. |
-| 2026-12-16 | [Multiplexed Quantum Imaging of NV Nanodiamonds with a Light Sheet Microscope](https://www.biorxiv.org/content/10.64898/2026.12.14.773735v1) | Zaffar, M. et al. |
+| 2026-12-17 | [Programmed Double-stranded RNA Formation Enables Meiotic Stage Transitions](https://www.biorxiv.org/content/10.64898/2026.01.20.700650v2) | Wu, H. et al. |
+| 2026-12-17 | [A G2 Checkpoint Arrests Cryptococcus neoformans Cell Division in Response to Hypoxia](https://www.biorxiv.org/content/10.64898/2026.06.30.735586v2) | Zhou, H. et al. |
+| 2026-12-17 | [Ca2+ Mediates HIF-dependent Upregulation of Aquaporin 1 in Pulmonary Arterial Smooth Muscle Cells](https://www.biorxiv.org/content/10.1101/2021.12.06.471473v3) | Yun, X. et al. |
+| 2026-12-17 | [dsRNA-Induced Foci (dRIFs) Enhance the Efficiency of ADAR1 Editing](https://www.biorxiv.org/content/10.64898/2026.06.03.729416v2) | Loucas, G. et al. |
+| 2026-12-17 | [Z-Form Stabilization By The Zα Domain Of ADAR1p150 Plays a Minor Role In A-To-I Editing in HEK293T Cells](https://www.biorxiv.org/content/10.1101/2025.06.02.657529v2) | Nichols, P. J. et al. |
+| 2026-12-17 | [Conformational heterogeneity and sequence-specific requirements in a compact plant viral exoribonuclease-resistant RNA](https://www.biorxiv.org/content/10.64898/2026.12.14.773012v2) | Langeberg, C. J. et al. |
+| 2026-12-17 | [Single-molecule visualization of transcription-replication conflicts reveals multiple orientation-dependent stalling and recovery pathways](https://www.biorxiv.org/content/10.64898/2026.12.16.774517v1) | Nagae, F. et al. |
+| 2026-12-17 | [Design of site coupling in a synthetic multi-protein complex through allosteric priming](https://www.biorxiv.org/content/10.64898/2026.12.16.774490v1) | Koshian, S. et al. |
+| 2026-12-17 | [Pore blockade as a mutation-agnostic strategy for TRPV4 channelopathies](https://www.biorxiv.org/content/10.64898/2026.12.16.774507v1) | Wang, J. et al. |
+| 2026-12-17 | [More than just a passive brick in the wall: the nucleosome facilitates DNA polymerase β activity in linker DNA and its PARP-dependent regulation in the BER sub-pathway choice](https://www.biorxiv.org/content/10.64898/2026.02.12.705504v4) | Shtanov, D. M. et al. |
