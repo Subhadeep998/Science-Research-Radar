@@ -1,6 +1,6 @@
 # 🔬 Cell & Molecular Biology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-18
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-19
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -9,13 +9,13 @@
 |:--|:--|:--|
 | 2026-12-18 | [Nanoscale visualization of ribonucleoprotein condensates with RNA ultrastructure expansion microscopy](https://www.biorxiv.org/content/10.64898/2026.06.02.729447v2) | Mukhopadhyay, J. et al. |
 | 2026-12-18 | [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://www.biorxiv.org/content/10.64898/2026.12.16.774716v2) | Wang, W. et al. |
-| 2026-12-17 | [Non-catalytic role for MLL2 in controlling chromatin organisation and mobility during priming of pluripotent cells for differentiation](https://www.biorxiv.org/content/10.1101/2025.02.21.639010v4) | Steindel, M. et al. |
-| 2026-12-17 | [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://www.biorxiv.org/content/10.64898/2026.06.10.731383v2) | Teng, D. et al. |
-| 2026-12-17 | [Programmed Double-stranded RNA Formation Enables Meiotic Stage Transitions](https://www.biorxiv.org/content/10.64898/2026.01.20.700650v2) | Wu, H. et al. |
-| 2026-12-17 | [A G2 Checkpoint Arrests Cryptococcus neoformans Cell Division in Response to Hypoxia](https://www.biorxiv.org/content/10.64898/2026.06.30.735586v2) | Zhou, H. et al. |
-| 2026-12-17 | [Ca2+ Mediates HIF-dependent Upregulation of Aquaporin 1 in Pulmonary Arterial Smooth Muscle Cells](https://www.biorxiv.org/content/10.1101/2021.12.06.471473v3) | Yun, X. et al. |
-| 2026-12-17 | [dsRNA-Induced Foci (dRIFs) Enhance the Efficiency of ADAR1 Editing](https://www.biorxiv.org/content/10.64898/2026.06.03.729416v2) | Loucas, G. et al. |
-| 2026-12-17 | [Z-Form Stabilization By The Zα Domain Of ADAR1p150 Plays a Minor Role In A-To-I Editing in HEK293T Cells](https://www.biorxiv.org/content/10.1101/2025.06.02.657529v2) | Nichols, P. J. et al. |
-| 2026-12-17 | [Conformational heterogeneity and sequence-specific requirements in a compact plant viral exoribonuclease-resistant RNA](https://www.biorxiv.org/content/10.64898/2026.12.14.773012v2) | Langeberg, C. J. et al. |
-| 2026-12-17 | [Single-molecule visualization of transcription-replication conflicts reveals multiple orientation-dependent stalling and recovery pathways](https://www.biorxiv.org/content/10.64898/2026.12.16.774517v1) | Nagae, F. et al. |
-| 2026-12-17 | [Design of site coupling in a synthetic multi-protein complex through allosteric priming](https://www.biorxiv.org/content/10.64898/2026.12.16.774490v1) | Koshian, S. et al. |
+| 2026-12-18 | [Scaling agentic discovery reveals anomalous biological phenomena](https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1) | Yoon, P. H. et al. |
+| 2026-12-18 | [Characterization of a glycoside hydrolase that cleaves the rareGalNAcβ1->2(4,6-O-pyruvyl)Gal motif within a bacterial exopolysaccharide](https://www.biorxiv.org/content/10.64898/2026.12.11.773234v1) | Kietzmann, V. D. et al. |
+| 2026-12-18 | [Exploiting Triazoles as Amide Mimetics to Improve VHL Engagement of Small-Molecule Ligands and PROTACs](https://www.biorxiv.org/content/10.64898/2026.12.16.774631v1) | Hallatt, A. J. et al. |
+| 2026-12-18 | [The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability](https://www.biorxiv.org/content/10.64898/2026.12.17.774979v1) | Lee, E. et al. |
+| 2026-12-18 | [When Molecular Handedness Rewrites Enzyme Selectivity](https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1) | Goonetilleke, C. I. et al. |
+| 2026-12-18 | [Impact of microbial metabolism on magnesium potassium phosphate cement under radioactive waste disposal relevant conditions](https://www.biorxiv.org/content/10.64898/2026.12.17.774844v1) | Singh, A. et al. |
+| 2026-12-18 | [Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction](https://www.biorxiv.org/content/10.64898/2026.12.17.774848v1) | Shan, J. et al. |
+| 2026-12-18 | [Empirical Validation of the Composite Fractional Model for Solid-State Nanopore Noise](https://www.biorxiv.org/content/10.64898/2026.09.28.754894v2) | Charnock, D. et al. |
+| 2026-12-18 | [EM-rePAINT maps endogenous proteins onto cellular ultrastructure by correlating DNA-PAINT and electron microscopy](https://www.biorxiv.org/content/10.64898/2026.12.17.774868v1) | de Nola, G. et al. |
+| 2026-12-18 | [Can Intrinsic C-H Bond Strengths Explain Preferential Peroxidation of Plasmalogens in Ferroptosis?](https://www.biorxiv.org/content/10.64898/2026.12.17.774933v1) | Mikulska-Ruminska, K. et al. |

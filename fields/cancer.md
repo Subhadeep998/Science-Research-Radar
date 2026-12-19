@@ -1,21 +1,21 @@
 # 🎯 Cancer Research
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-18
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-19
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-18 | [PRAME-Targeting TCR mimic CAR T cells Demonstrate Anti-Leukemia Efficacy in Preclinical Patient-Derived Models of Acute Myeloid Leukemia](https://www.biorxiv.org/content/10.64898/2026.12.17.774909v1) | Kirkey, D. C. et al. |
+| 2026-12-18 | [Ramp-up dynamic BH3 profiling expands rapid functional drug testing to solid tumor core biopsies](https://www.biorxiv.org/content/10.64898/2026.12.17.774277v1) | Antonellis, G. et al. |
+| 2026-12-18 | [Biological convergence of prognostic gene-expression signatures in intrahepatic cholangiocarcinoma](https://www.biorxiv.org/content/10.64898/2026.12.09.771787v2) | Wang, W. et al. |
+| 2026-12-18 | [Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing](https://www.biorxiv.org/content/10.64898/2026.12.07.772109v2) | Tran, T. H. L. et al. |
+| 2026-12-18 | [Opaganib engages N-Myc in neuroblastoma and enhances immunogenic anti-tumor responses.](https://www.biorxiv.org/content/10.64898/2026.12.17.774888v1) | Younis, M. et al. |
+| 2026-12-18 | [Partitioning of ATR activation platforms governs ATR inhibitor response](https://www.biorxiv.org/content/10.64898/2026.12.14.773102v1) | Chowdhury, D. et al. |
+| 2026-12-18 | [Clonal evolution at single-cell resolution uncovers adaptive responses and off-target treatment resistance in ALK-positive lung cancer](https://www.biorxiv.org/content/10.64898/2026.12.18.774787v1) | Petzold, A. et al. |
+| 2026-12-18 | [Targeted Immunomodulation of Glioblastoma using Interleukin-2-Functionalized Heparin-Coated Iron Oxide Nanoparticles](https://www.biorxiv.org/content/10.64898/2026.12.18.775088v1) | Raju, S. et al. |
+| 2026-12-18 | [Gold nanoparticles act as a second neutron absorber rather than a nanoscale radiosensitizer in boron neutron capture therapy](https://www.biorxiv.org/content/10.64898/2026.12.11.773282v1) | Pathak, I. et al. |
+| 2026-12-18 | [Systematic dependency mapping identifies novel gene dependencies and clinically tractable targets in small cell lung cancer](https://www.biorxiv.org/content/10.64898/2026.12.11.773388v1) | Goel, A. et al. |
+| 2026-12-18 | [Geometric Analysis Reveals Collagen Reticularity as a Prognostic Biomarker in Recurrent and/or Metastatic Head and Neck Squamous Cell Carcinoma](https://www.biorxiv.org/content/10.64898/2026.12.11.773183v1) | Bouilhol, E. et al. |
 | 2026-12-17 | [A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion](https://www.biorxiv.org/content/10.64898/2026.12.11.772805v1) | Nabti, I. et al. |
-| 2026-12-17 | [Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer](https://www.biorxiv.org/content/10.64898/2025.12.20.695703v2) | Nguyen, H. C. B. et al. |
-| 2026-12-17 | [P2X7R promotes solid tumor growth and immune evasion through PS externalization and macrophage polarization](https://www.biorxiv.org/content/10.64898/2026.12.15.774148v1) | Pulica, R. et al. |
-| 2026-12-17 | [Spatial multi-omics reveals a spatial-temporal maturation model of cancer nests and stratifies clinical outcomes in triple-negative breast cancer](https://www.biorxiv.org/content/10.64898/2026.12.15.774210v1) | Wang, Z. et al. |
-| 2026-12-17 | [Could Phosphotyrosine-Mutant Desmin be a Metastasis Trigger of Human Pancreatic Cancer?](https://www.biorxiv.org/content/10.1101/2024.10.14.618246v2) | Kendrick, N. C. et al. |
-| 2026-12-17 | [Mitochondria convert oxidative stress into localized MAPK signaling that drives ferritinophagy-dependent ferroptosis in glioblastoma](https://www.biorxiv.org/content/10.64898/2026.12.13.773640v1) | Subburayan, K. et al. |
-| 2026-12-17 | [SOX9 upregulation at pre-migratory stages determines invasion/migratory potential in non-malignant and malignant cells](https://www.biorxiv.org/content/10.64898/2026.12.12.773505v1) | Thevarajan, I. et al. |
-| 2026-12-17 | [dbGIST: A Multi-Omics Resource for Target Exploration and Cross-Dataset Validation in Gastrointestinal Stromal Tumors](https://www.biorxiv.org/content/10.64898/2026.05.22.727292v2) | Sun, Z. et al. |
-| 2026-12-17 | [FSTL5 couples Activin signaling to a photoreceptor developmental program in Group 3 medulloblastoma](https://www.biorxiv.org/content/10.64898/2026.12.16.770504v1) | Lo Re, V. et al. |
-| 2026-12-17 | [Pectin-Based Nano/Delivery Systems of a novel 1,2,3-Triazole-Sulfonyl Bis-Compound for dual breast cancer therapy and antimicrobial protection](https://www.biorxiv.org/content/10.64898/2026.12.16.774514v1) | Rashdan, H. M. R. et al. |
-| 2026-12-17 | [Miro1 Links Mitochondrial Distribution to mTORC1-MYC Signaling to Regulate Melanoma Metastasis](https://www.biorxiv.org/content/10.64898/2026.12.16.774512v1) | Oliveira, G. L. et al. |
-| 2026-12-17 | [Highly Sensitive, Accelerated and Bias-Aware HLA class I and II Immunopeptidomics Methodology Benchmarked Utilizing dda- and dia-PASEF](https://www.biorxiv.org/content/10.64898/2026.12.16.774506v1) | Celebi, N. et al. |

@@ -1,21 +1,21 @@
 # 🛠️ Synthetic Biology & Bioengineering
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-18
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-19
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [Comparison of antibody-targeted and cancer cell membrane-coated nanoparticles for doxorubicin delivery to triple-negative breast cancer](https://www.biorxiv.org/content/10.64898/2026.12.10.772908v2) | Kramarenko, G. C. et al. |
-| 2026-12-17 | [STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion](https://www.biorxiv.org/content/10.1101/2025.11.20.689577v2) | Gabrielli, J. et al. |
-| 2026-12-17 | [BRIDGE: an open-source framework for processing trabecular bone micro-CT scans, strain data and quantum data encoding](https://www.biorxiv.org/content/10.64898/2026.12.16.774478v1) | Florez, I. et al. |
-| 2026-12-17 | [Structural and functional insight into how the RNA aptamer Nap1 activates transcription of NagR-controlled gene expression](https://www.biorxiv.org/content/10.64898/2026.12.16.774481v1) | Maurer, L. et al. |
-| 2026-12-17 | [Microgel network structure, stiffness, and interparticle interactions shape multiscale rheological properties of granular hydrogels](https://www.biorxiv.org/content/10.64898/2026.12.15.774267v1) | Rivera-Llabres, V. et al. |
-| 2026-12-17 | [Iliopsoas Contact and Excursion After Virtual Total Hip Arthroplasty in 130 Hips](https://www.biorxiv.org/content/10.64898/2026.12.15.774333v1) | Han, X. et al. |
-| 2026-12-17 | [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://www.biorxiv.org/content/10.64898/2026.12.01.769756v2) | Kolcak, O. F. et al. |
-| 2026-12-17 | [Short aromatic peptides facilitate multiphase condensates in E. coli](https://www.biorxiv.org/content/10.64898/2026.12.15.774341v1) | Fisher, R. S. et al. |
-| 2026-12-17 | [EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly](https://www.biorxiv.org/content/10.64898/2026.12.15.774374v1) | Barreto, J. A. et al. |
-| 2026-12-17 | [Terminal constraints from a bovine ultralong antibody CDR3 expand functional sequence space in an MCoTI-derived knottin library](https://www.biorxiv.org/content/10.64898/2026.12.16.774399v1) | Porth, O. T. et al. |
-| 2026-12-17 | [A Defined Serum-free Production Medium Enhances Lentiviral Vector Activity and VLP Delivery](https://www.biorxiv.org/content/10.64898/2026.12.15.774354v1) | Homa, S. et al. |
-| 2026-12-17 | [Surface-modified MSC-sEVs deliver therapeutic cargo to hepatocytes for Improved Liver Tropism and Therapeutic Efficacy in Liver Disease Models](https://www.biorxiv.org/content/10.64898/2026.12.16.774110v1) | Mendiratta, M. et al. |
+| 2026-12-18 | [Programmable Color and Optical Function in Engineered Living Materials](https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1) | Blanch Asensio, M. et al. |
+| 2026-12-18 | [Flexible thin-film Implant with Depth Selectivity for Intraspinal Microstimulation](https://www.biorxiv.org/content/10.64898/2026.02.23.707511v2) | Mirkiani, S. et al. |
+| 2026-12-18 | [Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments](https://www.biorxiv.org/content/10.64898/2026.12.17.774773v1) | Malisetty, A. S. et al. |
+| 2026-12-18 | [Machine Learning-Assisted Lateral Flow Immunoassays for Semi-Quantitative Assessment of Indoor Allergens in Residential Dust](https://www.biorxiv.org/content/10.64898/2026.12.16.774579v1) | Nastasi, N. et al. |
+| 2026-12-18 | [Ultrasound-to-CT Skull Registration for Transcranial Focused Ultrasound Using a Low-Frequency Imaging Probe](https://www.biorxiv.org/content/10.64898/2026.12.17.774889v1) | Lubel, E. et al. |
+| 2026-12-18 | [miRNA-Mediated Expression Control Calibrates Developmental Regulator Based Regeneration](https://www.biorxiv.org/content/10.64898/2026.12.17.774963v1) | Nasti, R. et al. |
+| 2026-12-18 | [High-resolution Carbon Uptake Profiling Reveals Growth-decoupled Sucrose Production in the Cyanobacterium Synechococcus elongatus UTEX 2973](https://www.biorxiv.org/content/10.64898/2026.12.17.774910v1) | Jones, C. M. et al. |
+| 2026-12-18 | [De novo design and potentiation of anti-CRISPRs across the hypercompact Cas12f family](https://www.biorxiv.org/content/10.64898/2026.12.17.774871v1) | Kim, D.-W. et al. |
+| 2026-12-18 | [Comparison of conditionally important genes for aerobic and anaerobic growth of Shewanella oneidensis MR-1](https://www.biorxiv.org/content/10.64898/2026.12.11.773199v1) | Felgate, H. et al. |
+| 2026-12-18 | [A split-luciferase platform for rapid in vivo screening of blood-brain barrier penetrating proteins](https://www.biorxiv.org/content/10.64898/2026.12.18.775075v1) | He, Y. et al. |
+| 2026-12-18 | [A transient physics-informed neural network surrogate for patient-specific hepatic arterial hemodynamics and yttrium-90 radioembolization dosimetry](https://www.biorxiv.org/content/10.64898/2026.12.17.775041v1) | Taatizadeh, E. et al. |
+| 2026-12-18 | [PEGylated Extracellular Vesicle Liposome Hybrids for siRNA Delivery and Enhanced Cellular Uptake in Schwann Cells](https://www.biorxiv.org/content/10.64898/2026.12.18.775100v1) | Ferjaoui, Z. et al. |

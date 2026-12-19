@@ -28,12 +28,13 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Computational design of a zero-radius proximity labelling enzyme](https://doi.org/10.1038/s41586-026-11398-3) | 2026-12-16 |
+| **Nature** | [Descriptor-guided coordination engineering for perovskite-CIGS tandems](https://doi.org/10.1038/s41586-026-11536-x) | 2026-12-17 |
+| **Science** | [Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD](https://doi.org/10.1126/science.aee0783) | 2026-12-17 |
 | **Cell** | [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) | 2026-12-16 |
 | **The New England Journal of Medicine** | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | 2026-12-15 |
-| **The Lancet** | [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02283-x) | 2026-12-16 |
+| **The Lancet** | [Limitations of using large, publicly available databases for studying delirium](https://doi.org/10.1016/s0140-6736(26)02341-x) | 2026-12-17 |
 | **Nature Medicine** | [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) | 2026-12-15 |
-| **PNAS** | [A catalyst for 50 y of research on clathrin-coated vesicles](https://doi.org/10.1073/pnas.2633880123) | 2026-12-16 |
+| **PNAS** | [Single-cell genomics and fluorescence microscopy suggest a permanent plastid in a marine centrohelid](https://doi.org/10.1073/pnas.2622971123) | 2026-12-16 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 
