@@ -8,8 +8,8 @@
 
 - **Nature** · [Descriptor-guided coordination engineering for perovskite-CIGS tandems](https://doi.org/10.1038/s41586-026-11536-x) — _Zhang Z et al._
 - **Nature** · [Computational design of a zero-radius proximity labelling enzyme](https://doi.org/10.1038/s41586-026-11398-3) — _Dai SA et al._
-- **Science** · [Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD](https://doi.org/10.1126/science.aee0783) — _Han T et al._
-- **Science** · [Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis](https://doi.org/10.1126/science.aeb4238) — _Xiao Y et al._
+- **Science** · [Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites](https://doi.org/10.1126/science.aec6639) — _Li Y et al._
+- **Science** · [Protecting patient privacy in clinical foundation models](https://doi.org/10.1126/science.aeh8575) — _Tonekaboni S et al._
 - **Cell** · [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) — _Jiang B et al._
 - **Cell** · [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) — _Yesian AR et al._
 - **The New England Journal of Medicine** · [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) — _Yeung AK et al._
@@ -18,8 +18,8 @@
 - **The Lancet** · [Palestinian Israeli medics increasingly report discrimination](https://doi.org/10.1016/s0140-6736(26)02594-8) — _Devi S._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) — _Locatelli F et al._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) — _Frangoul H et al._
-- **PNAS** · [Single-cell genomics and fluorescence microscopy suggest a permanent plastid in a marine centrohelid](https://doi.org/10.1073/pnas.2622971123) — _Walraven A et al._
-- **PNAS** · [Deep-tissue mechanosensation emerges from the interaction of external force and internal tissue state](https://doi.org/10.1073/pnas.2627120123) — _Nagel M et al._
+- **PNAS** · [Structural dynamics of the intrinsically disordered linker region of cardiac troponin T](https://doi.org/10.1073/pnas.2627749123) — _Cubuk J et al._
+- **PNAS** · [Clonal microcolonies recruit individual planktonic colonizers using extracellular matrix factors to assemble Vibrio cholerae pellicles](https://doi.org/10.1073/pnas.2629868123) — _Gill HK et al._
 
 ## 🤖 AI & Computing
 

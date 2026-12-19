@@ -18,4 +18,4 @@
 | 2026-12-18 | [Gold nanoparticles act as a second neutron absorber rather than a nanoscale radiosensitizer in boron neutron capture therapy](https://www.biorxiv.org/content/10.64898/2026.12.11.773282v1) | Pathak, I. et al. |
 | 2026-12-18 | [Systematic dependency mapping identifies novel gene dependencies and clinically tractable targets in small cell lung cancer](https://www.biorxiv.org/content/10.64898/2026.12.11.773388v1) | Goel, A. et al. |
 | 2026-12-18 | [Geometric Analysis Reveals Collagen Reticularity as a Prognostic Biomarker in Recurrent and/or Metastatic Head and Neck Squamous Cell Carcinoma](https://www.biorxiv.org/content/10.64898/2026.12.11.773183v1) | Bouilhol, E. et al. |
-| 2026-12-17 | [A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion](https://www.biorxiv.org/content/10.64898/2026.12.11.772805v1) | Nabti, I. et al. |
+| 2026-12-18 | [Aneuploid pq split chromosomes are associated with reduced survival in human cancers](https://www.biorxiv.org/content/10.64898/2026.12.11.773391v1) | Schukken, K. M. et al. |

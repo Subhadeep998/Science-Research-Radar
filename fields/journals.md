@@ -21,14 +21,14 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD](https://doi.org/10.1126/science.aee0783) | Han T et al. |
-| 2026-12-17 | [Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis](https://doi.org/10.1126/science.aeb4238) | Xiao Y et al. |
 | 2026-12-17 | [Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites](https://doi.org/10.1126/science.aec6639) | Li Y et al. |
 | 2026-12-17 | [Protecting patient privacy in clinical foundation models](https://doi.org/10.1126/science.aeh8575) | Tonekaboni S et al. |
 | 2026-12-17 | [High-specific-power lead-free nonlinear pyroelectric generator](https://doi.org/10.1126/science.aek3450) | Khalil M et al. |
 | 2026-12-17 | [Supramolecular plastics from carbon dioxide](https://doi.org/10.1126/science.aeg3072) | Hong Y et al. |
 | 2026-12-17 | [Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures](https://doi.org/10.1126/science.aej8867) | Zhang L et al. |
 | 2026-12-17 | [Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane](https://doi.org/10.1126/science.adz3871) | Li L et al. |
+| 2026-12-17 | [Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators](https://doi.org/10.1126/science.adw7532) | Xu F et al. |
+| 2026-12-17 | [Eating battery noodles for in-body power](https://doi.org/10.1126/science.aec8672) | Yan X et al. |
 
 ## Cell
 
@@ -58,8 +58,8 @@
 | 2026-12-17 | [Palestinian Israeli medics increasingly report discrimination](https://doi.org/10.1016/s0140-6736(26)02594-8) | Devi S. |
 | 2026-12-16 | [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02283-x) | Hemmingsen MN et al. |
 | 2026-12-16 | [Local antibiotics to prevent breast implant loss](https://doi.org/10.1016/s0140-6736(26)02576-6) | Fitzal F et al. |
-| 2026-12-16 | [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial](https://doi.org/10.1016/s0140-6736(26)02249-x) | REMAP-CAP Investigators. |
 | 2026-12-16 | [Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study](https://doi.org/10.1016/s0140-6736(26)01478-9) | Denaxas S et al. |
+| 2026-12-16 | [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial](https://doi.org/10.1016/s0140-6736(26)02249-x) | REMAP-CAP Investigators. |
 | 2026-12-16 | [The value of a nation as a cohort: Atlas for Health](https://doi.org/10.1016/s0140-6736(26)01701-0) | Fox MP et al. |
 | 2026-12-16 | [Oseltamivir for critically ill patients with influenza: a quandary, not a verdict](https://doi.org/10.1016/s0140-6736(26)02448-7) | Ison MG et al. |
 
@@ -78,11 +78,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-16 | [Single-cell genomics and fluorescence microscopy suggest a permanent plastid in a marine centrohelid](https://doi.org/10.1073/pnas.2622971123) | Walraven A et al. |
-| 2026-12-16 | [Deep-tissue mechanosensation emerges from the interaction of external force and internal tissue state](https://doi.org/10.1073/pnas.2627120123) | Nagel M et al. |
-| 2026-12-16 | [Adenosine A1 receptor signaling in iBAT-innervating TH-positive nerves restrains brown adipose thermogenesis](https://doi.org/10.1073/pnas.2621068123) | Zheng Q et al. |
-| 2026-12-16 | [RNA-binding protein HNRNPK-K60la enhances uptake of cysteine in TME via DNA-binding capacity to promote HCC immune escape](https://doi.org/10.1073/pnas.2615807123) | Han H et al. |
-| 2026-12-16 | [Social wound-care dynamics in an army ant society](https://doi.org/10.1073/pnas.2526305123) | Lagos-Oviedo JJ et al. |
-| 2026-12-16 | [Lipid peroxidation mediates functional β-cell mass decline under metabolic stress](https://doi.org/10.1073/pnas.2615761123) | Zhang Y et al. |
-| 2026-12-16 | [The role of ribosome hibernation factors on physiology and bioproduction: Beyond ribosomal dormancy](https://doi.org/10.1073/pnas.2617054123) | Díaz-Ramírez J et al. |
-| 2026-12-16 | [AI makes persuasion easier. Researchers must acknowledge and confront the risks](https://doi.org/10.1073/pnas.2633062123) | Hermann E et al. |
+| 2026-12-17 | [Structural dynamics of the intrinsically disordered linker region of cardiac troponin T](https://doi.org/10.1073/pnas.2627749123) | Cubuk J et al. |
+| 2026-12-17 | [Clonal microcolonies recruit individual planktonic colonizers using extracellular matrix factors to assemble Vibrio cholerae pellicles](https://doi.org/10.1073/pnas.2629868123) | Gill HK et al. |
+| 2026-12-17 | [MYC N-terminal acidic clusters regulate selective interactions with chromatin-modifying complexes and are required for oncogenesis](https://doi.org/10.1073/pnas.2619849123) | Llombart V et al. |
+| 2026-12-17 | [Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus](https://doi.org/10.1073/pnas.2620895123) | Purnell BS et al. |
+| 2026-12-17 | [Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design](https://doi.org/10.1073/pnas.2625112123) | Rousset Y et al. |
+| 2026-12-17 | [Pericentromeric karyotype remodeling reveals fitness trade-offs of chromosome architecture in fission yeast](https://doi.org/10.1073/pnas.2616309123) | Zhou D et al. |
+| 2026-12-17 | [Developing stem cell-derived allogeneic T cells through TCR/CAR dual engineering to overcome immune evasion in solid tumor](https://doi.org/10.1073/pnas.2629072123) | Zhu Y et al. |
+| 2026-12-17 | [Transcranial ultrasound neuromodulation of a human white matter tract](https://doi.org/10.1073/pnas.2601066123) | Curtin D et al. |

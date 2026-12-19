@@ -53,18 +53,6 @@
   "Science": [
    {
     "date": "2026-12-17",
-    "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
-    "link": "https://doi.org/10.1126/science.aee0783",
-    "who": "Han T et al."
-   },
-   {
-    "date": "2026-12-17",
-    "title": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis",
-    "link": "https://doi.org/10.1126/science.aeb4238",
-    "who": "Xiao Y et al."
-   },
-   {
-    "date": "2026-12-17",
     "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
     "link": "https://doi.org/10.1126/science.aec6639",
     "who": "Li Y et al."
@@ -98,6 +86,18 @@
     "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
     "link": "https://doi.org/10.1126/science.adz3871",
     "who": "Li L et al."
+   },
+   {
+    "date": "2026-12-17",
+    "title": "Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators",
+    "link": "https://doi.org/10.1126/science.adw7532",
+    "who": "Xu F et al."
+   },
+   {
+    "date": "2026-12-17",
+    "title": "Eating battery noodles for in-body power",
+    "link": "https://doi.org/10.1126/science.aec8672",
+    "who": "Yan X et al."
    }
   ],
   "Cell": [
@@ -191,15 +191,15 @@
    },
    {
     "date": "2026-12-16",
-    "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
-    "link": "https://doi.org/10.1016/s0140-6736(26)02249-x",
-    "who": "REMAP-CAP Investigators."
-   },
-   {
-    "date": "2026-12-16",
     "title": "Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study",
     "link": "https://doi.org/10.1016/s0140-6736(26)01478-9",
     "who": "Denaxas S et al."
+   },
+   {
+    "date": "2026-12-16",
+    "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
+    "link": "https://doi.org/10.1016/s0140-6736(26)02249-x",
+    "who": "REMAP-CAP Investigators."
    },
    {
     "date": "2026-12-16",
@@ -231,52 +231,52 @@
   "Nature Biotechnology": [],
   "PNAS": [
    {
-    "date": "2026-12-16",
-    "title": "Single-cell genomics and fluorescence microscopy suggest a permanent plastid in a marine centrohelid",
-    "link": "https://doi.org/10.1073/pnas.2622971123",
-    "who": "Walraven A et al."
+    "date": "2026-12-17",
+    "title": "Structural dynamics of the intrinsically disordered linker region of cardiac troponin T",
+    "link": "https://doi.org/10.1073/pnas.2627749123",
+    "who": "Cubuk J et al."
    },
    {
-    "date": "2026-12-16",
-    "title": "Deep-tissue mechanosensation emerges from the interaction of external force and internal tissue state",
-    "link": "https://doi.org/10.1073/pnas.2627120123",
-    "who": "Nagel M et al."
+    "date": "2026-12-17",
+    "title": "Clonal microcolonies recruit individual planktonic colonizers using extracellular matrix factors to assemble Vibrio cholerae pellicles",
+    "link": "https://doi.org/10.1073/pnas.2629868123",
+    "who": "Gill HK et al."
    },
    {
-    "date": "2026-12-16",
-    "title": "Adenosine A1 receptor signaling in iBAT-innervating TH-positive nerves restrains brown adipose thermogenesis",
-    "link": "https://doi.org/10.1073/pnas.2621068123",
-    "who": "Zheng Q et al."
+    "date": "2026-12-17",
+    "title": "MYC N-terminal acidic clusters regulate selective interactions with chromatin-modifying complexes and are required for oncogenesis",
+    "link": "https://doi.org/10.1073/pnas.2619849123",
+    "who": "Llombart V et al."
    },
    {
-    "date": "2026-12-16",
-    "title": "RNA-binding protein HNRNPK-K60la enhances uptake of cysteine in TME via DNA-binding capacity to promote HCC immune escape",
-    "link": "https://doi.org/10.1073/pnas.2615807123",
-    "who": "Han H et al."
+    "date": "2026-12-17",
+    "title": "Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus",
+    "link": "https://doi.org/10.1073/pnas.2620895123",
+    "who": "Purnell BS et al."
    },
    {
-    "date": "2026-12-16",
-    "title": "Social wound-care dynamics in an army ant society",
-    "link": "https://doi.org/10.1073/pnas.2526305123",
-    "who": "Lagos-Oviedo JJ et al."
+    "date": "2026-12-17",
+    "title": "Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design",
+    "link": "https://doi.org/10.1073/pnas.2625112123",
+    "who": "Rousset Y et al."
    },
    {
-    "date": "2026-12-16",
-    "title": "Lipid peroxidation mediates functional β-cell mass decline under metabolic stress",
-    "link": "https://doi.org/10.1073/pnas.2615761123",
-    "who": "Zhang Y et al."
+    "date": "2026-12-17",
+    "title": "Pericentromeric karyotype remodeling reveals fitness trade-offs of chromosome architecture in fission yeast",
+    "link": "https://doi.org/10.1073/pnas.2616309123",
+    "who": "Zhou D et al."
    },
    {
-    "date": "2026-12-16",
-    "title": "The role of ribosome hibernation factors on physiology and bioproduction: Beyond ribosomal dormancy",
-    "link": "https://doi.org/10.1073/pnas.2617054123",
-    "who": "Díaz-Ramírez J et al."
+    "date": "2026-12-17",
+    "title": "Developing stem cell-derived allogeneic T cells through TCR/CAR dual engineering to overcome immune evasion in solid tumor",
+    "link": "https://doi.org/10.1073/pnas.2629072123",
+    "who": "Zhu Y et al."
    },
    {
-    "date": "2026-12-16",
-    "title": "AI makes persuasion easier. Researchers must acknowledge and confront the risks",
-    "link": "https://doi.org/10.1073/pnas.2633062123",
-    "who": "Hermann E et al."
+    "date": "2026-12-17",
+    "title": "Transcranial ultrasound neuromodulation of a human white matter tract",
+    "link": "https://doi.org/10.1073/pnas.2601066123",
+    "who": "Curtin D et al."
    }
   ]
  },
@@ -1311,10 +1311,10 @@
     "who": "Bouilhol, E. et al."
    },
    {
-    "date": "2026-12-17",
-    "title": "A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.772805v1",
-    "who": "Nabti, I. et al."
+    "date": "2026-12-18",
+    "title": "Aneuploid pq split chromosomes are associated with reduced survival in human cancers",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.773391v1",
+    "who": "Schukken, K. M. et al."
    }
   ],
   "synbio-bioeng": [
