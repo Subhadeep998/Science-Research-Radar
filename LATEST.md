@@ -18,8 +18,8 @@
 - **The Lancet** · [Limitations of using large, publicly available databases for studying delirium](https://doi.org/10.1016/s0140-6736(26)02341-x) — _Vasunilashorn SM et al._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) — _Frangoul H et al._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) — _Locatelli F et al._
-- **PNAS** · [Structural dynamics of the intrinsically disordered linker region of cardiac troponin T](https://doi.org/10.1073/pnas.2627749123) — _Cubuk J et al._
-- **PNAS** · [Clonal microcolonies recruit individual planktonic colonizers using extracellular matrix factors to assemble Vibrio cholerae pellicles](https://doi.org/10.1073/pnas.2629868123) — _Gill HK et al._
+- **PNAS** · [The spatial shock of the great wealth transfer: A social science agenda](https://doi.org/10.1073/pnas.2529370123) — _Kemeny T et al._
+- **PNAS** · [Limits of learning node classes with message passing in graph neural networks](https://doi.org/10.1073/pnas.2535282123) — _Rubin J et al._
 
 ## 🤖 AI & Computing
 
@@ -104,64 +104,64 @@
 
 ## 🧬 Genomics & Genetics
 
+- 2026-12-20 · [Long-read genome assembly and annotation of the European larch Larix decidua](https://www.biorxiv.org/content/10.64898/2026.12.15.770732v1)
 - 2026-12-19 · [A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping](https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1)
 - 2026-12-19 · [Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways](https://www.biorxiv.org/content/10.64898/2026.12.14.773791v1)
-- 2026-12-18 · [kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9](https://www.biorxiv.org/content/10.1101/869115v3)
-- 2026-12-18 · [Pandia: rotating and orienting circular genomes for multiple sequence alignment by progressive variation-graph alignment](https://www.biorxiv.org/content/10.64898/2026.12.17.774946v1)
+- 2026-12-19 · [Structural and Functional Characterization of rpoB mutations I491F and V170F in Mycobacterium tuberculosis](https://www.biorxiv.org/content/10.64898/2026.12.18.775050v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
-- 2026-12-18 · [Early State-Dependent Sensory Gating in the Olfactory System](https://www.biorxiv.org/content/10.1101/2025.11.04.686664v3)
-- 2026-12-18 · [Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management](https://www.biorxiv.org/content/10.64898/2026.12.16.774668v1)
-- 2026-12-18 · [Neural tracking of continuous visual and audiovisual speech reflects the predictability of visual and auditory linguistic units](https://www.biorxiv.org/content/10.64898/2026.12.18.775064v1)
-- 2026-12-18 · [Sexually Dimorphic Circuits for Reproductive Control in the Drosophila Nerve Cord](https://www.biorxiv.org/content/10.64898/2026.12.18.775035v1)
+- 2026-12-19 · [Transferable hippocampal map-like knowledge representations between abstract and spatial domains](https://www.biorxiv.org/content/10.64898/2026.12.18.775131v1)
+- 2026-12-19 · [Distinct temporal trajectories of default mode network dynamics over the course of cognitive task performance.](https://www.biorxiv.org/content/10.64898/2026.12.18.775127v1)
+- 2026-12-19 · [Primary somatosensory cortex and cerebellum play comprehensive yet flexible roles in affective touch](https://www.biorxiv.org/content/10.64898/2026.12.17.774782v1)
+- 2026-12-19 · [Proactive neural motor-goal representations in a sequential action selection task](https://www.biorxiv.org/content/10.64898/2026.12.18.775135v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
+- 2026-12-20 · [A regulated torsinA-CLCC1 interaction is critical for NPC biogenesis in neurons](https://www.biorxiv.org/content/10.64898/2026.12.18.775001v1)
 - 2026-12-19 · [How well does a single AlphaFold structure predict HDX-MS? A benchmark of 1,454 public datasets using CaudipteryX](https://www.biorxiv.org/content/10.64898/2026.12.17.774569v1)
 - 2026-12-19 · [Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF](https://www.biorxiv.org/content/10.64898/2026.12.18.775248v1)
 - 2026-12-19 · [Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer](https://www.biorxiv.org/content/10.64898/2026.12.18.775265v1)
-- 2026-12-19 · [Exon architecture and alternative splicing program a cellular address book in the disordered tail of the kinase CDKL5](https://www.biorxiv.org/content/10.64898/2026.12.17.773390v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
 - 2026-12-19 · [RNA-templated gene synthesis converges on membrane depolarization for antiviral defense](https://www.biorxiv.org/content/10.64898/2026.12.18.775384v1)
-- 2026-12-18 · [Mitochondria support resident cardiac macrophage homeostasis and modulate susceptibility to doxorubicin injury](https://www.biorxiv.org/content/10.64898/2026.12.11.773451v1)
-- 2026-12-18 · [CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses](https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1)
-- 2026-12-18 · [A RORγt-dependent granzyme K+ state is the dominant source of IFN-γ in human type 1 immunity](https://www.biorxiv.org/content/10.64898/2026.12.17.774695v1)
+- 2026-12-19 · [The transcription factor network governing Candida albicans CNS infection reveals target organ-distinct functions of canonical virulence regulators.](https://www.biorxiv.org/content/10.64898/2026.12.18.775171v1)
+- 2026-12-19 · [Malaria vaccine candidates Pfs230 and Pfs48/45 have distinct sex-specific functions](https://www.biorxiv.org/content/10.64898/2026.12.18.775132v1)
+- 2026-12-19 · [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://www.biorxiv.org/content/10.64898/2026.12.17.774659v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
+- 2026-12-19 · [Longitudinal cytogenetic and genomic profiling in newly diagnosed myelodysplastic syndrome](https://www.biorxiv.org/content/10.64898/2026.12.18.775126v1)
+- 2026-12-19 · [Chromosomal instability and genomic evolution in gastrointestinal stromal tumors](https://www.biorxiv.org/content/10.64898/2026.12.17.774758v1)
+- 2026-12-19 · [Growth-limited leader-follower evolutionary games reveal regime-dependent treatment trade-offs](https://www.biorxiv.org/content/10.64898/2026.12.18.775189v1)
 - 2026-12-18 · [PRAME-Targeting TCR mimic CAR T cells Demonstrate Anti-Leukemia Efficacy in Preclinical Patient-Derived Models of Acute Myeloid Leukemia](https://www.biorxiv.org/content/10.64898/2026.12.17.774909v1)
-- 2026-12-18 · [Ramp-up dynamic BH3 profiling expands rapid functional drug testing to solid tumor core biopsies](https://www.biorxiv.org/content/10.64898/2026.12.17.774277v1)
-- 2026-12-18 · [Biological convergence of prognostic gene-expression signatures in intrahepatic cholangiocarcinoma](https://www.biorxiv.org/content/10.64898/2026.12.09.771787v2)
-- 2026-12-18 · [Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing](https://www.biorxiv.org/content/10.64898/2026.12.07.772109v2)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
-- 2026-12-18 · [Programmable Color and Optical Function in Engineered Living Materials](https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1)
-- 2026-12-18 · [Flexible thin-film Implant with Depth Selectivity for Intraspinal Microstimulation](https://www.biorxiv.org/content/10.64898/2026.02.23.707511v2)
-- 2026-12-18 · [Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments](https://www.biorxiv.org/content/10.64898/2026.12.17.774773v1)
-- 2026-12-18 · [Machine Learning-Assisted Lateral Flow Immunoassays for Semi-Quantitative Assessment of Indoor Allergens in Residential Dust](https://www.biorxiv.org/content/10.64898/2026.12.16.774579v1)
+- 2026-12-19 · [Water based hypotonic lysis as a detergent-free alternative to freeze thaw lysis for recombinant adeno-associated virus recovery](https://www.biorxiv.org/content/10.64898/2026.12.18.775361v1)
+- 2026-12-19 · [De novo designed protein binders for programmable control of biomolecular condensates](https://www.biorxiv.org/content/10.64898/2026.12.18.775121v1)
+- 2026-12-19 · [CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration](https://www.biorxiv.org/content/10.64898/2026.12.18.774786v1)
+- 2026-12-19 · [A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.](https://www.biorxiv.org/content/10.64898/2026.12.18.775146v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
-- 2026-12-18 · [Time-series foundation models for monthly lake water-quality forecasting](https://www.biorxiv.org/content/10.64898/2026.09.13.751332v2)
-- 2026-12-18 · [Comparative Phylogenomics of Human-Associated Glutamate Metabolic Enzymes, Transporters, and Receptors Across 89 Eukaryotic Proteomes](https://www.biorxiv.org/content/10.64898/2026.09.05.749567v3)
-- 2026-12-18 · [Leveraging the Angiosperms353 Probe Set for Biomonitoring: a Case Study in Apera spica-venti](https://www.biorxiv.org/content/10.64898/2026.12.17.774907v1)
-- 2026-12-18 · [Extensive lipid remodelling in the veins of a wounded plant](https://www.biorxiv.org/content/10.64898/2026.12.17.774777v1)
+- 2026-12-19 · [Orthopoxvirus in a Bronze Age human](https://www.biorxiv.org/content/10.64898/2026.12.17.774904v1)
+- 2026-12-19 · [On Process and Form - Dynamic Metamorphosis of the Plant Leaf: Towards a Constructive Process Morphology](https://www.biorxiv.org/content/10.64898/2026.12.11.773463v1)
+- 2026-12-19 · [Corals as Microbial Habitats: Deviation from Neutral Ecological Theory Reveals Distinct Taxonomic & Functional Assemblages within the Coral Holobiont](https://www.biorxiv.org/content/10.64898/2026.12.13.770247v1)
+- 2026-12-19 · [Settlement expansion around Pteropus medius roosts in Bangladesh tracks the regional baseline: a matched-control analysis of land-cover change and Nipah virus spillover risk](https://www.biorxiv.org/content/10.64898/2026.12.15.774401v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 

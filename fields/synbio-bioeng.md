@@ -7,6 +7,10 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-19 | [Water based hypotonic lysis as a detergent-free alternative to freeze thaw lysis for recombinant adeno-associated virus recovery](https://www.biorxiv.org/content/10.64898/2026.12.18.775361v1) | Smithwick, R. et al. |
+| 2026-12-19 | [De novo designed protein binders for programmable control of biomolecular condensates](https://www.biorxiv.org/content/10.64898/2026.12.18.775121v1) | Vu, D.-D. et al. |
+| 2026-12-19 | [CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration](https://www.biorxiv.org/content/10.64898/2026.12.18.774786v1) | Malki, H. et al. |
+| 2026-12-19 | [A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.](https://www.biorxiv.org/content/10.64898/2026.12.18.775146v1) | Alvarez-Gonzalez, G. et al. |
 | 2026-12-18 | [Programmable Color and Optical Function in Engineered Living Materials](https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1) | Blanch Asensio, M. et al. |
 | 2026-12-18 | [Flexible thin-film Implant with Depth Selectivity for Intraspinal Microstimulation](https://www.biorxiv.org/content/10.64898/2026.02.23.707511v2) | Mirkiani, S. et al. |
 | 2026-12-18 | [Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments](https://www.biorxiv.org/content/10.64898/2026.12.17.774773v1) | Malisetty, A. S. et al. |
@@ -15,7 +19,3 @@
 | 2026-12-18 | [miRNA-Mediated Expression Control Calibrates Developmental Regulator Based Regeneration](https://www.biorxiv.org/content/10.64898/2026.12.17.774963v1) | Nasti, R. et al. |
 | 2026-12-18 | [High-resolution Carbon Uptake Profiling Reveals Growth-decoupled Sucrose Production in the Cyanobacterium Synechococcus elongatus UTEX 2973](https://www.biorxiv.org/content/10.64898/2026.12.17.774910v1) | Jones, C. M. et al. |
 | 2026-12-18 | [De novo design and potentiation of anti-CRISPRs across the hypercompact Cas12f family](https://www.biorxiv.org/content/10.64898/2026.12.17.774871v1) | Kim, D.-W. et al. |
-| 2026-12-18 | [Comparison of conditionally important genes for aerobic and anaerobic growth of Shewanella oneidensis MR-1](https://www.biorxiv.org/content/10.64898/2026.12.11.773199v1) | Felgate, H. et al. |
-| 2026-12-18 | [A split-luciferase platform for rapid in vivo screening of blood-brain barrier penetrating proteins](https://www.biorxiv.org/content/10.64898/2026.12.18.775075v1) | He, Y. et al. |
-| 2026-12-18 | [A transient physics-informed neural network surrogate for patient-specific hepatic arterial hemodynamics and yttrium-90 radioembolization dosimetry](https://www.biorxiv.org/content/10.64898/2026.12.17.775041v1) | Taatizadeh, E. et al. |
-| 2026-12-18 | [PEGylated Extracellular Vesicle Liposome Hybrids for siRNA Delivery and Enhanced Cellular Uptake in Schwann Cells](https://www.biorxiv.org/content/10.64898/2026.12.18.775100v1) | Ferjaoui, Z. et al. |

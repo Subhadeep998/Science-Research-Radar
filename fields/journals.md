@@ -36,8 +36,8 @@
 |:--|:--|:--|
 | 2026-12-18 | [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) | Tjahjono N et al. |
 | 2026-12-18 | [First-in-class positron emission tomography tracer for in vivo imaging of senescence](https://doi.org/10.1016/j.cell.2026.11.032) | Cotton J et al. |
-| 2026-12-16 | [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) | Jiang B et al. |
 | 2026-12-16 | [Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking](https://doi.org/10.1016/j.cell.2026.11.030) | Dar S et al. |
+| 2026-12-16 | [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) | Jiang B et al. |
 | 2026-12-14 | [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) | Yesian AR et al. |
 
 ## The New England Journal of Medicine
@@ -76,11 +76,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [Structural dynamics of the intrinsically disordered linker region of cardiac troponin T](https://doi.org/10.1073/pnas.2627749123) | Cubuk J et al. |
-| 2026-12-17 | [Clonal microcolonies recruit individual planktonic colonizers using extracellular matrix factors to assemble Vibrio cholerae pellicles](https://doi.org/10.1073/pnas.2629868123) | Gill HK et al. |
-| 2026-12-17 | [Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design](https://doi.org/10.1073/pnas.2625112123) | Rousset Y et al. |
-| 2026-12-17 | [Pericentromeric karyotype remodeling reveals fitness trade-offs of chromosome architecture in fission yeast](https://doi.org/10.1073/pnas.2616309123) | Zhou D et al. |
-| 2026-12-17 | [MYC N-terminal acidic clusters regulate selective interactions with chromatin-modifying complexes and are required for oncogenesis](https://doi.org/10.1073/pnas.2619849123) | Llombart V et al. |
-| 2026-12-17 | [Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus](https://doi.org/10.1073/pnas.2620895123) | Purnell BS et al. |
-| 2026-12-17 | [Developing stem cell-derived allogeneic T cells through TCR/CAR dual engineering to overcome immune evasion in solid tumor](https://doi.org/10.1073/pnas.2629072123) | Zhu Y et al. |
-| 2026-12-17 | [Transcranial ultrasound neuromodulation of a human white matter tract](https://doi.org/10.1073/pnas.2601066123) | Curtin D et al. |
+| 2026-12-18 | [The spatial shock of the great wealth transfer: A social science agenda](https://doi.org/10.1073/pnas.2529370123) | Kemeny T et al. |
+| 2026-12-18 | [Limits of learning node classes with message passing in graph neural networks](https://doi.org/10.1073/pnas.2535282123) | Rubin J et al. |
+| 2026-12-18 | [SpaceExpress enables differential spatial transcriptomics with natural coordinate systems](https://doi.org/10.1073/pnas.2632265123) | Kim Y et al. |
+| 2026-12-18 | [A green leaf volatile reduces caterpillar olfactory-driven dopamine signaling to inhibit escape from parasitoids](https://doi.org/10.1073/pnas.2615680124) | Zhang X et al. |
+| 2026-12-18 | [Identification and mechanistic analysis of 2'-fluoro-arabinosyl-pyrimidine nucleosides as effective inhibitors of MPXV](https://doi.org/10.1073/pnas.2625521123) | Li Y et al. |
+| 2026-12-18 | [Bcl11a preserves DN2 thymocyte competitive fitness to prevent thymus autonomy and T-ALL](https://doi.org/10.1073/pnas.2627320123) | Li K et al. |
+| 2026-12-18 | [Rooting the deep divergence of land plants](https://doi.org/10.1073/pnas.2536104124) | Chen H et al. |
+| 2026-12-18 | [Rock diversity drives river network reorganization with implications for biotic diversification in continent interiors](https://doi.org/10.1073/pnas.2610617123) | Val P et al. |

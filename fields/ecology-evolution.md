@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-18 | [Time-series foundation models for monthly lake water-quality forecasting](https://www.biorxiv.org/content/10.64898/2026.09.13.751332v2) | Matsushita, A. et al. |
-| 2026-12-18 | [Comparative Phylogenomics of Human-Associated Glutamate Metabolic Enzymes, Transporters, and Receptors Across 89 Eukaryotic Proteomes](https://www.biorxiv.org/content/10.64898/2026.09.05.749567v3) | THAKUR, A. et al. |
-| 2026-12-18 | [Leveraging the Angiosperms353 Probe Set for Biomonitoring: a Case Study in Apera spica-venti](https://www.biorxiv.org/content/10.64898/2026.12.17.774907v1) | Kaktina, E. et al. |
-| 2026-12-18 | [Extensive lipid remodelling in the veins of a wounded plant](https://www.biorxiv.org/content/10.64898/2026.12.17.774777v1) | Morin, H. et al. |
-| 2026-12-18 | [Circadian rhythms can predict wheat yield potential at high temperature](https://www.biorxiv.org/content/10.64898/2026.12.17.775003v1) | Buckley, C. R. et al. |
-| 2026-12-18 | [Silencing NtSKP1 increases stomatal aperture, stomatal conductance, and net photosynthetic rate in tobacco](https://www.biorxiv.org/content/10.64898/2026.12.17.775025v1) | Hu, D. et al. |
-| 2026-12-18 | [Unravelling the association between non-essential elements and redox homeostasis in wild roe deer](https://www.biorxiv.org/content/10.64898/2026.11.17.767290v2) | Herrada, A. et al. |
-| 2026-12-18 | [Phage-enabled steering of bacterial pathogens to reduced virulence](https://www.biorxiv.org/content/10.64898/2026.12.17.774906v1) | Pourtois, J. D. et al. |
-| 2026-12-18 | [Mitochondrial DNA integrity and gene expression across the brooding period and among subclades of the Heliopora species complex](https://www.biorxiv.org/content/10.64898/2026.12.17.774736v1) | Shimpi, G. G. et al. |
-| 2026-12-18 | [Increased aphid fecundity compensates for a microbially-mediated ecological trap](https://www.biorxiv.org/content/10.64898/2026.12.17.774936v1) | Rojer, Z. et al. |
-| 2026-12-18 | [Unseen shagreen: Quantifying an emerging online trade in endangered stingray leather](https://www.biorxiv.org/content/10.64898/2026.12.17.775031v1) | Turk, I. M. et al. |
-| 2026-12-18 | [A fine-scale test of the climatic variability hypothesis in blue tits (Cyanistes caeruleus) and great tits (Parus major)](https://www.biorxiv.org/content/10.64898/2026.12.17.774832v1) | Pacioni, C. et al. |
+| 2026-12-19 | [Orthopoxvirus in a Bronze Age human](https://www.biorxiv.org/content/10.64898/2026.12.17.774904v1) | Emanuel, J. et al. |
+| 2026-12-19 | [On Process and Form - Dynamic Metamorphosis of the Plant Leaf: Towards a Constructive Process Morphology](https://www.biorxiv.org/content/10.64898/2026.12.11.773463v1) | Hueck, C. J. et al. |
+| 2026-12-19 | [Corals as Microbial Habitats: Deviation from Neutral Ecological Theory Reveals Distinct Taxonomic & Functional Assemblages within the Coral Holobiont](https://www.biorxiv.org/content/10.64898/2026.12.13.770247v1) | Howe, C. N. et al. |
+| 2026-12-19 | [Settlement expansion around Pteropus medius roosts in Bangladesh tracks the regional baseline: a matched-control analysis of land-cover change and Nipah virus spillover risk](https://www.biorxiv.org/content/10.64898/2026.12.15.774401v1) | Uelmen, J. A. et al. |
+| 2026-12-19 | [Gastropod cell atlas reveals serpin-expressing haemocytes as an ancient signature of protostome innate immunity](https://www.biorxiv.org/content/10.64898/2026.12.18.775196v1) | Munoz Schuler, C. et al. |
+| 2026-12-19 | [Tracing the exon-shuffling signature of LRR-ROCO receptors across brown algae.](https://www.biorxiv.org/content/10.64898/2026.12.18.775349v1) | Pons Ramon, J. L. et al. |
+| 2026-12-19 | [Eco-evolutionary trajectories of marine bacteria under seasonal environmental fluctuations](https://www.biorxiv.org/content/10.64898/2026.12.17.774120v1) | Dore, H. et al. |
+| 2026-12-19 | [Fine-scale local adaptation in a damselfly](https://www.biorxiv.org/content/10.64898/2026.12.17.774167v1) | Bensch, H. M. et al. |
+| 2026-12-19 | [Parasite evolution across the global beekeeping mosaic](https://www.biorxiv.org/content/10.64898/2026.12.15.774286v1) | Techer, M. A. et al. |
+| 2026-12-19 | [The pull of the prior: When demographic assumptions bias Bayesian phylogenetic dating](https://www.biorxiv.org/content/10.64898/2026.12.15.774226v1) | Becker, M. V. et al. |
+| 2026-12-19 | [Alignment-free, multimodal phylogenetic reconstruction with hyperdimensional computing](https://www.biorxiv.org/content/10.64898/2026.12.18.775214v1) | Vigil-Vasquez, C. et al. |
+| 2026-12-19 | [A Pan-Prokaryotic and Viral +1 Overprinted Gene Family Inside Full-Length C5-Cytosine DNA Methyltransferases Explains the Origin of Split-Subunit Methyltransferases](https://www.biorxiv.org/content/10.64898/2026.12.16.774487v1) | Koppikar et al. |

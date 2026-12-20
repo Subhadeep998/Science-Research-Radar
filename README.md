@@ -34,7 +34,7 @@
 | **The New England Journal of Medicine** | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | 2026-12-15 |
 | **The Lancet** | [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) | 2026-12-18 |
 | **Nature Medicine** | [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) | 2026-12-15 |
-| **PNAS** | [Structural dynamics of the intrinsically disordered linker region of cardiac troponin T](https://doi.org/10.1073/pnas.2627749123) | 2026-12-17 |
+| **PNAS** | [The spatial shock of the great wealth transfer: A social science agenda](https://doi.org/10.1073/pnas.2529370123) | 2026-12-18 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 
