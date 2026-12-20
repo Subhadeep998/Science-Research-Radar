@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 19 December 2026
+# 🛰️ Research digest — 20 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -10,14 +10,14 @@
 - **Nature** · [Computational design of a zero-radius proximity labelling enzyme](https://doi.org/10.1038/s41586-026-11398-3) — _Dai SA et al._
 - **Science** · [Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites](https://doi.org/10.1126/science.aec6639) — _Li Y et al._
 - **Science** · [Protecting patient privacy in clinical foundation models](https://doi.org/10.1126/science.aeh8575) — _Tonekaboni S et al._
-- **Cell** · [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) — _Jiang B et al._
-- **Cell** · [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) — _Yesian AR et al._
+- **Cell** · [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) — _Tjahjono N et al._
+- **Cell** · [First-in-class positron emission tomography tracer for in vivo imaging of senescence](https://doi.org/10.1016/j.cell.2026.11.032) — _Cotton J et al._
 - **The New England Journal of Medicine** · [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) — _Yeung AK et al._
 - **The New England Journal of Medicine** · [Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy](https://doi.org/10.1056/nejmoa2613294) — _Landgren O et al._
+- **The Lancet** · [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) — _Radtke AV et al._
 - **The Lancet** · [Limitations of using large, publicly available databases for studying delirium](https://doi.org/10.1016/s0140-6736(26)02341-x) — _Vasunilashorn SM et al._
-- **The Lancet** · [Palestinian Israeli medics increasingly report discrimination](https://doi.org/10.1016/s0140-6736(26)02594-8) — _Devi S._
-- **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) — _Locatelli F et al._
 - **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) — _Frangoul H et al._
+- **Nature Medicine** · [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) — _Locatelli F et al._
 - **PNAS** · [Structural dynamics of the intrinsically disordered linker region of cardiac troponin T](https://doi.org/10.1073/pnas.2627749123) — _Cubuk J et al._
 - **PNAS** · [Clonal microcolonies recruit individual planktonic colonizers using extracellular matrix factors to assemble Vibrio cholerae pellicles](https://doi.org/10.1073/pnas.2629868123) — _Gill HK et al._
 
@@ -104,10 +104,10 @@
 
 ## 🧬 Genomics & Genetics
 
+- 2026-12-19 · [A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping](https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1)
+- 2026-12-19 · [Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways](https://www.biorxiv.org/content/10.64898/2026.12.14.773791v1)
 - 2026-12-18 · [kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9](https://www.biorxiv.org/content/10.1101/869115v3)
 - 2026-12-18 · [Pandia: rotating and orienting circular genomes for multiple sequence alignment by progressive variation-graph alignment](https://www.biorxiv.org/content/10.64898/2026.12.17.774946v1)
-- 2026-12-18 · [Beyond per-plate QC: tracking assay stability and cell line health across longitudinal screening campaigns with CORAL](https://www.biorxiv.org/content/10.64898/2026.12.17.774969v1)
-- 2026-12-18 · [Bootstrapping methods for GRN inference](https://www.biorxiv.org/content/10.64898/2026.12.17.774853v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
@@ -122,19 +122,19 @@
 
 ## 🔬 Cell & Molecular Biology
 
-- 2026-12-18 · [Nanoscale visualization of ribonucleoprotein condensates with RNA ultrastructure expansion microscopy](https://www.biorxiv.org/content/10.64898/2026.06.02.729447v2)
-- 2026-12-18 · [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://www.biorxiv.org/content/10.64898/2026.12.16.774716v2)
-- 2026-12-18 · [Scaling agentic discovery reveals anomalous biological phenomena](https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1)
-- 2026-12-18 · [Characterization of a glycoside hydrolase that cleaves the rareGalNAcβ1->2(4,6-O-pyruvyl)Gal motif within a bacterial exopolysaccharide](https://www.biorxiv.org/content/10.64898/2026.12.11.773234v1)
+- 2026-12-19 · [How well does a single AlphaFold structure predict HDX-MS? A benchmark of 1,454 public datasets using CaudipteryX](https://www.biorxiv.org/content/10.64898/2026.12.17.774569v1)
+- 2026-12-19 · [Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF](https://www.biorxiv.org/content/10.64898/2026.12.18.775248v1)
+- 2026-12-19 · [Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer](https://www.biorxiv.org/content/10.64898/2026.12.18.775265v1)
+- 2026-12-19 · [Exon architecture and alternative splicing program a cellular address book in the disordered tail of the kinase CDKL5](https://www.biorxiv.org/content/10.64898/2026.12.17.773390v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
+- 2026-12-19 · [RNA-templated gene synthesis converges on membrane depolarization for antiviral defense](https://www.biorxiv.org/content/10.64898/2026.12.18.775384v1)
 - 2026-12-18 · [Mitochondria support resident cardiac macrophage homeostasis and modulate susceptibility to doxorubicin injury](https://www.biorxiv.org/content/10.64898/2026.12.11.773451v1)
 - 2026-12-18 · [CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses](https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1)
 - 2026-12-18 · [A RORγt-dependent granzyme K+ state is the dominant source of IFN-γ in human type 1 immunity](https://www.biorxiv.org/content/10.64898/2026.12.17.774695v1)
-- 2026-12-18 · [Interplay between the immune response and the adaptation of metabolic pathways upon infection](https://www.biorxiv.org/content/10.64898/2026.01.02.697260v2)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
@@ -167,10 +167,10 @@
 
 ## 🩺 Medicine & Public Health
 
-- 2026-12-18 · [Development and Pilot Implementation of a Classification for Hemodialysis Cannulation Infiltrations: A Single-Center Quality Improvement Study](https://www.medrxiv.org/content/10.64898/2026.11.26.26368860v2)
-- 2026-12-18 · [Cognitive Effects of a Web-Based Conversational Intervention across Plasma Neurofilament Light Chain Levels in Older Adults: A Randomized Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.12.12.26370327v2)
-- 2026-12-18 · [Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum](https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v3)
-- 2026-12-18 · [The impact of Nutri-Score labels on the nutritional quality of out-of-home food selection in a delivery platform setting: An online Randomised Controlled Trial.](https://www.medrxiv.org/content/10.64898/2026.10.23.26366099v2)
+- 2026-12-19 · [Multi-model LLM assessment of Quality Control Circle methodological quality: a designed-anchor reliability study](https://www.medrxiv.org/content/10.64898/2026.08.12.26360276v3)
+- 2026-12-19 · [A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India](https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v2)
+- 2026-12-19 · [Methylphenidate Effects on Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Resting-State fMRI-EEG Study](https://www.medrxiv.org/content/10.64898/2026.12.11.26370265v2)
+- 2026-12-19 · [Recording of patient-reported outcome measures for anxiety disorders and depression in English primary care: An analysis of public data using OpenCodeCounts](https://www.medrxiv.org/content/10.64898/2026.11.26.26368944v3)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

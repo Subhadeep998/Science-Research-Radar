@@ -1,12 +1,14 @@
 # 🧬 Genomics & Genetics
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-19
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-20
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-19 | [A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping](https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1) | Poulsen, B. et al. |
+| 2026-12-19 | [Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways](https://www.biorxiv.org/content/10.64898/2026.12.14.773791v1) | Lio et al. |
 | 2026-12-18 | [kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9](https://www.biorxiv.org/content/10.1101/869115v3) | Hera, M. R. et al. |
 | 2026-12-18 | [Pandia: rotating and orienting circular genomes for multiple sequence alignment by progressive variation-graph alignment](https://www.biorxiv.org/content/10.64898/2026.12.17.774946v1) | Balicki, A. et al. |
 | 2026-12-18 | [Beyond per-plate QC: tracking assay stability and cell line health across longitudinal screening campaigns with CORAL](https://www.biorxiv.org/content/10.64898/2026.12.17.774969v1) | Ubale, M. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-18 | [From Structural Information to Conformational Ensembles: Modeling Protocols with CABS-flex](https://www.biorxiv.org/content/10.64898/2026.12.17.774829v1) | Kmiecik, S. et al. |
 | 2026-12-18 | [scVarSim enables nucleotide-resolution simulation of single-cell transcriptomes](https://www.biorxiv.org/content/10.64898/2026.12.15.774305v1) | Wang, W. et al. |
 | 2026-12-18 | [ab1tools: a command-line toolkit and web app bridging sequencing data and Sanger chromatogram (AB1) files](https://www.biorxiv.org/content/10.64898/2026.12.17.773724v1) | Li, Q. et al. |
-| 2026-12-18 | [Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?](https://www.biorxiv.org/content/10.64898/2026.12.11.773232v1) | Vert et al. |
-| 2026-12-18 | [EAlign: Evolution-Informed Protein Structure Alignment via Local-to-Global Transformation Search](https://www.biorxiv.org/content/10.64898/2026.12.17.774830v1) | Wang, Z. et al. |

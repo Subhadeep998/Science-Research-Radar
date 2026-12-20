@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-19
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-20
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -34,7 +34,10 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-18 | [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) | Tjahjono N et al. |
+| 2026-12-18 | [First-in-class positron emission tomography tracer for in vivo imaging of senescence](https://doi.org/10.1016/j.cell.2026.11.032) | Cotton J et al. |
 | 2026-12-16 | [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) | Jiang B et al. |
+| 2026-12-16 | [Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking](https://doi.org/10.1016/j.cell.2026.11.030) | Dar S et al. |
 | 2026-12-14 | [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) | Yesian AR et al. |
 
 ## The New England Journal of Medicine
@@ -44,31 +47,26 @@
 | 2026-12-15 | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | Yeung AK et al. |
 | 2026-12-15 | [Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy](https://doi.org/10.1056/nejmoa2613294) | Landgren O et al. |
 | 2026-12-13 | [Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia](https://doi.org/10.1056/nejmoa2612594) | Wouters BJ et al. |
-| 2026-12-12 | [Accelerating Early-Phase Clinical Trials - Lessons from Australia for U.S. Regulatory Reform](https://doi.org/10.1056/nejmp2608888) | Cliff ERS et al. |
-| 2026-12-12 | [Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma](https://doi.org/10.1056/nejmoa2610754) | Smith SD et al. |
-| 2026-12-12 | [MASLD at a Crossroads - Rethinking the Boundaries of Specialty Care](https://doi.org/10.1056/nejmp2612437) | Baffy G et al. |
-| 2026-12-12 | [Medicaid Work Requirements - A Catch-22 for Patients with Cancer](https://doi.org/10.1056/nejmp2613982) | Santos PMG et al. |
-| 2026-12-12 | [Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma](https://doi.org/10.1056/nejmoa2610130) | Freeman CL et al. |
 
 ## The Lancet
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-18 | [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) | Radtke AV et al. |
 | 2026-12-17 | [Limitations of using large, publicly available databases for studying delirium](https://doi.org/10.1016/s0140-6736(26)02341-x) | Vasunilashorn SM et al. |
 | 2026-12-17 | [Palestinian Israeli medics increasingly report discrimination](https://doi.org/10.1016/s0140-6736(26)02594-8) | Devi S. |
-| 2026-12-16 | [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02283-x) | Hemmingsen MN et al. |
 | 2026-12-16 | [Local antibiotics to prevent breast implant loss](https://doi.org/10.1016/s0140-6736(26)02576-6) | Fitzal F et al. |
+| 2026-12-16 | [Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial](https://doi.org/10.1016/s0140-6736(26)02283-x) | Hemmingsen MN et al. |
 | 2026-12-16 | [Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study](https://doi.org/10.1016/s0140-6736(26)01478-9) | Denaxas S et al. |
 | 2026-12-16 | [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial](https://doi.org/10.1016/s0140-6736(26)02249-x) | REMAP-CAP Investigators. |
 | 2026-12-16 | [The value of a nation as a cohort: Atlas for Health](https://doi.org/10.1016/s0140-6736(26)01701-0) | Fox MP et al. |
-| 2026-12-16 | [Oseltamivir for critically ill patients with influenza: a quandary, not a verdict](https://doi.org/10.1016/s0140-6736(26)02448-7) | Ison MG et al. |
 
 ## Nature Medicine
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-15 | [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) | Locatelli F et al. |
 | 2026-12-15 | [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) | Frangoul H et al. |
+| 2026-12-15 | [Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial](https://doi.org/10.1038/s41591-026-04801-z) | Locatelli F et al. |
 
 ## Nature Biotechnology
 
@@ -80,9 +78,9 @@ _The feed fills on the next daily run._
 |:--|:--|:--|
 | 2026-12-17 | [Structural dynamics of the intrinsically disordered linker region of cardiac troponin T](https://doi.org/10.1073/pnas.2627749123) | Cubuk J et al. |
 | 2026-12-17 | [Clonal microcolonies recruit individual planktonic colonizers using extracellular matrix factors to assemble Vibrio cholerae pellicles](https://doi.org/10.1073/pnas.2629868123) | Gill HK et al. |
-| 2026-12-17 | [MYC N-terminal acidic clusters regulate selective interactions with chromatin-modifying complexes and are required for oncogenesis](https://doi.org/10.1073/pnas.2619849123) | Llombart V et al. |
-| 2026-12-17 | [Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus](https://doi.org/10.1073/pnas.2620895123) | Purnell BS et al. |
 | 2026-12-17 | [Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design](https://doi.org/10.1073/pnas.2625112123) | Rousset Y et al. |
 | 2026-12-17 | [Pericentromeric karyotype remodeling reveals fitness trade-offs of chromosome architecture in fission yeast](https://doi.org/10.1073/pnas.2616309123) | Zhou D et al. |
+| 2026-12-17 | [MYC N-terminal acidic clusters regulate selective interactions with chromatin-modifying complexes and are required for oncogenesis](https://doi.org/10.1073/pnas.2619849123) | Llombart V et al. |
+| 2026-12-17 | [Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus](https://doi.org/10.1073/pnas.2620895123) | Purnell BS et al. |
 | 2026-12-17 | [Developing stem cell-derived allogeneic T cells through TCR/CAR dual engineering to overcome immune evasion in solid tumor](https://doi.org/10.1073/pnas.2629072123) | Zhu Y et al. |
 | 2026-12-17 | [Transcranial ultrasound neuromodulation of a human white matter tract](https://doi.org/10.1073/pnas.2601066123) | Curtin D et al. |

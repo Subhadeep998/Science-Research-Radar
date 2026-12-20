@@ -102,10 +102,28 @@
   ],
   "Cell": [
    {
+    "date": "2026-12-18",
+    "title": "Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation",
+    "link": "https://doi.org/10.1016/j.cell.2026.11.033",
+    "who": "Tjahjono N et al."
+   },
+   {
+    "date": "2026-12-18",
+    "title": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+    "link": "https://doi.org/10.1016/j.cell.2026.11.032",
+    "who": "Cotton J et al."
+   },
+   {
     "date": "2026-12-16",
     "title": "Complete biosynthesis of paclitaxel guided by its biosynthetic network",
     "link": "https://doi.org/10.1016/j.cell.2026.11.031",
     "who": "Jiang B et al."
+   },
+   {
+    "date": "2026-12-16",
+    "title": "Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking",
+    "link": "https://doi.org/10.1016/j.cell.2026.11.030",
+    "who": "Dar S et al."
    },
    {
     "date": "2026-12-14",
@@ -132,39 +150,15 @@
     "title": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia",
     "link": "https://doi.org/10.1056/nejmoa2612594",
     "who": "Wouters BJ et al."
-   },
-   {
-    "date": "2026-12-12",
-    "title": "Accelerating Early-Phase Clinical Trials - Lessons from Australia for U.S. Regulatory Reform",
-    "link": "https://doi.org/10.1056/nejmp2608888",
-    "who": "Cliff ERS et al."
-   },
-   {
-    "date": "2026-12-12",
-    "title": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
-    "link": "https://doi.org/10.1056/nejmoa2610754",
-    "who": "Smith SD et al."
-   },
-   {
-    "date": "2026-12-12",
-    "title": "MASLD at a Crossroads - Rethinking the Boundaries of Specialty Care",
-    "link": "https://doi.org/10.1056/nejmp2612437",
-    "who": "Baffy G et al."
-   },
-   {
-    "date": "2026-12-12",
-    "title": "Medicaid Work Requirements - A Catch-22 for Patients with Cancer",
-    "link": "https://doi.org/10.1056/nejmp2613982",
-    "who": "Santos PMG et al."
-   },
-   {
-    "date": "2026-12-12",
-    "title": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
-    "link": "https://doi.org/10.1056/nejmoa2610130",
-    "who": "Freeman CL et al."
    }
   ],
   "The Lancet": [
+   {
+    "date": "2026-12-18",
+    "title": "Rapidly progressive dementia and intractable insomnia in a 31-year-old woman",
+    "link": "https://doi.org/10.1016/s0140-6736(26)01648-x",
+    "who": "Radtke AV et al."
+   },
    {
     "date": "2026-12-17",
     "title": "Limitations of using large, publicly available databases for studying delirium",
@@ -179,15 +173,15 @@
    },
    {
     "date": "2026-12-16",
-    "title": "Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial",
-    "link": "https://doi.org/10.1016/s0140-6736(26)02283-x",
-    "who": "Hemmingsen MN et al."
-   },
-   {
-    "date": "2026-12-16",
     "title": "Local antibiotics to prevent breast implant loss",
     "link": "https://doi.org/10.1016/s0140-6736(26)02576-6",
     "who": "Fitzal F et al."
+   },
+   {
+    "date": "2026-12-16",
+    "title": "Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial",
+    "link": "https://doi.org/10.1016/s0140-6736(26)02283-x",
+    "who": "Hemmingsen MN et al."
    },
    {
     "date": "2026-12-16",
@@ -206,26 +200,20 @@
     "title": "The value of a nation as a cohort: Atlas for Health",
     "link": "https://doi.org/10.1016/s0140-6736(26)01701-0",
     "who": "Fox MP et al."
-   },
-   {
-    "date": "2026-12-16",
-    "title": "Oseltamivir for critically ill patients with influenza: a quandary, not a verdict",
-    "link": "https://doi.org/10.1016/s0140-6736(26)02448-7",
-    "who": "Ison MG et al."
    }
   ],
   "Nature Medicine": [
    {
     "date": "2026-12-15",
-    "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
-    "link": "https://doi.org/10.1038/s41591-026-04801-z",
-    "who": "Locatelli F et al."
-   },
-   {
-    "date": "2026-12-15",
     "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
     "link": "https://doi.org/10.1038/s41591-026-04802-y",
     "who": "Frangoul H et al."
+   },
+   {
+    "date": "2026-12-15",
+    "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+    "link": "https://doi.org/10.1038/s41591-026-04801-z",
+    "who": "Locatelli F et al."
    }
   ],
   "Nature Biotechnology": [],
@@ -244,18 +232,6 @@
    },
    {
     "date": "2026-12-17",
-    "title": "MYC N-terminal acidic clusters regulate selective interactions with chromatin-modifying complexes and are required for oncogenesis",
-    "link": "https://doi.org/10.1073/pnas.2619849123",
-    "who": "Llombart V et al."
-   },
-   {
-    "date": "2026-12-17",
-    "title": "Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus",
-    "link": "https://doi.org/10.1073/pnas.2620895123",
-    "who": "Purnell BS et al."
-   },
-   {
-    "date": "2026-12-17",
     "title": "Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design",
     "link": "https://doi.org/10.1073/pnas.2625112123",
     "who": "Rousset Y et al."
@@ -265,6 +241,18 @@
     "title": "Pericentromeric karyotype remodeling reveals fitness trade-offs of chromosome architecture in fission yeast",
     "link": "https://doi.org/10.1073/pnas.2616309123",
     "who": "Zhou D et al."
+   },
+   {
+    "date": "2026-12-17",
+    "title": "MYC N-terminal acidic clusters regulate selective interactions with chromatin-modifying complexes and are required for oncogenesis",
+    "link": "https://doi.org/10.1073/pnas.2619849123",
+    "who": "Llombart V et al."
+   },
+   {
+    "date": "2026-12-17",
+    "title": "Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus",
+    "link": "https://doi.org/10.1073/pnas.2620895123",
+    "who": "Purnell BS et al."
    },
    {
     "date": "2026-12-17",
@@ -949,6 +937,18 @@
   ],
   "genomics": [
    {
+    "date": "2026-12-19",
+    "title": "A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1",
+    "who": "Poulsen, B. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.14.773791v1",
+    "who": "Lio et al."
+   },
+   {
     "date": "2026-12-18",
     "title": "kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9",
     "link": "https://www.biorxiv.org/content/10.1101/869115v3",
@@ -1007,18 +1007,6 @@
     "title": "ab1tools: a command-line toolkit and web app bridging sequencing data and Sanger chromatogram (AB1) files",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.773724v1",
     "who": "Li, Q. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.773232v1",
-    "who": "Vert et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "EAlign: Evolution-Informed Protein Structure Alignment via Local-to-Global Transformation Search",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774830v1",
-    "who": "Wang, Z. et al."
    }
   ],
   "neuroscience": [
@@ -1097,6 +1085,36 @@
   ],
   "cell-molecular": [
    {
+    "date": "2026-12-19",
+    "title": "How well does a single AlphaFold structure predict HDX-MS? A benchmark of 1,454 public datasets using CaudipteryX",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774569v1",
+    "who": "Bhattacharjee, R. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775248v1",
+    "who": "Michrowska, A. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775265v1",
+    "who": "Smolyar, K. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Exon architecture and alternative splicing program a cellular address book in the disordered tail of the kinase CDKL5",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.773390v1",
+    "who": "Colarusso, A. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "MRN and the BRCA1-WRN-exonuclease axis remove DNA-PK from DNA ends to promote homologous recombination",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775102v1",
+    "who": "Ceppi, I. et al."
+   },
+   {
     "date": "2026-12-18",
     "title": "Nanoscale visualization of ribonucleoprotein condensates with RNA ultrastructure expansion microscopy",
     "link": "https://www.biorxiv.org/content/10.64898/2026.06.02.729447v2",
@@ -1137,39 +1155,15 @@
     "title": "When Molecular Handedness Rewrites Enzyme Selectivity",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1",
     "who": "Goonetilleke, C. I. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Impact of microbial metabolism on magnesium potassium phosphate cement under radioactive waste disposal relevant conditions",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774844v1",
-    "who": "Singh, A. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774848v1",
-    "who": "Shan, J. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Empirical Validation of the Composite Fractional Model for Solid-State Nanopore Noise",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.09.28.754894v2",
-    "who": "Charnock, D. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "EM-rePAINT maps endogenous proteins onto cellular ultrastructure by correlating DNA-PAINT and electron microscopy",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774868v1",
-    "who": "de Nola, G. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Can Intrinsic C-H Bond Strengths Explain Preferential Peroxidation of Plasmalogens in Ferroptosis?",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774933v1",
-    "who": "Mikulska-Ruminska, K. et al."
    }
   ],
   "microbes-immunity": [
+   {
+    "date": "2026-12-19",
+    "title": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775384v1",
+    "who": "Buyukyoruk, M. et al."
+   },
    {
     "date": "2026-12-18",
     "title": "Mitochondria support resident cardiac macrophage homeostasis and modulate susceptibility to doxorubicin injury",
@@ -1235,12 +1229,6 @@
     "title": "Fermented foods modulate gut microbiota composition and metabolism in the fecal fermentation MicroColon model: potential implications for gastrointestinal health and the gut-brain axis",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774856v1",
     "who": "Kortman, G. A. M. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "First evidence for Umatilla virus circulation in the Netherlands",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774629v1",
-    "who": "van der Most, T. et al."
    }
   ],
   "cancer": [
@@ -1467,6 +1455,42 @@
   ],
   "medicine": [
    {
+    "date": "2026-12-19",
+    "title": "Multi-model LLM assessment of Quality Control Circle methodological quality: a designed-anchor reliability study",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.08.12.26360276v3",
+    "who": "LIn, H. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v2",
+    "who": "Nag, A. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Methylphenidate Effects on Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Resting-State fMRI-EEG Study",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370265v2",
+    "who": "Yu, C.-C. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Recording of patient-reported outcome measures for anxiety disorders and depression in English primary care: An analysis of public data using OpenCodeCounts",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368944v3",
+    "who": "Ojedele, L. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Neural responsiveness in cochlear implantees determined by focused perceptual thresholds, electrically-evoked compound action potentials (ECAP), and the Failure Index",
+    "link": "https://www.medrxiv.org/content/10.1101/2025.10.30.25338964v2",
+    "who": "Wohlbauer, D. M. et al."
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Preserving a decade of machine-learning validity across a ground-up: a five-tier automated validation of RCT-Reviewer, an independent modernization of RobotReviewer",
+    "link": "https://www.medrxiv.org/content/10.64898/2026.09.08.26362546v2",
+    "who": "Sahu, V. et al."
+   },
+   {
     "date": "2026-12-18",
     "title": "Development and Pilot Implementation of a Classification for Hemodialysis Cannulation Infiltrations: A Single-Center Quality Improvement Study",
     "link": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368860v2",
@@ -1501,44 +1525,8 @@
     "title": "Spectral power and functional connectivity of resting EEG in people exposed to armed conflict and controls",
     "link": "https://www.medrxiv.org/content/10.64898/2026.10.15.26365676v3",
     "who": "Nitola-Pulido, L. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Consistent associations between rare exonic variant burden and child development and cognition in African and European populations",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370563v1",
-    "who": "O'Hare, M. A. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1",
-    "who": "Rouhollahi, A. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Evaluating gaps in biobanking consent and specimen collection in gynecologic cancer research",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370684v1",
-    "who": "Sumanasiri, H. K. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Shared Decision-Making to Improve Cardiovascular Preventive Care: Results of a Stepped-Wedge, Cluster-Randomized Pragmatic Trial",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370705v1",
-    "who": "Branda, M. E. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Impact of Botswana's 2-dose HPV vaccination program on HPV prevalence among women with HIV, 2023-2024",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370145v1",
-    "who": "Mathoma, A. et al."
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Depression symptoms and risk of mortality according to cardiovascular disease status: Multi-cohort studies",
-    "link": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370707v1",
-    "who": "Mousavi, S. E. et al."
    }
   ]
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }
