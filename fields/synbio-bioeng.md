@@ -1,12 +1,13 @@
 # 🛠️ Synthetic Biology & Bioengineering
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-20
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-21
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-20 | [Distinct matrix viscoelasticity in bone fracture hematoma steers macrophage polarization](https://www.biorxiv.org/content/10.1101/2025.11.14.688455v2) | Knecht, R. S. et al. |
 | 2026-12-19 | [Water based hypotonic lysis as a detergent-free alternative to freeze thaw lysis for recombinant adeno-associated virus recovery](https://www.biorxiv.org/content/10.64898/2026.12.18.775361v1) | Smithwick, R. et al. |
 | 2026-12-19 | [De novo designed protein binders for programmable control of biomolecular condensates](https://www.biorxiv.org/content/10.64898/2026.12.18.775121v1) | Vu, D.-D. et al. |
 | 2026-12-19 | [CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration](https://www.biorxiv.org/content/10.64898/2026.12.18.774786v1) | Malki, H. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-18 | [Ultrasound-to-CT Skull Registration for Transcranial Focused Ultrasound Using a Low-Frequency Imaging Probe](https://www.biorxiv.org/content/10.64898/2026.12.17.774889v1) | Lubel, E. et al. |
 | 2026-12-18 | [miRNA-Mediated Expression Control Calibrates Developmental Regulator Based Regeneration](https://www.biorxiv.org/content/10.64898/2026.12.17.774963v1) | Nasti, R. et al. |
 | 2026-12-18 | [High-resolution Carbon Uptake Profiling Reveals Growth-decoupled Sucrose Production in the Cyanobacterium Synechococcus elongatus UTEX 2973](https://www.biorxiv.org/content/10.64898/2026.12.17.774910v1) | Jones, C. M. et al. |
-| 2026-12-18 | [De novo design and potentiation of anti-CRISPRs across the hypercompact Cas12f family](https://www.biorxiv.org/content/10.64898/2026.12.17.774871v1) | Kim, D.-W. et al. |

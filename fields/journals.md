@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-20
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-21
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -46,7 +46,6 @@
 |:--|:--|:--|
 | 2026-12-15 | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | Yeung AK et al. |
 | 2026-12-15 | [Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy](https://doi.org/10.1056/nejmoa2613294) | Landgren O et al. |
-| 2026-12-13 | [Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia](https://doi.org/10.1056/nejmoa2612594) | Wouters BJ et al. |
 
 ## The Lancet
 

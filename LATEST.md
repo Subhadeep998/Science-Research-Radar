@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 20 December 2026
+# 🛰️ Research digest — 21 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -105,72 +105,72 @@
 ## 🧬 Genomics & Genetics
 
 - 2026-12-20 · [Long-read genome assembly and annotation of the European larch Larix decidua](https://www.biorxiv.org/content/10.64898/2026.12.15.770732v1)
-- 2026-12-19 · [A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping](https://www.biorxiv.org/content/10.64898/2026.12.17.774975v1)
-- 2026-12-19 · [Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways](https://www.biorxiv.org/content/10.64898/2026.12.14.773791v1)
-- 2026-12-19 · [Structural and Functional Characterization of rpoB mutations I491F and V170F in Mycobacterium tuberculosis](https://www.biorxiv.org/content/10.64898/2026.12.18.775050v1)
+- 2026-12-20 · [Landscape genomics applied to local breeds: disentangling population structure and environmental effects in the search for adaptive loci.](https://www.biorxiv.org/content/10.64898/2026.12.13.772809v1)
+- 2026-12-20 · [A daisy-chain gene drive successfully invades cage populations of the urban malaria vector Anopheles stephensi](https://www.biorxiv.org/content/10.64898/2026.12.16.774504v1)
+- 2026-12-20 · [A high-coverage Treponema pallidum genome from 17th century Norway reveals the first case of bejel in historical Europe](https://www.biorxiv.org/content/10.64898/2026.12.14.773917v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
-- 2026-12-19 · [Transferable hippocampal map-like knowledge representations between abstract and spatial domains](https://www.biorxiv.org/content/10.64898/2026.12.18.775131v1)
-- 2026-12-19 · [Distinct temporal trajectories of default mode network dynamics over the course of cognitive task performance.](https://www.biorxiv.org/content/10.64898/2026.12.18.775127v1)
-- 2026-12-19 · [Primary somatosensory cortex and cerebellum play comprehensive yet flexible roles in affective touch](https://www.biorxiv.org/content/10.64898/2026.12.17.774782v1)
-- 2026-12-19 · [Proactive neural motor-goal representations in a sequential action selection task](https://www.biorxiv.org/content/10.64898/2026.12.18.775135v1)
+- 2026-12-20 · [When graphs become maps: Evidence for spatial biases in relational inference](https://www.biorxiv.org/content/10.64898/2026.12.18.775198v1)
+- 2026-12-20 · [Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults](https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1)
+- 2026-12-20 · [EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm](https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1)
+- 2026-12-20 · [Atlas scale and vessel enrichment make non-interchangeable contributions to single-nucleus analysis of the Alzheimer's disease vasculature](https://www.biorxiv.org/content/10.1101/2025.08.11.668964v2)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
 - 2026-12-20 · [A regulated torsinA-CLCC1 interaction is critical for NPC biogenesis in neurons](https://www.biorxiv.org/content/10.64898/2026.12.18.775001v1)
-- 2026-12-19 · [How well does a single AlphaFold structure predict HDX-MS? A benchmark of 1,454 public datasets using CaudipteryX](https://www.biorxiv.org/content/10.64898/2026.12.17.774569v1)
-- 2026-12-19 · [Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF](https://www.biorxiv.org/content/10.64898/2026.12.18.775248v1)
-- 2026-12-19 · [Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer](https://www.biorxiv.org/content/10.64898/2026.12.18.775265v1)
+- 2026-12-20 · [Magnesium and multivalent metals drive chaperone failure](https://www.biorxiv.org/content/10.64898/2026.12.12.773520v1)
+- 2026-12-20 · [FSTL1 modulates BMP4-mediated 1 ERK1/2 signaling during ciliogenesis and preadipocyte differentiation](https://www.biorxiv.org/content/10.1101/2024.02.21.581425v2)
+- 2026-12-20 · [Erythroferrone regulates intestinal epithelial homeostasis](https://www.biorxiv.org/content/10.64898/2026.12.15.774195v2)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
+- 2026-12-20 · [Epithelial Sam68 is a regulator of barrier integrity and intestinal inflammation](https://www.biorxiv.org/content/10.64898/2026.12.12.773448v1)
+- 2026-12-20 · [Structural Definition of Neutralizing Epitopes within and around the HKU1 Receptor-binding Site Reveals Cell Context-Dependent Neutralization](https://www.biorxiv.org/content/10.1101/2025.10.29.685445v4)
 - 2026-12-19 · [RNA-templated gene synthesis converges on membrane depolarization for antiviral defense](https://www.biorxiv.org/content/10.64898/2026.12.18.775384v1)
 - 2026-12-19 · [The transcription factor network governing Candida albicans CNS infection reveals target organ-distinct functions of canonical virulence regulators.](https://www.biorxiv.org/content/10.64898/2026.12.18.775171v1)
-- 2026-12-19 · [Malaria vaccine candidates Pfs230 and Pfs48/45 have distinct sex-specific functions](https://www.biorxiv.org/content/10.64898/2026.12.18.775132v1)
-- 2026-12-19 · [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://www.biorxiv.org/content/10.64898/2026.12.17.774659v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
+- 2026-12-20 · [Context-dependent and non-reciprocal responses of miR-1185-1-3p to its predicted targets accompanied by broad transcriptional alterations across gliomas and non-glioma cancer models](https://www.biorxiv.org/content/10.64898/2026.12.12.773511v1)
+- 2026-12-20 · [Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities](https://www.biorxiv.org/content/10.64898/2026.12.12.773424v1)
+- 2026-12-20 · [Spatial Multiplex Immunofluorescence Language Engine (SMILE) facilitates conversation-based proteomics imaging analysis](https://www.biorxiv.org/content/10.64898/2026.12.12.773501v1)
 - 2026-12-19 · [Longitudinal cytogenetic and genomic profiling in newly diagnosed myelodysplastic syndrome](https://www.biorxiv.org/content/10.64898/2026.12.18.775126v1)
-- 2026-12-19 · [Chromosomal instability and genomic evolution in gastrointestinal stromal tumors](https://www.biorxiv.org/content/10.64898/2026.12.17.774758v1)
-- 2026-12-19 · [Growth-limited leader-follower evolutionary games reveal regime-dependent treatment trade-offs](https://www.biorxiv.org/content/10.64898/2026.12.18.775189v1)
-- 2026-12-18 · [PRAME-Targeting TCR mimic CAR T cells Demonstrate Anti-Leukemia Efficacy in Preclinical Patient-Derived Models of Acute Myeloid Leukemia](https://www.biorxiv.org/content/10.64898/2026.12.17.774909v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
+- 2026-12-20 · [Distinct matrix viscoelasticity in bone fracture hematoma steers macrophage polarization](https://www.biorxiv.org/content/10.1101/2025.11.14.688455v2)
 - 2026-12-19 · [Water based hypotonic lysis as a detergent-free alternative to freeze thaw lysis for recombinant adeno-associated virus recovery](https://www.biorxiv.org/content/10.64898/2026.12.18.775361v1)
 - 2026-12-19 · [De novo designed protein binders for programmable control of biomolecular condensates](https://www.biorxiv.org/content/10.64898/2026.12.18.775121v1)
 - 2026-12-19 · [CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration](https://www.biorxiv.org/content/10.64898/2026.12.18.774786v1)
-- 2026-12-19 · [A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.](https://www.biorxiv.org/content/10.64898/2026.12.18.775146v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
-- 2026-12-19 · [Orthopoxvirus in a Bronze Age human](https://www.biorxiv.org/content/10.64898/2026.12.17.774904v1)
-- 2026-12-19 · [On Process and Form - Dynamic Metamorphosis of the Plant Leaf: Towards a Constructive Process Morphology](https://www.biorxiv.org/content/10.64898/2026.12.11.773463v1)
-- 2026-12-19 · [Corals as Microbial Habitats: Deviation from Neutral Ecological Theory Reveals Distinct Taxonomic & Functional Assemblages within the Coral Holobiont](https://www.biorxiv.org/content/10.64898/2026.12.13.770247v1)
-- 2026-12-19 · [Settlement expansion around Pteropus medius roosts in Bangladesh tracks the regional baseline: a matched-control analysis of land-cover change and Nipah virus spillover risk](https://www.biorxiv.org/content/10.64898/2026.12.15.774401v1)
+- 2026-12-20 · [Evolutionary diversification of the phycoerythrin-I-associated linker facilitates cyanobacterial light adaptation](https://www.biorxiv.org/content/10.64898/2026.12.17.775045v1)
+- 2026-12-20 · [Host sex shapes true hoppers' symbiont abundance but rarely occurrence](https://www.biorxiv.org/content/10.64898/2026.12.14.773826v1)
+- 2026-12-20 · [Inverse Nutritional Geometry: inferring latent regulatory processes from nutritional arrays](https://www.biorxiv.org/content/10.64898/2026.12.16.774592v1)
+- 2026-12-20 · [Urbanisation reshapes vervet monkey space use](https://www.biorxiv.org/content/10.64898/2026.12.18.774262v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
+- 2026-12-20 · [Methylphenidate Effects on Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Randomized Controlled Experiment with Resting-State fMRI-EEG](https://www.medrxiv.org/content/10.64898/2026.12.11.26370265v3)
+- 2026-12-20 · [Intense TP53 pathway selection drives clonal evolution from bone marrow failure to leukemia in ERCC6L2 disease](https://www.medrxiv.org/content/10.64898/2026.09.16.26363199v3)
 - 2026-12-19 · [Multi-model LLM assessment of Quality Control Circle methodological quality: a designed-anchor reliability study](https://www.medrxiv.org/content/10.64898/2026.08.12.26360276v3)
 - 2026-12-19 · [A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India](https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v2)
-- 2026-12-19 · [Methylphenidate Effects on Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Resting-State fMRI-EEG Study](https://www.medrxiv.org/content/10.64898/2026.12.11.26370265v2)
-- 2026-12-19 · [Recording of patient-reported outcome measures for anxiety disorders and depression in English primary care: An analysis of public data using OpenCodeCounts](https://www.medrxiv.org/content/10.64898/2026.11.26.26368944v3)
 
 [More Medicine & Public Health →](fields/medicine.md)
 
