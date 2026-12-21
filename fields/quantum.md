@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [Algebraic structures from lattice surgery on Hopf-algebra surface codes](https://arxiv.org/abs/2612.29440v1) | Da-Chuan Lu |
-| 2026-12-17 | [Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics](https://arxiv.org/abs/2612.29436v1) | Guglielmo Pellitteri et al. |
-| 2026-12-17 | [Imaging spin-glass formation one flip at a time](https://arxiv.org/abs/2612.29433v1) | David Atri Schuller et al. |
-| 2026-12-17 | [Quantum phase-space lithography](https://arxiv.org/abs/2612.29426v1) | Wonyong Chung |
-| 2026-12-17 | [Mixed electric-magnetic basis for Hamiltonian SU(3) simulations](https://arxiv.org/abs/2612.29425v1) | Irian D'Andrea et al. |
-| 2026-12-17 | [Squeezing and upconversion with adiabatic guiding-center control](https://arxiv.org/abs/2612.29419v1) | Wonyong Chung |
-| 2026-12-17 | [Continuous non-invertible symmetries in the Potts model](https://arxiv.org/abs/2612.29417v1) | Arkya Chatterjee et al. |
-| 2026-12-17 | [Information-Optimal Correlated Decoding of Quantum LDPC Codes](https://arxiv.org/abs/2612.29412v1) | Zac Tobias et al. |
-| 2026-12-17 | [The price of reversing unknown quantum noise](https://arxiv.org/abs/2612.29409v1) | Chenxu Li et al. |
-| 2026-12-17 | [Broad Hierarchy of Relaxation Times at the Edge of Ergodicity Breaking in the Imbrie Model](https://arxiv.org/abs/2612.29407v1) | Ashirbad Padhan et al. |
-| 2026-12-17 | [High-fidelity in-place preparation of logical states in qLDPC codes for universal computation](https://arxiv.org/abs/2612.29389v1) | Boren Gu et al. |
-| 2026-12-17 | [Efficient Quantum Spherical Harmonic Transform](https://arxiv.org/abs/2612.29388v1) | Aram W. Harrow et al. |
+| 2026-12-18 | [Bypassing slow metastable relaxation by shaping quantum fluctuations](https://arxiv.org/abs/2612.31354v1) | Kilian Seibold et al. |
+| 2026-12-18 | [An exponential gap in fixed-block estimates of quantum capacity](https://arxiv.org/abs/2612.31349v1) | Yuyao Jian |
+| 2026-12-18 | [Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices](https://arxiv.org/abs/2612.31347v1) | J. J. Lou et al. |
+| 2026-12-18 | [Flexible quantum error correction in silicon](https://arxiv.org/abs/2612.31343v1) | IBM Silicon Spin Qubit Team et al. |
+| 2026-12-18 | [Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures](https://arxiv.org/abs/2612.31332v1) | Suman Sarkar et al. |
+| 2026-12-18 | [Computational complexity of sample-based quantum diagonalization](https://arxiv.org/abs/2612.31330v1) | Joel Rajakumar et al. |
+| 2026-12-18 | [Two Resource Thresholds for Entanglement in Collective Atomic Dark States](https://arxiv.org/abs/2612.31320v1) | Yuyao Jian |
+| 2026-12-18 | [Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States](https://arxiv.org/abs/2612.31319v1) | V. Lenzotti et al. |
+| 2026-12-18 | [Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices](https://arxiv.org/abs/2612.31282v1) | Dominic P. Goronzy et al. |
+| 2026-12-18 | [Primitive Gates for $Σ(36\times 3)$ on a Heterogeneous Qudit Architecture](https://arxiv.org/abs/2612.31274v1) | Denis Bitnaya et al. |
+| 2026-12-18 | [Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature](https://arxiv.org/abs/2612.31234v1) | Ryu Hayakawa |
+| 2026-12-18 | [Virtually transparent: a quantum computing framework for tunnelling of the third kind](https://arxiv.org/abs/2612.31227v1) | Steven Abel et al. |

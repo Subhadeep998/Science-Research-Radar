@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization](https://arxiv.org/abs/2612.29406v1) | Nikhil Kodali et al. |
-| 2026-12-17 | [First-principles dielectric response and energetic-electron transport in the Fe-Cr-Nb-Zr high-entropy alloy: The role of configurational disorder](https://arxiv.org/abs/2612.29220v1) | Matteo Reggiani et al. |
-| 2026-12-17 | [Parametric Amplification in Time-Varying Split-Ring Resonators via Exceptional Points of Degeneracy](https://arxiv.org/abs/2612.29197v1) | Theocharis T. Manassis et al. |
-| 2026-12-17 | [Hidden Order Near the Spin-1/2 Honeycomb Lifshitz Point in Metallic Ce2Zn17](https://arxiv.org/abs/2612.29188v1) | Emily J. Chambers et al. |
-| 2026-12-17 | [Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy](https://arxiv.org/abs/2612.29128v1) | A. Bhardwaj et al. |
-| 2026-12-17 | [Chiral Phonons Revealed by Scattering Intensity Asymmetry](https://arxiv.org/abs/2612.29114v1) | Abdelmajid Elmahjoubi et al. |
-| 2026-12-17 | [Using gauge freedom to remove spurious resonances in path-integral simulations of vibrational spectra in condensed-phase systems](https://arxiv.org/abs/2612.29098v1) | J. Amira Geuther et al. |
-| 2026-12-17 | [Topological magnetization and the energetics of spin skyrmions in moiré Chern bands](https://arxiv.org/abs/2612.29097v1) | Jeyong Park et al. |
-| 2026-12-17 | [Micromorphic Theory for Wave Propagation in One-Dimensional Chiral Beams Incorporating Higher-Order Inertial Terms](https://arxiv.org/abs/2612.29094v1) | Mohsen Farsiani et al. |
-| 2026-12-17 | [Coherent-core simulation of interacting fermionic dynamics](https://arxiv.org/abs/2612.29058v1) | Pablo Bermejo et al. |
-| 2026-12-17 | [Electric and magnetic control of proximity coupling in WSe$_2$/CrI$_3$ heterostructures](https://arxiv.org/abs/2612.29056v1) | Felix Hellenkamp et al. |
-| 2026-12-17 | [Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians](https://arxiv.org/abs/2612.29050v1) | Mingran Kong et al. |
+| 2026-12-18 | [Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures](https://arxiv.org/abs/2612.31332v1) | Suman Sarkar et al. |
+| 2026-12-18 | [Anisotropic Terahertz Lattice Modes of $α$-Benzophenone](https://arxiv.org/abs/2612.31291v1) | Raiane S. Araújo et al. |
+| 2026-12-18 | [Segmentation of Dislocation Cell Structures in 3D Dark-Field X-ray Microscopy Data](https://arxiv.org/abs/2612.30742v1) | A. A. W. Cretton et al. |
+| 2026-12-18 | [General Boundary-Engineering Framework for the Synthesis of Resonant Open Cavities](https://arxiv.org/abs/2612.30739v1) | Pietro Brugnolo et al. |
+| 2026-12-18 | [Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe$_3$](https://arxiv.org/abs/2612.30730v1) | Omar Abdul-Aziz et al. |
+| 2026-12-18 | [Quantum kinetic theory for the ultrafast dynamics of superconductors](https://arxiv.org/abs/2612.30705v1) | Yiming Pan et al. |
+| 2026-12-18 | [Subfemtotesla Magnetometry with a Millimetre-Scale Levitated Ferromagnet at Room Temperature](https://arxiv.org/abs/2612.30704v1) | Yuanji Sheng et al. |
+| 2026-12-18 | [Controlling magnetization compensation in Co/Tb ferrimagnetic multilayers by Au buffer thickness](https://arxiv.org/abs/2612.30643v1) | Lukáš Nowak et al. |
+| 2026-12-18 | [Density functional perturbation theory for meta-GGA functionals: commensurate and incommensurate perturbations](https://arxiv.org/abs/2612.30634v1) | Ben Durham et al. |
+| 2026-12-18 | [Leveraging kinetic limitations to enhance the thermal and mechanical stability of metastable V0.25Al0.25N0.50 via oxygen addition](https://arxiv.org/abs/2612.30623v1) | Matej Fekete et al. |
+| 2026-12-18 | [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](https://arxiv.org/abs/2612.30567v1) | Nan Tang et al. |
+| 2026-12-18 | [Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption](https://arxiv.org/abs/2612.30562v1) | Teresa Mengual Chuliá et al. |

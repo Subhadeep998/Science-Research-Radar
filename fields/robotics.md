@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441v1) | Yiwei Lyu et al. |
-| 2026-12-17 | [Hybrid Analytic Differentiability for Physics Simulation](https://arxiv.org/abs/2612.29429v1) | Eliot Xing et al. |
-| 2026-12-17 | [What Your Policy Cannot See: Robot Data Curation via Observability Estimation](https://arxiv.org/abs/2612.29411v1) | Tian Gao et al. |
-| 2026-12-17 | [WAMology: What Matters in World Action Modeling](https://arxiv.org/abs/2612.29375v1) | Elie Aljalbout et al. |
-| 2026-12-17 | [DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](https://arxiv.org/abs/2612.29367v1) | Shuhong Zheng et al. |
-| 2026-12-17 | [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351v1) | Yan Huang et al. |
-| 2026-12-17 | [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342v1) | Hao Chen et al. |
-| 2026-12-17 | [Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](https://arxiv.org/abs/2612.29337v1) | Erwin Coumans et al. |
-| 2026-12-17 | [WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](https://arxiv.org/abs/2612.29333v1) | Ziqian Wang et al. |
-| 2026-12-17 | [Flow Policy Optimization with Steerable Editing](https://arxiv.org/abs/2612.29330v1) | Wenkai Guo et al. |
-| 2026-12-17 | [Executable contracts and version selection govern capability retention in artificial intelligence agents](https://arxiv.org/abs/2612.29296v1) | Tianyi Yu et al. |
-| 2026-12-17 | [DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training](https://arxiv.org/abs/2612.29272v1) | Long Yang et al. |
+| 2026-12-18 | [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359v1) | Yifan Lin et al. |
+| 2026-12-18 | [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345v1) | Rui Li et al. |
+| 2026-12-18 | [Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds](https://arxiv.org/abs/2612.31283v1) | Jahan Zeb Gul |
+| 2026-12-18 | [Refusal Does Not Reliably Generalize When Models Are Embodied](https://arxiv.org/abs/2612.31228v1) | Christopher Leet et al. |
+| 2026-12-18 | [Walking and Running on Yielding and Fluidizing Ground](https://arxiv.org/abs/2612.31180v1) | Feifei Qian et al. |
+| 2026-12-18 | [GFC: Geometry-First Corruption for Generative Imitation Learning](https://arxiv.org/abs/2612.31145v1) | Sheng Liu et al. |
+| 2026-12-18 | [Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics](https://arxiv.org/abs/2612.31136v1) | Avirup Das et al. |
+| 2026-12-18 | [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.31068v1) | Chenxin Ma et al. |
+| 2026-12-18 | [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059v1) | Zikai Wang et al. |
+| 2026-12-18 | [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](https://arxiv.org/abs/2612.31010v1) | Anton Pollak et al. |
+| 2026-12-18 | [Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning](https://arxiv.org/abs/2612.30970v1) | Rongqian Chen et al. |
+| 2026-12-18 | [Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use](https://arxiv.org/abs/2612.30865v1) | Yuka Ariki et al. |

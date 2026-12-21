@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [The Causal Geometry of Pairs of Spacelike Strings](https://arxiv.org/abs/2612.29431v1) | Lucas T. Cardoso |
-| 2026-12-17 | [Static solutions to the Einstein-Vlasov system as minimisers to the particle number-Casimir functional](https://arxiv.org/abs/2612.29428v1) | Håkan Andréasson et al. |
-| 2026-12-17 | [Structure Constant Deformation in Symmetric Product Orbifold Conformal Field Theories](https://arxiv.org/abs/2612.29427v1) | Giorgio Belleri et al. |
-| 2026-12-17 | [Continuous non-invertible symmetries in the Potts model](https://arxiv.org/abs/2612.29417v1) | Arkya Chatterjee et al. |
-| 2026-12-17 | [Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints](https://arxiv.org/abs/2612.29400v1) | Giorgio Tolomelli et al. |
-| 2026-12-17 | [From renormalization group flows to inflation in quadratic gravity](https://arxiv.org/abs/2612.29383v1) | Carlos Pastor-Marcos et al. |
-| 2026-12-17 | [3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states](https://arxiv.org/abs/2612.29381v1) | Joshua Lin et al. |
-| 2026-12-17 | [Extremality Horizons and the Boundaries of Complex Moduli Space](https://arxiv.org/abs/2612.29379v1) | Muldrow Etheredge et al. |
-| 2026-12-17 | [Self-Dual Higher-Spin Holography on Squashed Spheres](https://arxiv.org/abs/2612.29374v1) | Felipe Diaz |
-| 2026-12-17 | [Algorithmic mirror dualization through bad theories: symplectic theories and antisymmetric matter](https://arxiv.org/abs/2612.29349v1) | Riccardo Comi et al. |
-| 2026-12-17 | [Orbital Fingerprints in Late-time Tails](https://arxiv.org/abs/2612.29348v1) | Yucheng Yin et al. |
-| 2026-12-17 | [Screening operators and Lie algebra symmetry of q-characters](https://arxiv.org/abs/2612.29346v1) | Edward Frenkel et al. |
+| 2026-12-18 | [Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action](https://arxiv.org/abs/2612.31357v1) | Heejoo Kim et al. |
+| 2026-12-18 | [Stasis in the string landscape](https://arxiv.org/abs/2612.31355v1) | Muthusamy Rajaguru et al. |
+| 2026-12-18 | [The generalized Landau paradigm for quasi-local algebras](https://arxiv.org/abs/2612.31353v1) | Corey Jones |
+| 2026-12-18 | [Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations](https://arxiv.org/abs/2612.31351v1) | Santiago Agui Salcedo et al. |
+| 2026-12-18 | [Massive amplitude relations in type IIB superstring theory](https://arxiv.org/abs/2612.31340v1) | Carlos R. Mafra |
+| 2026-12-18 | [Determination of Bubble Wall Velocity from Entropy Production](https://arxiv.org/abs/2612.31337v1) | Marcela Carena et al. |
+| 2026-12-18 | [Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun](https://arxiv.org/abs/2612.31329v1) | Yonghao Liu et al. |
+| 2026-12-18 | [Regular black holes as exact vacuum solutions in mixed scalar-$f(R)$ gravity](https://arxiv.org/abs/2612.31327v1) | Álvaro García-Cutillas et al. |
+| 2026-12-18 | [Minkowski cores in regular black holes: a geometric classification of convergence conditions](https://arxiv.org/abs/2612.31325v1) | Antonio Panassiti et al. |
+| 2026-12-18 | [Four-point functions with quarter-BPS operators in $\mathcal{N}=4$ SYM](https://arxiv.org/abs/2612.31317v1) | Stefano Giusto et al. |
+| 2026-12-18 | [An exact solution to the three-dimensional Ising model: the arithmetic construction](https://arxiv.org/abs/2612.31314v1) | Jinzheng Li et al. |
+| 2026-12-18 | [Equilibration of self-interacting neutrinos](https://arxiv.org/abs/2612.31300v1) | Vincenzo Cirigliano et al. |

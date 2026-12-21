@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets](https://arxiv.org/abs/2612.29439v1) | Stefan Pelletier et al. |
-| 2026-12-17 | [Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597](https://arxiv.org/abs/2612.29438v1) | Osase Omoruyi et al. |
-| 2026-12-17 | [Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$](https://arxiv.org/abs/2612.29432v1) | Helena Treiber et al. |
-| 2026-12-17 | [Secular Parallax beyond the Local Group from Resolved Stars in Gaia DR4](https://arxiv.org/abs/2612.29414v1) | Tianqing Zhang et al. |
-| 2026-12-17 | [Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys](https://arxiv.org/abs/2612.29401v1) | Tariq Yasin et al. |
-| 2026-12-17 | [Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints](https://arxiv.org/abs/2612.29400v1) | Giorgio Tolomelli et al. |
-| 2026-12-17 | [From renormalization group flows to inflation in quadratic gravity](https://arxiv.org/abs/2612.29383v1) | Carlos Pastor-Marcos et al. |
-| 2026-12-17 | [New highly plausible black holes with luminous companions in Gaia DR4](https://arxiv.org/abs/2612.29369v1) | Tatiana Mouzykantskii et al. |
-| 2026-12-17 | [Investigating the Relationship Between Supernovae Types and Host Galaxy Morphology using Galaxy Zoo](https://arxiv.org/abs/2612.29352v1) | Keir Maloney et al. |
-| 2026-12-17 | [A Higher Precision Distance to a z>2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization](https://arxiv.org/abs/2612.29326v1) | Anousha Greiveldinger et al. |
-| 2026-12-17 | [A first look at galaxy-scale strong lenses with Roman](https://arxiv.org/abs/2612.29317v1) | Natalie E. P. Lines |
-| 2026-12-17 | [From dynamo to equilibrium: The Landscape of Stable Magnetic Configurations Locked in Stellar Interiors](https://arxiv.org/abs/2612.29302v1) | Semih Tuna et al. |
+| 2026-12-18 | [Stasis in the string landscape](https://arxiv.org/abs/2612.31355v1) | Muthusamy Rajaguru et al. |
+| 2026-12-18 | [Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations](https://arxiv.org/abs/2612.31351v1) | Santiago Agui Salcedo et al. |
+| 2026-12-18 | [Determination of Bubble Wall Velocity from Entropy Production](https://arxiv.org/abs/2612.31337v1) | Marcela Carena et al. |
+| 2026-12-18 | [The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4](https://arxiv.org/abs/2612.31334v1) | Giacomo Monari |
+| 2026-12-18 | [Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun](https://arxiv.org/abs/2612.31329v1) | Yonghao Liu et al. |
+| 2026-12-18 | [Efficient and Accurate Galaxy Catalogs with Massless Aggregation Particles (MAPs)](https://arxiv.org/abs/2612.31326v1) | Alexander C. Johnson et al. |
+| 2026-12-18 | [Halo dynamics around umbilic filaments: dependence on filament size and formation time](https://arxiv.org/abs/2612.31253v1) | Pablo López et al. |
+| 2026-12-18 | [Fundamental Scaling Laws Between Convection Zone and Coronal Currents in Solar Active Regions](https://arxiv.org/abs/2612.31251v1) | Craig D. Johnston et al. |
+| 2026-12-18 | [A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing](https://arxiv.org/abs/2612.31250v1) | Leon Roman Ecker |
+| 2026-12-18 | [Evolving X-ray Foreground Absorption and Synchrotron Self-Absorption in the First Two Pulses of GRB 250704B](https://arxiv.org/abs/2612.31240v1) | Suo-Ning Wang et al. |
+| 2026-12-18 | [An analytic model of the vortex coronagraph](https://arxiv.org/abs/2612.31235v1) | Olivier Herscovici-Schiller |
+| 2026-12-18 | [From galaxy to PDF shapes: Systematics in the joint weak lensing - galaxy clustering PDF](https://arxiv.org/abs/2612.31232v1) | Lina Castiblanco et al. |
