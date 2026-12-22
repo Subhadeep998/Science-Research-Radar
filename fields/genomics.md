@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-22 | [Benchmarking spatial cell-type colocalization under heterogeneous tissue composition](https://www.biorxiv.org/content/10.64898/2026.12.06.771780v3) | Park, Y. et al. |
 | 2026-12-21 | [Trimming antigen space for T cell receptors through conditional peptide generation](https://www.biorxiv.org/content/10.64898/2026.12.07.771801v3) | Yang, L. et al. |
 | 2026-12-21 | [Effects of UniProtKB restructuring and taxonomic database restrictions on downstream Unipept peptide-centric profiling](https://www.biorxiv.org/content/10.64898/2026.02.24.707692v3) | Vande Moortele, T. et al. |
 | 2026-12-21 | [Accelerating open-source biomolecular models with Claude](https://www.biorxiv.org/content/10.64898/2026.11.29.770035v2) | Shuai, R. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-21 | [Constructed Negatives Shape the Evaluation of Sequence-Based Protein--Protein Interaction Models](https://www.biorxiv.org/content/10.64898/2026.10.08.757593v2) | Durand, E. et al. |
 | 2026-12-21 | [Bayesian Differential Abundance Analysis with Negative Binomial Softmax Regression](https://www.biorxiv.org/content/10.64898/2026.12.12.773594v1) | Jun, S.-H. et al. |
 | 2026-12-21 | [Annotating DNA variants on haplotypes](https://www.biorxiv.org/content/10.64898/2026.12.12.773600v1) | Huang, Y. et al. |
-| 2026-12-21 | [From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins](https://www.biorxiv.org/content/10.64898/2026.12.12.773608v1) | Pandey, S. K. et al. |

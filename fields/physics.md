@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-21 | [Neutrino Mass Ordering Without Prior Hypothesis Testing](https://arxiv.org/abs/2612.31365v1) | Jinjing Li et al. |
-| 2026-12-19 | [The $U(1)$-$θ$ Tension and Infrared Dynamics of a Fermionic $CP^{N-1}$ Model](https://arxiv.org/abs/2612.32506v1) | Paolo Di Vecchia et al. |
-| 2026-12-19 | [Nonlocal quantum field theory approach to a blackbody-radiation crossover in a magnetized pair-photon plasma](https://arxiv.org/abs/2612.32495v1) | Selym Villalba-Chávez et al. |
-| 2026-12-19 | [sl2cfoam++: Recurrence-based and hypergraph-aware library for the computation of Lorentzian EPRL spin-foam amplitudes](https://arxiv.org/abs/2612.32464v1) | Jeremy Martinon |
-| 2026-12-19 | [Machine learning prospects in black hole X-ray modelling](https://arxiv.org/abs/2612.32461v1) | Swarnim Shashank et al. |
-| 2026-12-19 | [Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness](https://arxiv.org/abs/2612.32422v1) | Andrew Caruso et al. |
-| 2026-12-19 | [Shape Modes of Critical Bubbles near a Spinodal - Vanishing First-Order Shift of the Scaled Eigenvalue and First-Order Deformation of the Eigenfunction -](https://arxiv.org/abs/2612.32397v1) | Tomohiro Inagaki et al. |
-| 2026-12-19 | [Monte Carlo Event Generators for Particle Physics: MCnet Status Report for 2026](https://arxiv.org/abs/2612.32307v1) | Christian Bierlich et al. |
-| 2026-12-19 | [Infrared fixed points of defect flows from fusion relations](https://arxiv.org/abs/2612.32298v1) | Federico Ambrosino et al. |
-| 2026-12-19 | [Effective templates: Modeling gluon-fusion Di-Higgs signal in HEFT using the matrix method at the LHC and HL-LHC](https://arxiv.org/abs/2612.32273v1) | Alexandra Carvalho et al. |
-| 2026-12-19 | [Directional Search for Persistent Gravitational Waves: Updated Results from the Fourth Observing Run of the LIGO-Virgo-KAGRA Collaboration Using Data from April 2024 to April 2025](https://arxiv.org/abs/2612.32267v1) | The LIGO Scientific Collaboration et al. |
-| 2026-12-19 | [Near-threshold charm-strange and bottom-strange states in a quark-model coupled-channel framework](https://arxiv.org/abs/2612.32215v1) | Gustavo H. Guerrero-Navarro et al. |
+| 2026-12-21 | [Peccei-Quinn Symmetry Restoration During Inflation](https://arxiv.org/abs/2612.35521v1) | Seung J. Lee et al. |
+| 2026-12-21 | [Gauge-invariant off-shell actions for massive $4D,\mathcal N=2$ BPS higher-spin supermultiplets](https://arxiv.org/abs/2612.35496v1) | Nikita Zaigraev |
+| 2026-12-21 | [Towards $p$-adic Supersymmetric Gauge Theories](https://arxiv.org/abs/2612.35492v1) | Ilmar Gahramanov et al. |
+| 2026-12-21 | [Noncommutative curvature and phase structure: an exactly solvable quartic matrix model](https://arxiv.org/abs/2612.35490v1) | Dragan Prekrat et al. |
+| 2026-12-21 | [Baryon junction as a gluon source of multiparticle production](https://arxiv.org/abs/2612.35489v1) | E. Kokoulina et al. |
+| 2026-12-21 | [A locally finite NLO formulation of Loop-Tree Duality and its automation in OpenLoops](https://arxiv.org/abs/2612.35482v1) | Gloria Bertolotti et al. |
+| 2026-12-21 | [AdS Virasoro-Shapiro Order 4: A New Hope](https://arxiv.org/abs/2612.35480v1) | Simon Ekhammar et al. |
+| 2026-12-21 | [Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity](https://arxiv.org/abs/2612.35453v1) | Avik Banerjee et al. |
+| 2026-12-21 | [Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer](https://arxiv.org/abs/2612.35438v1) | Jorge Terol Calvo et al. |
+| 2026-12-21 | [The Lightest (Cannot Quite) Weigh the Heaviest: Dark Matter Halo Masses from the C$\boldsymbolν$B](https://arxiv.org/abs/2612.35436v1) | Pietro Ghedini et al. |
+| 2026-12-21 | [Torsional Carroll Supergravity](https://arxiv.org/abs/2612.35434v1) | Francisco Barriga et al. |
+| 2026-12-21 | [Exact Sum Rules on the Coulomb Branch of $\mathcal{N}=4$ Super Yang-Mills](https://arxiv.org/abs/2612.35403v1) | Bruno Fernandes et al. |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-19 | [Contextuality in sequential analogues of tripartite Bell scenarios](https://arxiv.org/abs/2612.32535v1) | Som Kanjilal et al. |
-| 2026-12-19 | [Tight Bounds on Information Transport in Three-Dimensional Quantum Memories](https://arxiv.org/abs/2612.32534v1) | Aryaman Katoch |
-| 2026-12-19 | [Sending-or-not-sending quantum key distribution: An effective-measurement approach](https://arxiv.org/abs/2612.32491v1) | Georgi Bebrov |
-| 2026-12-19 | [Candidate Open-Quantum-System Design Principles from Biological Magnetoreceptors to Biomimetic Spin Qubits: Subnormalized Dynamics and Candidate Control Strategies](https://arxiv.org/abs/2612.32487v1) | Valentyna Sirenko |
-| 2026-12-19 | [Phase-error budgets and quantum memory control in decoy-state BB84 under temporally correlated noise](https://arxiv.org/abs/2612.32459v1) | Jharold Axel Alvarez-Quichca et al. |
-| 2026-12-19 | [High-Contrast, Low-Ambiguity RF Detection Using (111)-Aligned NV Ensembles in Diamond](https://arxiv.org/abs/2612.32388v1) | Paul Haas et al. |
-| 2026-12-19 | [Calculation of spectral properties of poly-Gaussian operators without diagonalization](https://arxiv.org/abs/2612.32356v1) | Gábor Homa et al. |
-| 2026-12-19 | [Device independent quantum key activation with nonlocality dilution](https://arxiv.org/abs/2612.32305v1) | Subhendu B. Ghosh et al. |
-| 2026-12-19 | [Resonances of leaky MIT Bags](https://arxiv.org/abs/2612.32247v1) | Pavel Exner |
-| 2026-12-19 | [A Generalized PPT Criterion for Zero Quantum Capacity](https://arxiv.org/abs/2612.32229v1) | Zhen Wu |
-| 2026-12-19 | [Exponential Separations in the Cost of Parameterized Quantum Circuits](https://arxiv.org/abs/2612.32160v1) | V. Armaos |
-| 2026-12-19 | [Shared Spin-String Factors for Matrix-Free Hamiltonian-Vector Products in Configuration Interaction](https://arxiv.org/abs/2612.32130v1) | Xiaopeng Li et al. |
+| 2026-12-21 | [Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers](https://arxiv.org/abs/2612.35526v1) | Frederik Rosendal Rytter et al. |
+| 2026-12-21 | [Predicting the Power-Law Tail of Tunneling Decay from the Resonance Width](https://arxiv.org/abs/2612.35487v1) | Tinglong Feng |
+| 2026-12-21 | [Coherent out-of-light-cone excitations in a subwavelength atom array](https://arxiv.org/abs/2612.35486v1) | Daniel Adler et al. |
+| 2026-12-21 | [Super- to Subradiance - Catch and Release in a Programmable Atomic Array](https://arxiv.org/abs/2612.35481v1) | Alec Douglas et al. |
+| 2026-12-21 | [Quantum capacity of qubit channels in Gaussian-land](https://arxiv.org/abs/2612.35474v1) | Rabsan Galib Ahmed et al. |
+| 2026-12-21 | [Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks](https://arxiv.org/abs/2612.35472v1) | Surabhi Luthra et al. |
+| 2026-12-21 | [Statistical and numerical precision for scaling classical IQP training on GPUs](https://arxiv.org/abs/2612.35464v1) | Oriol Balló-Gimbernat et al. |
+| 2026-12-21 | [Approximate quantum Fourier transform with linear gate complexity](https://arxiv.org/abs/2612.35432v1) | Antonio A. Mele et al. |
+| 2026-12-21 | [Computational Complexity of Optimally Encoding a Qubit](https://arxiv.org/abs/2612.35413v1) | Idris Delsol et al. |
+| 2026-12-21 | [Multipartite entanglement under relativistic mode decomposition](https://arxiv.org/abs/2612.35401v1) | Byoungjoon Ahn et al. |
+| 2026-12-21 | [Scaling the Resource-Centric, Task-based (ReCeTa) Framework for Quantum Network Control](https://arxiv.org/abs/2612.35384v1) | Alexander Pirker et al. |
+| 2026-12-21 | [The Cost of Local Readout in Amplitude-Encoded Quantum Simulations](https://arxiv.org/abs/2612.35380v1) | Tomáš Bezděk et al. |

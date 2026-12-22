@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-19 | [Where Did the Particles Come From? Hydrodynamic Controls on Particle-Source Attribution in Long Island Sound](https://arxiv.org/abs/2612.31816v1) | Leyun Feng et al. |
-| 2026-12-19 | [Grey Swan Tropical Cyclone Risk in an AI Climate Emulator](https://arxiv.org/abs/2612.31813v1) | Jing-Yi Zhuo et al. |
-| 2026-12-18 | [Persistence-based early-warning indicators underestimate subpolar North Atlantic stability](https://arxiv.org/abs/2612.31765v1) | Peng Gu et al. |
-| 2026-12-18 | [JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics of a Differentiable General Circulation Model](https://arxiv.org/abs/2612.31711v1) | Yilun Han et al. |
-| 2026-12-18 | [Climate- and population-attributable change in global urban tropical cyclone exposure risk](https://arxiv.org/abs/2612.31698v1) | Victoria D. Lynch et al. |
-| 2026-12-18 | [Prediction of Basin-Scale Flow Quantities in CCS from Pressure, Rate, and Surface Displacement Data](https://arxiv.org/abs/2612.31504v1) | Xiaowen He et al. |
-| 2026-12-18 | [ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland](https://arxiv.org/abs/2612.31163v1) | Shivanshi Asthana et al. |
-| 2026-12-18 | [An Evaluation of Hot and Dry Compound Extremes in AI Climate Models](https://arxiv.org/abs/2612.31133v1) | Ashley E. Dwyer et al. |
-| 2026-12-18 | [Pore-scale agent: an agentic framework for autonomous digital-rock simulation](https://arxiv.org/abs/2612.31102v1) | Chao Zeng et al. |
-| 2026-12-18 | [Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations](https://arxiv.org/abs/2612.31047v1) | Kianusch Vahid Yousefnia et al. |
-| 2026-12-18 | [A laboratory study of the depth-resolved wave-induced mean flow in a rotating frame](https://arxiv.org/abs/2612.30877v1) | J. Mol et al. |
-| 2026-12-18 | [Depth-progressive diffusion-prior-regularized full-waveform inversion](https://arxiv.org/abs/2612.30789v1) | Shijun Cheng et al. |
+| 2026-12-21 | [Fast evaluation of spherical harmonic models at scattered points in a spherical shell](https://arxiv.org/abs/2612.35446v1) | Patrick Alken et al. |
+| 2026-12-21 | [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](https://arxiv.org/abs/2612.35333v1) | Christoph Metzl et al. |
+| 2026-12-21 | [Carbon naturally darkens as it browns](https://arxiv.org/abs/2612.35289v1) | Timothy A. Sipkens et al. |
+| 2026-12-21 | [The role of cm-scale mixing for very fast cloud microphysical reactions](https://arxiv.org/abs/2612.35050v1) | Wiebke Frey et al. |
+| 2026-12-21 | [Spotlight: 2026 Atlantic hurricane season](https://arxiv.org/abs/2612.34972v1) | Charles Powell |
+| 2026-12-21 | [Keeling approximations for isotope delta values delta^13C of the atmosphere](https://arxiv.org/abs/2612.34906v1) | W. A. van Wijngaarden et al. |
+| 2026-12-21 | [DCSCI: A LiDAR-derived index of canopy structural complexity based on spherical directional representation](https://arxiv.org/abs/2612.34406v1) | Yiya Qiao et al. |
+| 2026-12-21 | [High-resolution climatology of compound wind and solar resource droughts across Aotearoa New Zealand](https://arxiv.org/abs/2612.33971v1) | Neelesh Rampal et al. |
+| 2026-12-20 | [Feather v1.0: A light-weight modular framework for reproducible Earth system model evaluation and traceable AI-assisted interpretation applied to the EERIE ensemble](https://arxiv.org/abs/2612.33615v1) | Armelle Reca Remedio et al. |
+| 2026-12-20 | [Do multi-model blends beat a large operational ensemble? A pre specified test of calibrated sub seasonal rainfall forecasts for Mexico](https://arxiv.org/abs/2612.33614v1) | Mauricio L/'opez-Reyes et al. |
+| 2026-12-20 | [Simulating the transient poroelastic and electrical conductivity response of a high-pressure borehole packer](https://arxiv.org/abs/2612.33603v1) | Jumanah Al Kubaisy et al. |
+| 2026-12-20 | [An autoregressive latent world model for forecasting three-dimensional CO2 storage states between monitoring surveys](https://arxiv.org/abs/2612.33459v1) | Chaohua Liang et al. |

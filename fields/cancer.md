@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-22 | [A harmonized single-cell RNA-seq atlas of human localized and metastatic prostate cancers and benign tissues](https://www.biorxiv.org/content/10.64898/2026.05.18.725966v2) | Cho, H. et al. |
 | 2026-12-21 | [A single-molecule dual-mechanism payload: conjugation state from hidden variable to design variable in HER2-targeted degrader-antibody conjugates](https://www.biorxiv.org/content/10.64898/2026.12.13.773180v1) | He, Y. et al. |
 | 2026-12-21 | [The circadian protein PERIOD2 and p53 redundantly maintain deoxynucleotide pools before DNA replication](https://www.biorxiv.org/content/10.64898/2026.12.18.775268v1) | Kadukhina, E. et al. |
 | 2026-12-21 | [Paired lipid profiles and clinical trajectories in non-small cell lung cancer: primary tumours and mediastinal lymph nodes](https://www.biorxiv.org/content/10.64898/2026.12.18.775341v1) | Alizadeh, J. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-21 | [Par-4 Orchestrates KEAPophagy to Drive Disulfidptosis-linked Necroptosis under Metabolic stress](https://www.biorxiv.org/content/10.64898/2026.12.17.775049v1) | Thayyullathil, F. et al. |
 | 2026-12-21 | [Spatial Organization of Immune Cells and Tumor Identity in Pancreatic Cancer](https://www.biorxiv.org/content/10.64898/2026.08.22.746444v2) | Wang, W. et al. |
 | 2026-12-20 | [Context-dependent and non-reciprocal responses of miR-1185-1-3p to its predicted targets accompanied by broad transcriptional alterations across gliomas and non-glioma cancer models](https://www.biorxiv.org/content/10.64898/2026.12.12.773511v1) | Zhang, Y. et al. |
-| 2026-12-20 | [Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities](https://www.biorxiv.org/content/10.64898/2026.12.12.773424v1) | Adnan-Awad, S. et al. |

@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-22 | [Astex-Faro: improving detection of ligand binding in cryo-EM maps through statistical baseline analysis](https://www.biorxiv.org/content/10.64898/2026.11.03.763890v3) | de Isidro-Gomez, F. P. et al. |
+| 2026-12-22 | [Sequences of plasmids strongly influence their natural transformation efficiency in Vibrio natriegens](https://www.biorxiv.org/content/10.64898/2026.12.19.775330v1) | Fan, I. et al. |
 | 2026-12-21 | [Revealing the hidden proteome with AlphaNovo](https://www.biorxiv.org/content/10.64898/2026.12.17.774742v2) | Lebedev, M. et al. |
 | 2026-12-21 | [Electron Transport Chain-inhibiting fungicides increase resistance to widely used azole antifungals](https://www.biorxiv.org/content/10.64898/2026.11.19.767815v2) | Pociunaite, S. M. et al. |
 | 2026-12-21 | [Direct interactions of CEACAM1 and CD36 with micellar LPS and each other](https://www.biorxiv.org/content/10.64898/2026.02.01.703119v5) | Hu, W. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-21 | [AGPAT3 Deficiency Accelerates Carbon Tetrachloride-Induced Acute Liver Injury and Attenuates CHOP Induction in Mice](https://www.biorxiv.org/content/10.64898/2026.12.13.772127v1) | Iizuka, Y. et al. |
 | 2026-12-21 | [Unbiased Spatial Proteomics with Transcriptome-Directed Regional Targeting in Breast Cancer Tissue](https://www.biorxiv.org/content/10.64898/2026.12.18.775288v1) | Tai, A. et al. |
 | 2026-12-21 | [FragPro for local user-guided PROTAC segmentation](https://www.biorxiv.org/content/10.64898/2026.12.18.775316v1) | Cullen, O. K. et al. |
-| 2026-12-21 | [Limited proteolysis mass spectrometry guides the biochemical interpretation of AI-generated protein conformational ensembles](https://www.biorxiv.org/content/10.64898/2026.12.18.775215v1) | Bassot, C. et al. |
-| 2026-12-21 | [Biochemical and functional characterization of a small metal-binding protein from methane-oxidizing bacteria](https://www.biorxiv.org/content/10.64898/2026.12.18.775348v1) | Prakash, D. et al. |
