@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-21
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-22
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -38,7 +38,6 @@
 | 2026-12-18 | [First-in-class positron emission tomography tracer for in vivo imaging of senescence](https://doi.org/10.1016/j.cell.2026.11.032) | Cotton J et al. |
 | 2026-12-16 | [Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking](https://doi.org/10.1016/j.cell.2026.11.030) | Dar S et al. |
 | 2026-12-16 | [Complete biosynthesis of paclitaxel guided by its biosynthetic network](https://doi.org/10.1016/j.cell.2026.11.031) | Jiang B et al. |
-| 2026-12-14 | [A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction](https://doi.org/10.1016/j.cell.2026.11.026) | Yesian AR et al. |
 
 ## The New England Journal of Medicine
 

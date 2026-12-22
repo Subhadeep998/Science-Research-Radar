@@ -1,21 +1,21 @@
 # ⚛️ Physics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-21
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-22
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-18 | [Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action](https://arxiv.org/abs/2612.31357v1) | Heejoo Kim et al. |
-| 2026-12-18 | [Stasis in the string landscape](https://arxiv.org/abs/2612.31355v1) | Muthusamy Rajaguru et al. |
-| 2026-12-18 | [The generalized Landau paradigm for quasi-local algebras](https://arxiv.org/abs/2612.31353v1) | Corey Jones |
-| 2026-12-18 | [Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations](https://arxiv.org/abs/2612.31351v1) | Santiago Agui Salcedo et al. |
-| 2026-12-18 | [Massive amplitude relations in type IIB superstring theory](https://arxiv.org/abs/2612.31340v1) | Carlos R. Mafra |
-| 2026-12-18 | [Determination of Bubble Wall Velocity from Entropy Production](https://arxiv.org/abs/2612.31337v1) | Marcela Carena et al. |
-| 2026-12-18 | [Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun](https://arxiv.org/abs/2612.31329v1) | Yonghao Liu et al. |
-| 2026-12-18 | [Regular black holes as exact vacuum solutions in mixed scalar-$f(R)$ gravity](https://arxiv.org/abs/2612.31327v1) | Álvaro García-Cutillas et al. |
-| 2026-12-18 | [Minkowski cores in regular black holes: a geometric classification of convergence conditions](https://arxiv.org/abs/2612.31325v1) | Antonio Panassiti et al. |
-| 2026-12-18 | [Four-point functions with quarter-BPS operators in $\mathcal{N}=4$ SYM](https://arxiv.org/abs/2612.31317v1) | Stefano Giusto et al. |
-| 2026-12-18 | [An exact solution to the three-dimensional Ising model: the arithmetic construction](https://arxiv.org/abs/2612.31314v1) | Jinzheng Li et al. |
-| 2026-12-18 | [Equilibration of self-interacting neutrinos](https://arxiv.org/abs/2612.31300v1) | Vincenzo Cirigliano et al. |
+| 2026-12-21 | [Neutrino Mass Ordering Without Prior Hypothesis Testing](https://arxiv.org/abs/2612.31365v1) | Jinjing Li et al. |
+| 2026-12-19 | [The $U(1)$-$θ$ Tension and Infrared Dynamics of a Fermionic $CP^{N-1}$ Model](https://arxiv.org/abs/2612.32506v1) | Paolo Di Vecchia et al. |
+| 2026-12-19 | [Nonlocal quantum field theory approach to a blackbody-radiation crossover in a magnetized pair-photon plasma](https://arxiv.org/abs/2612.32495v1) | Selym Villalba-Chávez et al. |
+| 2026-12-19 | [sl2cfoam++: Recurrence-based and hypergraph-aware library for the computation of Lorentzian EPRL spin-foam amplitudes](https://arxiv.org/abs/2612.32464v1) | Jeremy Martinon |
+| 2026-12-19 | [Machine learning prospects in black hole X-ray modelling](https://arxiv.org/abs/2612.32461v1) | Swarnim Shashank et al. |
+| 2026-12-19 | [Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness](https://arxiv.org/abs/2612.32422v1) | Andrew Caruso et al. |
+| 2026-12-19 | [Shape Modes of Critical Bubbles near a Spinodal - Vanishing First-Order Shift of the Scaled Eigenvalue and First-Order Deformation of the Eigenfunction -](https://arxiv.org/abs/2612.32397v1) | Tomohiro Inagaki et al. |
+| 2026-12-19 | [Monte Carlo Event Generators for Particle Physics: MCnet Status Report for 2026](https://arxiv.org/abs/2612.32307v1) | Christian Bierlich et al. |
+| 2026-12-19 | [Infrared fixed points of defect flows from fusion relations](https://arxiv.org/abs/2612.32298v1) | Federico Ambrosino et al. |
+| 2026-12-19 | [Effective templates: Modeling gluon-fusion Di-Higgs signal in HEFT using the matrix method at the LHC and HL-LHC](https://arxiv.org/abs/2612.32273v1) | Alexandra Carvalho et al. |
+| 2026-12-19 | [Directional Search for Persistent Gravitational Waves: Updated Results from the Fourth Observing Run of the LIGO-Virgo-KAGRA Collaboration Using Data from April 2024 to April 2025](https://arxiv.org/abs/2612.32267v1) | The LIGO Scientific Collaboration et al. |
+| 2026-12-19 | [Near-threshold charm-strange and bottom-strange states in a quark-model coupled-channel framework](https://arxiv.org/abs/2612.32215v1) | Gustavo H. Guerrero-Navarro et al. |

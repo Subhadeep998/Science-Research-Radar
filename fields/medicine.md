@@ -1,21 +1,21 @@
 # 🩺 Medicine & Public Health
 
-> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-21
+> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-22
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-20 | [Methylphenidate Effects on Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Randomized Controlled Experiment with Resting-State fMRI-EEG](https://www.medrxiv.org/content/10.64898/2026.12.11.26370265v3) | Yu, C.-C. et al. |
-| 2026-12-20 | [Intense TP53 pathway selection drives clonal evolution from bone marrow failure to leukemia in ERCC6L2 disease](https://www.medrxiv.org/content/10.64898/2026.09.16.26363199v3) | Douglas, S. P. M. et al. |
-| 2026-12-19 | [Multi-model LLM assessment of Quality Control Circle methodological quality: a designed-anchor reliability study](https://www.medrxiv.org/content/10.64898/2026.08.12.26360276v3) | LIn, H. et al. |
-| 2026-12-19 | [A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India](https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v2) | Nag, A. et al. |
-| 2026-12-19 | [Recording of patient-reported outcome measures for anxiety disorders and depression in English primary care: An analysis of public data using OpenCodeCounts](https://www.medrxiv.org/content/10.64898/2026.11.26.26368944v3) | Ojedele, L. et al. |
-| 2026-12-19 | [Neural responsiveness in cochlear implantees determined by focused perceptual thresholds, electrically-evoked compound action potentials (ECAP), and the Failure Index](https://www.medrxiv.org/content/10.1101/2025.10.30.25338964v2) | Wohlbauer, D. M. et al. |
-| 2026-12-19 | [Preserving a decade of machine-learning validity across a ground-up: a five-tier automated validation of RCT-Reviewer, an independent modernization of RobotReviewer](https://www.medrxiv.org/content/10.64898/2026.09.08.26362546v2) | Sahu, V. et al. |
-| 2026-12-18 | [Development and Pilot Implementation of a Classification for Hemodialysis Cannulation Infiltrations: A Single-Center Quality Improvement Study](https://www.medrxiv.org/content/10.64898/2026.11.26.26368860v2) | Niyyar, V. D. et al. |
-| 2026-12-18 | [Cognitive Effects of a Web-Based Conversational Intervention across Plasma Neurofilament Light Chain Levels in Older Adults: A Randomized Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.12.12.26370327v2) | Miura, K. W. et al. |
-| 2026-12-18 | [Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum](https://www.medrxiv.org/content/10.64898/2026.06.12.26355512v3) | Kowada et al. |
-| 2026-12-18 | [The impact of Nutri-Score labels on the nutritional quality of out-of-home food selection in a delivery platform setting: An online Randomised Controlled Trial.](https://www.medrxiv.org/content/10.64898/2026.10.23.26366099v2) | Finlay, A. et al. |
-| 2026-12-18 | [Integrating UK Biobank proteomics and Mendelian randomisation to investigate cognitive function and Alzheimer's disease](https://www.medrxiv.org/content/10.64898/2026.12.09.26370035v3) | Flint, J. P. et al. |
+| 2026-12-21 | [Clinical evaluation of risk-equivalent age with incomplete biomarker profiles](https://www.medrxiv.org/content/10.64898/2026.11.26.26369069v2) | Fong, S. et al. |
+| 2026-12-21 | [Pulse pressure thresholds associated with and episodic memory decline across three longitudinal cohorts from the United States, England and China](https://www.medrxiv.org/content/10.64898/2026.05.26.26354116v2) | Zhang, H. et al. |
+| 2026-12-21 | [A tissue-by-regulatory-layer map of complex-trait heritability from sequence-based variant-effect predictions](https://www.medrxiv.org/content/10.64898/2026.10.16.26365786v2) | Choi, B. H. et al. |
+| 2026-12-21 | [Lung function variability and the burden of pre-bronchodilator airflow obstruction and restrictive spirometric pattern in South Africa and Burkina Faso: results from the AWI-Gen study](https://www.medrxiv.org/content/10.64898/2026.09.22.26363668v3) | Adonyo, E. et al. |
+| 2026-12-21 | [Investigating the pathogenicity of missense spliceogenic variants using whole-genome sequencing, RNA-sequencing, and proteomics data from population and clinical research cohorts](https://www.medrxiv.org/content/10.64898/2026.10.09.26365070v3) | Rintari, M. R. et al. |
+| 2026-12-21 | [Federated statistics: Evaluation of federated regression methodologies in a simulation study based on national registry data](https://www.medrxiv.org/content/10.64898/2026.12.18.26370934v1) | Beygi, B. et al. |
+| 2026-12-21 | [Integrated Psychosocial Care Plan for Comorbid Depression in Breast Cancer Patients in Low-Resource Settings - Research Programme Protocol](https://www.medrxiv.org/content/10.64898/2026.12.18.26370835v1) | Chaudhry, N. et al. |
+| 2026-12-21 | [Altered function of MG23 plays a role in hypertension: evidence from experimental models and rare variants in the UK Biobank](https://www.medrxiv.org/content/10.64898/2026.12.18.26370863v1) | Guo, X. et al. |
+| 2026-12-21 | [Risk Profiles and Outcomes of Single Islet Autoantibody Reversion, Persistence, and Progression in the TrialNet Pathway to Prevention Study.](https://www.medrxiv.org/content/10.64898/2026.12.18.26370892v1) | Ismail, H. M. et al. |
+| 2026-12-21 | [Quantifying Confounder Influence and Residual Genotype-Phenotype Associations in AMR](https://www.medrxiv.org/content/10.64898/2026.12.17.26370823v1) | Thakur, A. et al. |
+| 2026-12-21 | [Epiplexity for shrinkage and variable selection in clinical prediction models: a simulation and empirical study](https://www.medrxiv.org/content/10.64898/2026.12.19.26370946v1) | Otte, W. M. et al. |
+| 2026-12-21 | [A wavelet-based R-peak detection algorithm for preterm infants](https://www.medrxiv.org/content/10.64898/2026.12.17.26370822v1) | Halliday, R. et al. |

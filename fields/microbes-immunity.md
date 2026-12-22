@@ -1,21 +1,21 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-21
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-22
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-20 | [Epithelial Sam68 is a regulator of barrier integrity and intestinal inflammation](https://www.biorxiv.org/content/10.64898/2026.12.12.773448v1) | Gowd, V. et al. |
-| 2026-12-20 | [Structural Definition of Neutralizing Epitopes within and around the HKU1 Receptor-binding Site Reveals Cell Context-Dependent Neutralization](https://www.biorxiv.org/content/10.1101/2025.10.29.685445v4) | Joseph, J. et al. |
-| 2026-12-19 | [RNA-templated gene synthesis converges on membrane depolarization for antiviral defense](https://www.biorxiv.org/content/10.64898/2026.12.18.775384v1) | Buyukyoruk, M. et al. |
-| 2026-12-19 | [The transcription factor network governing Candida albicans CNS infection reveals target organ-distinct functions of canonical virulence regulators.](https://www.biorxiv.org/content/10.64898/2026.12.18.775171v1) | Wakade, R. S. et al. |
-| 2026-12-19 | [Malaria vaccine candidates Pfs230 and Pfs48/45 have distinct sex-specific functions](https://www.biorxiv.org/content/10.64898/2026.12.18.775132v1) | Bekkering, E. T. et al. |
-| 2026-12-19 | [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://www.biorxiv.org/content/10.64898/2026.12.17.774659v1) | Sasidharan, S. et al. |
-| 2026-12-19 | [Metabolic cycling of intracellular nitric oxide promotes phenotypic drug resistance in Pseudomonas aeruginosa](https://www.biorxiv.org/content/10.64898/2026.12.18.775269v1) | Bhat, V. et al. |
-| 2026-12-19 | [The bacterial small protein ZinP is required for efficient ribosome assembly during zinc limitation](https://www.biorxiv.org/content/10.64898/2026.12.18.775109v1) | Ignatov, D. et al. |
-| 2026-12-19 | [Oral Microbiome Classification of Elevated Blood Pressure in Adolescents](https://www.biorxiv.org/content/10.64898/2026.12.18.775401v1) | Alqaderi, H. et al. |
-| 2026-12-19 | [Erv14 and Svp26 regulate extracellular secreted protein and COPII networks by proximity labeling in Aspergillus niger](https://www.biorxiv.org/content/10.64898/2026.12.18.775138v1) | Bi, F. et al. |
-| 2026-12-19 | [Oxygen concentration alters host-pathogen dynamics during Salmonella infection of intestinal epithelial cells](https://www.biorxiv.org/content/10.64898/2026.12.18.775162v1) | Haenel, M. et al. |
-| 2026-12-19 | [Macrophage-fibroblast oncofetal hubs shape an immunosuppressive microenvironment in high-risk neuroblastoma](https://www.biorxiv.org/content/10.64898/2026.12.16.774533v1) | Villar, J. et al. |
+| 2026-12-21 | [Spatial sequestration of colonic HIV reservoirs from CD8+ T cells fueled by self-sustained immune circuitry and tertiary lymphoid structure formation](https://www.biorxiv.org/content/10.64898/2026.12.19.774663v1) | Prigann, J. et al. |
+| 2026-12-21 | [Ccr2-CreERT2 lineage tracing identifies preferential regions of classical monocyte recruitment to early atherosclerosis.](https://www.biorxiv.org/content/10.64898/2026.12.14.774057v1) | Ibrahim, H. M. et al. |
+| 2026-12-21 | [Fratricide-resistant CD99-directed CAR T cells for diffuse midline glioma and H3-wildtype pontine high-grade glioma](https://www.biorxiv.org/content/10.64898/2026.12.14.774046v1) | Balakrishnan, I. et al. |
+| 2026-12-21 | [Molecular Endotypes Define Distinct Cellular and Tissue States in Inflammatory Bowel Disease](https://www.biorxiv.org/content/10.64898/2026.12.14.773872v1) | Rawlings, C. et al. |
+| 2026-12-21 | [Masked endotoxins confound the immunostimulatory properties of maltose-binding protein used in recombinant vaccines](https://www.biorxiv.org/content/10.64898/2026.12.13.773712v1) | Cayron, C. et al. |
+| 2026-12-21 | [Minimalistic transposon donor vectors enhance chimeric antigen receptor (CAR) T-cell engineering](https://www.biorxiv.org/content/10.64898/2026.12.14.773948v1) | Minutolo, F. et al. |
+| 2026-12-21 | [Innate reproductive immunity: Mating and microbes modulate sperm phagocytosis](https://www.biorxiv.org/content/10.64898/2026.12.18.775310v1) | von Bredow, C.-R. et al. |
+| 2026-12-21 | [Human genetic variation in MICA overcomes a conserved sarbecoviral immune evasion strategy](https://www.biorxiv.org/content/10.64898/2026.12.13.773690v1) | Chen, Y. et al. |
+| 2026-12-21 | [CD1a mediated Immune Responses to High Fat Diet Produces Sexually Divergent Metabolic Phenotypes](https://www.biorxiv.org/content/10.64898/2026.12.13.773553v1) | Ayala Angulo, J. et al. |
+| 2026-12-21 | [Interferon γ activated MSC delay acute GVHD through myeloid cell reprogramming and target tissue suppression in vivo](https://www.biorxiv.org/content/10.64898/2026.12.18.775005v1) | Shrihari, S. et al. |
+| 2026-12-21 | [A Stalk-Truncated Nipah Virus G Immunogen Elicits Durable Neutralizing Antibody Responses in Thermostable Protein and mRNA-LNP Vaccine Platforms](https://www.biorxiv.org/content/10.64898/2026.12.18.775405v1) | Nag, M. et al. |
+| 2026-12-21 | [Passive transfer of three engineered HIV broadly neutralizing antibodies in non-human primates protects against repeated high-dose mixed virus challenges](https://www.biorxiv.org/content/10.64898/2026.12.18.775325v1) | Romy, R. et al. |

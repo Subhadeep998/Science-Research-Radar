@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-21
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-22
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-18 | [Stasis in the string landscape](https://arxiv.org/abs/2612.31355v1) | Muthusamy Rajaguru et al. |
-| 2026-12-18 | [Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations](https://arxiv.org/abs/2612.31351v1) | Santiago Agui Salcedo et al. |
-| 2026-12-18 | [Determination of Bubble Wall Velocity from Entropy Production](https://arxiv.org/abs/2612.31337v1) | Marcela Carena et al. |
-| 2026-12-18 | [The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4](https://arxiv.org/abs/2612.31334v1) | Giacomo Monari |
-| 2026-12-18 | [Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun](https://arxiv.org/abs/2612.31329v1) | Yonghao Liu et al. |
-| 2026-12-18 | [Efficient and Accurate Galaxy Catalogs with Massless Aggregation Particles (MAPs)](https://arxiv.org/abs/2612.31326v1) | Alexander C. Johnson et al. |
-| 2026-12-18 | [Halo dynamics around umbilic filaments: dependence on filament size and formation time](https://arxiv.org/abs/2612.31253v1) | Pablo López et al. |
-| 2026-12-18 | [Fundamental Scaling Laws Between Convection Zone and Coronal Currents in Solar Active Regions](https://arxiv.org/abs/2612.31251v1) | Craig D. Johnston et al. |
-| 2026-12-18 | [A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing](https://arxiv.org/abs/2612.31250v1) | Leon Roman Ecker |
-| 2026-12-18 | [Evolving X-ray Foreground Absorption and Synchrotron Self-Absorption in the First Two Pulses of GRB 250704B](https://arxiv.org/abs/2612.31240v1) | Suo-Ning Wang et al. |
-| 2026-12-18 | [An analytic model of the vortex coronagraph](https://arxiv.org/abs/2612.31235v1) | Olivier Herscovici-Schiller |
-| 2026-12-18 | [From galaxy to PDF shapes: Systematics in the joint weak lensing - galaxy clustering PDF](https://arxiv.org/abs/2612.31232v1) | Lina Castiblanco et al. |
+| 2026-12-19 | [Spin Me Right Round: Accretion Spin-up and Spin-down in Wide-Binary Dwarf Carbon Stars](https://arxiv.org/abs/2612.32503v1) | Benjamin R. Roulston et al. |
+| 2026-12-19 | [First observational appearance of the continuum spectrum of the accretion disc in a sub-Eddington super massive black hole](https://arxiv.org/abs/2612.32493v1) | A. Prieto et al. |
+| 2026-12-19 | [Metamorphic Novae II. V1405 Cas - Mass Ejection Mechanism](https://arxiv.org/abs/2612.32480v1) | Mariko Kato et al. |
+| 2026-12-19 | [Machine learning prospects in black hole X-ray modelling](https://arxiv.org/abs/2612.32461v1) | Swarnim Shashank et al. |
+| 2026-12-19 | [Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness](https://arxiv.org/abs/2612.32422v1) | Andrew Caruso et al. |
+| 2026-12-19 | [Gravitational Waves, Neutrinos and Light Curves of Black Hole Supernovae](https://arxiv.org/abs/2612.32351v1) | Oliver Eggenberger Andersen et al. |
+| 2026-12-19 | [Continuum reverberation mapping of active galactic nuclei with Gaia DR4. Photometric and spectroscopic constraints on accretion-disc sizes](https://arxiv.org/abs/2612.32335v1) | F. Pozo Nuñez et al. |
+| 2026-12-19 | [Spectroscopic and JWST analysis of the acetylene isotopologe $^{13}$CCH$_2$](https://arxiv.org/abs/2612.32327v1) | R. P. P. P. M. Rijpers et al. |
+| 2026-12-19 | [Directional Search for Persistent Gravitational Waves: Updated Results from the Fourth Observing Run of the LIGO-Virgo-KAGRA Collaboration Using Data from April 2024 to April 2025](https://arxiv.org/abs/2612.32267v1) | The LIGO Scientific Collaboration et al. |
+| 2026-12-19 | [Scattering Can Mimic a Deficit of Halo Gas in Fast Radio Burst Surveys](https://arxiv.org/abs/2612.32251v1) | Dao-Hong Zhai et al. |
+| 2026-12-19 | [It takes two to broaden: Close pairs in Gaia DR4 epoch images - Relative astrometry and flux ratios below 250 mas](https://arxiv.org/abs/2612.32202v1) | Thomas Marquart |
+| 2026-12-19 | [phenomxpy: A Python implementation of the IMRPhenomT waveform models for CPU and GPU](https://arxiv.org/abs/2612.32162v1) | Cecilio García-Quirós |

@@ -1,21 +1,21 @@
 # 🔬 Cell & Molecular Biology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-21
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-22
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-20 | [A regulated torsinA-CLCC1 interaction is critical for NPC biogenesis in neurons](https://www.biorxiv.org/content/10.64898/2026.12.18.775001v1) | Cruz, V. E. et al. |
-| 2026-12-20 | [Magnesium and multivalent metals drive chaperone failure](https://www.biorxiv.org/content/10.64898/2026.12.12.773520v1) | Aposhian, J. S. et al. |
-| 2026-12-20 | [FSTL1 modulates BMP4-mediated 1 ERK1/2 signaling during ciliogenesis and preadipocyte differentiation](https://www.biorxiv.org/content/10.1101/2024.02.21.581425v2) | Santos, L. et al. |
-| 2026-12-20 | [Erythroferrone regulates intestinal epithelial homeostasis](https://www.biorxiv.org/content/10.64898/2026.12.15.774195v2) | Medjbeur, T. et al. |
-| 2026-12-19 | [How well does a single AlphaFold structure predict HDX-MS? A benchmark of 1,454 public datasets using CaudipteryX](https://www.biorxiv.org/content/10.64898/2026.12.17.774569v1) | Bhattacharjee, R. et al. |
-| 2026-12-19 | [Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF](https://www.biorxiv.org/content/10.64898/2026.12.18.775248v1) | Michrowska, A. et al. |
-| 2026-12-19 | [Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer](https://www.biorxiv.org/content/10.64898/2026.12.18.775265v1) | Smolyar, K. et al. |
-| 2026-12-19 | [Exon architecture and alternative splicing program a cellular address book in the disordered tail of the kinase CDKL5](https://www.biorxiv.org/content/10.64898/2026.12.17.773390v1) | Colarusso, A. et al. |
-| 2026-12-19 | [MRN and the BRCA1-WRN-exonuclease axis remove DNA-PK from DNA ends to promote homologous recombination](https://www.biorxiv.org/content/10.64898/2026.12.18.775102v1) | Ceppi, I. et al. |
-| 2026-12-19 | [A hierarchical intra-family transcriptional network of NAC transcription factors behind grape berry ripening](https://www.biorxiv.org/content/10.64898/2026.12.18.775181v1) | Amato, A. et al. |
-| 2026-12-19 | [Ranking topology-aware DNA probes using the stability of uninterrupted matched segments](https://www.biorxiv.org/content/10.64898/2026.12.17.774944v1) | Van der Snickt, T. et al. |
-| 2026-12-19 | [An Extended Hydrogen-Bond Network Underpins MazF Endoribonuclease Activity](https://www.biorxiv.org/content/10.64898/2026.12.15.774359v1) | Di Geronimo, B. et al. |
+| 2026-12-21 | [Revealing the hidden proteome with AlphaNovo](https://www.biorxiv.org/content/10.64898/2026.12.17.774742v2) | Lebedev, M. et al. |
+| 2026-12-21 | [Electron Transport Chain-inhibiting fungicides increase resistance to widely used azole antifungals](https://www.biorxiv.org/content/10.64898/2026.11.19.767815v2) | Pociunaite, S. M. et al. |
+| 2026-12-21 | [Direct interactions of CEACAM1 and CD36 with micellar LPS and each other](https://www.biorxiv.org/content/10.64898/2026.02.01.703119v5) | Hu, W. et al. |
+| 2026-12-21 | [Foldnano: an extensible open web platform for DNA nanostructure design](https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2) | Claes, T. et al. |
+| 2026-12-21 | [CYP4F2*3 (V433M) Polymorphism Impacts Benzalkonium Chloride Metabolism in an Alkyl Chain Length-Dependent Manner](https://www.biorxiv.org/content/10.64898/2026.12.14.774034v1) | Zhu, L. et al. |
+| 2026-12-21 | [Accounting for low mass and morphological variation in the quantification of hair cortisol](https://www.biorxiv.org/content/10.64898/2026.12.14.773980v1) | Contreras, P. et al. |
+| 2026-12-21 | [Cytomegalovirus US11 exploits Derlin-1 oligomerization and unconventional ubiquitin ligase recruitment to mediate MHC class I degradation](https://www.biorxiv.org/content/10.64898/2026.12.18.775347v1) | Pfitzner, A.-K. et al. |
+| 2026-12-21 | [AGPAT3 Deficiency Accelerates Carbon Tetrachloride-Induced Acute Liver Injury and Attenuates CHOP Induction in Mice](https://www.biorxiv.org/content/10.64898/2026.12.13.772127v1) | Iizuka, Y. et al. |
+| 2026-12-21 | [Unbiased Spatial Proteomics with Transcriptome-Directed Regional Targeting in Breast Cancer Tissue](https://www.biorxiv.org/content/10.64898/2026.12.18.775288v1) | Tai, A. et al. |
+| 2026-12-21 | [FragPro for local user-guided PROTAC segmentation](https://www.biorxiv.org/content/10.64898/2026.12.18.775316v1) | Cullen, O. K. et al. |
+| 2026-12-21 | [Limited proteolysis mass spectrometry guides the biochemical interpretation of AI-generated protein conformational ensembles](https://www.biorxiv.org/content/10.64898/2026.12.18.775215v1) | Bassot, C. et al. |
+| 2026-12-21 | [Biochemical and functional characterization of a small metal-binding protein from methane-oxidizing bacteria](https://www.biorxiv.org/content/10.64898/2026.12.18.775348v1) | Prakash, D. et al. |

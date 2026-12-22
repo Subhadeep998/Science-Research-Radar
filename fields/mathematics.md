@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-21
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-22
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-18 | [A 2/3 Kraft Bound and Redundancy Guarantees for Binary Fix-Free Codes](https://arxiv.org/abs/2612.31352v1) | Kamila Szewczyk |
-| 2026-12-18 | [Local Times of Optional Semimartingales](https://arxiv.org/abs/2612.31344v1) | Siham Bouhadou |
-| 2026-12-18 | [Beyond Cohn-Elkies](https://arxiv.org/abs/2612.31342v1) | Nina Zubrilina |
-| 2026-12-18 | [Non-Existence of Strong Solutions to the 2D Stochastic Navier-Stokes Equations with No-Slip Boundary](https://arxiv.org/abs/2612.31331v1) | Daniel Goodair |
-| 2026-12-18 | [Rationality of Verra fourfolds via Fano fourfolds of type K3-29](https://arxiv.org/abs/2612.31323v1) | Augustinas Jacovskis et al. |
-| 2026-12-18 | [Hyperbolicity of one-sided minimizers for the noncompact Burgers equation with random kick forcing](https://arxiv.org/abs/2612.31322v1) | Yuri Bakhtin |
-| 2026-12-18 | [The Mori cones of the minimal models of the Schoen threefolds](https://arxiv.org/abs/2612.31302v1) | Cécile Gachet et al. |
-| 2026-12-18 | [Confounding bias of a statistical functional](https://arxiv.org/abs/2612.31294v1) | Olivier Côté et al. |
-| 2026-12-18 | [The stable rank conjecture of Rognes is false](https://arxiv.org/abs/2612.31285v1) | Alexander Kupers et al. |
-| 2026-12-18 | [Local geometry of large deviations near the origin of random walks in random environment](https://arxiv.org/abs/2612.31284v1) | Alejandro F. Ramírez et al. |
-| 2026-12-18 | [Acyclic and star colorings of hypercubes, grids and tori](https://arxiv.org/abs/2612.31272v1) | Alaittin Kırtı şoğlu |
-| 2026-12-18 | [A hyperplane decomposition formula for equivariant oriented motives](https://arxiv.org/abs/2612.31271v1) | Evan Marth et al. |
+| 2026-12-19 | [Conditional asymptotic formulae for the moments of the shifted prime-divisor function](https://arxiv.org/abs/2612.32522v1) | Yuchen Ding et al. |
+| 2026-12-19 | [Boundary classes of unbounded treewidth](https://arxiv.org/abs/2612.32517v1) | Sepehr Hajebi |
+| 2026-12-19 | [The Mustaţă-Olano-Popa $\mathfrak m$-Adic Approximation Conjecture for Hodge Ideals](https://arxiv.org/abs/2612.32510v1) | Shijie Zheng et al. |
+| 2026-12-19 | [Collapse transition for a three-dimensional partially directed polymer](https://arxiv.org/abs/2612.32509v1) | Frank den Hollander et al. |
+| 2026-12-19 | [Character contractions for circulant weighing matrices and signed difference sets](https://arxiv.org/abs/2612.32507v1) | Daniel M. Gordon |
+| 2026-12-19 | [On the Combinatorics of Khovanov-Lee homology](https://arxiv.org/abs/2612.32458v1) | Pravakar Paul |
+| 2026-12-19 | [Sharp stability for restricted Cramér--Wold projections](https://arxiv.org/abs/2612.32456v1) | Alejandro Cholaquidis |
+| 2026-12-19 | [Convergence of regularized SINDy](https://arxiv.org/abs/2612.32454v1) | Purba Das et al. |
+| 2026-12-19 | [A machine-checked weighted Möbius bound for the short-divisor Goldbach reduction](https://arxiv.org/abs/2612.32446v1) | Shuyue Wei |
+| 2026-12-19 | [Linear Optimization Degrees of Varieties](https://arxiv.org/abs/2612.32434v1) | Madeleine Goertz |
+| 2026-12-19 | [How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412v1) | Hervé Hocquard |
+| 2026-12-19 | [On the finiteness of moments of the Hölder norms of solutions to stochastic differential equations driven by standard and fractional Brownian motion with Hurst index greater than 1/4](https://arxiv.org/abs/2612.32410v1) | Maksim Vaskouski et al. |

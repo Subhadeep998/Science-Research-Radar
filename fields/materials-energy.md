@@ -1,21 +1,21 @@
 # 🔋 Materials & Energy
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-21
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-22
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-18 | [Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures](https://arxiv.org/abs/2612.31332v1) | Suman Sarkar et al. |
-| 2026-12-18 | [Anisotropic Terahertz Lattice Modes of $α$-Benzophenone](https://arxiv.org/abs/2612.31291v1) | Raiane S. Araújo et al. |
-| 2026-12-18 | [Segmentation of Dislocation Cell Structures in 3D Dark-Field X-ray Microscopy Data](https://arxiv.org/abs/2612.30742v1) | A. A. W. Cretton et al. |
-| 2026-12-18 | [General Boundary-Engineering Framework for the Synthesis of Resonant Open Cavities](https://arxiv.org/abs/2612.30739v1) | Pietro Brugnolo et al. |
-| 2026-12-18 | [Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe$_3$](https://arxiv.org/abs/2612.30730v1) | Omar Abdul-Aziz et al. |
-| 2026-12-18 | [Quantum kinetic theory for the ultrafast dynamics of superconductors](https://arxiv.org/abs/2612.30705v1) | Yiming Pan et al. |
-| 2026-12-18 | [Subfemtotesla Magnetometry with a Millimetre-Scale Levitated Ferromagnet at Room Temperature](https://arxiv.org/abs/2612.30704v1) | Yuanji Sheng et al. |
-| 2026-12-18 | [Controlling magnetization compensation in Co/Tb ferrimagnetic multilayers by Au buffer thickness](https://arxiv.org/abs/2612.30643v1) | Lukáš Nowak et al. |
-| 2026-12-18 | [Density functional perturbation theory for meta-GGA functionals: commensurate and incommensurate perturbations](https://arxiv.org/abs/2612.30634v1) | Ben Durham et al. |
-| 2026-12-18 | [Leveraging kinetic limitations to enhance the thermal and mechanical stability of metastable V0.25Al0.25N0.50 via oxygen addition](https://arxiv.org/abs/2612.30623v1) | Matej Fekete et al. |
-| 2026-12-18 | [Spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice](https://arxiv.org/abs/2612.30567v1) | Nan Tang et al. |
-| 2026-12-18 | [Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption](https://arxiv.org/abs/2612.30562v1) | Teresa Mengual Chuliá et al. |
+| 2026-12-19 | [Competition between superconductivity and ferromagnetism in two-dimensional electron gases at (111) KTaO3/LaTiO3 interfaces](https://arxiv.org/abs/2612.32500v1) | Mostafa I. S. Marzouk et al. |
+| 2026-12-19 | [AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Transistors](https://arxiv.org/abs/2612.32468v1) | M. A. Faisal et al. |
+| 2026-12-19 | [Abrupt thermomechanical transition enables light-driven muscle actuation for milligram-scale flight](https://arxiv.org/abs/2612.32409v1) | Fan Liu et al. |
+| 2026-12-19 | [Measurement-Driven Acoustic Holography via Virtual-Plane Transmission Mapping](https://arxiv.org/abs/2612.32400v1) | Fei Huang et al. |
+| 2026-12-19 | [High-Contrast, Low-Ambiguity RF Detection Using (111)-Aligned NV Ensembles in Diamond](https://arxiv.org/abs/2612.32388v1) | Paul Haas et al. |
+| 2026-12-19 | [AI-resistance of materials science: the château fort in the AI era](https://arxiv.org/abs/2612.31364v1) | Hengwei Luan et al. |
+| 2026-12-19 | [Benchmarking quasiparticle self-consistent $GW$ for the optical response of elemental metals](https://arxiv.org/abs/2612.32377v1) | Ruidong Zhou et al. |
+| 2026-12-19 | [Spectroscopy from resonant soft X-ray scattering with a Kramers-Kronig consistent transition basis](https://arxiv.org/abs/2612.32376v1) | Harlan Heilman et al. |
+| 2026-12-19 | [Navigating two-dimensional bandgap landscapes for the deterministic design of all-van der Waals nanobeam photonic crystal cavities](https://arxiv.org/abs/2612.32374v1) | Yifan Zheng et al. |
+| 2026-12-19 | [On the ability of phase field fatigue to simultaneously predict S-N and Paris law behaviour, and the short-to-long crack transition regime](https://arxiv.org/abs/2612.32290v1) | A. Golahmar et al. |
+| 2026-12-19 | [Temperature-dependent exciton binding energies of halide perovskites from first principles](https://arxiv.org/abs/2612.32269v1) | Kostas Fykouras et al. |
+| 2026-12-19 | [ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles](https://arxiv.org/abs/2612.32238v1) | Newsha Javanmardi et al. |

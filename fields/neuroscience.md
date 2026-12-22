@@ -1,21 +1,21 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-21
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-22
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-20 | [When graphs become maps: Evidence for spatial biases in relational inference](https://www.biorxiv.org/content/10.64898/2026.12.18.775198v1) | Kunze, T. et al. |
-| 2026-12-20 | [Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults](https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1) | Cheng, Z. et al. |
-| 2026-12-20 | [EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm](https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1) | Bagdasarov, A. et al. |
-| 2026-12-20 | [Atlas scale and vessel enrichment make non-interchangeable contributions to single-nucleus analysis of the Alzheimer's disease vasculature](https://www.biorxiv.org/content/10.1101/2025.08.11.668964v2) | Flotho, M. et al. |
-| 2026-12-20 | [Large-language models predict human emotions and their neural correlates](https://www.biorxiv.org/content/10.1101/2025.09.18.677029v2) | Santavirta, S. et al. |
-| 2026-12-19 | [Transferable hippocampal map-like knowledge representations between abstract and spatial domains](https://www.biorxiv.org/content/10.64898/2026.12.18.775131v1) | Esposito, M. et al. |
-| 2026-12-19 | [Distinct temporal trajectories of default mode network dynamics over the course of cognitive task performance.](https://www.biorxiv.org/content/10.64898/2026.12.18.775127v1) | Burta, O. D. et al. |
-| 2026-12-19 | [Primary somatosensory cortex and cerebellum play comprehensive yet flexible roles in affective touch](https://www.biorxiv.org/content/10.64898/2026.12.17.774782v1) | Novembre, G. et al. |
-| 2026-12-19 | [Proactive neural motor-goal representations in a sequential action selection task](https://www.biorxiv.org/content/10.64898/2026.12.18.775135v1) | Amann, L. K. et al. |
-| 2026-12-19 | [The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent](https://www.biorxiv.org/content/10.64898/2026.12.18.775174v1) | Panzi, C. et al. |
-| 2026-12-19 | [One rule to wire them all: head direction rings and grid tori](https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1) | Barry, C. et al. |
-| 2026-12-19 | [Long-lived yet plastic: multiple timescales of synaptic regulation in vivo](https://www.biorxiv.org/content/10.64898/2026.12.18.775098v1) | Weinreich, M. et al. |
+| 2026-12-21 | [Deep brain imaging in songbirds with large-field-of-view three-photon microscopy](https://www.biorxiv.org/content/10.64898/2026.12.14.774066v1) | Frostig, H. et al. |
+| 2026-12-21 | [Entorhinal mutant tau expression disrupts synaptic connectivity and plasticity-dependent hippocampal spatial coding](https://www.biorxiv.org/content/10.64898/2026.12.18.775364v1) | Wong, T. A. et al. |
+| 2026-12-21 | [WITHDRAWN: Cardiac Timing Biases Creative Exploration and Exploitation](https://www.biorxiv.org/content/10.64898/2026.06.03.729883v2) | Torno Jimenez, F. et al. |
+| 2026-12-21 | [L-Alanyl-L-Glutamine Has No Impact on Neurological Deficits and Infarct Size in an Acute Mouse Model of Ischemic Stroke](https://www.biorxiv.org/content/10.64898/2026.12.18.775397v1) | Stansbury, S. M. et al. |
+| 2026-12-21 | [Survivorship bias removes a mortality-coupled delta-power signature from adult cohorts of Csnk2b-haploinsufficient mice](https://www.biorxiv.org/content/10.64898/2026.12.14.773900v1) | Wang, X. et al. |
+| 2026-12-21 | [A psychosis-linked Nrg1 variant heightens physiological stress and disrupts aversive salience attribution.](https://www.biorxiv.org/content/10.64898/2026.12.18.775360v1) | George, A. et al. |
+| 2026-12-21 | [Binge alcohol-induced nitration causes blood-brain barrier and neuronal damage](https://www.biorxiv.org/content/10.64898/2026.12.18.775235v1) | Rungratanawanich, W. et al. |
+| 2026-12-21 | [BrainSync Transform Improves Effect Size and Statistical Power in rs-fMRI Analysis of CCI Model-based TBI in Rodents](https://www.biorxiv.org/content/10.64898/2026.12.14.705934v1) | Joshi, A. A. et al. |
+| 2026-12-21 | [GDF15 mediates behavioral fatigue induced in mice by mitochondrial dysfunction and endoplasmic reticulum stress, but not by systemic inflammation](https://www.biorxiv.org/content/10.64898/2026.12.18.774980v1) | Chelette, B. et al. |
+| 2026-12-21 | [Locus coeruleus α-synuclein pathology impairs spatial encoding via hippocampal catecholamine imbalance](https://www.biorxiv.org/content/10.64898/2026.12.18.775342v1) | Chen, W. et al. |
+| 2026-12-21 | [Structure-guided design of a high-performance, deep blue-light-activated channelrhodopsin, PsUltra](https://www.biorxiv.org/content/10.64898/2026.12.18.775294v1) | Torres Vera, H. L. et al. |
+| 2026-12-21 | [Repeated mild blast traumatic brain injury induces sex-specific neuroinflammation and fear-related memory dysfunction in mice](https://www.biorxiv.org/content/10.64898/2026.12.19.774942v1) | Zhang, Z. et al. |
