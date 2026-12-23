@@ -1,21 +1,21 @@
 # 🩺 Medicine & Public Health
 
-> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-22
+> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-23
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-21 | [Clinical evaluation of risk-equivalent age with incomplete biomarker profiles](https://www.medrxiv.org/content/10.64898/2026.11.26.26369069v2) | Fong, S. et al. |
-| 2026-12-21 | [Pulse pressure thresholds associated with and episodic memory decline across three longitudinal cohorts from the United States, England and China](https://www.medrxiv.org/content/10.64898/2026.05.26.26354116v2) | Zhang, H. et al. |
-| 2026-12-21 | [A tissue-by-regulatory-layer map of complex-trait heritability from sequence-based variant-effect predictions](https://www.medrxiv.org/content/10.64898/2026.10.16.26365786v2) | Choi, B. H. et al. |
-| 2026-12-21 | [Lung function variability and the burden of pre-bronchodilator airflow obstruction and restrictive spirometric pattern in South Africa and Burkina Faso: results from the AWI-Gen study](https://www.medrxiv.org/content/10.64898/2026.09.22.26363668v3) | Adonyo, E. et al. |
-| 2026-12-21 | [Investigating the pathogenicity of missense spliceogenic variants using whole-genome sequencing, RNA-sequencing, and proteomics data from population and clinical research cohorts](https://www.medrxiv.org/content/10.64898/2026.10.09.26365070v3) | Rintari, M. R. et al. |
-| 2026-12-21 | [Federated statistics: Evaluation of federated regression methodologies in a simulation study based on national registry data](https://www.medrxiv.org/content/10.64898/2026.12.18.26370934v1) | Beygi, B. et al. |
-| 2026-12-21 | [Integrated Psychosocial Care Plan for Comorbid Depression in Breast Cancer Patients in Low-Resource Settings - Research Programme Protocol](https://www.medrxiv.org/content/10.64898/2026.12.18.26370835v1) | Chaudhry, N. et al. |
-| 2026-12-21 | [Altered function of MG23 plays a role in hypertension: evidence from experimental models and rare variants in the UK Biobank](https://www.medrxiv.org/content/10.64898/2026.12.18.26370863v1) | Guo, X. et al. |
-| 2026-12-21 | [Risk Profiles and Outcomes of Single Islet Autoantibody Reversion, Persistence, and Progression in the TrialNet Pathway to Prevention Study.](https://www.medrxiv.org/content/10.64898/2026.12.18.26370892v1) | Ismail, H. M. et al. |
-| 2026-12-21 | [Quantifying Confounder Influence and Residual Genotype-Phenotype Associations in AMR](https://www.medrxiv.org/content/10.64898/2026.12.17.26370823v1) | Thakur, A. et al. |
-| 2026-12-21 | [Epiplexity for shrinkage and variable selection in clinical prediction models: a simulation and empirical study](https://www.medrxiv.org/content/10.64898/2026.12.19.26370946v1) | Otte, W. M. et al. |
-| 2026-12-21 | [A wavelet-based R-peak detection algorithm for preterm infants](https://www.medrxiv.org/content/10.64898/2026.12.17.26370822v1) | Halliday, R. et al. |
+| 2026-12-22 | [Impact of ethics education on ethical competence of undergraduate nursing students: A Quasi-experimental study](https://www.medrxiv.org/content/10.64898/2026.12.21.26371086v1) | Sakyi, E. et al. |
+| 2026-12-22 | [Stroke risk in pregnancy and the postpartum period: a national population-based cohort study from the COVID-19 pandemic](https://www.medrxiv.org/content/10.64898/2026.12.21.26371097v1) | Kiley, J. X. et al. |
+| 2026-12-22 | [An integrated likelihood-based score for interpretation of heterozygous KCNQ2 variant dysfunction](https://www.medrxiv.org/content/10.64898/2026.12.21.26371066v1) | Shen, Q. et al. |
+| 2026-12-22 | [Genome sequencing identifies deep intronic and complex structural variants in inherited eye diseases](https://www.medrxiv.org/content/10.64898/2026.12.21.26370854v1) | Han, J. et al. |
+| 2026-12-22 | [Calibration, not accuracy, is what makes routine malaria surveillance actionable: a conformal, explainable framework at Local Government Area scale in Nigeria](https://www.medrxiv.org/content/10.64898/2026.12.19.26370967v1) | Tanimu, J. J. et al. |
+| 2026-12-22 | [Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study](https://www.medrxiv.org/content/10.64898/2026.12.21.26371096v1) | Nthiwa, J. K. et al. |
+| 2026-12-22 | [Protecting Dogs Against Sand Fly Exposure: Individual Benefits but Limited Population-Level Impact of Deltamethrin-Impregnated Collars on Canine Leishmania infantum infection in Northeastern Brazil](https://www.medrxiv.org/content/10.64898/2026.12.21.26371103v1) | Coutinho, J. F. V. et al. |
+| 2026-12-22 | [Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening](https://www.medrxiv.org/content/10.64898/2026.12.20.26370950v1) | S, F. et al. |
+| 2026-12-22 | [Harnessing clinical codes to study health outcomes in trans people: Derivation of a transgender phenotype using UK electronic health records](https://www.medrxiv.org/content/10.64898/2026.12.16.26369485v1) | Hainey, K. J. et al. |
+| 2026-12-22 | [Protocol for the development of sex specific population attributable risks for all-cause dementia](https://www.medrxiv.org/content/10.64898/2026.12.20.26371073v1) | Anstey, K. J. et al. |
+| 2026-12-22 | [Non-target effects of ivermectin MDA designed for malaria on tungiasis and other skin NTDs in Kwale, Kenya: a sub-study nested within a cluster-randomised controlled trial](https://www.medrxiv.org/content/10.64898/2026.12.21.26371101v1) | Furnival-Adams, J. et al. |
+| 2026-12-22 | [The health crisis beyond Ebola: mortality and health survey in conflict-affected Mweso and Walikale, eastern Democratic Republic of the Congo](https://www.medrxiv.org/content/10.64898/2026.12.19.26370973v1) | Limenyande, M. J.-M. et al. |

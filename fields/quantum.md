@@ -1,21 +1,21 @@
 # 🌀 Quantum Science
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-22
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-23
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-21 | [Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers](https://arxiv.org/abs/2612.35526v1) | Frederik Rosendal Rytter et al. |
-| 2026-12-21 | [Predicting the Power-Law Tail of Tunneling Decay from the Resonance Width](https://arxiv.org/abs/2612.35487v1) | Tinglong Feng |
-| 2026-12-21 | [Coherent out-of-light-cone excitations in a subwavelength atom array](https://arxiv.org/abs/2612.35486v1) | Daniel Adler et al. |
-| 2026-12-21 | [Super- to Subradiance - Catch and Release in a Programmable Atomic Array](https://arxiv.org/abs/2612.35481v1) | Alec Douglas et al. |
-| 2026-12-21 | [Quantum capacity of qubit channels in Gaussian-land](https://arxiv.org/abs/2612.35474v1) | Rabsan Galib Ahmed et al. |
-| 2026-12-21 | [Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks](https://arxiv.org/abs/2612.35472v1) | Surabhi Luthra et al. |
-| 2026-12-21 | [Statistical and numerical precision for scaling classical IQP training on GPUs](https://arxiv.org/abs/2612.35464v1) | Oriol Balló-Gimbernat et al. |
-| 2026-12-21 | [Approximate quantum Fourier transform with linear gate complexity](https://arxiv.org/abs/2612.35432v1) | Antonio A. Mele et al. |
-| 2026-12-21 | [Computational Complexity of Optimally Encoding a Qubit](https://arxiv.org/abs/2612.35413v1) | Idris Delsol et al. |
-| 2026-12-21 | [Multipartite entanglement under relativistic mode decomposition](https://arxiv.org/abs/2612.35401v1) | Byoungjoon Ahn et al. |
-| 2026-12-21 | [Scaling the Resource-Centric, Task-based (ReCeTa) Framework for Quantum Network Control](https://arxiv.org/abs/2612.35384v1) | Alexander Pirker et al. |
-| 2026-12-21 | [The Cost of Local Readout in Amplitude-Encoded Quantum Simulations](https://arxiv.org/abs/2612.35380v1) | Tomáš Bezděk et al. |
+| 2026-12-22 | [Generalized bulk-entanglement correspondence in non-Hermitian chiral moiré lattices](https://arxiv.org/abs/2612.36134v1) | Guo-Qing Zhang et al. |
+| 2026-12-22 | [Joint Continuous-Discrete Variable Code for Correcting Oscillator and Qubit Errors](https://arxiv.org/abs/2612.36114v1) | Jia-Wen Yu et al. |
+| 2026-12-22 | [Decoherence Turns Logarithmic Regret into Square-Root Regret in Online Quantum Control](https://arxiv.org/abs/2612.36079v1) | Deming Yuan et al. |
+| 2026-12-22 | [QCeNN-Laya: Routing, Sampling, and Noise in Fixed Householder Circuits for Typed Decisions](https://arxiv.org/abs/2612.36062v1) | Vahid Tavakkoli et al. |
+| 2026-12-21 | [Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates](https://arxiv.org/abs/2612.36032v1) | Shamminuj Aktar et al. |
+| 2026-12-21 | [Ergodicity and quantum resources in the compact Abelian Higgs model](https://arxiv.org/abs/2612.35996v1) | Zane Ozzello |
+| 2026-12-21 | [Quantum spin squeezing and signal amplification with a single spin qudit](https://arxiv.org/abs/2612.35974v1) | Benjamin Wilhelm et al. |
+| 2026-12-21 | [Near-Heisenberg-limited sensing with two-axis counter-twisting in a single trapped-ion qudit](https://arxiv.org/abs/2612.35973v1) | Evan R. Ritchie et al. |
+| 2026-12-21 | [Quantum Magic in Integrable Quantum Field Theories](https://arxiv.org/abs/2612.35971v1) | M. A. Rajabpour |
+| 2026-12-21 | [Enhancing ballistic spreading and coin-position entanglement in quantum walks with symmetric phase defects](https://arxiv.org/abs/2612.35956v1) | Patrick J. de L. Barbosa et al. |
+| 2026-12-21 | [Gravity as a side channel in quantum key distribution](https://arxiv.org/abs/2612.35934v1) | Moustafa Ismail et al. |
+| 2026-12-21 | [Incidence Kernels and Flat Bands on Edge-Decorated Graphs](https://arxiv.org/abs/2612.35895v1) | Moises Gomez Solis |

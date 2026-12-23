@@ -1,6 +1,6 @@
 # 🔬 Cell & Molecular Biology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-22
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-23
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -9,13 +9,13 @@
 |:--|:--|:--|
 | 2026-12-22 | [Astex-Faro: improving detection of ligand binding in cryo-EM maps through statistical baseline analysis](https://www.biorxiv.org/content/10.64898/2026.11.03.763890v3) | de Isidro-Gomez, F. P. et al. |
 | 2026-12-22 | [Sequences of plasmids strongly influence their natural transformation efficiency in Vibrio natriegens](https://www.biorxiv.org/content/10.64898/2026.12.19.775330v1) | Fan, I. et al. |
-| 2026-12-21 | [Revealing the hidden proteome with AlphaNovo](https://www.biorxiv.org/content/10.64898/2026.12.17.774742v2) | Lebedev, M. et al. |
-| 2026-12-21 | [Electron Transport Chain-inhibiting fungicides increase resistance to widely used azole antifungals](https://www.biorxiv.org/content/10.64898/2026.11.19.767815v2) | Pociunaite, S. M. et al. |
-| 2026-12-21 | [Direct interactions of CEACAM1 and CD36 with micellar LPS and each other](https://www.biorxiv.org/content/10.64898/2026.02.01.703119v5) | Hu, W. et al. |
-| 2026-12-21 | [Foldnano: an extensible open web platform for DNA nanostructure design](https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2) | Claes, T. et al. |
-| 2026-12-21 | [CYP4F2*3 (V433M) Polymorphism Impacts Benzalkonium Chloride Metabolism in an Alkyl Chain Length-Dependent Manner](https://www.biorxiv.org/content/10.64898/2026.12.14.774034v1) | Zhu, L. et al. |
-| 2026-12-21 | [Accounting for low mass and morphological variation in the quantification of hair cortisol](https://www.biorxiv.org/content/10.64898/2026.12.14.773980v1) | Contreras, P. et al. |
-| 2026-12-21 | [Cytomegalovirus US11 exploits Derlin-1 oligomerization and unconventional ubiquitin ligase recruitment to mediate MHC class I degradation](https://www.biorxiv.org/content/10.64898/2026.12.18.775347v1) | Pfitzner, A.-K. et al. |
-| 2026-12-21 | [AGPAT3 Deficiency Accelerates Carbon Tetrachloride-Induced Acute Liver Injury and Attenuates CHOP Induction in Mice](https://www.biorxiv.org/content/10.64898/2026.12.13.772127v1) | Iizuka, Y. et al. |
-| 2026-12-21 | [Unbiased Spatial Proteomics with Transcriptome-Directed Regional Targeting in Breast Cancer Tissue](https://www.biorxiv.org/content/10.64898/2026.12.18.775288v1) | Tai, A. et al. |
-| 2026-12-21 | [FragPro for local user-guided PROTAC segmentation](https://www.biorxiv.org/content/10.64898/2026.12.18.775316v1) | Cullen, O. K. et al. |
+| 2026-12-22 | [A common helix but not a common arrangement mediates dimerization during kinase activation by trans-autophosphorylation](https://www.biorxiv.org/content/10.64898/2026.05.22.726961v2) | Botterbusch, S. et al. |
+| 2026-12-22 | [The most probable ancestral protein has typical thermostability](https://www.biorxiv.org/content/10.1101/2023.02.22.529562v2) | Sennett, M. A. et al. |
+| 2026-12-22 | [Cellular ion homeostasis: modeling the autonomous regulation of cell volume and membrane tension](https://www.biorxiv.org/content/10.64898/2026.12.16.774561v1) | Morris, C. E. et al. |
+| 2026-12-22 | [Proton tunneling at the origin of regenerative calcium release](https://www.biorxiv.org/content/10.64898/2026.04.08.717335v2) | Maltsev, A. V. et al. |
+| 2026-12-22 | [Mechanistic Modeling of KCa Channel-Driven Pacemaker-like Ca{superscript 2}? Oscillations in Glioblastoma Cells](https://www.biorxiv.org/content/10.64898/2026.12.18.775184v1) | Ahmed, M. et al. |
+| 2026-12-22 | [ODEinherit: Measuring Regulatory Network Inheritance in Dividing Yeast Cells with Ordinary Differential Equations](https://www.biorxiv.org/content/10.1101/2024.11.23.624995v3) | Wu, W. et al. |
+| 2026-12-22 | [Regulation of the Na-K-2Cl cotransporter NKCC2 by ubiquitylation](https://www.biorxiv.org/content/10.64898/2026.05.07.723577v2) | Odgaard, L. N. et al. |
+| 2026-12-22 | [Copper deficiency drives mitochondrial myopathy via MTCH2-mediated remodeling](https://www.biorxiv.org/content/10.1101/2025.11.19.688750v3) | Lee, Y.-S. et al. |
+| 2026-12-22 | [Net tension increases bilayer tolerance for lipid number imbalance](https://www.biorxiv.org/content/10.64898/2026.12.02.770958v2) | Reagle, T. et al. |
+| 2026-12-22 | [Peroxisomal RELOTACs use chemically induced proximity to redirect protein localization and rewire cellular function](https://www.biorxiv.org/content/10.64898/2026.12.21.775306v1) | Xie, V. C. et al. |

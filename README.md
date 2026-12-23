@@ -31,10 +31,8 @@
 | **Nature** | [Descriptor-guided coordination engineering for perovskite-CIGS tandems](https://doi.org/10.1038/s41586-026-11536-x) | 2026-12-17 |
 | **Science** | [Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites](https://doi.org/10.1126/science.aec6639) | 2026-12-17 |
 | **Cell** | [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) | 2026-12-18 |
-| **The New England Journal of Medicine** | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) | 2026-12-15 |
 | **The Lancet** | [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) | 2026-12-18 |
-| **Nature Medicine** | [Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial](https://doi.org/10.1038/s41591-026-04802-y) | 2026-12-15 |
-| **PNAS** | [The spatial shock of the great wealth transfer: A social science agenda](https://doi.org/10.1073/pnas.2529370123) | 2026-12-18 |
+| **PNAS** | [The neural basis of spatial exploration and decision-making](https://doi.org/10.1073/pnas.2521801123) | 2026-12-21 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

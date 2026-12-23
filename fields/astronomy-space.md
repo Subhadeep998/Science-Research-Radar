@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-22
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-23
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-21 | [Peccei-Quinn Symmetry Restoration During Inflation](https://arxiv.org/abs/2612.35521v1) | Seung J. Lee et al. |
-| 2026-12-21 | [Birth radius trends of giant planets reflect the Galactic metallicity gradient](https://arxiv.org/abs/2612.35518v1) | Mika V. Kontiainen |
-| 2026-12-21 | [Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing](https://arxiv.org/abs/2612.35515v1) | Ananya Mukherjee et al. |
-| 2026-12-21 | [The First Detailed Source Reconstruction of a Strong Lens with Roman: A Structured Star-Forming System at $z=1.45$ behind ACT-CL J0330.9-5228](https://arxiv.org/abs/2612.35507v1) | Huimin Qu et al. |
-| 2026-12-21 | [Cosmic isotropy and the dipole in the distribution of Quaia quasars](https://arxiv.org/abs/2612.35505v1) | Abby E. Williams et al. |
-| 2026-12-21 | [Why the Milky Way-M31 orbit is nearly radial](https://arxiv.org/abs/2612.35499v1) | Ewoud Wempe et al. |
-| 2026-12-21 | [A Hubble-Scale Dark Force and the Apparent DESI Phantom Crossing](https://arxiv.org/abs/2612.35494v1) | Zackaria Chacko et al. |
-| 2026-12-21 | [A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf](https://arxiv.org/abs/2612.35463v1) | Aswin Suresh et al. |
-| 2026-12-21 | [Hercules II, Pegasus VIII, and Achelous: Two Ultra-Faint Dwarf Galaxies and a Stellar Stream Revealed by Gaia DR4](https://arxiv.org/abs/2612.35461v1) | Vedant Chandra et al. |
-| 2026-12-21 | [Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning](https://arxiv.org/abs/2612.35443v1) | Bangzheng Sun et al. |
-| 2026-12-21 | [Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer](https://arxiv.org/abs/2612.35438v1) | Jorge Terol Calvo et al. |
-| 2026-12-21 | [The Lightest (Cannot Quite) Weigh the Heaviest: Dark Matter Halo Masses from the C$\boldsymbolν$B](https://arxiv.org/abs/2612.35436v1) | Pietro Ghedini et al. |
+| 2026-12-22 | [Oscillatory magnetic reconnection and its indirect link to quasi-periodic pulsations](https://arxiv.org/abs/2612.36150v1) | Leping Li et al. |
+| 2026-12-22 | [Coronal Loop Heating by Outflow Jets of Magnetic Reconnection Near the Loops' Foot](https://arxiv.org/abs/2612.36149v1) | Jinghang Su et al. |
+| 2026-12-22 | [Multi-Dimensional Weighted Agreement](https://arxiv.org/abs/2612.36045v1) | Jonathan Serrano-Pérez et al. |
+| 2026-12-21 | [FAUST - XXXIII. A novel method to derive N$_2$ abundance in cold molecular environments](https://arxiv.org/abs/2612.36022v1) | G. Sabatini et al. |
+| 2026-12-21 | [Constraining the Quasar Luminosity Function at \(z\sim5-6\) with ML-assisted Selection in DESI DR1](https://arxiv.org/abs/2612.36003v1) | Guangping Ye et al. |
+| 2026-12-21 | [Dwarfs in nearby voids: results of SALT spectroscopy - II](https://arxiv.org/abs/2612.35969v1) | S. A. Pustilnik et al. |
+| 2026-12-21 | [A Nearby, Low-Luminosity Pulsar discovered with the CHIME All-Sky Multiday Pulsar Stacking Search (CHAMPSS)](https://arxiv.org/abs/2612.35961v1) | Robert Main et al. |
+| 2026-12-21 | [Scaling of the Shock Formation Time of Alfvén Waves in Thermally Misbalanced Solar Plasmas](https://arxiv.org/abs/2612.35923v1) | S. M. Hejazi et al. |
+| 2026-12-21 | [On the Onset of a Magnetic Field in a Primordial Interstellar Cloud](https://arxiv.org/abs/2612.35906v1) | Mayer Humi |
+| 2026-12-21 | [From snapshots to monitoring: jet after jet turns filament oscillations into a repeatable seismological probe](https://arxiv.org/abs/2612.35893v1) | Song Tan et al. |
+| 2026-12-21 | [Galactic constraints on dark matter forces](https://arxiv.org/abs/2612.35891v1) | P. B. Barbosa et al. |
+| 2026-12-21 | [Molecular escape from sub-Neptune atmospheres constrained by JWST and He I 10830 A](https://arxiv.org/abs/2612.35886v1) | Anna Ruth Taylor et al. |
