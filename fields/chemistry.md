@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Modified-Exponential "Optimal Waveforms" (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem](https://arxiv.org/abs/2612.36138v1) | Zhaofeng Peng et al. |
-| 2026-12-21 | [Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates](https://arxiv.org/abs/2612.36032v1) | Shamminuj Aktar et al. |
-| 2026-12-21 | [Spectral filtering above active carpets: universal Stokes propagation and source-dependent scaling](https://arxiv.org/abs/2612.35804v1) | Juan Pablo Carrillo-Mora et al. |
-| 2026-12-21 | [High-speed volumetric measurement in transparent soft solids with application to fracture](https://arxiv.org/abs/2612.35691v1) | Xinyue Wei et al. |
-| 2026-12-21 | [Equation-of-Motion Distinguishable Cluster Theory for Charged Excitations from Molecules to Solids](https://arxiv.org/abs/2612.35679v1) | Jieru Chen et al. |
-| 2026-12-21 | [Machine Learning-Assisted Design of Self-Complementary Metasurfaces for Enhanced Mechanical Retention](https://arxiv.org/abs/2612.35663v1) | Yufeng Xi et al. |
-| 2026-12-21 | [Characterizing the Percoll-induced interaction potential of red blood cells from micro- to macro-scale](https://arxiv.org/abs/2612.35635v1) | Felix Maurer et al. |
-| 2026-12-21 | [Compressed coupled-cluster representation for antisymmetric functions](https://arxiv.org/abs/2612.35506v1) | Fabian Faulstich et al. |
-| 2026-12-21 | [Complete Fick diffusion matrices of multicomponent liquid alloys from equilibrium molecular dynamics](https://arxiv.org/abs/2612.35458v1) | Joni Kaipainen et al. |
-| 2026-12-21 | [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](https://arxiv.org/abs/2612.35451v1) | Eric Qu et al. |
-| 2026-12-21 | [Transverse Collective Dynamics in Iron Melt Near the Melting Point](https://arxiv.org/abs/2612.35419v1) | Bulat N. Galimzyanov et al. |
-| 2026-12-21 | [Loop-linear graft blend improves the mechanical properties of polymer nanocomposites](https://arxiv.org/abs/2612.35321v1) | Sri Maddukuri et al. |
+| 2026-12-22 | [Economised open path integrals for nuclear momentum distributions](https://arxiv.org/abs/2612.37703v1) | Hengtai Zheng et al. |
+| 2026-12-22 | [Pulsed-field travelling-wave magnetophoresis of magnetic microparticles II: analytic shift velocity of the potential-energy-landscape minima](https://arxiv.org/abs/2612.37538v1) | Nikolai Weidt et al. |
+| 2026-12-22 | [Shape Matters: Effects of Molecular Weight Distribution on Phase Selection in Disperse Diblock Copolymers](https://arxiv.org/abs/2612.37498v1) | Chi To Lai et al. |
+| 2026-12-22 | [Orientation Locking and Anomalous Persistence of Autochemotactic Particles](https://arxiv.org/abs/2612.37488v1) | Nihal Mhiriz et al. |
+| 2026-12-22 | [From confined active rotors to vortex tripoles, self-rotating droplets with edge currents, and gyromers](https://arxiv.org/abs/2612.37450v1) | Biswajit Maji et al. |
+| 2026-12-22 | [Measurement of elastohydrodynamic adhesion in normal lubrication](https://arxiv.org/abs/2612.37401v1) | Shijie Cao et al. |
+| 2026-12-22 | [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](https://arxiv.org/abs/2612.37287v1) | Ye Wen et al. |
+| 2026-12-22 | [A network-based framework for inclusion-driven mechanical strengthening in particulate gels](https://arxiv.org/abs/2612.37257v1) | Robert A. Campbell et al. |
+| 2026-12-22 | [Single-particle energy renormalization limits coupled-cluster theory for metals](https://arxiv.org/abs/2612.37226v1) | Meng-Fu Chen et al. |
+| 2026-12-22 | [Topological Consequences of Symmetry-based Scalar Heterogeneity in Polar Active Matter](https://arxiv.org/abs/2612.37063v1) | Chung Wing Chan et al. |
+| 2026-12-22 | [What is the best density functional for adsorption? Assessment on CADS36](https://arxiv.org/abs/2612.37047v1) | Giaan Kler-Young et al. |
+| 2026-12-22 | [Hydrodynamic simulations of swimming deformable cells by localized surface activity](https://arxiv.org/abs/2612.37042v1) | Johannes Pichler et al. |

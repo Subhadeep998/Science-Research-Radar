@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders](https://arxiv.org/abs/2612.36097v1) | Tao Jin et al. |
-| 2026-12-22 | [Learning the Logical Construction of Concepts: Autonomous, Completely Reducible and Intervenable Hierarchies](https://arxiv.org/abs/2612.36155v1) | Xiang Zhang et al. |
-| 2026-12-22 | [LEAH: Jointly Training LLM Agents to Act and Revise Their Harness](https://arxiv.org/abs/2612.36154v1) | Jiangweizhi Peng et al. |
-| 2026-12-22 | [Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting](https://arxiv.org/abs/2612.36153v1) | Donghwan Kim et al. |
-| 2026-12-22 | [Scale-aware Identifiers for Generative Recommendation](https://arxiv.org/abs/2612.36146v1) | Peiyao Xiao et al. |
-| 2026-12-22 | [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](https://arxiv.org/abs/2612.36145v1) | Yu-Shu Chen et al. |
-| 2026-12-22 | [MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations](https://arxiv.org/abs/2612.36143v1) | Lili Wu et al. |
-| 2026-12-22 | [Bayesian Active Ranking from Pairwise Comparisons: A Unified Framework for LLM Leaderboards](https://arxiv.org/abs/2612.36136v1) | Muting He et al. |
-| 2026-12-22 | [NILES: A Circuit Language for Foundation Models in Generative Physical Design](https://arxiv.org/abs/2612.36133v1) | Arash Hassibi et al. |
-| 2026-12-22 | [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131v1) | Georgios Politis et al. |
-| 2026-12-22 | [CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks](https://arxiv.org/abs/2612.36128v1) | Raaghav Raaj et al. |
-| 2026-12-22 | [VE-Coder: Harnessing Coding Agents for Video Editing](https://arxiv.org/abs/2612.36125v1) | Zhaoxi Zhang et al. |
+| 2026-12-22 | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744v1) | Chongjun Tu et al. |
+| 2026-12-22 | [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](https://arxiv.org/abs/2612.37735v1) | Adnan Faisal et al. |
+| 2026-12-22 | [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731v1) | Zhiyang Chen et al. |
+| 2026-12-22 | [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](https://arxiv.org/abs/2612.37726v1) | Mona Schirmer et al. |
+| 2026-12-22 | [DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](https://arxiv.org/abs/2612.37718v1) | Mehrdad Mohammadi et al. |
+| 2026-12-22 | [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](https://arxiv.org/abs/2612.37709v1) | Marianne Arriola et al. |
+| 2026-12-22 | [VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697v1) | Xingjian Tian et al. |
+| 2026-12-22 | [Learning Conditional and Joint Transmitter Placement from City Maps](https://arxiv.org/abs/2612.37681v1) | Çağkan Yapar |
+| 2026-12-22 | [Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media](https://arxiv.org/abs/2612.37678v1) | Junheng Gao et al. |
+| 2026-12-22 | [Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information](https://arxiv.org/abs/2612.37674v1) | Chunyan Mu et al. |
+| 2026-12-22 | [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](https://arxiv.org/abs/2612.37670v1) | Lorenzo Benedetti et al. |
+| 2026-12-22 | [Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection](https://arxiv.org/abs/2612.37660v1) | Ahmed Mujtaba et al. |

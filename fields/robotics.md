@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Active 3D Visuomotor Problem-Solving: Block-Copying Revisited](https://arxiv.org/abs/2612.36156v1) | Markus D. Solbach et al. |
-| 2026-12-22 | [Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting](https://arxiv.org/abs/2612.36153v1) | Donghwan Kim et al. |
-| 2026-12-22 | [Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances](https://arxiv.org/abs/2612.36147v1) | Jining Yang et al. |
-| 2026-12-22 | [EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics](https://arxiv.org/abs/2612.36140v1) | Haizhou Zhao et al. |
-| 2026-12-22 | [Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations](https://arxiv.org/abs/2612.36126v1) | Md Masiat Roushan Masrafee et al. |
-| 2026-12-22 | [CausalCache: Aligning Computation with Action in Diffusion Policies](https://arxiv.org/abs/2612.36088v1) | Qiang Zhou et al. |
-| 2026-12-21 | [Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models](https://arxiv.org/abs/2612.36025v1) | Huiwen Yang et al. |
-| 2026-12-21 | [Friction Compensation for Improved Sensorless Force Estimation in dVRK-Si](https://arxiv.org/abs/2612.35981v1) | Hao Yang et al. |
-| 2026-12-21 | [FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation](https://arxiv.org/abs/2612.35975v1) | Nicholas M. Blauch et al. |
-| 2026-12-21 | [Noise-conditioned Q-Adjoint Anchoring](https://arxiv.org/abs/2612.35966v1) | Sungyoung Lee et al. |
-| 2026-12-21 | [Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge](https://arxiv.org/abs/2612.35965v1) | Huawei Noah EAI Team |
-| 2026-12-21 | [StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection](https://arxiv.org/abs/2612.35960v1) | Matthew Strong et al. |
+| 2026-12-22 | [Ordered Action Transport for Generative Robot Policies](https://arxiv.org/abs/2612.37738v1) | Guanting Ye et al. |
+| 2026-12-22 | [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](https://arxiv.org/abs/2612.37736v1) | Robin Courant et al. |
+| 2026-12-22 | [Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy](https://arxiv.org/abs/2612.37721v1) | Alejandro O. Chara et al. |
+| 2026-12-22 | [Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures](https://arxiv.org/abs/2612.37699v1) | Adnan Armouti et al. |
+| 2026-12-22 | [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691v1) | Hojune Kim et al. |
+| 2026-12-22 | [Frontier Models are Strong Closed-Loop Drivers](https://arxiv.org/abs/2612.37685v1) | Liangyu Zhong et al. |
+| 2026-12-22 | [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657v1) | Di Wu et al. |
+| 2026-12-22 | [MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment](https://arxiv.org/abs/2612.37628v1) | Astik Srivastava et al. |
+| 2026-12-22 | [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](https://arxiv.org/abs/2612.37619v1) | Bo Yan et al. |
+| 2026-12-22 | [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610v1) | Geyi Fan et al. |
+| 2026-12-22 | [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604v1) | Bowen Li et al. |
+| 2026-12-22 | [Sensorless Bilateral Force Feedback for Low-Cost Scaled Teleoperation](https://arxiv.org/abs/2612.37569v1) | Leonardo Camacho Peláez |

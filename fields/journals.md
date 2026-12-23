@@ -13,9 +13,9 @@
 | 2026-12-16 | [A shortcut in Atlantic overturning](https://doi.org/10.1038/s41586-026-11426-2) | Messias MJ et al. |
 | 2026-12-16 | [Architecture and assembly mechanisms of PSI-PSII megacomplexes](https://doi.org/10.1038/s41586-026-11424-4) | Shen L et al. |
 | 2026-12-16 | [Priapulids polarize the recurring genomic evolution of Ecdysozoa](https://doi.org/10.1038/s41586-026-11425-3) | Marlétaz F et al. |
-| 2026-12-16 | [Nearly pristine gas in a galaxy one billion years after the Big Bang](https://doi.org/10.1038/s41586-026-11349-y) | Bosman SEI et al. |
-| 2026-12-16 | [Conformational ensemble prediction for multidomain proteins and complexes](https://doi.org/10.1038/s41586-026-11440-4) | Zhu J et al. |
-| 2026-12-16 | [A selective antimycobacterial agent targeting a unique site on the ribosome](https://doi.org/10.1038/s41586-026-11422-6) | Cook MA et al. |
+| 2026-12-16 | [Evidence for superconductivity onset at about 270 K in pressurized ternary La-Sc-H](https://doi.org/10.1038/s41586-026-11437-z) | Wu X et al. |
+| 2026-12-16 | [O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition](https://doi.org/10.1038/s41586-026-11443-1) | Hu SH et al. |
+| 2026-12-16 | [Ecological determinants of disease and immunity in myelodysplastic syndromes](https://doi.org/10.1038/s41586-026-11430-6) | Stanley RF et al. |
 
 ## Science
 

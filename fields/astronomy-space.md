@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Oscillatory magnetic reconnection and its indirect link to quasi-periodic pulsations](https://arxiv.org/abs/2612.36150v1) | Leping Li et al. |
-| 2026-12-22 | [Coronal Loop Heating by Outflow Jets of Magnetic Reconnection Near the Loops' Foot](https://arxiv.org/abs/2612.36149v1) | Jinghang Su et al. |
-| 2026-12-22 | [Multi-Dimensional Weighted Agreement](https://arxiv.org/abs/2612.36045v1) | Jonathan Serrano-Pérez et al. |
-| 2026-12-21 | [FAUST - XXXIII. A novel method to derive N$_2$ abundance in cold molecular environments](https://arxiv.org/abs/2612.36022v1) | G. Sabatini et al. |
-| 2026-12-21 | [Constraining the Quasar Luminosity Function at \(z\sim5-6\) with ML-assisted Selection in DESI DR1](https://arxiv.org/abs/2612.36003v1) | Guangping Ye et al. |
-| 2026-12-21 | [Dwarfs in nearby voids: results of SALT spectroscopy - II](https://arxiv.org/abs/2612.35969v1) | S. A. Pustilnik et al. |
-| 2026-12-21 | [A Nearby, Low-Luminosity Pulsar discovered with the CHIME All-Sky Multiday Pulsar Stacking Search (CHAMPSS)](https://arxiv.org/abs/2612.35961v1) | Robert Main et al. |
-| 2026-12-21 | [Scaling of the Shock Formation Time of Alfvén Waves in Thermally Misbalanced Solar Plasmas](https://arxiv.org/abs/2612.35923v1) | S. M. Hejazi et al. |
-| 2026-12-21 | [On the Onset of a Magnetic Field in a Primordial Interstellar Cloud](https://arxiv.org/abs/2612.35906v1) | Mayer Humi |
-| 2026-12-21 | [From snapshots to monitoring: jet after jet turns filament oscillations into a repeatable seismological probe](https://arxiv.org/abs/2612.35893v1) | Song Tan et al. |
-| 2026-12-21 | [Galactic constraints on dark matter forces](https://arxiv.org/abs/2612.35891v1) | P. B. Barbosa et al. |
-| 2026-12-21 | [Molecular escape from sub-Neptune atmospheres constrained by JWST and He I 10830 A](https://arxiv.org/abs/2612.35886v1) | Anna Ruth Taylor et al. |
+| 2026-12-22 | [Two Space Telescopes, Three Detection Methods, and a Pair of Transiting Brown Dwarfs on Eccentric 100-Day Orbits](https://arxiv.org/abs/2612.37751v1) | Juan I. Espinoza-Retamal et al. |
+| 2026-12-22 | [The Asymmetric Nuclear AGN Outflows in the Hyper-Luminous Obscured Quasar WISE J224607.6-052634.9](https://arxiv.org/abs/2612.37742v1) | Mai Liao et al. |
+| 2026-12-22 | [An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An $M_{\rm UV}=-22.5$ Galaxy Candidate at $z\approx 10$](https://arxiv.org/abs/2612.37734v1) | Thomas Harvey et al. |
+| 2026-12-22 | [$\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au](https://arxiv.org/abs/2612.37733v1) | Bryce T. Bolin et al. |
+| 2026-12-22 | [On the naturalness of gravitational waves from strong first-order phase transitions](https://arxiv.org/abs/2612.37732v1) | Fabio Bernardo et al. |
+| 2026-12-22 | [Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space](https://arxiv.org/abs/2612.37701v1) | Mikhail M. Ivanov et al. |
+| 2026-12-22 | [Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing](https://arxiv.org/abs/2612.37695v1) | Caleb Lammers et al. |
+| 2026-12-22 | [An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens](https://arxiv.org/abs/2612.37694v1) | Anowar J. Shajib et al. |
+| 2026-12-22 | [A Multi-Layer Model for Alfvén Wave Transmission in the Solar Atmosphere](https://arxiv.org/abs/2612.37688v1) | Kyoung-Sun Lee et al. |
+| 2026-12-22 | [Long-period Galactic Wolf-Rayet binaries are truly missing: Constraints from Gaia DR4 astrometry and binary population synthesis](https://arxiv.org/abs/2612.37682v1) | K. Deshmukh et al. |
+| 2026-12-22 | [Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b](https://arxiv.org/abs/2612.37662v1) | P. Palma-Bifani et al. |
+| 2026-12-22 | [How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations](https://arxiv.org/abs/2612.37658v1) | Francesca Scarcella et al. |

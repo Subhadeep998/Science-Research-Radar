@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Generalized bulk-entanglement correspondence in non-Hermitian chiral moiré lattices](https://arxiv.org/abs/2612.36134v1) | Guo-Qing Zhang et al. |
-| 2026-12-22 | [Joint Continuous-Discrete Variable Code for Correcting Oscillator and Qubit Errors](https://arxiv.org/abs/2612.36114v1) | Jia-Wen Yu et al. |
-| 2026-12-22 | [Decoherence Turns Logarithmic Regret into Square-Root Regret in Online Quantum Control](https://arxiv.org/abs/2612.36079v1) | Deming Yuan et al. |
-| 2026-12-22 | [QCeNN-Laya: Routing, Sampling, and Noise in Fixed Householder Circuits for Typed Decisions](https://arxiv.org/abs/2612.36062v1) | Vahid Tavakkoli et al. |
-| 2026-12-21 | [Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates](https://arxiv.org/abs/2612.36032v1) | Shamminuj Aktar et al. |
-| 2026-12-21 | [Ergodicity and quantum resources in the compact Abelian Higgs model](https://arxiv.org/abs/2612.35996v1) | Zane Ozzello |
-| 2026-12-21 | [Quantum spin squeezing and signal amplification with a single spin qudit](https://arxiv.org/abs/2612.35974v1) | Benjamin Wilhelm et al. |
-| 2026-12-21 | [Near-Heisenberg-limited sensing with two-axis counter-twisting in a single trapped-ion qudit](https://arxiv.org/abs/2612.35973v1) | Evan R. Ritchie et al. |
-| 2026-12-21 | [Quantum Magic in Integrable Quantum Field Theories](https://arxiv.org/abs/2612.35971v1) | M. A. Rajabpour |
-| 2026-12-21 | [Enhancing ballistic spreading and coin-position entanglement in quantum walks with symmetric phase defects](https://arxiv.org/abs/2612.35956v1) | Patrick J. de L. Barbosa et al. |
-| 2026-12-21 | [Gravity as a side channel in quantum key distribution](https://arxiv.org/abs/2612.35934v1) | Moustafa Ismail et al. |
-| 2026-12-21 | [Incidence Kernels and Flat Bands on Edge-Decorated Graphs](https://arxiv.org/abs/2612.35895v1) | Moises Gomez Solis |
+| 2026-12-22 | [Testing the classicality of spin at particle colliders](https://arxiv.org/abs/2612.37750v1) | Ida Asljung et al. |
+| 2026-12-22 | [Learning to Control Topological Correlations in Superconducting Neural Fields](https://arxiv.org/abs/2612.37745v1) | A. Barış Özgüler |
+| 2026-12-22 | [Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems](https://arxiv.org/abs/2612.37741v1) | Fei Yan et al. |
+| 2026-12-22 | [Fast Quantum Algorithms for Collision Finding Require Exponential Memory](https://arxiv.org/abs/2612.37740v1) | Matthew Ding et al. |
+| 2026-12-22 | [Programming Spatial Entanglement: A Compressed Distance for Fluctuation-Sensitive Discrimination](https://arxiv.org/abs/2612.37729v1) | Michail Katidis et al. |
+| 2026-12-22 | [Local determination of low-energy states and gap stability in quantum spin chains](https://arxiv.org/abs/2612.37712v1) | Stefan Teufel |
+| 2026-12-22 | [Graph Isomorphism in Parameterized Quantum Polynomial Time](https://arxiv.org/abs/2612.37693v1) | Srinivasan Arunachalam et al. |
+| 2026-12-22 | [Quantum Noise Locking an All-fiber Squeezer with a Laser Actuator](https://arxiv.org/abs/2612.37683v1) | Hilma Karlsson et al. |
+| 2026-12-22 | [Quantum Fourier Transforms over Unitary Groups](https://arxiv.org/abs/2612.37677v1) | Alexander Schmidhuber et al. |
+| 2026-12-22 | [Experimentally informed modeling of the ytterbium ${}^3\text{P}_1$ and ${}^1\text{P}_1$ states polarizability](https://arxiv.org/abs/2612.37663v1) | Alessandro Muzi Falconi et al. |
+| 2026-12-22 | [Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators](https://arxiv.org/abs/2612.37652v1) | Dai-Wei Qu et al. |
+| 2026-12-22 | [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](https://arxiv.org/abs/2612.37649v1) | Alexandre Perrin et al. |

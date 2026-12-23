@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Failure of Chiral Formality](https://arxiv.org/abs/2612.36115v1) | Ahsan Z. Khan |
-| 2026-12-22 | [Singletons and the Flato-Fronsdal theorem for $so(d+1,1)$: A group-theoretic basis for higher-spin de Sitter quantum gravity](https://arxiv.org/abs/2612.36103v1) | Vasileios A. Letsios |
-| 2026-12-22 | [Paleo-detector sensitivities to electromagnetic form factors of dark matter](https://arxiv.org/abs/2612.36083v1) | Kento Asai et al. |
-| 2026-12-22 | [Collapsed Bayesian free-knot spline regression via data augmentation](https://arxiv.org/abs/2612.36070v1) | Matthew C. Edwards |
-| 2026-12-22 | [Quantum stress of an axion fluid](https://arxiv.org/abs/2612.36068v1) | Jai-chan Hwang et al. |
-| 2026-12-22 | [There is no 2 GeV tetraquark in the exotic $S$-wave of $ππ$ scattering](https://arxiv.org/abs/2612.36064v1) | Gilberto Colangelo |
-| 2026-12-21 | [Optical, orbital, spectral, and thermodynamic properties of colored black holes in logarithmic nonlinear Yang--Mills theory](https://arxiv.org/abs/2612.36016v1) | M. C. Araújo et al. |
-| 2026-12-21 | [Hyperon Decays and Strangeness Sectors of $\|ΔB\|=2$ Interactions](https://arxiv.org/abs/2612.35989v1) | Arnau Bas i Beneito et al. |
-| 2026-12-21 | [Quantum Magic in Integrable Quantum Field Theories](https://arxiv.org/abs/2612.35971v1) | M. A. Rajabpour |
-| 2026-12-21 | [Optical Degeneracy and Tidal Effects of Black Holes Supported by a Nonminimally Coupled String Cloud](https://arxiv.org/abs/2612.35958v1) | G. Alencar et al. |
-| 2026-12-21 | [Gravity as a side channel in quantum key distribution](https://arxiv.org/abs/2612.35934v1) | Moustafa Ismail et al. |
-| 2026-12-21 | [Affordable Symmetries for Ultrafast Jet Tagging](https://arxiv.org/abs/2612.35926v1) | Patrick Odagiu et al. |
+| 2026-12-22 | [Testing the classicality of spin at particle colliders](https://arxiv.org/abs/2612.37750v1) | Ida Asljung et al. |
+| 2026-12-22 | [Tracking String Theory across Dimensions](https://arxiv.org/abs/2612.37743v1) | Elisabetta Armanini et al. |
+| 2026-12-22 | [On the naturalness of gravitational waves from strong first-order phase transitions](https://arxiv.org/abs/2612.37732v1) | Fabio Bernardo et al. |
+| 2026-12-22 | [Nonlocal integrable equations from four-dimensional Chern-Simons theory](https://arxiv.org/abs/2612.37728v1) | Ilmar Gahramanov et al. |
+| 2026-12-22 | [Instanton-induced proton decay in flavour deconstruction models](https://arxiv.org/abs/2612.37727v1) | Joe Davighi et al. |
+| 2026-12-22 | [Grey-Body Factors, Absorption Cross Sections, and Hawking Radiation of the Bardeen Black Hole](https://arxiv.org/abs/2612.37720v1) | Can Ertugay |
+| 2026-12-22 | [From Boundary Data to Bound States V: Nonlocal-in-time effects](https://arxiv.org/abs/2612.37714v1) | Rafael A. Porto |
+| 2026-12-22 | [Back to the chiral Bootstrap](https://arxiv.org/abs/2612.37708v1) | António Antunes et al. |
+| 2026-12-22 | [Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space](https://arxiv.org/abs/2612.37701v1) | Mikhail M. Ivanov et al. |
+| 2026-12-22 | [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](https://arxiv.org/abs/2612.37680v1) | Simon Douaud et al. |
+| 2026-12-22 | [Neural-Network Parametrisations of the $e^+e^- \to$ Hadrons Cross-Sections for Data-Driven Evaluations of the Hadronic Vacuum Polarization](https://arxiv.org/abs/2612.37673v1) | Andrés Pinto et al. |
+| 2026-12-22 | [Quantum Spectral Curve for Wilson Line Defect CFT in N=4 Super-Yang-Mills](https://arxiv.org/abs/2612.37661v1) | Árpád Hegedűs et al. |
