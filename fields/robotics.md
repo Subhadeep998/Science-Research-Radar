@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306v1) | Guangyang Wu et al. |
-| 2026-12-23 | [DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success](https://arxiv.org/abs/2612.38303v1) | Langyong Shi et al. |
-| 2026-12-23 | [Phosphorescent Bellows Actuator for Visibility and State Estimation in Low-Light Environments](https://arxiv.org/abs/2612.38264v1) | Naoto Kikuta et al. |
-| 2026-12-23 | [Outlier Rejection for 3D Imaging Sonar via Isotonic Regression](https://arxiv.org/abs/2612.38246v1) | Jiayi Su et al. |
-| 2026-12-23 | [Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert](https://arxiv.org/abs/2612.38187v1) | Pengyu An et al. |
-| 2026-12-23 | [Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping](https://arxiv.org/abs/2612.38184v1) | Xiaodong Li et al. |
-| 2026-12-23 | [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163v1) | Wanqi Zhong et al. |
-| 2026-12-23 | [ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation](https://arxiv.org/abs/2612.38133v1) | Seungtae Hong et al. |
-| 2026-12-23 | [Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN](https://arxiv.org/abs/2612.38127v1) | Hoseong Kim et al. |
-| 2026-12-23 | [VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning](https://arxiv.org/abs/2612.38122v1) | Anjali Parashar et al. |
-| 2026-12-23 | [Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion](https://arxiv.org/abs/2612.38079v1) | Nick Karydakis et al. |
-| 2026-12-22 | [WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](https://arxiv.org/abs/2612.38068v1) | Tsung-Lung Yang |
+| 2026-12-23 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768v1) | Yen-Jen Wang et al. |
+| 2026-12-23 | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://arxiv.org/abs/2612.39744v1) | Lennart Röstel et al. |
+| 2026-12-23 | [Differentiable evolution of agile agents](https://arxiv.org/abs/2612.39717v1) | Yuchen Cao et al. |
+| 2026-12-23 | [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](https://arxiv.org/abs/2612.39707v1) | Muhammad Fazlur Rahman et al. |
+| 2026-12-23 | [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](https://arxiv.org/abs/2612.39639v1) | Xingting Li et al. |
+| 2026-12-23 | [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633v1) | Yupu Yao et al. |
+| 2026-12-23 | [CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving](https://arxiv.org/abs/2612.39590v1) | Cheng Chen et al. |
+| 2026-12-23 | [Event-Triggered Adaptive Neural Dynamic Surface Control with Butterworth Filtering for Six-DOF Manipulator Tracking](https://arxiv.org/abs/2612.39577v1) | Khac Long Nguyen et al. |
+| 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](https://arxiv.org/abs/2612.39576v1) | Haoran Qin et al. |
+| 2026-12-23 | [Gaussian Belief Propagation-based Task Allocation (GBPTA)](https://arxiv.org/abs/2612.39551v1) | Messiah Abolfazli Esfahani et al. |
+| 2026-12-23 | [FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492v1) | Jiaju Yin et al. |
+| 2026-12-23 | [Glassmaker: Reconstructing Complex Transparent Objects From Images](https://arxiv.org/abs/2612.39476v1) | Yue Yin et al. |

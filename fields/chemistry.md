@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [Chemically sustained turbulence in active emulsions](https://arxiv.org/abs/2612.38269v1) | Yuxuan Lai et al. |
-| 2026-12-23 | [Aging of an Athermal System: Space-Time Cluster Analysis of Spatiotemporal Relaxation Events](https://arxiv.org/abs/2612.38232v1) | Katharina Vollmayr-Lee et al. |
-| 2026-12-23 | [Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics](https://arxiv.org/abs/2612.38193v1) | Jack Yang |
-| 2026-12-23 | [Adaptive thermal-state preparation with qubits and qumodes](https://arxiv.org/abs/2612.38153v1) | Gloria Tejedor-García et al. |
-| 2026-12-22 | [Beyond the Grid: FK-eABF across Dimensions and Coordinates](https://arxiv.org/abs/2612.38060v1) | Christopher Kang et al. |
-| 2026-12-22 | [Dominance of walls on the normalization correction for density functionals](https://arxiv.org/abs/2612.38037v1) | Wenlan Miao et al. |
-| 2026-12-22 | [Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields](https://arxiv.org/abs/2612.37931v1) | Joshua Futterer et al. |
-| 2026-12-22 | [A Continuum Model for Complex Secondary Flows in Dense Granular Media](https://arxiv.org/abs/2612.37859v1) | Bhargav Sriram Siddani et al. |
-| 2026-12-22 | [Tuning Nucleation Site Distribution to Regulate Lithium Dendrite Growth](https://arxiv.org/abs/2612.37852v1) | Paula V. Saravia et al. |
-| 2026-12-22 | [Droplet Morphology on Textured Substrates using Unsupervised Representation Learning](https://arxiv.org/abs/2612.37809v1) | Hisay Lama et al. |
-| 2026-12-22 | [Tensor-Network Balanced Truncation for Open Quantum Dynamics](https://arxiv.org/abs/2612.37806v1) | Huanhai Zhou et al. |
-| 2026-12-22 | [Economised open path integrals for nuclear momentum distributions](https://arxiv.org/abs/2612.37703v1) | Hengtai Zheng et al. |
+| 2026-12-23 | [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](https://arxiv.org/abs/2612.39749v1) | Shang Li et al. |
+| 2026-12-23 | [Small polaron challenges in first-principles diagrammatic Monte Carlo](https://arxiv.org/abs/2612.39730v1) | Moritz K. A. Baumgarten et al. |
+| 2026-12-23 | [Polydispersity sets the yield threshold as activity carries it from glass to jamming](https://arxiv.org/abs/2612.39700v1) | Amir Shee et al. |
+| 2026-12-23 | [Clogging-free particle separation in a deterministic lateral displacement device](https://arxiv.org/abs/2612.39684v1) | Vyacheslav R. Misko et al. |
+| 2026-12-23 | [The equilibrium shapes of drops on weakly curved fibers](https://arxiv.org/abs/2612.39673v1) | Katie Wu et al. |
+| 2026-12-23 | [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](https://arxiv.org/abs/2612.39644v1) | Vijay Vaiyadurai et al. |
+| 2026-12-23 | [Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect](https://arxiv.org/abs/2612.39561v1) | Muhittin Mungan et al. |
+| 2026-12-23 | [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](https://arxiv.org/abs/2612.39471v1) | Andrea Mattioni et al. |
+| 2026-12-23 | [Magnetic texture enables cooperative switching in multicore nanoparticles for magnetic particle imaging](https://arxiv.org/abs/2612.39468v1) | Jonathan G. Coldstream et al. |
+| 2026-12-23 | [Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting](https://arxiv.org/abs/2612.39421v1) | River B. Carson et al. |
+| 2026-12-23 | [Topological Phase Slips Destroy Long-Range Order in a XY Model with Phase-Conserved Noise](https://arxiv.org/abs/2612.39385v1) | Zhu-Qin Li et al. |
+| 2026-12-23 | [Symplectic Kernel Polynomial Method for Large Polaritonic Systems](https://arxiv.org/abs/2612.39368v1) | Tuan H. Nguyen et al. |

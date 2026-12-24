@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [Size-accuracy tradeoffs for constant-depth multi-controlled Toffolis with fanouts](https://arxiv.org/abs/2612.38288v1) | Hengyun Zhou |
-| 2026-12-23 | [A compact hollow cylindrical radio-frequency resonator for cryogenic ion traps](https://arxiv.org/abs/2612.38267v1) | Yi-Fan Zheng et al. |
-| 2026-12-23 | [Reversible Entanglement of Qubit--Qudit States](https://arxiv.org/abs/2612.38247v1) | Xiao-Lan Zong et al. |
-| 2026-12-23 | [High-yield fabrication, stable packaging and ground-state cooling of phononic-crystal resonators](https://arxiv.org/abs/2612.38238v1) | Yanlin Chen et al. |
-| 2026-12-23 | [RESQALE: Reducing Bit Precision in Superconducting Qubit Readout](https://arxiv.org/abs/2612.38224v1) | Maxwell Phillips et al. |
-| 2026-12-23 | [PS-SCI: Product-Space Selected Configuration Interaction as the Classical Reference for Sample-based Quantum Diagonalization](https://arxiv.org/abs/2612.38221v1) | Ankit Khandelwal et al. |
-| 2026-12-23 | [Time-optimal control of periodic quantum systems](https://arxiv.org/abs/2612.38197v1) | Anna Makarevich et al. |
-| 2026-12-23 | [Demountable microwave links between multiqubit superconducting processors](https://arxiv.org/abs/2612.38188v1) | Shun Hu et al. |
-| 2026-12-23 | [Adaptive thermal-state preparation with qubits and qumodes](https://arxiv.org/abs/2612.38153v1) | Gloria Tejedor-García et al. |
-| 2026-12-23 | [Multivariate Quantum Signal Processing on Commuting Hermitian Operators](https://arxiv.org/abs/2612.38137v1) | Chao Wang et al. |
-| 2026-12-23 | [Non-cryogenic near-infrared single-photon detection with 70% system efficiency](https://arxiv.org/abs/2612.38118v1) | Bo-Feng Gao et al. |
-| 2026-12-23 | [Multipartite entanglement generation with frozen language models. A spectral objective for quantum circuit search](https://arxiv.org/abs/2612.38080v1) | Adriano Macarone-Palmieri |
+| 2026-12-23 | [Morita Equivalence and Quantum Complementarity in M2-Branes](https://arxiv.org/abs/2612.39764v1) | Fabián Caro-Pérez et al. |
+| 2026-12-23 | [Explicit logarithmic-depth block encodings of the Fermi-Hubbard model](https://arxiv.org/abs/2612.39759v1) | Filippo Della Chiara et al. |
+| 2026-12-23 | [Classical Simulation of Quantum Annealing via Coherent Cores](https://arxiv.org/abs/2612.39709v1) | Federico Tomás B. Pérez et al. |
+| 2026-12-23 | [Where does the charge go? Encrypted quantum cloning under a conservation law](https://arxiv.org/abs/2612.39675v1) | Nalan Kandirmaz |
+| 2026-12-23 | [Complexity of Real-Time Quantum Impurity Dynamics](https://arxiv.org/abs/2612.39674v1) | Aaron Trowbridge |
+| 2026-12-23 | [Universal multi-time correlations in non-conventional fluctuating hydrodynamics](https://arxiv.org/abs/2612.39659v1) | Arnau Lira-Solanilla et al. |
+| 2026-12-23 | [When convergence tests mislead: Truncated simulations of the 127-qubit kicked-Ising circuit graded against exact values through ten steps](https://arxiv.org/abs/2612.39638v1) | Roberto dos Reis |
+| 2026-12-23 | [Lossless Sequential Readout of Quantum Sensors](https://arxiv.org/abs/2612.39636v1) | Francis J. Headley et al. |
+| 2026-12-23 | [Maximally universal quantum protocols](https://arxiv.org/abs/2612.39635v1) | Bjarne Bergh et al. |
+| 2026-12-23 | [Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory](https://arxiv.org/abs/2612.39619v1) | Yiming Li et al. |
+| 2026-12-23 | [Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation](https://arxiv.org/abs/2612.39580v1) | Antonio Sannia et al. |
+| 2026-12-23 | [Shallow Cliffords and stabilizer states on the line](https://arxiv.org/abs/2612.39560v1) | Timothée Goubault de Brugière et al. |

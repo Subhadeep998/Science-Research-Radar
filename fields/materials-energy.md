@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](https://arxiv.org/abs/2612.38284v1) | Partha Sarathi Dutta et al. |
-| 2026-12-23 | [Inductively Coupled Hinges for Wireless Power and Communication Between Frames of Smart-Glasses](https://arxiv.org/abs/2612.38258v1) | Ken Takaki et al. |
-| 2026-12-23 | [Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy](https://arxiv.org/abs/2612.38212v1) | C. Himwas et al. |
-| 2026-12-23 | [From quadrupole topology to magnetic octupoles in altermagnets](https://arxiv.org/abs/2612.38208v1) | Lucas L. Lage et al. |
-| 2026-12-23 | [Sum Rules and Bounds on the Reflection by Linear Time-Varying Loads](https://arxiv.org/abs/2612.38205v1) | Amir Shlivinski ans Yakir Hadad |
-| 2026-12-23 | [Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics](https://arxiv.org/abs/2612.38193v1) | Jack Yang |
-| 2026-12-23 | [UV-induced negative growth of In nanodroplets and mounds from ultrathin In layers on sublimated InP(110)](https://arxiv.org/abs/2612.38186v1) | Songphol Kanjanachuchai et al. |
-| 2026-12-23 | [Inverse design of two-dimensional multi-level beam-switching metasurfaces under global thermo-optic control](https://arxiv.org/abs/2612.38159v1) | Chanhyung Park et al. |
-| 2026-12-23 | [Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2612.38088v1) | Kareem Abdelmaqsoud et al. |
-| 2026-12-23 | [Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study](https://arxiv.org/abs/2612.38074v1) | Barsha Bhattacharjee et al. |
-| 2026-12-22 | [Beyond the Grid: FK-eABF across Dimensions and Coordinates](https://arxiv.org/abs/2612.38060v1) | Christopher Kang et al. |
-| 2026-12-22 | [Revisiting special quasirandom structures and small sets of ordered structures](https://arxiv.org/abs/2612.37977v1) | Gus L. W. Hart et al. |
+| 2026-12-23 | [Small polaron challenges in first-principles diagrammatic Monte Carlo](https://arxiv.org/abs/2612.39730v1) | Moritz K. A. Baumgarten et al. |
+| 2026-12-23 | [Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$](https://arxiv.org/abs/2612.39718v1) | Jorge Serrano et al. |
+| 2026-12-23 | [Surface spin currents and the magnetoelectric effect](https://arxiv.org/abs/2612.39711v1) | Pavel A. Andreev et al. |
+| 2026-12-23 | [Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning](https://arxiv.org/abs/2612.39695v1) | Ziyao Su et al. |
+| 2026-12-23 | [Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials](https://arxiv.org/abs/2612.39666v1) | Henrie L. Küppers et al. |
+| 2026-12-23 | [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](https://arxiv.org/abs/2612.39644v1) | Vijay Vaiyadurai et al. |
+| 2026-12-23 | [Disorder-driven emergence of spin glass states in ZnFe$_{2}$O$_{4}$ particles](https://arxiv.org/abs/2612.39641v1) | M. Viswanathan et al. |
+| 2026-12-23 | [Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration](https://arxiv.org/abs/2612.39621v1) | Chenyu Wang et al. |
+| 2026-12-23 | [Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect](https://arxiv.org/abs/2612.39561v1) | Muhittin Mungan et al. |
+| 2026-12-23 | [Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles](https://arxiv.org/abs/2612.39559v1) | Jamal Abou Haibeh et al. |
+| 2026-12-23 | [Wilson Loops of the Paramagnetic Velocity in Density Functional Theory](https://arxiv.org/abs/2612.39552v1) | Stefano Pittalis et al. |
+| 2026-12-23 | [A relativistic origin of chirality](https://arxiv.org/abs/2612.39542v1) | Yilin Han et al. |

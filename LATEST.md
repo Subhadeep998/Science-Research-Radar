@@ -18,82 +18,82 @@
 
 ## 🤖 AI & Computing
 
-- 2026-12-22 · [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744v1)
-- 2026-12-22 · [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](https://arxiv.org/abs/2612.37735v1)
-- 2026-12-22 · [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731v1)
-- 2026-12-22 · [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](https://arxiv.org/abs/2612.37726v1)
+- 2026-12-23 · [Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](https://arxiv.org/abs/2612.39769v1)
+- 2026-12-23 · [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768v1)
+- 2026-12-23 · [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766v1)
+- 2026-12-23 · [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](https://arxiv.org/abs/2612.39754v1)
 
 [More AI & Computing →](fields/ai-computing.md)
 
 ## 🦾 Robotics
 
-- 2026-12-23 · [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306v1)
-- 2026-12-23 · [DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success](https://arxiv.org/abs/2612.38303v1)
-- 2026-12-23 · [Phosphorescent Bellows Actuator for Visibility and State Estimation in Low-Light Environments](https://arxiv.org/abs/2612.38264v1)
-- 2026-12-23 · [Outlier Rejection for 3D Imaging Sonar via Isotonic Regression](https://arxiv.org/abs/2612.38246v1)
+- 2026-12-23 · [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768v1)
+- 2026-12-23 · [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://arxiv.org/abs/2612.39744v1)
+- 2026-12-23 · [Differentiable evolution of agile agents](https://arxiv.org/abs/2612.39717v1)
+- 2026-12-23 · [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](https://arxiv.org/abs/2612.39707v1)
 
 [More Robotics →](fields/robotics.md)
 
 ## ⚛️ Physics
 
-- 2026-12-23 · [Electromagnetic $Σ^0\toΛ$ Transition Form Factors in Light-Front Quark Model](https://arxiv.org/abs/2612.38311v1)
-- 2026-12-23 · [Likelihood reconstruction with RIFT](https://arxiv.org/abs/2612.38294v1)
-- 2026-12-23 · [Study of $N Ω$ dibaryons using a quantum-computing method](https://arxiv.org/abs/2612.38289v1)
-- 2026-12-23 · [QCD equation of state for hydrodynamic evolution across critical surfaces](https://arxiv.org/abs/2612.38236v1)
+- 2026-12-23 · [The non-Abelian D-brane effective action from the Drinfeld associator](https://arxiv.org/abs/2612.39767v1)
+- 2026-12-23 · [Morita Equivalence and Quantum Complementarity in M2-Branes](https://arxiv.org/abs/2612.39764v1)
+- 2026-12-23 · [Gravitational Collapse at the Boundary](https://arxiv.org/abs/2612.39745v1)
+- 2026-12-23 · [One-loop thermodynamics and classical transport in near-extremal black branes](https://arxiv.org/abs/2612.39720v1)
 
 [More Physics →](fields/physics.md)
 
 ## 🌀 Quantum Science
 
-- 2026-12-23 · [Size-accuracy tradeoffs for constant-depth multi-controlled Toffolis with fanouts](https://arxiv.org/abs/2612.38288v1)
-- 2026-12-23 · [A compact hollow cylindrical radio-frequency resonator for cryogenic ion traps](https://arxiv.org/abs/2612.38267v1)
-- 2026-12-23 · [Reversible Entanglement of Qubit--Qudit States](https://arxiv.org/abs/2612.38247v1)
-- 2026-12-23 · [High-yield fabrication, stable packaging and ground-state cooling of phononic-crystal resonators](https://arxiv.org/abs/2612.38238v1)
+- 2026-12-23 · [Morita Equivalence and Quantum Complementarity in M2-Branes](https://arxiv.org/abs/2612.39764v1)
+- 2026-12-23 · [Explicit logarithmic-depth block encodings of the Fermi-Hubbard model](https://arxiv.org/abs/2612.39759v1)
+- 2026-12-23 · [Classical Simulation of Quantum Annealing via Coherent Cores](https://arxiv.org/abs/2612.39709v1)
+- 2026-12-23 · [Where does the charge go? Encrypted quantum cloning under a conservation law](https://arxiv.org/abs/2612.39675v1)
 
 [More Quantum Science →](fields/quantum.md)
 
 ## 🔭 Astronomy & Space
 
-- 2026-12-23 · [A two billion solar mass black hole in a changing look little red dot](https://arxiv.org/abs/2612.38301v1)
-- 2026-12-23 · [3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code](https://arxiv.org/abs/2612.38160v1)
-- 2026-12-23 · [Pulsational Stability of Red Supergiants: Metallicity Dependence, New Stability Thresholds, and Implications for Supernova Progenitors](https://arxiv.org/abs/2612.38155v1)
-- 2026-12-23 · [Zodiacal-Light-Based Flatfield and Dark Current Calibration for SPHEREx](https://arxiv.org/abs/2612.38086v1)
+- 2026-12-23 · [JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys](https://arxiv.org/abs/2612.39760v1)
+- 2026-12-23 · [Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition](https://arxiv.org/abs/2612.39735v1)
+- 2026-12-23 · [Sita: an unmixed, very metal-poor polar stream crossing the solar neighbourhood](https://arxiv.org/abs/2612.39716v1)
+- 2026-12-23 · [Turbulent magnetic decay at low Reynolds numbers across cosmic recombination](https://arxiv.org/abs/2612.39678v1)
 
 [More Astronomy & Space →](fields/astronomy-space.md)
 
 ## 🔋 Materials & Energy
 
-- 2026-12-23 · [Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning](https://arxiv.org/abs/2612.38284v1)
-- 2026-12-23 · [Inductively Coupled Hinges for Wireless Power and Communication Between Frames of Smart-Glasses](https://arxiv.org/abs/2612.38258v1)
-- 2026-12-23 · [Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy](https://arxiv.org/abs/2612.38212v1)
-- 2026-12-23 · [From quadrupole topology to magnetic octupoles in altermagnets](https://arxiv.org/abs/2612.38208v1)
+- 2026-12-23 · [Small polaron challenges in first-principles diagrammatic Monte Carlo](https://arxiv.org/abs/2612.39730v1)
+- 2026-12-23 · [Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$](https://arxiv.org/abs/2612.39718v1)
+- 2026-12-23 · [Surface spin currents and the magnetoelectric effect](https://arxiv.org/abs/2612.39711v1)
+- 2026-12-23 · [Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning](https://arxiv.org/abs/2612.39695v1)
 
 [More Materials & Energy →](fields/materials-energy.md)
 
 ## 🧪 Chemistry
 
-- 2026-12-23 · [Chemically sustained turbulence in active emulsions](https://arxiv.org/abs/2612.38269v1)
-- 2026-12-23 · [Aging of an Athermal System: Space-Time Cluster Analysis of Spatiotemporal Relaxation Events](https://arxiv.org/abs/2612.38232v1)
-- 2026-12-23 · [Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics](https://arxiv.org/abs/2612.38193v1)
-- 2026-12-23 · [Adaptive thermal-state preparation with qubits and qumodes](https://arxiv.org/abs/2612.38153v1)
+- 2026-12-23 · [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](https://arxiv.org/abs/2612.39749v1)
+- 2026-12-23 · [Small polaron challenges in first-principles diagrammatic Monte Carlo](https://arxiv.org/abs/2612.39730v1)
+- 2026-12-23 · [Polydispersity sets the yield threshold as activity carries it from glass to jamming](https://arxiv.org/abs/2612.39700v1)
+- 2026-12-23 · [Clogging-free particle separation in a deterministic lateral displacement device](https://arxiv.org/abs/2612.39684v1)
 
 [More Chemistry →](fields/chemistry.md)
 
 ## 🌍 Earth & Climate
 
-- 2026-12-23 · [Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation](https://arxiv.org/abs/2612.38227v1)
-- 2026-12-22 · [Generative sea ice forecasting with data-driven weather ensembles](https://arxiv.org/abs/2612.37961v1)
-- 2026-12-22 · [Propagation of Rayleigh and Love Waves on Curved Surfaces of Homogeneous and Layered Media](https://arxiv.org/abs/2612.37837v1)
-- 2026-12-22 · [Solar photovoltaic modules as optical sensors for lightning detection](https://arxiv.org/abs/2612.37816v1)
+- 2026-12-23 · [OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction](https://arxiv.org/abs/2612.39547v1)
+- 2026-12-23 · [Testing Circulation-Based Emergent Constraints on Projections of Northern Hemisphere Tropical Cyclone Activity](https://arxiv.org/abs/2612.39490v1)
+- 2026-12-23 · [Complete causal Green's tensor for an elastic half-space under a moving surface point load: Cagniard--de Hoop formulation and benchmark](https://arxiv.org/abs/2612.39438v1)
+- 2026-12-23 · [A harmonised multiscale dataset of human and Earth systems across political jurisdictions](https://arxiv.org/abs/2612.38928v1)
 
 [More Earth & Climate →](fields/earth-climate.md)
 
 ## ➗ Mathematics
 
-- 2026-12-23 · [Multiple intersection multiplicities over regular local rings](https://arxiv.org/abs/2612.38280v1)
-- 2026-12-23 · [On the non-downward monotonicity of $k$-leaf-connectedness and related results](https://arxiv.org/abs/2612.38278v1)
-- 2026-12-23 · [The ratios conjecture for the Riemann zeta function](https://arxiv.org/abs/2612.38276v1)
-- 2026-12-23 · [GOE edge universality for products of real Ginibre matrices](https://arxiv.org/abs/2612.38259v1)
+- 2026-12-23 · [The order of the top Hodge class on $\mathscr A_g$ and $\mathscr M_g$](https://arxiv.org/abs/2612.39762v1)
+- 2026-12-23 · [Logarithmic Nagata Dimension and Almost Bi-Lipschitz Geometry](https://arxiv.org/abs/2612.39755v1)
+- 2026-12-23 · [The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem](https://arxiv.org/abs/2612.39753v1)
+- 2026-12-23 · [Tight examples for the Szemerédi--Trotter theorem](https://arxiv.org/abs/2612.39750v1)
 
 [More Mathematics →](fields/mathematics.md)
 

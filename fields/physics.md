@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [Electromagnetic $Σ^0\toΛ$ Transition Form Factors in Light-Front Quark Model](https://arxiv.org/abs/2612.38311v1) | Chong-Chung Lih et al. |
-| 2026-12-23 | [Likelihood reconstruction with RIFT](https://arxiv.org/abs/2612.38294v1) | R. O'Shaughnessy et al. |
-| 2026-12-23 | [Study of $N Ω$ dibaryons using a quantum-computing method](https://arxiv.org/abs/2612.38289v1) | S. Kumano |
-| 2026-12-23 | [QCD equation of state for hydrodynamic evolution across critical surfaces](https://arxiv.org/abs/2612.38236v1) | Akihiko Monnai et al. |
-| 2026-12-23 | [Effect of hadronic matter on parton energy loss](https://arxiv.org/abs/2612.38226v1) | Ritoban Datta et al. |
-| 2026-12-23 | [Rigidity of quasilocal mass with negative cosmological constant](https://arxiv.org/abs/2612.38214v1) | Virinchi Rallabhandi |
-| 2026-12-23 | [TriPre-GW for data simulation and preprocessing in space-based gravitational-wave detectors](https://arxiv.org/abs/2612.38213v1) | Pan-Pan Wang et al. |
-| 2026-12-23 | [Spontaneous axial symmetry breaking of relativistic massless fermions in $3 + 1$ dimensions at finite temperature and density](https://arxiv.org/abs/2612.38206v1) | Susobhan Mandal |
-| 2026-12-23 | [Adaptive thermal-state preparation with qubits and qumodes](https://arxiv.org/abs/2612.38153v1) | Gloria Tejedor-García et al. |
-| 2026-12-23 | [Inversion Transformations of Spinor Fields in Six-Dimensional Methods and Linear Fractional Transformations](https://arxiv.org/abs/2612.38150v1) | Zhi-Peng Wang et al. |
-| 2026-12-23 | [Classification of projecting tops with applications for G2 manifolds](https://arxiv.org/abs/2612.38081v1) | Andreas Braun et al. |
-| 2026-12-22 | [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051v1) | Andrius Tamošiūnas |
+| 2026-12-23 | [The non-Abelian D-brane effective action from the Drinfeld associator](https://arxiv.org/abs/2612.39767v1) | Vishnu Jejjala |
+| 2026-12-23 | [Morita Equivalence and Quantum Complementarity in M2-Branes](https://arxiv.org/abs/2612.39764v1) | Fabián Caro-Pérez et al. |
+| 2026-12-23 | [Gravitational Collapse at the Boundary](https://arxiv.org/abs/2612.39745v1) | David Mateos et al. |
+| 2026-12-23 | [One-loop thermodynamics and classical transport in near-extremal black branes](https://arxiv.org/abs/2612.39720v1) | Aristomenis Donos et al. |
+| 2026-12-23 | [Higher-Spin Charge Aspects beyond Self-Dual Yang-Mills](https://arxiv.org/abs/2612.39705v1) | Nicolas Cresto et al. |
+| 2026-12-23 | [Why 4D? Anomaly Cancellation and Grand Unification](https://arxiv.org/abs/2612.39697v1) | Wen Yin |
+| 2026-12-23 | [Canonical Analysis of a Two-Oscillator Representation of the Reissner-Nordström Black Hole T-Region](https://arxiv.org/abs/2612.39694v1) | Darko Radovančević et al. |
+| 2026-12-23 | [Universal multi-time correlations in non-conventional fluctuating hydrodynamics](https://arxiv.org/abs/2612.39659v1) | Arnau Lira-Solanilla et al. |
+| 2026-12-23 | [A simple form of the Kerr-Newman and Reissner-Nordström black holes accelerating in a Bertotti-Robinson field](https://arxiv.org/abs/2612.39650v1) | Marco Astorino et al. |
+| 2026-12-23 | [Full Phase Space Unfolding with Reweighting Adversarial Networks](https://arxiv.org/abs/2612.39643v1) | Umar Sohail Qureshi et al. |
+| 2026-12-23 | [Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields](https://arxiv.org/abs/2612.39628v1) | T. M. Guimarães et al. |
+| 2026-12-23 | [Three-loop QCD predictions for the photon-to-pion transition form factor and deeply virtual Compton scattering](https://arxiv.org/abs/2612.39617v1) | Feng Feng et al. |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [A two billion solar mass black hole in a changing look little red dot](https://arxiv.org/abs/2612.38301v1) | Mainak Singha et al. |
-| 2026-12-23 | [3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code](https://arxiv.org/abs/2612.38160v1) | He-Feng Hsieh et al. |
-| 2026-12-23 | [Pulsational Stability of Red Supergiants: Metallicity Dependence, New Stability Thresholds, and Implications for Supernova Progenitors](https://arxiv.org/abs/2612.38155v1) | Shota Wajima et al. |
-| 2026-12-23 | [Zodiacal-Light-Based Flatfield and Dark Current Calibration for SPHEREx](https://arxiv.org/abs/2612.38086v1) | Howard Hui et al. |
-| 2026-12-23 | [The Mass Budget of Planet Forming Disks: Dust, Pebbles, and Planetesimals](https://arxiv.org/abs/2612.38084v1) | Jonathan P. Williams |
-| 2026-12-22 | [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051v1) | Andrius Tamošiūnas |
-| 2026-12-22 | [Assessing a Possible Surviving Companion in the Type Ia SNR DEM L71](https://arxiv.org/abs/2612.38016v1) | Wing-Ying Eaudrie Wan et al. |
-| 2026-12-22 | [Quark Matter Phase Boundary Propagation in Neutron Star Mergers](https://arxiv.org/abs/2612.37996v1) | Mark G. Alford et al. |
-| 2026-12-22 | [Reconstruction of the Global Three-dimensional Coronal Electron Density Using the Log-density Tomography Method with Multiview Coronagraph Observations](https://arxiv.org/abs/2612.37927v1) | Tongjiang Wang et al. |
-| 2026-12-22 | [RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy](https://arxiv.org/abs/2612.37915v1) | Zheng Ma et al. |
-| 2026-12-22 | [Gaia Exoplanet Orbits, Demographics, and Evolution Survey (GEODES) III: Twin Binaries Are Rare Among Gaia's G Dwarf Planet Candidates and Common Among M Dwarfs](https://arxiv.org/abs/2612.37897v1) | Erik A. Petigura et al. |
-| 2026-12-22 | [Evidence for a TeV Halo around B0611+22 from HAWC Observations of the IC 443 Region](https://arxiv.org/abs/2612.37881v1) | A. Andrés et al. |
+| 2026-12-23 | [JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys](https://arxiv.org/abs/2612.39760v1) | Miriam Golubchik et al. |
+| 2026-12-23 | [Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition](https://arxiv.org/abs/2612.39735v1) | Luiz A. Stuani Pereira et al. |
+| 2026-12-23 | [Sita: an unmixed, very metal-poor polar stream crossing the solar neighbourhood](https://arxiv.org/abs/2612.39716v1) | Anirudh Shankar et al. |
+| 2026-12-23 | [Turbulent magnetic decay at low Reynolds numbers across cosmic recombination](https://arxiv.org/abs/2612.39678v1) | Jonathan Schiff et al. |
+| 2026-12-23 | [Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System](https://arxiv.org/abs/2612.39677v1) | Ke Wang |
+| 2026-12-23 | [Bayesian phase-coherent timing of the Be/X-ray pulsar 2S 1553-542: a 16-yr orbital ephemeris and a spin-up rate scaling as $L^{1.3}$](https://arxiv.org/abs/2612.39665v1) | Subhadeep Dutta et al. |
+| 2026-12-23 | [A simple form of the Kerr-Newman and Reissner-Nordström black holes accelerating in a Bertotti-Robinson field](https://arxiv.org/abs/2612.39650v1) | Marco Astorino et al. |
+| 2026-12-23 | [Giant planet demographics from a radial-velocity sample of 1167 FGK dwarfs: occurrence rates, planet and stellar dependencies](https://arxiv.org/abs/2612.39610v1) | L. Naponiello et al. |
+| 2026-12-23 | [Diffuse Galactic gamma-ray and neutrino emission in a model with slow cosmic-ray diffusion in the Galactic disk](https://arxiv.org/abs/2612.39605v1) | Z. F. Zhu et al. |
+| 2026-12-23 | [Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling](https://arxiv.org/abs/2612.39596v1) | Xianghao Ma et al. |
+| 2026-12-23 | [Constraining the population of former companions to young neutron stars with Gaia DR4](https://arxiv.org/abs/2612.39520v1) | Jorge Bravo Mateos et al. |
+| 2026-12-23 | [The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4](https://arxiv.org/abs/2612.39517v1) | Emily L. Hunt et al. |

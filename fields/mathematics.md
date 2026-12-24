@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [Multiple intersection multiplicities over regular local rings](https://arxiv.org/abs/2612.38280v1) | N. Caro-Tuesta |
-| 2026-12-23 | [On the non-downward monotonicity of $k$-leaf-connectedness and related results](https://arxiv.org/abs/2612.38278v1) | Gabriel de Azevedo et al. |
-| 2026-12-23 | [The ratios conjecture for the Riemann zeta function](https://arxiv.org/abs/2612.38276v1) | Thurman Ye |
-| 2026-12-23 | [GOE edge universality for products of real Ginibre matrices](https://arxiv.org/abs/2612.38259v1) | Dang-Zheng Liu et al. |
-| 2026-12-23 | [Minimally 1-tough graphs of minimum degree three](https://arxiv.org/abs/2612.38255v1) | Liang Luo et al. |
-| 2026-12-23 | [Testing High-Dimensional Forecasts against Autoregressive Benchmarks](https://arxiv.org/abs/2612.38230v1) | Hasan Fallahgoul |
-| 2026-12-23 | [Quantum cluster realizations of $U_q(\mathfrak{sl}_N)$ with Belavin-Drinfeld twists](https://arxiv.org/abs/2612.38207v1) | Zixuan Wang et al. |
-| 2026-12-23 | [Weighted Ehrhart $h^*$ nonnegativity for squared linear forms](https://arxiv.org/abs/2612.38198v1) | Robert Adams |
-| 2026-12-23 | [Sharp optimal bounding constants of bounded ratios for Lorentzian matrices](https://arxiv.org/abs/2612.38194v1) | Hao Tang et al. |
-| 2026-12-23 | [Improved upper bounds for $C_4$-free graphs](https://arxiv.org/abs/2612.38189v1) | Tianchi Yang et al. |
-| 2026-12-23 | [A Total-Variation Cutoff for Continued-Fraction Words in Hickerson's Ensemble](https://arxiv.org/abs/2612.38180v1) | Guan Huang |
-| 2026-12-23 | [A deterministic polynomial time algorithm for generic rigidity in 3 dimensions](https://arxiv.org/abs/2612.38174v1) | Josse van Dobben de Bruyn et al. |
+| 2026-12-23 | [The order of the top Hodge class on $\mathscr A_g$ and $\mathscr M_g$](https://arxiv.org/abs/2612.39762v1) | Emma Bishop et al. |
+| 2026-12-23 | [Logarithmic Nagata Dimension and Almost Bi-Lipschitz Geometry](https://arxiv.org/abs/2612.39755v1) | Ryo Fukano |
+| 2026-12-23 | [The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem](https://arxiv.org/abs/2612.39753v1) | Abdulaziz E. Alsalem |
+| 2026-12-23 | [Tight examples for the Szemerédi--Trotter theorem](https://arxiv.org/abs/2612.39750v1) | József Solymosi et al. |
+| 2026-12-23 | [Prescribing the shortest trade in a simple game](https://arxiv.org/abs/2612.39748v1) | Bing Han |
+| 2026-12-23 | [An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture](https://arxiv.org/abs/2612.39746v1) | Yangyan Gu et al. |
+| 2026-12-23 | [The Edwards-Anderson model in large dimension](https://arxiv.org/abs/2612.39737v1) | Enzo Marinari et al. |
+| 2026-12-23 | [The Sharper Erdős-Turán Inequality](https://arxiv.org/abs/2612.39733v1) | Emanuel Carneiro et al. |
+| 2026-12-23 | [Boundary Green functions and Minkowski content for chordal SLE with force points on the opposite side](https://arxiv.org/abs/2612.39728v1) | Dapeng Zhan |
+| 2026-12-23 | [The Cauchy Distribution of Fixed-Denominator Dedekind Sums](https://arxiv.org/abs/2612.39726v1) | Daniel El-Baz et al. |
+| 2026-12-23 | [Smooth Approximation of \(ω\)-Plurisubharmonic Functions and the Polar Locus of a Big Class](https://arxiv.org/abs/2612.39721v1) | Xiangsen Qin |
+| 2026-12-23 | [Proof of a conjecture on missing integers in overpartition $k$-tuples](https://arxiv.org/abs/2612.39719v1) | Haijun Li |

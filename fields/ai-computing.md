@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744v1) | Chongjun Tu et al. |
-| 2026-12-22 | [Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](https://arxiv.org/abs/2612.37735v1) | Adnan Faisal et al. |
-| 2026-12-22 | [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731v1) | Zhiyang Chen et al. |
-| 2026-12-22 | [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](https://arxiv.org/abs/2612.37726v1) | Mona Schirmer et al. |
-| 2026-12-22 | [DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](https://arxiv.org/abs/2612.37718v1) | Mehrdad Mohammadi et al. |
-| 2026-12-22 | [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](https://arxiv.org/abs/2612.37709v1) | Marianne Arriola et al. |
-| 2026-12-22 | [VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697v1) | Xingjian Tian et al. |
-| 2026-12-22 | [Learning Conditional and Joint Transmitter Placement from City Maps](https://arxiv.org/abs/2612.37681v1) | Çağkan Yapar |
-| 2026-12-22 | [Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media](https://arxiv.org/abs/2612.37678v1) | Junheng Gao et al. |
-| 2026-12-22 | [Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information](https://arxiv.org/abs/2612.37674v1) | Chunyan Mu et al. |
-| 2026-12-22 | [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](https://arxiv.org/abs/2612.37670v1) | Lorenzo Benedetti et al. |
-| 2026-12-22 | [Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection](https://arxiv.org/abs/2612.37660v1) | Ahmed Mujtaba et al. |
+| 2026-12-23 | [Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](https://arxiv.org/abs/2612.39769v1) | Weijie Lyu et al. |
+| 2026-12-23 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768v1) | Yen-Jen Wang et al. |
+| 2026-12-23 | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766v1) | Yuxuan Zhang et al. |
+| 2026-12-23 | [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](https://arxiv.org/abs/2612.39754v1) | Jihyuk Byun et al. |
+| 2026-12-23 | [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](https://arxiv.org/abs/2612.39749v1) | Shang Li et al. |
+| 2026-12-23 | [Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact](https://arxiv.org/abs/2612.39747v1) | Kamrul Hasan |
+| 2026-12-23 | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://arxiv.org/abs/2612.39744v1) | Lennart Röstel et al. |
+| 2026-12-23 | [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741v1) | Hongbo Zhao et al. |
+| 2026-12-23 | [The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739v1) | Sihan Xu et al. |
+| 2026-12-23 | [Characterizing and Optimizing LLM Serving on Chiplet GPUs](https://arxiv.org/abs/2612.39729v1) | Chihan Cui et al. |
+| 2026-12-23 | [A harness for evaluating coding agents that build surrogate models](https://arxiv.org/abs/2612.39727v1) | Maxwell Bolt et al. |
+| 2026-12-23 | [Axisymmetry-informed Neural Operators](https://arxiv.org/abs/2612.39725v1) | Hao Tang et al. |
