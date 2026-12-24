@@ -1,21 +1,21 @@
 # 🌀 Quantum Science
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-23
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-24
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Testing the classicality of spin at particle colliders](https://arxiv.org/abs/2612.37750v1) | Ida Asljung et al. |
-| 2026-12-22 | [Learning to Control Topological Correlations in Superconducting Neural Fields](https://arxiv.org/abs/2612.37745v1) | A. Barış Özgüler |
-| 2026-12-22 | [Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems](https://arxiv.org/abs/2612.37741v1) | Fei Yan et al. |
-| 2026-12-22 | [Fast Quantum Algorithms for Collision Finding Require Exponential Memory](https://arxiv.org/abs/2612.37740v1) | Matthew Ding et al. |
-| 2026-12-22 | [Programming Spatial Entanglement: A Compressed Distance for Fluctuation-Sensitive Discrimination](https://arxiv.org/abs/2612.37729v1) | Michail Katidis et al. |
-| 2026-12-22 | [Local determination of low-energy states and gap stability in quantum spin chains](https://arxiv.org/abs/2612.37712v1) | Stefan Teufel |
-| 2026-12-22 | [Graph Isomorphism in Parameterized Quantum Polynomial Time](https://arxiv.org/abs/2612.37693v1) | Srinivasan Arunachalam et al. |
-| 2026-12-22 | [Quantum Noise Locking an All-fiber Squeezer with a Laser Actuator](https://arxiv.org/abs/2612.37683v1) | Hilma Karlsson et al. |
-| 2026-12-22 | [Quantum Fourier Transforms over Unitary Groups](https://arxiv.org/abs/2612.37677v1) | Alexander Schmidhuber et al. |
-| 2026-12-22 | [Experimentally informed modeling of the ytterbium ${}^3\text{P}_1$ and ${}^1\text{P}_1$ states polarizability](https://arxiv.org/abs/2612.37663v1) | Alessandro Muzi Falconi et al. |
-| 2026-12-22 | [Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators](https://arxiv.org/abs/2612.37652v1) | Dai-Wei Qu et al. |
-| 2026-12-22 | [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](https://arxiv.org/abs/2612.37649v1) | Alexandre Perrin et al. |
+| 2026-12-23 | [Size-accuracy tradeoffs for constant-depth multi-controlled Toffolis with fanouts](https://arxiv.org/abs/2612.38288v1) | Hengyun Zhou |
+| 2026-12-23 | [A compact hollow cylindrical radio-frequency resonator for cryogenic ion traps](https://arxiv.org/abs/2612.38267v1) | Yi-Fan Zheng et al. |
+| 2026-12-23 | [Reversible Entanglement of Qubit--Qudit States](https://arxiv.org/abs/2612.38247v1) | Xiao-Lan Zong et al. |
+| 2026-12-23 | [High-yield fabrication, stable packaging and ground-state cooling of phononic-crystal resonators](https://arxiv.org/abs/2612.38238v1) | Yanlin Chen et al. |
+| 2026-12-23 | [RESQALE: Reducing Bit Precision in Superconducting Qubit Readout](https://arxiv.org/abs/2612.38224v1) | Maxwell Phillips et al. |
+| 2026-12-23 | [PS-SCI: Product-Space Selected Configuration Interaction as the Classical Reference for Sample-based Quantum Diagonalization](https://arxiv.org/abs/2612.38221v1) | Ankit Khandelwal et al. |
+| 2026-12-23 | [Time-optimal control of periodic quantum systems](https://arxiv.org/abs/2612.38197v1) | Anna Makarevich et al. |
+| 2026-12-23 | [Demountable microwave links between multiqubit superconducting processors](https://arxiv.org/abs/2612.38188v1) | Shun Hu et al. |
+| 2026-12-23 | [Adaptive thermal-state preparation with qubits and qumodes](https://arxiv.org/abs/2612.38153v1) | Gloria Tejedor-García et al. |
+| 2026-12-23 | [Multivariate Quantum Signal Processing on Commuting Hermitian Operators](https://arxiv.org/abs/2612.38137v1) | Chao Wang et al. |
+| 2026-12-23 | [Non-cryogenic near-infrared single-photon detection with 70% system efficiency](https://arxiv.org/abs/2612.38118v1) | Bo-Feng Gao et al. |
+| 2026-12-23 | [Multipartite entanglement generation with frozen language models. A spectral objective for quantum circuit search](https://arxiv.org/abs/2612.38080v1) | Adriano Macarone-Palmieri |

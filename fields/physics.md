@@ -1,21 +1,21 @@
 # ⚛️ Physics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-23
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-24
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Testing the classicality of spin at particle colliders](https://arxiv.org/abs/2612.37750v1) | Ida Asljung et al. |
-| 2026-12-22 | [Tracking String Theory across Dimensions](https://arxiv.org/abs/2612.37743v1) | Elisabetta Armanini et al. |
-| 2026-12-22 | [On the naturalness of gravitational waves from strong first-order phase transitions](https://arxiv.org/abs/2612.37732v1) | Fabio Bernardo et al. |
-| 2026-12-22 | [Nonlocal integrable equations from four-dimensional Chern-Simons theory](https://arxiv.org/abs/2612.37728v1) | Ilmar Gahramanov et al. |
-| 2026-12-22 | [Instanton-induced proton decay in flavour deconstruction models](https://arxiv.org/abs/2612.37727v1) | Joe Davighi et al. |
-| 2026-12-22 | [Grey-Body Factors, Absorption Cross Sections, and Hawking Radiation of the Bardeen Black Hole](https://arxiv.org/abs/2612.37720v1) | Can Ertugay |
-| 2026-12-22 | [From Boundary Data to Bound States V: Nonlocal-in-time effects](https://arxiv.org/abs/2612.37714v1) | Rafael A. Porto |
-| 2026-12-22 | [Back to the chiral Bootstrap](https://arxiv.org/abs/2612.37708v1) | António Antunes et al. |
-| 2026-12-22 | [Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space](https://arxiv.org/abs/2612.37701v1) | Mikhail M. Ivanov et al. |
-| 2026-12-22 | [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](https://arxiv.org/abs/2612.37680v1) | Simon Douaud et al. |
-| 2026-12-22 | [Neural-Network Parametrisations of the $e^+e^- \to$ Hadrons Cross-Sections for Data-Driven Evaluations of the Hadronic Vacuum Polarization](https://arxiv.org/abs/2612.37673v1) | Andrés Pinto et al. |
-| 2026-12-22 | [Quantum Spectral Curve for Wilson Line Defect CFT in N=4 Super-Yang-Mills](https://arxiv.org/abs/2612.37661v1) | Árpád Hegedűs et al. |
+| 2026-12-23 | [Electromagnetic $Σ^0\toΛ$ Transition Form Factors in Light-Front Quark Model](https://arxiv.org/abs/2612.38311v1) | Chong-Chung Lih et al. |
+| 2026-12-23 | [Likelihood reconstruction with RIFT](https://arxiv.org/abs/2612.38294v1) | R. O'Shaughnessy et al. |
+| 2026-12-23 | [Study of $N Ω$ dibaryons using a quantum-computing method](https://arxiv.org/abs/2612.38289v1) | S. Kumano |
+| 2026-12-23 | [QCD equation of state for hydrodynamic evolution across critical surfaces](https://arxiv.org/abs/2612.38236v1) | Akihiko Monnai et al. |
+| 2026-12-23 | [Effect of hadronic matter on parton energy loss](https://arxiv.org/abs/2612.38226v1) | Ritoban Datta et al. |
+| 2026-12-23 | [Rigidity of quasilocal mass with negative cosmological constant](https://arxiv.org/abs/2612.38214v1) | Virinchi Rallabhandi |
+| 2026-12-23 | [TriPre-GW for data simulation and preprocessing in space-based gravitational-wave detectors](https://arxiv.org/abs/2612.38213v1) | Pan-Pan Wang et al. |
+| 2026-12-23 | [Spontaneous axial symmetry breaking of relativistic massless fermions in $3 + 1$ dimensions at finite temperature and density](https://arxiv.org/abs/2612.38206v1) | Susobhan Mandal |
+| 2026-12-23 | [Adaptive thermal-state preparation with qubits and qumodes](https://arxiv.org/abs/2612.38153v1) | Gloria Tejedor-García et al. |
+| 2026-12-23 | [Inversion Transformations of Spinor Fields in Six-Dimensional Methods and Linear Fractional Transformations](https://arxiv.org/abs/2612.38150v1) | Zhi-Peng Wang et al. |
+| 2026-12-23 | [Classification of projecting tops with applications for G2 manifolds](https://arxiv.org/abs/2612.38081v1) | Andreas Braun et al. |
+| 2026-12-22 | [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051v1) | Andrius Tamošiūnas |

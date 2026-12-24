@@ -1,21 +1,21 @@
 # 🔭 Astronomy & Space
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-23
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-24
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Two Space Telescopes, Three Detection Methods, and a Pair of Transiting Brown Dwarfs on Eccentric 100-Day Orbits](https://arxiv.org/abs/2612.37751v1) | Juan I. Espinoza-Retamal et al. |
-| 2026-12-22 | [The Asymmetric Nuclear AGN Outflows in the Hyper-Luminous Obscured Quasar WISE J224607.6-052634.9](https://arxiv.org/abs/2612.37742v1) | Mai Liao et al. |
-| 2026-12-22 | [An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An $M_{\rm UV}=-22.5$ Galaxy Candidate at $z\approx 10$](https://arxiv.org/abs/2612.37734v1) | Thomas Harvey et al. |
-| 2026-12-22 | [$\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au](https://arxiv.org/abs/2612.37733v1) | Bryce T. Bolin et al. |
-| 2026-12-22 | [On the naturalness of gravitational waves from strong first-order phase transitions](https://arxiv.org/abs/2612.37732v1) | Fabio Bernardo et al. |
-| 2026-12-22 | [Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space](https://arxiv.org/abs/2612.37701v1) | Mikhail M. Ivanov et al. |
-| 2026-12-22 | [Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing](https://arxiv.org/abs/2612.37695v1) | Caleb Lammers et al. |
-| 2026-12-22 | [An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens](https://arxiv.org/abs/2612.37694v1) | Anowar J. Shajib et al. |
-| 2026-12-22 | [A Multi-Layer Model for Alfvén Wave Transmission in the Solar Atmosphere](https://arxiv.org/abs/2612.37688v1) | Kyoung-Sun Lee et al. |
-| 2026-12-22 | [Long-period Galactic Wolf-Rayet binaries are truly missing: Constraints from Gaia DR4 astrometry and binary population synthesis](https://arxiv.org/abs/2612.37682v1) | K. Deshmukh et al. |
-| 2026-12-22 | [Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b](https://arxiv.org/abs/2612.37662v1) | P. Palma-Bifani et al. |
-| 2026-12-22 | [How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations](https://arxiv.org/abs/2612.37658v1) | Francesca Scarcella et al. |
+| 2026-12-23 | [A two billion solar mass black hole in a changing look little red dot](https://arxiv.org/abs/2612.38301v1) | Mainak Singha et al. |
+| 2026-12-23 | [3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code](https://arxiv.org/abs/2612.38160v1) | He-Feng Hsieh et al. |
+| 2026-12-23 | [Pulsational Stability of Red Supergiants: Metallicity Dependence, New Stability Thresholds, and Implications for Supernova Progenitors](https://arxiv.org/abs/2612.38155v1) | Shota Wajima et al. |
+| 2026-12-23 | [Zodiacal-Light-Based Flatfield and Dark Current Calibration for SPHEREx](https://arxiv.org/abs/2612.38086v1) | Howard Hui et al. |
+| 2026-12-23 | [The Mass Budget of Planet Forming Disks: Dust, Pebbles, and Planetesimals](https://arxiv.org/abs/2612.38084v1) | Jonathan P. Williams |
+| 2026-12-22 | [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051v1) | Andrius Tamošiūnas |
+| 2026-12-22 | [Assessing a Possible Surviving Companion in the Type Ia SNR DEM L71](https://arxiv.org/abs/2612.38016v1) | Wing-Ying Eaudrie Wan et al. |
+| 2026-12-22 | [Quark Matter Phase Boundary Propagation in Neutron Star Mergers](https://arxiv.org/abs/2612.37996v1) | Mark G. Alford et al. |
+| 2026-12-22 | [Reconstruction of the Global Three-dimensional Coronal Electron Density Using the Log-density Tomography Method with Multiview Coronagraph Observations](https://arxiv.org/abs/2612.37927v1) | Tongjiang Wang et al. |
+| 2026-12-22 | [RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy](https://arxiv.org/abs/2612.37915v1) | Zheng Ma et al. |
+| 2026-12-22 | [Gaia Exoplanet Orbits, Demographics, and Evolution Survey (GEODES) III: Twin Binaries Are Rare Among Gaia's G Dwarf Planet Candidates and Common Among M Dwarfs](https://arxiv.org/abs/2612.37897v1) | Erik A. Petigura et al. |
+| 2026-12-22 | [Evidence for a TeV Halo around B0611+22 from HAWC Observations of the IC 443 Region](https://arxiv.org/abs/2612.37881v1) | A. Andrés et al. |

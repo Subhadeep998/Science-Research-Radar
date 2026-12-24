@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-23
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-24
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Ordered Action Transport for Generative Robot Policies](https://arxiv.org/abs/2612.37738v1) | Guanting Ye et al. |
-| 2026-12-22 | [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](https://arxiv.org/abs/2612.37736v1) | Robin Courant et al. |
-| 2026-12-22 | [Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy](https://arxiv.org/abs/2612.37721v1) | Alejandro O. Chara et al. |
-| 2026-12-22 | [Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures](https://arxiv.org/abs/2612.37699v1) | Adnan Armouti et al. |
-| 2026-12-22 | [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691v1) | Hojune Kim et al. |
-| 2026-12-22 | [Frontier Models are Strong Closed-Loop Drivers](https://arxiv.org/abs/2612.37685v1) | Liangyu Zhong et al. |
-| 2026-12-22 | [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657v1) | Di Wu et al. |
-| 2026-12-22 | [MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment](https://arxiv.org/abs/2612.37628v1) | Astik Srivastava et al. |
-| 2026-12-22 | [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](https://arxiv.org/abs/2612.37619v1) | Bo Yan et al. |
-| 2026-12-22 | [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610v1) | Geyi Fan et al. |
-| 2026-12-22 | [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604v1) | Bowen Li et al. |
-| 2026-12-22 | [Sensorless Bilateral Force Feedback for Low-Cost Scaled Teleoperation](https://arxiv.org/abs/2612.37569v1) | Leonardo Camacho Peláez |
+| 2026-12-23 | [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306v1) | Guangyang Wu et al. |
+| 2026-12-23 | [DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success](https://arxiv.org/abs/2612.38303v1) | Langyong Shi et al. |
+| 2026-12-23 | [Phosphorescent Bellows Actuator for Visibility and State Estimation in Low-Light Environments](https://arxiv.org/abs/2612.38264v1) | Naoto Kikuta et al. |
+| 2026-12-23 | [Outlier Rejection for 3D Imaging Sonar via Isotonic Regression](https://arxiv.org/abs/2612.38246v1) | Jiayi Su et al. |
+| 2026-12-23 | [Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert](https://arxiv.org/abs/2612.38187v1) | Pengyu An et al. |
+| 2026-12-23 | [Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping](https://arxiv.org/abs/2612.38184v1) | Xiaodong Li et al. |
+| 2026-12-23 | [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163v1) | Wanqi Zhong et al. |
+| 2026-12-23 | [ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation](https://arxiv.org/abs/2612.38133v1) | Seungtae Hong et al. |
+| 2026-12-23 | [Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN](https://arxiv.org/abs/2612.38127v1) | Hoseong Kim et al. |
+| 2026-12-23 | [VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning](https://arxiv.org/abs/2612.38122v1) | Anjali Parashar et al. |
+| 2026-12-23 | [Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion](https://arxiv.org/abs/2612.38079v1) | Nick Karydakis et al. |
+| 2026-12-22 | [WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](https://arxiv.org/abs/2612.38068v1) | Tsung-Lung Yang |

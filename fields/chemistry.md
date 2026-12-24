@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-23
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-24
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-23 | [Chemically sustained turbulence in active emulsions](https://arxiv.org/abs/2612.38269v1) | Yuxuan Lai et al. |
+| 2026-12-23 | [Aging of an Athermal System: Space-Time Cluster Analysis of Spatiotemporal Relaxation Events](https://arxiv.org/abs/2612.38232v1) | Katharina Vollmayr-Lee et al. |
+| 2026-12-23 | [Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics](https://arxiv.org/abs/2612.38193v1) | Jack Yang |
+| 2026-12-23 | [Adaptive thermal-state preparation with qubits and qumodes](https://arxiv.org/abs/2612.38153v1) | Gloria Tejedor-García et al. |
+| 2026-12-22 | [Beyond the Grid: FK-eABF across Dimensions and Coordinates](https://arxiv.org/abs/2612.38060v1) | Christopher Kang et al. |
+| 2026-12-22 | [Dominance of walls on the normalization correction for density functionals](https://arxiv.org/abs/2612.38037v1) | Wenlan Miao et al. |
+| 2026-12-22 | [Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields](https://arxiv.org/abs/2612.37931v1) | Joshua Futterer et al. |
+| 2026-12-22 | [A Continuum Model for Complex Secondary Flows in Dense Granular Media](https://arxiv.org/abs/2612.37859v1) | Bhargav Sriram Siddani et al. |
+| 2026-12-22 | [Tuning Nucleation Site Distribution to Regulate Lithium Dendrite Growth](https://arxiv.org/abs/2612.37852v1) | Paula V. Saravia et al. |
+| 2026-12-22 | [Droplet Morphology on Textured Substrates using Unsupervised Representation Learning](https://arxiv.org/abs/2612.37809v1) | Hisay Lama et al. |
+| 2026-12-22 | [Tensor-Network Balanced Truncation for Open Quantum Dynamics](https://arxiv.org/abs/2612.37806v1) | Huanhai Zhou et al. |
 | 2026-12-22 | [Economised open path integrals for nuclear momentum distributions](https://arxiv.org/abs/2612.37703v1) | Hengtai Zheng et al. |
-| 2026-12-22 | [Pulsed-field travelling-wave magnetophoresis of magnetic microparticles II: analytic shift velocity of the potential-energy-landscape minima](https://arxiv.org/abs/2612.37538v1) | Nikolai Weidt et al. |
-| 2026-12-22 | [Shape Matters: Effects of Molecular Weight Distribution on Phase Selection in Disperse Diblock Copolymers](https://arxiv.org/abs/2612.37498v1) | Chi To Lai et al. |
-| 2026-12-22 | [Orientation Locking and Anomalous Persistence of Autochemotactic Particles](https://arxiv.org/abs/2612.37488v1) | Nihal Mhiriz et al. |
-| 2026-12-22 | [From confined active rotors to vortex tripoles, self-rotating droplets with edge currents, and gyromers](https://arxiv.org/abs/2612.37450v1) | Biswajit Maji et al. |
-| 2026-12-22 | [Measurement of elastohydrodynamic adhesion in normal lubrication](https://arxiv.org/abs/2612.37401v1) | Shijie Cao et al. |
-| 2026-12-22 | [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](https://arxiv.org/abs/2612.37287v1) | Ye Wen et al. |
-| 2026-12-22 | [A network-based framework for inclusion-driven mechanical strengthening in particulate gels](https://arxiv.org/abs/2612.37257v1) | Robert A. Campbell et al. |
-| 2026-12-22 | [Single-particle energy renormalization limits coupled-cluster theory for metals](https://arxiv.org/abs/2612.37226v1) | Meng-Fu Chen et al. |
-| 2026-12-22 | [Topological Consequences of Symmetry-based Scalar Heterogeneity in Polar Active Matter](https://arxiv.org/abs/2612.37063v1) | Chung Wing Chan et al. |
-| 2026-12-22 | [What is the best density functional for adsorption? Assessment on CADS36](https://arxiv.org/abs/2612.37047v1) | Giaan Kler-Young et al. |
-| 2026-12-22 | [Hydrodynamic simulations of swimming deformable cells by localized surface activity](https://arxiv.org/abs/2612.37042v1) | Johannes Pichler et al. |

@@ -32,7 +32,7 @@
 | **Science** | [Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites](https://doi.org/10.1126/science.aec6639) | 2026-12-17 |
 | **Cell** | [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) | 2026-12-18 |
 | **The Lancet** | [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) | 2026-12-18 |
-| **PNAS** | [The neural basis of spatial exploration and decision-making](https://doi.org/10.1073/pnas.2521801123) | 2026-12-21 |
+| **PNAS** | [Filling gaps in the global atmospheric monitoring of gaseous elemental mercury](https://doi.org/10.1073/pnas.2607426123) | 2026-12-22 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 
