@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming](https://arxiv.org/abs/2612.40286v1) | Joung Min Choi et al. |
-| 2026-12-24 | [Physics-informed Anomaly Detection for Unmanned Aerial Vehicles](https://arxiv.org/abs/2612.40285v1) | Yifan Guo et al. |
-| 2026-12-24 | [Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving](https://arxiv.org/abs/2612.40282v1) | Xin Li et al. |
-| 2026-12-24 | [Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding](https://arxiv.org/abs/2612.40245v1) | Ajay Suresha Sathya et al. |
-| 2026-12-24 | [Open-Ended Capability Expansion for Robots with General-Purpose Agents](https://arxiv.org/abs/2612.40243v1) | Xingrong Diao et al. |
-| 2026-12-24 | [Path Following for Formations: Guiding Vector Fields in Relative Coordinates](https://arxiv.org/abs/2612.40231v1) | Nicolas Ryzhov Rando et al. |
-| 2026-12-24 | [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](https://arxiv.org/abs/2612.40204v1) | Aniket Gupta et al. |
-| 2026-12-24 | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](https://arxiv.org/abs/2612.40194v1) | Tianyi Yan et al. |
-| 2026-12-24 | [Mobility General Intelligence: A Conceptual Exploration](https://arxiv.org/abs/2612.40144v1) | Xingyi He et al. |
-| 2026-12-24 | [Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency](https://arxiv.org/abs/2612.40137v1) | Xiajie Zhang et al. |
-| 2026-12-24 | [DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception](https://arxiv.org/abs/2612.40135v1) | Mahmoud Ali et al. |
-| 2026-12-23 | [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](https://arxiv.org/abs/2612.40092v1) | Runyu Lu et al. |
+| 2026-12-24 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1) | Ying Wu et al. |
+| 2026-12-24 | [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448v1) | Xiang Li et al. |
+| 2026-12-24 | [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](https://arxiv.org/abs/2612.41439v1) | Jonguk Cheon et al. |
+| 2026-12-24 | [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437v1) | Zhexuan Xu et al. |
+| 2026-12-24 | [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434v1) | Sooyoung Kim et al. |
+| 2026-12-24 | [GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](https://arxiv.org/abs/2612.41331v1) | Yuanshuai Li et al. |
+| 2026-12-24 | [A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept](https://arxiv.org/abs/2612.41306v1) | Ashan M. Kariyapperuma et al. |
+| 2026-12-24 | [PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction](https://arxiv.org/abs/2612.41247v1) | Wenxuan Ma et al. |
+| 2026-12-24 | [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](https://arxiv.org/abs/2612.41243v1) | Minghua Liu et al. |
+| 2026-12-24 | [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209v1) | Haoyin Fan et al. |
+| 2026-12-24 | [One-shot contact-rich manipulation via keypoint-anchored retargeting](https://arxiv.org/abs/2612.41192v1) | Xinjian Deng et al. |
+| 2026-12-24 | [When Should Robot-Use Agents Forget?](https://arxiv.org/abs/2612.41181v1) | Yi Zhang et al. |

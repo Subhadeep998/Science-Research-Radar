@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [One quantum contact law unifies lattice and plasma fusion](https://arxiv.org/abs/2612.40280v1) | M. C. Levy |
-| 2026-12-24 | [A New Detection Statistic for EMRI searches](https://arxiv.org/abs/2612.40252v1) | Curt Cutler et al. |
-| 2026-12-24 | [Analytic Properties of a Two-Loop Feynman Integral Family for $t\bar{t}Z$ Production at Hadron Colliders](https://arxiv.org/abs/2612.40217v1) | H. Chawdhry et al. |
-| 2026-12-24 | [Why is the Unruh temperature both local and exact for uniform acceleration? Vacuum and motion in a non-uniformly accelerated detector](https://arxiv.org/abs/2612.40185v1) | Tomohiro Matsuda |
-| 2026-12-24 | [On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra](https://arxiv.org/abs/2612.40178v1) | Robin Y. Wen et al. |
-| 2026-12-24 | [Spin-observable constraints on the background and resonance contributions in $γp\to K^{*+}Λ$](https://arxiv.org/abs/2612.40176v1) | Ai-Chao Wang et al. |
-| 2026-12-23 | [Geometric Memory Thresholds and Hidden Bias in Learning Equilibrium States](https://arxiv.org/abs/2612.40083v1) | Tae-Geun Kim-Morgen et al. |
-| 2026-12-23 | [Flavour mixing anomalies and the Born rule](https://arxiv.org/abs/2612.40078v1) | Antony Valentini |
-| 2026-12-23 | [Higher rank triangle parts in bow varieties](https://arxiv.org/abs/2612.40060v1) | Hiraku Nakajima |
-| 2026-12-23 | [Exothermic inelastic scattering in two-fermion Higgs-portal dark matter](https://arxiv.org/abs/2612.40034v1) | Parsa Ghorbani |
-| 2026-12-23 | [Kuramoto synchronization maps Hermitian matrix models to unitary matrix models](https://arxiv.org/abs/2612.40005v1) | Samuel Kováčik et al. |
-| 2026-12-23 | [Spinning Carrollian Correlators](https://arxiv.org/abs/2612.39987v1) | Junxi Ma et al. |
+| 2026-12-24 | [Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes](https://arxiv.org/abs/2612.41452v1) | Stefan Đorđ ević |
+| 2026-12-24 | [Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction](https://arxiv.org/abs/2612.41451v1) | Zhi-Zhen Wang |
+| 2026-12-24 | [Eikonals, Saddles and Observables](https://arxiv.org/abs/2612.41427v1) | Yuchen Du et al. |
+| 2026-12-24 | [Worldsheet constructions and multiplet splitting in MSW theory](https://arxiv.org/abs/2612.41418v1) | Zhi-Zhen Wang |
+| 2026-12-24 | [Conformal reconstructions of scalar-tensor gravity](https://arxiv.org/abs/2612.41415v1) | Luis Guajardo et al. |
+| 2026-12-24 | [Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies](https://arxiv.org/abs/2612.41411v1) | Po-Shen Hsin et al. |
+| 2026-12-24 | [Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential](https://arxiv.org/abs/2612.41389v1) | Jingtao You et al. |
+| 2026-12-24 | [New irrational 2d CFTs from boundary bootstrap](https://arxiv.org/abs/2612.41365v1) | Dalimil Mazáč et al. |
+| 2026-12-24 | [Naturalness and the hierarchy problems](https://arxiv.org/abs/2612.41363v1) | Gia Dvali et al. |
+| 2026-12-24 | [The self-consistent rho: vector meson scattering at large $N$](https://arxiv.org/abs/2612.41357v1) | Jan Albert et al. |
+| 2026-12-24 | [Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter](https://arxiv.org/abs/2612.41343v1) | Allen Juntao Fang et al. |
+| 2026-12-24 | [Supersymmetric Observables in All $\mathcal{N}=2$ Superconformal Quivers at All Couplings](https://arxiv.org/abs/2612.41340v1) | Carlos Bercini et al. |

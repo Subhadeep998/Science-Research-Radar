@@ -53,11 +53,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [SHFL orchestrates antiviral immunity by targeting PTPA for degradation to sustain IRF3 phosphorylation](https://doi.org/10.1073/pnas.2616432123) | Jin Z et al. |
-| 2026-12-23 | [Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features](https://doi.org/10.1073/pnas.2625584123) | Malki Y et al. |
 | 2026-12-23 | [Structural mechanism of prestin-membrane mechanotransduction](https://doi.org/10.1073/pnas.2614181123) | Bavi N et al. |
 | 2026-12-23 | [Time-resolved metagenomics reveals microbiome-resistome crosstalk and population-genomic turnover in a One Health ecosystem](https://doi.org/10.1073/pnas.2619915123) | Xing J et al. |
 | 2026-12-23 | [A cytosolic fungal carotenoid pathway enables stable and bioaccessible provitamin A rice](https://doi.org/10.1073/pnas.2628426123) | Chen H et al. |
+| 2026-12-23 | [SHFL orchestrates antiviral immunity by targeting PTPA for degradation to sustain IRF3 phosphorylation](https://doi.org/10.1073/pnas.2616432123) | Jin Z et al. |
+| 2026-12-23 | [Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features](https://doi.org/10.1073/pnas.2625584123) | Malki Y et al. |
 | 2026-12-23 | [A continuous cost-efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration](https://doi.org/10.1073/pnas.2612026123) | Peng K et al. |
 | 2026-12-23 | [Profile of Henri B. Kagan and Kenso Soai: 2026 Nobel laureates in Chemistry](https://doi.org/10.1073/pnas.2636948123) | Blackmond DG. |
 | 2026-12-23 | [SlERF.F4 acts as a repressor and activator to decouple fruit softening and phenylalanine-derived volatile formation in tomato](https://doi.org/10.1073/pnas.2617280123) | Zheng S et al. |

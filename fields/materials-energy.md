@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [Symmetry lowering controls the Kerr response in altermagnetic V$_{1/3}$NbS$_2$](https://arxiv.org/abs/2612.40288v1) | Shannon S. Fender et al. |
-| 2026-12-24 | [One quantum contact law unifies lattice and plasma fusion](https://arxiv.org/abs/2612.40280v1) | M. C. Levy |
-| 2026-12-24 | [Site-Selective Spin Cancellation and Strain-Tunable Surface Spin Texture in ZrTe5](https://arxiv.org/abs/2612.40276v1) | Wen-Shin Lu et al. |
-| 2026-12-24 | [Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition](https://arxiv.org/abs/2612.40238v1) | Jaewoo Lee et al. |
-| 2026-12-24 | [Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures](https://arxiv.org/abs/2612.40237v1) | Ali Kumralbaş et al. |
-| 2026-12-24 | [Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits](https://arxiv.org/abs/2612.40218v1) | Yuya Nishio et al. |
-| 2026-12-24 | [When does a Cu-Zr glass start to remember its cooling rate? A temperature-resolved machine-learning test](https://arxiv.org/abs/2612.40197v1) | Prashil S. Joshi |
-| 2026-12-24 | [Electrostatic magic for flat-band regeneration in rhombohedral graphene](https://arxiv.org/abs/2612.40179v1) | Hao Zhong et al. |
-| 2026-12-24 | [Anion screening in first-principles effective models of $κ$-(ET)$_2X$: bond dependence and exclusion-scheme dependence in constrained RPA](https://arxiv.org/abs/2612.40095v1) | Kazuyoshi Yoshimi et al. |
-| 2026-12-23 | [Electric-Field Control of Band Alignment in Graphene-Bilayer Silica Heterostructure](https://arxiv.org/abs/2612.40006v1) | Gabriel H. Perin et al. |
-| 2026-12-23 | [Non-monotonic Anomalous Hall Scaling and Anisotropic Magneto-transport in Textured Films of Noncollinear Antiferromagnetic Mn3SnN](https://arxiv.org/abs/2612.39989v1) | Koushik Prabhakara et al. |
-| 2026-12-23 | [Inverse design of a nanophotonic atom-cavity interface for photonic entanglement links](https://arxiv.org/abs/2612.39961v1) | Nathaniel Morrison et al. |
+| 2026-12-24 | [Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models](https://arxiv.org/abs/2612.41290v1) | Luiz Eduardo F. C. Lopes et al. |
+| 2026-12-24 | [Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes](https://arxiv.org/abs/2612.41289v1) | Md Majharul Islam et al. |
+| 2026-12-24 | [A hidden stage of magnetic recovery revealed by the transition profile](https://arxiv.org/abs/2612.41281v1) | Danilo Comini et al. |
+| 2026-12-24 | [The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer](https://arxiv.org/abs/2612.41265v1) | Armando Genco et al. |
+| 2026-12-24 | [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](https://arxiv.org/abs/2612.41232v1) | Yomn Alkabakibi et al. |
+| 2026-12-24 | [Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell](https://arxiv.org/abs/2612.41179v1) | Hanglong Wu et al. |
+| 2026-12-24 | [Nanoscale imaging of the domain wall strain tensor in a uniaxial ferroelectric](https://arxiv.org/abs/2612.41167v1) | Edoardo M. Zatterin et al. |
+| 2026-12-24 | [Ubiquitous domain-wall magnetization in altermagnets](https://arxiv.org/abs/2612.41159v1) | Jannik Gondolf et al. |
+| 2026-12-24 | [Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding](https://arxiv.org/abs/2612.41092v1) | Rong-Hao Shi |
+| 2026-12-24 | [DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion](https://arxiv.org/abs/2612.41067v1) | Hanyu Gao et al. |
+| 2026-12-24 | [Transport closures for charged porous materials](https://arxiv.org/abs/2612.41062v1) | Ankur Gupta et al. |
+| 2026-12-24 | [Computationally Efficient Metal-Oxide Interface Modeling for Multiphysics Phase Field Analysis of Memristive Thin Films](https://arxiv.org/abs/2612.41058v1) | John F. Sevic |

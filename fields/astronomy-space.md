@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP](https://arxiv.org/abs/2612.39814v1) | Julius Gassert et al. |
-| 2026-12-24 | [Conversion of a Telecommunications Antenna into a Radio Telescope: Laser-Scanning Metrology of the Complete Cassegrain Beam-Waveguide System](https://arxiv.org/abs/2612.40293v1) | Asif Rasha et al. |
-| 2026-12-24 | [ASKAP detection of the Type IIb supernova SN 2024uwq in NGC 6902](https://arxiv.org/abs/2612.40266v1) | M. D. Filipović et al. |
-| 2026-12-24 | [Tianwen-2 target (469219) Kamo'oalewa is most consistent with an enstatite achondrite](https://arxiv.org/abs/2612.40250v1) | Matthew R. M. Izawa et al. |
-| 2026-12-24 | [Near-IR spectroscopy for DESI quasars from Roman first-look grism data](https://arxiv.org/abs/2612.40201v1) | Qiaoya Wu et al. |
-| 2026-12-24 | [A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases](https://arxiv.org/abs/2612.40184v1) | Sehaj Hitesh Chawla |
-| 2026-12-24 | [On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra](https://arxiv.org/abs/2612.40178v1) | Robin Y. Wen et al. |
-| 2026-12-24 | [Exploring the transverse scale of scattering screens through scintillation of pulsars in globular clusters](https://arxiv.org/abs/2612.40166v1) | Qiuyi He et al. |
-| 2026-12-24 | [Data-constrained MHD Simulation of Eruptive and Confined Flare Eruptions in AR 13663](https://arxiv.org/abs/2612.40113v1) | Nian Liu et al. |
-| 2026-12-23 | [The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \(z\sim3.0-8.5\)](https://arxiv.org/abs/2612.40038v1) | Guangping Ye et al. |
-| 2026-12-23 | [Exothermic inelastic scattering in two-fermion Higgs-portal dark matter](https://arxiv.org/abs/2612.40034v1) | Parsa Ghorbani |
-| 2026-12-23 | [Doing More for Less in Space](https://arxiv.org/abs/2612.40021v1) | Daniel Baker et al. |
+| 2026-12-24 | [Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence](https://arxiv.org/abs/2612.41431v1) | Şölen Balman |
+| 2026-12-24 | [Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential](https://arxiv.org/abs/2612.41389v1) | Jingtao You et al. |
+| 2026-12-24 | [A third flare from AT 2021aeuk: brighter, longer, final?](https://arxiv.org/abs/2612.41385v1) | E. Concepción et al. |
+| 2026-12-24 | [A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42](https://arxiv.org/abs/2612.41350v1) | S. Shahaf et al. |
+| 2026-12-24 | [Spatial Resolution and Beam Dilution Effects on the Hi Linewidth-Size Relation](https://arxiv.org/abs/2612.41341v1) | Atanu Koley |
+| 2026-12-24 | [Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data](https://arxiv.org/abs/2612.41336v1) | Zheyang Chen et al. |
+| 2026-12-24 | [Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration](https://arxiv.org/abs/2612.41327v1) | Zhicheng He et al. |
+| 2026-12-24 | [Reassessing the Secular Period Change of δ Cephei: Rotation and Numerical Resolution in Stellar Evolution Models](https://arxiv.org/abs/2612.41303v1) | Wafa Gull et al. |
+| 2026-12-24 | [Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes](https://arxiv.org/abs/2612.41266v1) | Ramananda Santra et al. |
+| 2026-12-24 | [Twelve long-period black hole binaries from Gaia DR4 and archival astrometry](https://arxiv.org/abs/2612.41239v1) | Kareem El-Badry et al. |
+| 2026-12-24 | [The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin](https://arxiv.org/abs/2612.41210v1) | You Wu et al. |
+| 2026-12-24 | [Exothermic Scalar Dark Matter from $A_4\times U(1)_D$ Symmetry Breaking](https://arxiv.org/abs/2612.41196v1) | An Liu et al. |

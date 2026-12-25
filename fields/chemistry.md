@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [Chiral brightness enhancement of circularly polarized luminescence by silicon metasurfaces](https://arxiv.org/abs/2612.40140v1) | Tom T. C. Sistermans et al. |
-| 2026-12-24 | [Dynamics of Symmetry Breaking: Evolution of the Order Parameter in a Liquid Crystal](https://arxiv.org/abs/2612.40136v1) | John Bowlan et al. |
-| 2026-12-24 | [Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition](https://arxiv.org/abs/2612.40116v1) | Justin Provazza et al. |
-| 2026-12-24 | [Stretch at Rupture of Phantom Networks Described by Constrained Fluctuation](https://arxiv.org/abs/2612.40100v1) | Yuichi Masubuchi et al. |
-| 2026-12-23 | [Reading and routing chemical waves with tissue order](https://arxiv.org/abs/2612.40091v1) | Bennett C. Sessa et al. |
-| 2026-12-23 | [Dynamic catalysis is the opposite of kinetic proofreading](https://arxiv.org/abs/2612.39970v1) | James B Wang et al. |
-| 2026-12-23 | [Confinement-Dependent Photodimerization and Cleavage of Coumarin in Bulk Polymer Networks](https://arxiv.org/abs/2612.39966v1) | Surbhi Punhani-Schillinger et al. |
-| 2026-12-23 | [Generalized Quantum Linear Response Theory: Theory, Implementation and Application to the UV-Vis Spectra of the Spin-Frustrated Systems H$_3$, H$_5$ and H$_7$](https://arxiv.org/abs/2612.39897v1) | Anna Thorn Ekstrøm et al. |
-| 2026-12-23 | [Mansfield's Backbiting Method is Ergodic on Lattice Boxes](https://arxiv.org/abs/2612.39888v1) | Jason Cantarella et al. |
-| 2026-12-23 | [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](https://arxiv.org/abs/2612.39749v1) | Shang Li et al. |
-| 2026-12-23 | [Small polaron challenges in first-principles diagrammatic Monte Carlo](https://arxiv.org/abs/2612.39730v1) | Moritz K. A. Baumgarten et al. |
-| 2026-12-23 | [Polydispersity sets the yield threshold as activity carries it from glass to jamming](https://arxiv.org/abs/2612.39700v1) | Amir Shee et al. |
+| 2026-12-24 | [Nonlinearity-induced active cooling](https://arxiv.org/abs/2612.41444v1) | Ruicheng Bao et al. |
+| 2026-12-24 | [A Unified Framework for Efficient Simulation of Linear and Nonlinear Vibronic Spectra](https://arxiv.org/abs/2612.41360v1) | Andrea Bianchi et al. |
+| 2026-12-24 | [Simultaneous optical and homogeneous mechanical interrogation of multi-scale structure in complex fluids](https://arxiv.org/abs/2612.41319v1) | Sai Srivatsa Kumar Ganugapati et al. |
+| 2026-12-24 | [Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models](https://arxiv.org/abs/2612.41290v1) | Luiz Eduardo F. C. Lopes et al. |
+| 2026-12-24 | [Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?](https://arxiv.org/abs/2612.41083v1) | Owaiss Talbi et al. |
+| 2026-12-24 | [Transport closures for charged porous materials](https://arxiv.org/abs/2612.41062v1) | Ankur Gupta et al. |
+| 2026-12-24 | [Order-to-disorder crossover in stacks of sequentially deposited tortuous rods](https://arxiv.org/abs/2612.41056v1) | Emerson M. Alves et al. |
+| 2026-12-24 | [Automatic differentiation in classical density functional theory: Techniques, tools, and tricks of the trade](https://arxiv.org/abs/2612.41036v1) | Florian Sammüller |
+| 2026-12-24 | [DFT-level continuum solvation from small molecules to proteins with an equivariant neural network](https://arxiv.org/abs/2612.40956v1) | Yue Yang et al. |
+| 2026-12-24 | [Breakdown of return-point memory in the nonreciprocal random-field Blume--Capel model](https://arxiv.org/abs/2612.40921v1) | Xudong Wu et al. |
+| 2026-12-24 | [An Event-based Interpretation of the Strain Driven Kovacs Effect in Disordered Materials](https://arxiv.org/abs/2612.40744v1) | Antoine Faulconnier et al. |
+| 2026-12-24 | [Low-frequency vortex pairs as topological markers of nonphononic dynamics in amorphous active granular matter](https://arxiv.org/abs/2612.40676v1) | Cunyuan Jiang |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [How many observations does a confidence interval need?](https://arxiv.org/abs/2612.40279v1) | Even He |
-| 2026-12-24 | [The Bruhat-Tits stratification and the $\mathbb{J}$-stratifications of affine Deligne-Lusztig varieties](https://arxiv.org/abs/2612.40249v1) | Ryosuke Shimada |
-| 2026-12-24 | [Nonlinear exponential twists of Möbius convolutions](https://arxiv.org/abs/2612.40241v1) | Shijun Sun |
-| 2026-12-24 | [On the Dupuis-Wagon conjecture for vertex-transitive graphs](https://arxiv.org/abs/2612.40234v1) | Hao Li et al. |
-| 2026-12-24 | [Separating Galois orbits of dessins d'enfants](https://arxiv.org/abs/2612.40229v1) | Vijaykumar Singh |
-| 2026-12-24 | [The maximum oriented diameter of bridgeless cubic graphs](https://arxiv.org/abs/2612.40225v1) | Jionghua Chang et al. |
-| 2026-12-24 | [A Proof of the Linear Arboricity Conjecture for Graphs with Large Constant Maximum Degree](https://arxiv.org/abs/2612.40224v1) | Guantao Chen et al. |
-| 2026-12-24 | [Stability of the normal bundle of a general canonical curve](https://arxiv.org/abs/2612.40220v1) | Izzet Coskun et al. |
-| 2026-12-24 | [On the coarse Hadwiger conjecture and Scott's conjecture](https://arxiv.org/abs/2612.40211v1) | Bartosz Walczak |
-| 2026-12-24 | [Edge-Size Conditions for Rainbow Hamiltonian Properties in Balanced Bipartite Graph Systems](https://arxiv.org/abs/2612.40209v1) | Run Zou et al. |
-| 2026-12-24 | [On Nonlinear Eigenvalue Methods for Estimation and Identification-Robust Inference in Moment Restriction Models](https://arxiv.org/abs/2612.40205v1) | Luan Borelli et al. |
-| 2026-12-24 | [A lower bound for the existence of OA(3,5,v)](https://arxiv.org/abs/2612.40199v1) | Jiwen Zhang et al. |
+| 2026-12-24 | [Theory and applications of Hardy-space resultants](https://arxiv.org/abs/2612.41445v1) | Henning Wunderlich |
+| 2026-12-24 | [A counterexample to Tuza's saturation conjecture](https://arxiv.org/abs/2612.41430v1) | Mei Lu et al. |
+| 2026-12-24 | [Degree fluctuations in the dense regime of dynamic scale-free percolation](https://arxiv.org/abs/2612.41422v1) | Rajat Subhra Hazra et al. |
+| 2026-12-24 | [Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent](https://arxiv.org/abs/2612.41420v1) | Filippo de Feo |
+| 2026-12-24 | [The section conjecture over function fields of powers of curves](https://arxiv.org/abs/2612.41407v1) | Ma Luo et al. |
+| 2026-12-24 | [A Gaussian Hierarchy of Lie Bracket Fluctuations](https://arxiv.org/abs/2612.41402v1) | Gabriel Raposo |
+| 2026-12-24 | [The mean-field limit of the log Sobolev constant](https://arxiv.org/abs/2612.41399v1) | Matias G. Delgadino et al. |
+| 2026-12-24 | [New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces](https://arxiv.org/abs/2612.41396v1) | Alessandro Giannoni |
+| 2026-12-24 | [Twisted endoscopy for triality and adjoint lifting from $\mathrm{GL}_3$](https://arxiv.org/abs/2612.41393v1) | Yugo Takanashi |
+| 2026-12-24 | [A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients](https://arxiv.org/abs/2612.41390v1) | Dmitry Zaporozhets |
+| 2026-12-24 | [Twisted endoscopy and triality](https://arxiv.org/abs/2612.41383v1) | Wee Teck Gan et al. |
+| 2026-12-24 | [A Linear Upper Bound in Paz's Length Conjecture](https://arxiv.org/abs/2612.41381v1) | Igor Vorotnikov et al. |
