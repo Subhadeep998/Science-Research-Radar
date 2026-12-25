@@ -1,21 +1,21 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-24
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-25
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Motor cortex shapes sensorimotor and cognitive signals in a primary somatosensory nucleus](https://www.biorxiv.org/content/10.64898/2026.12.05.771614v3) | Gao, Y. et al. |
-| 2026-12-22 | [Feedback reliability modulates learning-related dynamics of midfrontal performance monitoring](https://www.biorxiv.org/content/10.64898/2026.10.30.762838v2) | Gawlowska et al. |
-| 2026-12-22 | [Synergistic effects of presynaptic and postsynaptic neurons give rise to three-stage short-term plasticity in vivo](https://www.biorxiv.org/content/10.64898/2026.06.11.731703v2) | Teh, K. L. et al. |
-| 2026-12-22 | [Internal Model-based Modular Control Reproduces Multiple Lower-Limb Behaviours and Their Transitions Within a Single Simulation](https://www.biorxiv.org/content/10.1101/2023.12.04.569887v9) | Munoz, D. et al. |
-| 2026-12-22 | [Maturation-associated ERG3 and timed regulation of circuit stability](https://www.biorxiv.org/content/10.1101/2024.09.22.614315v8) | Watanabe et al. |
-| 2026-12-22 | [Learning neural dynamics through instructive signals](https://www.biorxiv.org/content/10.1101/2025.08.30.673300v3) | Pang, R. et al. |
-| 2026-12-22 | [A supramammillary-septal circuit for REM sleep-dependent consolidation of social memory](https://www.biorxiv.org/content/10.64898/2026.01.13.699230v3) | Qin, H. et al. |
-| 2026-12-22 | [Leveraging Supramolecular Polymers to Induce the Targeted Protein Degradation of α-Synuclein](https://www.biorxiv.org/content/10.64898/2026.07.20.739556v2) | Swetman, W. S. et al. |
-| 2026-12-22 | [Evolutionary diversification of shared brain and nerve cord neuronal populations in Drosophila melanogaster](https://www.biorxiv.org/content/10.64898/2026.10.13.758796v2) | Marin, E. C. et al. |
-| 2026-12-22 | [Maternal experience alters brain-wide representation of infant cries](https://www.biorxiv.org/content/10.64898/2026.06.26.734581v2) | McRae, B. R. et al. |
-| 2026-12-22 | [Egocentric Navigation Induces Square Grids: A Computational Account of Distortions in Grid Cells through Reference Frames](https://www.biorxiv.org/content/10.64898/2026.12.15.773922v2) | Ghosh, A. et al. |
-| 2026-12-22 | [Reactivation-coupled brain stimulation enables complete learning generalization](https://www.biorxiv.org/content/10.1101/2025.09.27.678935v2) | Xie, Y. et al. |
+| 2026-12-24 | [Neurons in the medial prefrontal cortex that are not modulated by hippocampal sharp-wave ripples show stronger spatial tuning and choice-related activity](https://www.biorxiv.org/content/10.1101/2024.09.09.610935v3) | den Bakker, H. et al. |
+| 2026-12-24 | [The time course of co-speech gesture production: An MEG study](https://www.biorxiv.org/content/10.64898/2026.05.04.722691v2) | Sekine, K. et al. |
+| 2026-12-24 | [A model of schema and compositional learning based on biological dimensionality reduction during sleep](https://www.biorxiv.org/content/10.64898/2026.05.27.728344v2) | Yoshida, K. et al. |
+| 2026-12-24 | [Masking Strategies for FastSurfer Integration into the HCP Pipeline at Standard Resolution](https://www.biorxiv.org/content/10.64898/2026.05.29.728714v2) | Hatano, K. et al. |
+| 2026-12-24 | [Temporal structure of task engagement reorganizes infra-slow BOLD dynamics](https://www.biorxiv.org/content/10.64898/2026.05.27.727996v3) | Ao, Y. et al. |
+| 2026-12-24 | [Hippocampal representations of partner and novel individuals in monogamous California mice during pair bond formation](https://www.biorxiv.org/content/10.64898/2026.05.08.723922v2) | Hernandez Palacios, K. et al. |
+| 2026-12-24 | [Explainable universal approximation through networks of manifolds](https://www.biorxiv.org/content/10.64898/2026.05.12.724527v2) | Park, J. et al. |
+| 2026-12-24 | [The compositional nature of the human alpha rhythm](https://www.biorxiv.org/content/10.64898/2026.01.24.701499v3) | Menetrey, M. Q. et al. |
+| 2026-12-24 | [Developmental stage-specific alterations in bioenergetic transcripts across preclinical models of psychiatric risk](https://www.biorxiv.org/content/10.64898/2026.05.09.723970v2) | Gilbert-Jaramillo, J. et al. |
+| 2026-12-24 | [Disentangling Cognitive Maps and Graphs in the Human Brain](https://www.biorxiv.org/content/10.64898/2026.10.09.757922v2) | Xu, Y. et al. |
+| 2026-12-24 | [Molecular mechanisms regulating PDE11A4 age-related liquid-liquid phase separation and its reversal by selective PDE11A4-targeted small molecules in cells and brain](https://www.biorxiv.org/content/10.1101/2025.05.20.654583v3) | Amurrio, E. et al. |
+| 2026-12-24 | [A spin-test enrichment that gene-level nulls reverse: no evidence for a regional transcriptomic signature of EEG alpha-power genetics](https://www.biorxiv.org/content/10.64898/2026.07.23.740331v6) | Schenetti et al. |

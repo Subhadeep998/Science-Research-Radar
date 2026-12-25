@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-24
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-25
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -8,25 +8,26 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-17 | [Descriptor-guided coordination engineering for perovskite-CIGS tandems](https://doi.org/10.1038/s41586-026-11536-x) | Zhang Z et al. |
+| 2026-12-23 | [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) | Mallick A et al. |
+| 2026-12-23 | [Versatile photonic integration of modulation-free stabilized lasers](https://doi.org/10.1038/s41586-026-11487-3) | Heim DAS et al. |
+| 2026-12-23 | [Creating spin-squeezed states of molecules trapped in optical tweezers](https://doi.org/10.1038/s41586-026-11481-9) | Holland CM et al. |
+| 2026-12-23 | [Bottromycin inhibits translation by trapping EF-Tu-Gly-tRNA on the ribosome](https://doi.org/10.1038/s41586-026-11429-z) | Travin DY et al. |
+| 2026-12-23 | [Rapid neocortical network changes via dendritic plateau-induced plasticity](https://doi.org/10.1038/s41586-026-11435-1) | Xiao K et al. |
+| 2026-12-23 | [On-chip training and planning with cognitive maps on a memristive chip](https://doi.org/10.1038/s41586-026-11456-w) | Wang T et al. |
+| 2026-12-23 | [Defective human somitogenesis in the absence of HOX genes](https://doi.org/10.1038/s41586-026-11564-7) | Zhu K et al. |
+| 2026-12-23 | [Large language model use distorts the scientific record with hallucinated citations](https://doi.org/10.1038/s41586-026-11457-9) | Zhao Z et al. |
 
 ## Science
 
-| Date | Paper | First author |
-|:--|:--|:--|
-| 2026-12-17 | [Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites](https://doi.org/10.1126/science.aec6639) | Li Y et al. |
-| 2026-12-17 | [Protecting patient privacy in clinical foundation models](https://doi.org/10.1126/science.aeh8575) | Tonekaboni S et al. |
-| 2026-12-17 | [High-specific-power lead-free nonlinear pyroelectric generator](https://doi.org/10.1126/science.aek3450) | Khalil M et al. |
-| 2026-12-17 | [Supramolecular plastics from carbon dioxide](https://doi.org/10.1126/science.aeg3072) | Hong Y et al. |
-| 2026-12-17 | [Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures](https://doi.org/10.1126/science.aej8867) | Zhang L et al. |
-| 2026-12-17 | [Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane](https://doi.org/10.1126/science.adz3871) | Li L et al. |
-| 2026-12-17 | [Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators](https://doi.org/10.1126/science.adw7532) | Xu F et al. |
-| 2026-12-17 | [Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD](https://doi.org/10.1126/science.aee0783) | Han T et al. |
+_The feed fills on the next daily run._
 
 ## Cell
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-23 | [Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses](https://doi.org/10.1016/j.cell.2026.11.035) | Kathuria KR et al. |
+| 2026-12-23 | [RNA-templated gene synthesis converges on membrane depolarization for antiviral defense](https://doi.org/10.1016/j.cell.2026.11.034) | Buyukyoruk M et al. |
+| 2026-12-23 | [Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling](https://doi.org/10.1016/j.cell.2026.11.036) | Wang K et al. |
 | 2026-12-18 | [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) | Tjahjono N et al. |
 | 2026-12-18 | [First-in-class positron emission tomography tracer for in vivo imaging of senescence](https://doi.org/10.1016/j.cell.2026.11.032) | Cotton J et al. |
 
@@ -39,8 +40,6 @@ _The feed fills on the next daily run._
 | Date | Paper | First author |
 |:--|:--|:--|
 | 2026-12-18 | [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) | Radtke AV et al. |
-| 2026-12-17 | [Limitations of using large, publicly available databases for studying delirium](https://doi.org/10.1016/s0140-6736(26)02341-x) | Vasunilashorn SM et al. |
-| 2026-12-17 | [Palestinian Israeli medics increasingly report discrimination](https://doi.org/10.1016/s0140-6736(26)02594-8) | Devi S. |
 
 ## Nature Medicine
 
@@ -54,11 +53,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Filling gaps in the global atmospheric monitoring of gaseous elemental mercury](https://doi.org/10.1073/pnas.2607426123) | Wania F et al. |
-| 2026-12-22 | [Assessing inhibition as a major cause of forgetting](https://doi.org/10.1073/pnas.2624707123) | Doppalapudi A et al. |
-| 2026-12-22 | [Cognitive adaptations for collaboration](https://doi.org/10.1073/pnas.2609984123) | Benkley D et al. |
-| 2026-12-22 | [Seasonal and vitamin D3-mediated methylome reprogramming of peripheral immune cells and viral responses](https://doi.org/10.1073/pnas.2620943123) | Abhimanyu et al. |
-| 2026-12-22 | [Fast low-temperature diffusion in barite interacting with aqueous solutions](https://doi.org/10.1073/pnas.2634415123) | Zhu C et al. |
-| 2026-12-22 | [Peptide-induced membrane remodeling as a key to their cell-penetrating activity](https://doi.org/10.1073/pnas.2617285123) | Baxová KL et al. |
-| 2026-12-22 | [Submesoscale eddy trapping supports planktonic activity beyond the coastal upwelling zone](https://doi.org/10.1073/pnas.2617570123) | Beaudin É et al. |
-| 2026-12-22 | [Slc38a9-mTORC1 regulates anxiety-like behavior by maintaining neurotransmitter homeostasis and lysosomal integrity in zebrafish](https://doi.org/10.1073/pnas.2606586123) | Zhao J et al. |
+| 2026-12-23 | [SHFL orchestrates antiviral immunity by targeting PTPA for degradation to sustain IRF3 phosphorylation](https://doi.org/10.1073/pnas.2616432123) | Jin Z et al. |
+| 2026-12-23 | [Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features](https://doi.org/10.1073/pnas.2625584123) | Malki Y et al. |
+| 2026-12-23 | [Structural mechanism of prestin-membrane mechanotransduction](https://doi.org/10.1073/pnas.2614181123) | Bavi N et al. |
+| 2026-12-23 | [Time-resolved metagenomics reveals microbiome-resistome crosstalk and population-genomic turnover in a One Health ecosystem](https://doi.org/10.1073/pnas.2619915123) | Xing J et al. |
+| 2026-12-23 | [A cytosolic fungal carotenoid pathway enables stable and bioaccessible provitamin A rice](https://doi.org/10.1073/pnas.2628426123) | Chen H et al. |
+| 2026-12-23 | [A continuous cost-efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration](https://doi.org/10.1073/pnas.2612026123) | Peng K et al. |
+| 2026-12-23 | [Profile of Henri B. Kagan and Kenso Soai: 2026 Nobel laureates in Chemistry](https://doi.org/10.1073/pnas.2636948123) | Blackmond DG. |
+| 2026-12-23 | [SlERF.F4 acts as a repressor and activator to decouple fruit softening and phenylalanine-derived volatile formation in tomato](https://doi.org/10.1073/pnas.2617280123) | Zheng S et al. |

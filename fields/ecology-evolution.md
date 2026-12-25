@@ -1,21 +1,21 @@
 # 🌿 Ecology & Evolution
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-24
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-25
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-24 | [Stochastic failure accumulation as a foundation for exponential mortality and selective disappearance](https://www.biorxiv.org/content/10.64898/2026.05.25.727614v3) | Bhat, A. S. et al. |
+| 2026-12-24 | [Mutualistic rhizobia harbor genetic variation for traits related to parasite infection](https://www.biorxiv.org/content/10.64898/2026.01.20.700730v3) | Buxton-Martin, A. D. et al. |
+| 2026-12-24 | [Adaptive tracking contributes to the invasion success of a global pest insect](https://www.biorxiv.org/content/10.64898/2026.02.26.708249v4) | McCabe, E. et al. |
+| 2026-12-24 | [Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs](https://www.biorxiv.org/content/10.64898/2026.11.28.769910v2) | Dyer et al. |
+| 2026-12-24 | [Exploring the accessibility of adaptive pathways of the SARS-CoV-2 spike protein](https://www.biorxiv.org/content/10.64898/2026.12.22.776043v1) | Marques, M. C. et al. |
+| 2026-12-23 | [Endogenous and environmentally modulated leaf shape plasticity in glasshouse-grown Boquila trifoliolata](https://www.biorxiv.org/content/10.64898/2026.09.03.749126v2) | Cvrckova, F. et al. |
+| 2026-12-23 | [Plastic and evolutionary responses of plants to sea level rise alter marsh ecosystem processes: Lessons from an eco-evolutionary model](https://www.biorxiv.org/content/10.64898/2026.12.22.776075v1) | Vahsen, M. L. et al. |
+| 2026-12-23 | [Eggs surviving heat stress carry developmental costs in an insect facing near-lethal microclimates](https://www.biorxiv.org/content/10.64898/2026.12.22.776068v1) | Page, E. et al. |
+| 2026-12-23 | [Using stationary and short-distance traveling eBird checklists to plan repeat waterbird surveys in a tropical mangrove reserve](https://www.biorxiv.org/content/10.64898/2026.12.10.772917v3) | Huynh, D.-H. et al. |
 | 2026-12-22 | [Reciprocal sign epistasis and incomplete specificity transfer in apicomplexan lactate dehydrogenases](https://www.biorxiv.org/content/10.1101/2023.06.21.545977v2) | Wirth, J. D. et al. |
 | 2026-12-22 | [ProtFinder: An efficient machine learning framework for protein model selection on real data](https://www.biorxiv.org/content/10.64898/2026.08.04.742760v2) | Nguyen Huy, T. et al. |
 | 2026-12-22 | [Biocompatible secondary metabolites from the endophytic fungus Alternaria alstroemeriae promote in vitro rhizogenesis without tissue browning in Oryza sativa L](https://www.biorxiv.org/content/10.64898/2026.12.20.775666v2) | DB, B. et al. |
-| 2026-12-22 | [Population divergence in growth allometry of annual killifishes across ephemeral habitats in Malawi floodplain systems](https://www.biorxiv.org/content/10.64898/2026.07.21.739734v2) | Sanudi, F. et al. |
-| 2026-12-22 | [Using stationary and short-distance traveling eBird checklists to plan repeat waterbird surveys in a tropical mangrove reserve](https://www.biorxiv.org/content/10.64898/2026.12.10.772917v2) | Tran, H.-D. et al. |
-| 2026-12-21 | [Segmentation and profile-based classification of movement strategies from animal tracking data](https://www.biorxiv.org/content/10.64898/2026.05.13.724011v2) | Kadlec, I. et al. |
-| 2026-12-21 | [A Variational Modeling Framework for Population Genetic Dynamics](https://www.biorxiv.org/content/10.64898/2026.09.17.750900v3) | Li et al. |
-| 2026-12-21 | [An ancient origin and a short evolutionary window for insect flight](https://www.biorxiv.org/content/10.64898/2026.12.18.775169v1) | Cui, Y. et al. |
-| 2026-12-21 | [Old lineage, young species: recent divergence of harlequin toads, an exception to the amphibian speciation clock on the highest tropical coastal mountain](https://www.biorxiv.org/content/10.64898/2026.05.28.728521v2) | Ramirez-Romero, J. P. et al. |
-| 2026-12-21 | [The Prebiotic Origin and Evolution of Protein Synthesis: A Flexible-Rigid Co-Adaptation Docking Model and the Emergence of the Trinucleotide Codon](https://www.biorxiv.org/content/10.64898/2026.06.11.730790v2) | Zhao, D. et al. |
-| 2026-12-21 | [VERIPHYT unifies plant literature, ontologies and causal reasoning for gene discovery and perturbation design](https://www.biorxiv.org/content/10.64898/2026.12.19.775414v1) | Itharajula, M. et al. |
-| 2026-12-21 | [Tracking the life cycles of diverse maize inbreds in 3D](https://www.biorxiv.org/content/10.64898/2026.12.18.775327v1) | JI, Z. et al. |

@@ -28,11 +28,10 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [Descriptor-guided coordination engineering for perovskite-CIGS tandems](https://doi.org/10.1038/s41586-026-11536-x) | 2026-12-17 |
-| **Science** | [Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites](https://doi.org/10.1126/science.aec6639) | 2026-12-17 |
-| **Cell** | [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) | 2026-12-18 |
+| **Nature** | [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) | 2026-12-23 |
+| **Cell** | [Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses](https://doi.org/10.1016/j.cell.2026.11.035) | 2026-12-23 |
 | **The Lancet** | [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) | 2026-12-18 |
-| **PNAS** | [Filling gaps in the global atmospheric monitoring of gaseous elemental mercury](https://doi.org/10.1073/pnas.2607426123) | 2026-12-22 |
+| **PNAS** | [SHFL orchestrates antiviral immunity by targeting PTPA for degradation to sustain IRF3 phosphorylation](https://doi.org/10.1073/pnas.2616432123) | 2026-12-23 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

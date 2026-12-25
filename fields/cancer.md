@@ -1,21 +1,21 @@
 # 🎯 Cancer Research
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-24
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-25
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-24 | [KaryoTap-based scDNA seq assessment of aneuploidy induction by hydroquinone in hematopoietic stem cells](https://www.biorxiv.org/content/10.64898/2026.11.02.763824v2) | Trifas, M. et al. |
+| 2026-12-24 | [Endogenous PROM1 activation redistributes liver cancer cells along a preexisting differentiation axis](https://www.biorxiv.org/content/10.64898/2026.11.01.763386v2) | Schneider, T. et al. |
+| 2026-12-24 | [CD40 agonism and epigenetic reprogramming enhance immunotherapy response in high-risk neuroblastoma](https://www.biorxiv.org/content/10.64898/2026.12.07.772100v3) | Gao, A. et al. |
+| 2026-12-23 | [NAD+ metabolism confers targetable vulnerability to Hodgkin lymphoma.](https://www.biorxiv.org/content/10.64898/2026.12.22.775982v1) | Beninga, W. et al. |
+| 2026-12-23 | [Dubermatinib radiosensitises tumour models through AXL-independent AURKB inhibition in a p53-dependent manner](https://www.biorxiv.org/content/10.64898/2026.12.17.774269v1) | Garnes Garcia, C. et al. |
+| 2026-12-23 | [An in vivo Sleeping Beauty transposon screen in ACI rats links NFIA and NFIB to estrogen-driven mammary tumorigenesis](https://www.biorxiv.org/content/10.64898/2026.12.16.774604v1) | Samuel, C. J. et al. |
+| 2026-12-23 | [Kinome-ML: Integrative Prediction of Activating Kinase Missense Mutations](https://www.biorxiv.org/content/10.1101/2025.10.14.682355v2) | Wang, Y. et al. |
+| 2026-12-23 | [Developmental heterogeneity and leptomeningeal niche interactions in medulloblastoma: Links to spatial organization and chemotherapy response](https://www.biorxiv.org/content/10.64898/2026.12.15.773993v1) | Jimenez Garcia, L. et al. |
+| 2026-12-23 | [T-cell inflammation promotes malignant transition in colon precancer](https://www.biorxiv.org/content/10.64898/2026.12.16.774588v1) | Qin, Y. et al. |
+| 2026-12-23 | [Role of IFNγ-STAT1 Signaling in Microenvironment-Induced Proliferation and Venetoclax Resistance of CLL Cells](https://www.biorxiv.org/content/10.64898/2026.12.16.771846v1) | Boudny, M. et al. |
+| 2026-12-23 | [KDM4 upregulation does not confer a therapeutic vulnerability in IDH1/2-mutant acute myeloid leukemia](https://www.biorxiv.org/content/10.64898/2026.12.21.775970v1) | Sternadt, D. et al. |
 | 2026-12-22 | [A harmonized single-cell RNA-seq atlas of human localized and metastatic prostate cancers and benign tissues](https://www.biorxiv.org/content/10.64898/2026.05.18.725966v2) | Cho, H. et al. |
-| 2026-12-22 | [Disconnect Between Succinate, Succinyl-CoA, and Histone Succinylation in Cells and Gastrointestinal Stromal Tumors with Succinate Dehydrogenase Deficiency](https://www.biorxiv.org/content/10.64898/2026.10.05.756882v2) | Chatoff, A. et al. |
-| 2026-12-22 | [Differential expression of downstream targets cause bias in mTOR signaling in hepatocellular carcinoma](https://www.biorxiv.org/content/10.64898/2026.05.22.727188v3) | Singh, R. et al. |
-| 2026-12-21 | [A single-molecule dual-mechanism payload: conjugation state from hidden variable to design variable in HER2-targeted degrader-antibody conjugates](https://www.biorxiv.org/content/10.64898/2026.12.13.773180v1) | He, Y. et al. |
-| 2026-12-21 | [The circadian protein PERIOD2 and p53 redundantly maintain deoxynucleotide pools before DNA replication](https://www.biorxiv.org/content/10.64898/2026.12.18.775268v1) | Kadukhina, E. et al. |
-| 2026-12-21 | [Paired lipid profiles and clinical trajectories in non-small cell lung cancer: primary tumours and mediastinal lymph nodes](https://www.biorxiv.org/content/10.64898/2026.12.18.775341v1) | Alizadeh, J. et al. |
-| 2026-12-21 | [ZEB1-mediated epigenetic priming establishes cellular pliancy in the human mammary epithelium](https://www.biorxiv.org/content/10.64898/2026.12.19.775420v1) | Benhassoun, R. et al. |
-| 2026-12-21 | [CREB induces a transforming neuroendocrine molecular landscape to promote Merkel Cell Carcinoma development.](https://www.biorxiv.org/content/10.64898/2026.12.14.773839v1) | Ruso-Julve, F. et al. |
-| 2026-12-21 | [Macrophage phenotype separates tumor fragmentation from invasion in glioblastoma-immune spheroids and hydrogels](https://www.biorxiv.org/content/10.64898/2026.12.18.775261v1) | Venkatesh, S. A. et al. |
-| 2026-12-21 | [SOX11 reprograms adaptive B cells toward an innate-like fate, driving B-1a expansion and MCL-like lymphoma in mice](https://www.biorxiv.org/content/10.64898/2026.12.15.773946v1) | Pieters, T. et al. |
-| 2026-12-21 | [A DUX4-driven cleavage-stage program is re-expressed at low level in embryonal pediatric brain tumors](https://www.biorxiv.org/content/10.64898/2026.12.14.773844v1) | Nguyen, J. et al. |
-| 2026-12-21 | [Par-4 Orchestrates KEAPophagy to Drive Disulfidptosis-linked Necroptosis under Metabolic stress](https://www.biorxiv.org/content/10.64898/2026.12.17.775049v1) | Thayyullathil, F. et al. |

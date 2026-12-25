@@ -1,21 +1,21 @@
 # 🩺 Medicine & Public Health
 
-> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-24
+> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-25
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-24 | [Genomic wastewater surveillance of human and animal influenza A viruses in California during the flu season](https://www.medrxiv.org/content/10.64898/2026.06.10.26355323v2) | Wang, A. L.-W. et al. |
+| 2026-12-24 | [Improving evidence-based practice across professional boundaries: Pilot implementation evaluation of an interprofessional journal club toolkit in a hospice setting](https://www.medrxiv.org/content/10.64898/2026.12.23.26371342v2) | Nwosu, A. C. et al. |
+| 2026-12-24 | [Electronic health data exploring cardiorespiratory responses of transfusions in preterm infants: An international multicenter cohort study](https://www.medrxiv.org/content/10.64898/2026.09.01.26361418v2) | Honore, A. et al. |
+| 2026-12-24 | [Systematic artifacts from Illumina two-color chemistry confound variant identification and actionability in clinical panels](https://www.medrxiv.org/content/10.1101/2025.10.17.25338254v2) | Jin, H. et al. |
+| 2026-12-24 | [Spatiotemporal relationships between extreme weather events and arbovirus transmission across Brazil](https://www.medrxiv.org/content/10.1101/2025.08.01.25332773v2) | Cox, V. M. et al. |
+| 2026-12-24 | [Leveraging human genetic variation to therapeutically target hundreds of genes with dominant & dispensable disease alleles](https://www.medrxiv.org/content/10.64898/2026.03.26.26349431v2) | Ramey, G. D. et al. |
 | 2026-12-23 | [Reliability and responsiveness of digital mobility outcomes derived from remote augmented-reality rehabilitation in Parkinson's disease](https://www.medrxiv.org/content/10.64898/2026.12.21.26371182v1) | van Doorn, P. et al. |
-| 2026-12-22 | [Impact of ethics education on ethical competence of undergraduate nursing students: A Quasi-experimental study](https://www.medrxiv.org/content/10.64898/2026.12.21.26371086v1) | Sakyi, E. et al. |
-| 2026-12-22 | [Stroke risk in pregnancy and the postpartum period: a national population-based cohort study from the COVID-19 pandemic](https://www.medrxiv.org/content/10.64898/2026.12.21.26371097v1) | Kiley, J. X. et al. |
-| 2026-12-22 | [An integrated likelihood-based score for interpretation of heterozygous KCNQ2 variant dysfunction](https://www.medrxiv.org/content/10.64898/2026.12.21.26371066v1) | Shen, Q. et al. |
-| 2026-12-22 | [Genome sequencing identifies deep intronic and complex structural variants in inherited eye diseases](https://www.medrxiv.org/content/10.64898/2026.12.21.26370854v1) | Han, J. et al. |
-| 2026-12-22 | [Calibration, not accuracy, is what makes routine malaria surveillance actionable: a conformal, explainable framework at Local Government Area scale in Nigeria](https://www.medrxiv.org/content/10.64898/2026.12.19.26370967v1) | Tanimu, J. J. et al. |
-| 2026-12-22 | [Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study](https://www.medrxiv.org/content/10.64898/2026.12.21.26371096v1) | Nthiwa, J. K. et al. |
-| 2026-12-22 | [Protecting Dogs Against Sand Fly Exposure: Individual Benefits but Limited Population-Level Impact of Deltamethrin-Impregnated Collars on Canine Leishmania infantum infection in Northeastern Brazil](https://www.medrxiv.org/content/10.64898/2026.12.21.26371103v1) | Coutinho, J. F. V. et al. |
-| 2026-12-22 | [Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening](https://www.medrxiv.org/content/10.64898/2026.12.20.26370950v1) | S, F. et al. |
-| 2026-12-22 | [Harnessing clinical codes to study health outcomes in trans people: Derivation of a transgender phenotype using UK electronic health records](https://www.medrxiv.org/content/10.64898/2026.12.16.26369485v1) | Hainey, K. J. et al. |
-| 2026-12-22 | [Protocol for the development of sex specific population attributable risks for all-cause dementia](https://www.medrxiv.org/content/10.64898/2026.12.20.26371073v1) | Anstey, K. J. et al. |
-| 2026-12-22 | [Non-target effects of ivermectin MDA designed for malaria on tungiasis and other skin NTDs in Kwale, Kenya: a sub-study nested within a cluster-randomised controlled trial](https://www.medrxiv.org/content/10.64898/2026.12.21.26371101v1) | Furnival-Adams, J. et al. |
+| 2026-12-23 | [A local open-weight language model compared with a frontier model for extracting clinical information from faxed referral packets](https://www.medrxiv.org/content/10.64898/2026.10.03.26364667v2) | Tang et al. |
+| 2026-12-23 | [A Dual-Species Plant-derived Extracellular Vesicle and Growth Factors Formulation for Hair and Scalp Care: A Randomized, Placebo-controlled Study](https://www.medrxiv.org/content/10.64898/2026.09.07.26362401v4) | Chang, T.-M. et al. |
+| 2026-12-23 | [Development and Validation of the Hypertension Population Risk Tool: A Population-Based Diagnostic Algorithm for Canadians](https://www.medrxiv.org/content/10.64898/2025.12.10.25342022v3) | Islam, R. et al. |
+| 2026-12-23 | [Catatonia in Hospitalized Youth With and Without Neurodevelopmental Conditions: A Multisite Study](https://www.medrxiv.org/content/10.64898/2026.12.22.26371266v1) | Smith, J. R. et al. |
+| 2026-12-23 | [Addressing Gendered Barriers to Immunization Uptake among Zero-Dose Children in Haruka Woreda, Afar Region, Ethiopia](https://www.medrxiv.org/content/10.64898/2026.12.22.26371113v1) | Duguma, D. et al. |

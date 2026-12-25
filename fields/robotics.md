@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-24
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-25
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768v1) | Yen-Jen Wang et al. |
-| 2026-12-23 | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://arxiv.org/abs/2612.39744v1) | Lennart Röstel et al. |
-| 2026-12-23 | [Differentiable evolution of agile agents](https://arxiv.org/abs/2612.39717v1) | Yuchen Cao et al. |
-| 2026-12-23 | [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](https://arxiv.org/abs/2612.39707v1) | Muhammad Fazlur Rahman et al. |
-| 2026-12-23 | [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](https://arxiv.org/abs/2612.39639v1) | Xingting Li et al. |
-| 2026-12-23 | [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633v1) | Yupu Yao et al. |
-| 2026-12-23 | [CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving](https://arxiv.org/abs/2612.39590v1) | Cheng Chen et al. |
-| 2026-12-23 | [Event-Triggered Adaptive Neural Dynamic Surface Control with Butterworth Filtering for Six-DOF Manipulator Tracking](https://arxiv.org/abs/2612.39577v1) | Khac Long Nguyen et al. |
-| 2026-12-23 | [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](https://arxiv.org/abs/2612.39576v1) | Haoran Qin et al. |
-| 2026-12-23 | [Gaussian Belief Propagation-based Task Allocation (GBPTA)](https://arxiv.org/abs/2612.39551v1) | Messiah Abolfazli Esfahani et al. |
-| 2026-12-23 | [FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492v1) | Jiaju Yin et al. |
-| 2026-12-23 | [Glassmaker: Reconstructing Complex Transparent Objects From Images](https://arxiv.org/abs/2612.39476v1) | Yue Yin et al. |
+| 2026-12-24 | [The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming](https://arxiv.org/abs/2612.40286v1) | Joung Min Choi et al. |
+| 2026-12-24 | [Physics-informed Anomaly Detection for Unmanned Aerial Vehicles](https://arxiv.org/abs/2612.40285v1) | Yifan Guo et al. |
+| 2026-12-24 | [Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving](https://arxiv.org/abs/2612.40282v1) | Xin Li et al. |
+| 2026-12-24 | [Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding](https://arxiv.org/abs/2612.40245v1) | Ajay Suresha Sathya et al. |
+| 2026-12-24 | [Open-Ended Capability Expansion for Robots with General-Purpose Agents](https://arxiv.org/abs/2612.40243v1) | Xingrong Diao et al. |
+| 2026-12-24 | [Path Following for Formations: Guiding Vector Fields in Relative Coordinates](https://arxiv.org/abs/2612.40231v1) | Nicolas Ryzhov Rando et al. |
+| 2026-12-24 | [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](https://arxiv.org/abs/2612.40204v1) | Aniket Gupta et al. |
+| 2026-12-24 | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](https://arxiv.org/abs/2612.40194v1) | Tianyi Yan et al. |
+| 2026-12-24 | [Mobility General Intelligence: A Conceptual Exploration](https://arxiv.org/abs/2612.40144v1) | Xingyi He et al. |
+| 2026-12-24 | [Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency](https://arxiv.org/abs/2612.40137v1) | Xiajie Zhang et al. |
+| 2026-12-24 | [DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception](https://arxiv.org/abs/2612.40135v1) | Mahmoud Ali et al. |
+| 2026-12-23 | [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](https://arxiv.org/abs/2612.40092v1) | Runyu Lu et al. |

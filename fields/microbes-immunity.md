@@ -1,21 +1,21 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-24
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-25
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-22 | [Diversity of Pseudomonas taxa and their aphid-relevant phenotypes in the phyllosphere](https://www.biorxiv.org/content/10.1101/2024.04.26.591271v2) | Herr, K. L. et al. |
-| 2026-12-22 | [HIV-1 Replication Depends on Auxiliary m6A Writer Components Independent of Catalytic m6A Deposition](https://www.biorxiv.org/content/10.1101/2025.11.07.686373v2) | Jackson-Jones, K. A. et al. |
-| 2026-12-22 | [Antigen-dependent clonal differentiation states in human CMV-specific CD8 T cells persist over years of latent infection](https://www.biorxiv.org/content/10.64898/2026.10.09.758110v2) | Klebanoff, S. D. et al. |
-| 2026-12-22 | [Site-Specific Fluorescent Labeling via SpyTag-SpyCatcher for Rapid Hybridoma Screening in Semi-Solid Medium](https://www.biorxiv.org/content/10.64898/2026.08.21.746134v2) | Guo, A. et al. |
-| 2026-12-22 | [Distinct tumour microenvironments drive divergent adaptation trajectories in tumour-infiltrating NK cells](https://www.biorxiv.org/content/10.64898/2026.07.06.736719v2) | Aguiar, C. F. et al. |
-| 2026-12-22 | [Proteolytic control of replication initiation is essential in the absence of UvrD helicase activity](https://www.biorxiv.org/content/10.64898/2026.12.21.775718v1) | Putun, H. et al. |
-| 2026-12-21 | [Spatial sequestration of colonic HIV reservoirs from CD8+ T cells fueled by self-sustained immune circuitry and tertiary lymphoid structure formation](https://www.biorxiv.org/content/10.64898/2026.12.19.774663v1) | Prigann, J. et al. |
-| 2026-12-21 | [Ccr2-CreERT2 lineage tracing identifies preferential regions of classical monocyte recruitment to early atherosclerosis.](https://www.biorxiv.org/content/10.64898/2026.12.14.774057v1) | Ibrahim, H. M. et al. |
-| 2026-12-21 | [Fratricide-resistant CD99-directed CAR T cells for diffuse midline glioma and H3-wildtype pontine high-grade glioma](https://www.biorxiv.org/content/10.64898/2026.12.14.774046v1) | Balakrishnan, I. et al. |
-| 2026-12-21 | [Molecular Endotypes Define Distinct Cellular and Tissue States in Inflammatory Bowel Disease](https://www.biorxiv.org/content/10.64898/2026.12.14.773872v1) | Rawlings, C. et al. |
-| 2026-12-21 | [Masked endotoxins confound the immunostimulatory properties of maltose-binding protein used in recombinant vaccines](https://www.biorxiv.org/content/10.64898/2026.12.13.773712v1) | Cayron, C. et al. |
-| 2026-12-21 | [Minimalistic transposon donor vectors enhance chimeric antigen receptor (CAR) T-cell engineering](https://www.biorxiv.org/content/10.64898/2026.12.14.773948v1) | Minutolo, F. et al. |
+| 2026-12-24 | [Site-Specific Fluorescent Labeling via SpyTag-SpyCatcher for Rapid Hybridoma Screening in Semi-Solid Medium](https://www.biorxiv.org/content/10.64898/2026.08.21.746134v3) | Guo, A. et al. |
+| 2026-12-24 | [Collapsing retroviruses for efficient delivery of viro-toxic cargoes](https://www.biorxiv.org/content/10.64898/2026.06.28.735095v2) | Mullally, C. et al. |
+| 2026-12-24 | [Co-abundant microbial guilds define five gut microbiome types across two Japanese cohorts: associations with microbial metabolism and host physiology](https://www.biorxiv.org/content/10.64898/2026.09.07.749831v2) | NAKAYAMA, J. et al. |
+| 2026-12-24 | [Naphthalene exposure mobilizes aromatic-hydrocarbon catabolic enzyme homologs in distal gut commensals](https://www.biorxiv.org/content/10.64898/2026.10.09.758022v2) | Nwike, C. P. et al. |
+| 2026-12-24 | [Diverse temperate bacteriophages persist in the reduced genomes of fungal endosymbionts](https://www.biorxiv.org/content/10.64898/2026.12.22.776304v1) | West, C. et al. |
+| 2026-12-23 | [Lactylated histones mark virulence gene families in the malaria parasite Plasmodium falciparum](https://www.biorxiv.org/content/10.64898/2026.08.12.744368v2) | Jabre, I. et al. |
+| 2026-12-23 | [Does the 5-enolpyruvylshikimate-3-phosphate synthase class correlate with bacterial sensitivity to glyphosate formulation in vitro, or are other mechanisms involved?](https://www.biorxiv.org/content/10.64898/2026.12.21.760623v1) | Zerrouki, H. et al. |
+| 2026-12-23 | [Divergent Thermal Responses of Gulf Oyster-Associated Vibrio and Their Susceptibility to Bacterial Predation](https://www.biorxiv.org/content/10.64898/2026.12.21.775955v1) | Qi, A. et al. |
+| 2026-12-23 | [WITHDRAWN: Phagocytosis in macrophages is regulated by the ATP-binding cassette family gene ABCF1](https://www.biorxiv.org/content/10.1101/2023.09.05.556419v2) | Arora, H. et al. |
+| 2026-12-23 | [WITHDRAWN: An ATP-Binding Cassette Transporter Gene Links Innate and Adaptive Immune Responses](https://www.biorxiv.org/content/10.1101/2023.12.31.573785v2) | Wilcox, S. et al. |
+| 2026-12-23 | [Jawless vertebrate antigen receptors associate with platelet glycoprotein-like receptors and signal through ITAMs](https://www.biorxiv.org/content/10.64898/2026.12.17.774920v1) | Au-Yeung, B. B. et al. |
+| 2026-12-23 | [Relish-dependent defence against Rickettsiales with diverse cell wall architectures is largely independent of canonical peptidoglycan recognition in Drosophila melanogaster](https://www.biorxiv.org/content/10.64898/2026.12.19.775424v1) | Rogowska Van Der Molen, M. et al. |

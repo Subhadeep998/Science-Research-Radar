@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-24
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-25
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-23 | [The order of the top Hodge class on $\mathscr A_g$ and $\mathscr M_g$](https://arxiv.org/abs/2612.39762v1) | Emma Bishop et al. |
-| 2026-12-23 | [Logarithmic Nagata Dimension and Almost Bi-Lipschitz Geometry](https://arxiv.org/abs/2612.39755v1) | Ryo Fukano |
-| 2026-12-23 | [The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem](https://arxiv.org/abs/2612.39753v1) | Abdulaziz E. Alsalem |
-| 2026-12-23 | [Tight examples for the Szemerédi--Trotter theorem](https://arxiv.org/abs/2612.39750v1) | József Solymosi et al. |
-| 2026-12-23 | [Prescribing the shortest trade in a simple game](https://arxiv.org/abs/2612.39748v1) | Bing Han |
-| 2026-12-23 | [An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture](https://arxiv.org/abs/2612.39746v1) | Yangyan Gu et al. |
-| 2026-12-23 | [The Edwards-Anderson model in large dimension](https://arxiv.org/abs/2612.39737v1) | Enzo Marinari et al. |
-| 2026-12-23 | [The Sharper Erdős-Turán Inequality](https://arxiv.org/abs/2612.39733v1) | Emanuel Carneiro et al. |
-| 2026-12-23 | [Boundary Green functions and Minkowski content for chordal SLE with force points on the opposite side](https://arxiv.org/abs/2612.39728v1) | Dapeng Zhan |
-| 2026-12-23 | [The Cauchy Distribution of Fixed-Denominator Dedekind Sums](https://arxiv.org/abs/2612.39726v1) | Daniel El-Baz et al. |
-| 2026-12-23 | [Smooth Approximation of \(ω\)-Plurisubharmonic Functions and the Polar Locus of a Big Class](https://arxiv.org/abs/2612.39721v1) | Xiangsen Qin |
-| 2026-12-23 | [Proof of a conjecture on missing integers in overpartition $k$-tuples](https://arxiv.org/abs/2612.39719v1) | Haijun Li |
+| 2026-12-24 | [How many observations does a confidence interval need?](https://arxiv.org/abs/2612.40279v1) | Even He |
+| 2026-12-24 | [The Bruhat-Tits stratification and the $\mathbb{J}$-stratifications of affine Deligne-Lusztig varieties](https://arxiv.org/abs/2612.40249v1) | Ryosuke Shimada |
+| 2026-12-24 | [Nonlinear exponential twists of Möbius convolutions](https://arxiv.org/abs/2612.40241v1) | Shijun Sun |
+| 2026-12-24 | [On the Dupuis-Wagon conjecture for vertex-transitive graphs](https://arxiv.org/abs/2612.40234v1) | Hao Li et al. |
+| 2026-12-24 | [Separating Galois orbits of dessins d'enfants](https://arxiv.org/abs/2612.40229v1) | Vijaykumar Singh |
+| 2026-12-24 | [The maximum oriented diameter of bridgeless cubic graphs](https://arxiv.org/abs/2612.40225v1) | Jionghua Chang et al. |
+| 2026-12-24 | [A Proof of the Linear Arboricity Conjecture for Graphs with Large Constant Maximum Degree](https://arxiv.org/abs/2612.40224v1) | Guantao Chen et al. |
+| 2026-12-24 | [Stability of the normal bundle of a general canonical curve](https://arxiv.org/abs/2612.40220v1) | Izzet Coskun et al. |
+| 2026-12-24 | [On the coarse Hadwiger conjecture and Scott's conjecture](https://arxiv.org/abs/2612.40211v1) | Bartosz Walczak |
+| 2026-12-24 | [Edge-Size Conditions for Rainbow Hamiltonian Properties in Balanced Bipartite Graph Systems](https://arxiv.org/abs/2612.40209v1) | Run Zou et al. |
+| 2026-12-24 | [On Nonlinear Eigenvalue Methods for Estimation and Identification-Robust Inference in Moment Restriction Models](https://arxiv.org/abs/2612.40205v1) | Luan Borelli et al. |
+| 2026-12-24 | [A lower bound for the existence of OA(3,5,v)](https://arxiv.org/abs/2612.40199v1) | Jiwen Zhang et al. |
