@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-25 | [SIMUV: A Mass Spectrometry Workflow to Detect de novo Protein Proximity Networks in Heart Tissue](https://www.biorxiv.org/content/10.64898/2026.12.18.775033v1) | Amedei, H. A. et al. |
+| 2026-12-25 | [A consensus kinetic model for yeast alcohol dehydrogenase ADH1](https://www.biorxiv.org/content/10.64898/2026.12.17.775023v1) | Olson et al. |
+| 2026-12-25 | [Dual-modified mRNAs with streamlined production and attenuated host response](https://www.biorxiv.org/content/10.64898/2026.12.24.776711v1) | Thu, C. T. et al. |
+| 2026-12-25 | [Morphology, Slow Dynamics, and Composition-Controlled Phase Behavior in a Minimal Model of Dps:DNA Co-Condensation](https://www.biorxiv.org/content/10.64898/2025.11.28.691232v3) | Mitra, S. et al. |
+| 2026-12-25 | [DNA-PK-Akt Signaling Governs Epithelial Cell Fate During Multiciliogenesis](https://www.biorxiv.org/content/10.64898/2026.12.24.776641v1) | Gautam, L. K. et al. |
+| 2026-12-25 | [Progesterone receptor expression drives transcriptional maturation of hiPSC-derived cardiac models](https://www.biorxiv.org/content/10.64898/2026.12.24.776605v1) | Butera, F. et al. |
+| 2026-12-25 | [Stage-specific expression of a HAP2/GCS1 ortholog in the parasitic ciliate of freshwater fish, Ichthyophthirius multifiliis](https://www.biorxiv.org/content/10.64898/2026.12.18.774676v1) | Saha, S. et al. |
+| 2026-12-25 | [Mechanical Unloading Partially Restores Myocardial Signaling in Pediatric Dilated Cardiomyopathy](https://www.biorxiv.org/content/10.64898/2026.12.21.775623v1) | Iaprintsev, V. et al. |
+| 2026-12-25 | [Dissecting the role of Not5 in regulating cytoplasmic mRNA decay](https://www.biorxiv.org/content/10.64898/2026.12.24.776618v1) | Christensen, L. N. et al. |
+| 2026-12-25 | [Endothelial protein C receptor is a receptor for Langya, Mojiang, and other parahenipaviruses](https://www.biorxiv.org/content/10.64898/2026.12.23.776365v1) | Blanco Romero, E. et al. |
+| 2026-12-25 | [Sarcoplasmic Reticulum Calcium Loading Encodes Short-Term Memory in Cardiac Pacemaker Cells](https://www.biorxiv.org/content/10.64898/2026.12.17.774833v2) | He, I. K. et al. |
 | 2026-12-24 | [Magnesium and multivalent metals drive chaperone failure](https://www.biorxiv.org/content/10.64898/2026.12.12.773520v2) | Aposhian, J. S. et al. |
-| 2026-12-24 | [Structures of podovirus DNA-injection proteins provide insights into the assembly mechanism of the molecular apparatus responsible for translocation of viral DNA into host cells](https://www.biorxiv.org/content/10.64898/2026.12.21.775670v2) | Liang, L. et al. |
-| 2026-12-24 | [PySTARC: GPU-accelerated Brownian dynamics for bimolecular association rate constants](https://www.biorxiv.org/content/10.64898/2026.09.28.754770v2) | Ojha, A. A. et al. |
-| 2026-12-24 | [The mechanical response of talin-2](https://www.biorxiv.org/content/10.64898/2026.11.05.764451v3) | Guo, Y. et al. |
-| 2026-12-24 | [The C9orf72-SMCR8 complex acts as a RAB5 GAP to coordinate endosomal maturation and restrain small extracellular vesicle release](https://www.biorxiv.org/content/10.64898/2026.12.08.771807v2) | Zhao, Q. et al. |
-| 2026-12-24 | [Ratiometric chemigenetic indicators map membrane tension from subcellular to tissue scales over time](https://www.biorxiv.org/content/10.64898/2026.12.13.773115v2) | Lim, J. et al. |
-| 2026-12-24 | [The Proposed Bone Post-Arterial Type R Capillaries Resolve into Venous and Fatty Acid-Handling Endothelial Cells](https://www.biorxiv.org/content/10.64898/2026.07.27.741009v2) | Jain, S. et al. |
-| 2026-12-23 | [Bimodularity of M18BP1/Knl2 enables evolutionary uncoupling of centromere inheritance and chromosome condensation](https://www.biorxiv.org/content/10.64898/2026.12.21.775705v2) | Raas, M. W. D. et al. |
-| 2026-12-23 | [Enhanced Characterization of Heterogeneous Higher-Order Antibody Aggregates by Charge Detection Mass Spectrometry](https://www.biorxiv.org/content/10.64898/2026.10.08.757778v2) | Wu, S.-Y. et al. |
-| 2026-12-23 | [Residue-contact consensus does not imply catalytic plausibility: a dependence-aware test of pose agreement in ensemble docking of Escherichia coli β-galactosidase](https://www.biorxiv.org/content/10.64898/2026.12.22.776159v1) | Faris, A. O. et al. |
-| 2026-12-23 | [A stress-independent medium factor in red blood cell deformation in shear and extension](https://www.biorxiv.org/content/10.64898/2026.12.16.774335v1) | Chai, Z. et al. |
-| 2026-12-23 | [DNA Secondary Structure as a Determinant of Protein--DNA Co-Condensate Material Properties](https://www.biorxiv.org/content/10.64898/2026.12.15.774365v1) | Mudiyanselage, H. E. et al. |

@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-25 | [Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae](https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1) | Sharma, A. et al. |
+| 2026-12-25 | [Holotomographic estimation of doxorubicin sensitivity from summed nuclear volume in living colorectal cancer organoids](https://www.biorxiv.org/content/10.64898/2026.12.06.767049v2) | Hong, S.-H. et al. |
 | 2026-12-24 | [Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates phenotype of chondrocytes](https://www.biorxiv.org/content/10.64898/2026.10.19.760217v2) | Song, J. et al. |
 | 2026-12-24 | [From Fabrication to Flow: Impact of Print Orientation on Surface Qualities and Capillary-Driven Flow in SLA-based Open Microchannels](https://www.biorxiv.org/content/10.64898/2026.04.10.717746v2) | Lin, A. et al. |
 | 2026-12-23 | [A phylogeny-aware sequence model captures site-specific conservation and dependencies in bacterial codon choice](https://www.biorxiv.org/content/10.64898/2026.12.06.771670v2) | Froehlich, P. et al. |

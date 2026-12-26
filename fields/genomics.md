@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [RetroMol: Parsing a shared encoding from natural products and their biosynthetic gene clusters](https://www.biorxiv.org/content/10.64898/2026.06.12.731935v2) | Meijer, D. et al. |
-| 2026-12-24 | [Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?](https://www.biorxiv.org/content/10.64898/2026.12.11.773232v2) | Vert et al. |
-| 2026-12-24 | [Decomposing scanner batch effects and their impact on pathology foundation models](https://www.biorxiv.org/content/10.64898/2026.10.07.757122v2) | Lee, J. et al. |
-| 2026-12-24 | [Consensus and Robustness of Tumour versus Normal Gene Expression across Public Datasets in Three Gynaecological Cancers](https://www.biorxiv.org/content/10.64898/2026.12.10.773140v2) | Deshpande, H. et al. |
-| 2026-12-24 | [Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks](https://www.biorxiv.org/content/10.64898/2026.04.28.721069v3) | Horsfield, S. T. et al. |
-| 2026-12-24 | [Segment Anything for Microscopy 2](https://www.biorxiv.org/content/10.64898/2026.11.12.766082v2) | Archit, A. et al. |
-| 2026-12-24 | [π-MNovo: expanding peptide coverage in metaproteomics through de novo sequencing informed by deep bacterial proteome profiling](https://www.biorxiv.org/content/10.64898/2026.09.22.753549v2) | Ye, J. et al. |
-| 2026-12-24 | [Mapping spatial gradients in spatial transcriptomics data with score matching](https://www.biorxiv.org/content/10.1101/2025.11.24.690257v2) | Wang, A. et al. |
-| 2026-12-24 | [Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families](https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1) | Dong, C. et al. |
-| 2026-12-24 | [When PCA turns landscapes into triangles: recovering spatial population structure with non-metric MDS and objective-guided manifold learning despite loss of local signal](https://www.biorxiv.org/content/10.64898/2026.08.11.744230v4) | Koci, J. et al. |
-| 2026-12-24 | [TreqRate infers transcriptional kinetics from total RNA sequencing](https://www.biorxiv.org/content/10.64898/2026.12.10.772835v2) | Konstantelos, I. et al. |
-| 2026-12-24 | [Cell type-specific epigenomic variation and its association with genotype in the human breast](https://www.biorxiv.org/content/10.1101/2025.04.16.648998v6) | Hauduc, A. et al. |
+| 2026-12-26 | [Sex chromosome variation across 500 million years of vertebrate evolution](https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1) | Gable, S. M. et al. |
+| 2026-12-26 | [ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays](https://www.biorxiv.org/content/10.64898/2026.01.29.702677v2) | Singh, J. et al. |
+| 2026-12-25 | [CryoForge: a high-fidelity cryo-EM modeling agent that knows when to act and stop](https://www.biorxiv.org/content/10.64898/2026.08.15.745007v2) | Feng, W. et al. |
+| 2026-12-25 | [Improved global accuracy in RNA structure prediction with Nucleo](https://www.biorxiv.org/content/10.64898/2026.12.07.771142v2) | Joshi, C. K. et al. |
+| 2026-12-25 | [scFair: Geometry-Aware Gene Selection with Cell-Type Marker Coverage](https://www.biorxiv.org/content/10.64898/2026.08.08.743679v2) | Li, Z. et al. |
+| 2026-12-25 | [PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models](https://www.biorxiv.org/content/10.64898/2026.12.18.775061v1) | Liu, M. et al. |
+| 2026-12-25 | [CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance](https://www.biorxiv.org/content/10.64898/2026.12.17.774799v1) | Xu, X. et al. |
+| 2026-12-25 | [Associations between predicted metabolic pathways of gut microbiota and stunting in rural Malawian young children](https://www.biorxiv.org/content/10.64898/2026.12.17.775040v1) | Mangani, P. et al. |
+| 2026-12-25 | [US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs](https://www.biorxiv.org/content/10.64898/2026.12.20.775544v1) | Zhu, Y. et al. |
+| 2026-12-25 | [Haplotype-based relationships for genomic selection and association mapping: a case study in a commercial hybrid maize breeding program](https://www.biorxiv.org/content/10.64898/2026.12.18.774453v1) | Kadoumi, R. et al. |
+| 2026-12-25 | [Colonization, assortative mating, elite over-reproduction, discrimination and non-causal genotype associations with social traits](https://www.biorxiv.org/content/10.64898/2026.12.22.776268v1) | Nielsen et al. |
+| 2026-12-25 | [Molecular signatures of insecticide resistance in Anopheles albimanus populations across Central America, a target for malaria elimination](https://www.biorxiv.org/content/10.64898/2026.12.22.776099v1) | Lol, J. C. et al. |

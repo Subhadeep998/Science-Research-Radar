@@ -98,64 +98,64 @@
 
 ## 🧬 Genomics & Genetics
 
-- 2026-12-24 · [RetroMol: Parsing a shared encoding from natural products and their biosynthetic gene clusters](https://www.biorxiv.org/content/10.64898/2026.06.12.731935v2)
-- 2026-12-24 · [Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?](https://www.biorxiv.org/content/10.64898/2026.12.11.773232v2)
-- 2026-12-24 · [Decomposing scanner batch effects and their impact on pathology foundation models](https://www.biorxiv.org/content/10.64898/2026.10.07.757122v2)
-- 2026-12-24 · [Consensus and Robustness of Tumour versus Normal Gene Expression across Public Datasets in Three Gynaecological Cancers](https://www.biorxiv.org/content/10.64898/2026.12.10.773140v2)
+- 2026-12-26 · [Sex chromosome variation across 500 million years of vertebrate evolution](https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1)
+- 2026-12-26 · [ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays](https://www.biorxiv.org/content/10.64898/2026.01.29.702677v2)
+- 2026-12-25 · [CryoForge: a high-fidelity cryo-EM modeling agent that knows when to act and stop](https://www.biorxiv.org/content/10.64898/2026.08.15.745007v2)
+- 2026-12-25 · [Improved global accuracy in RNA structure prediction with Nucleo](https://www.biorxiv.org/content/10.64898/2026.12.07.771142v2)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
 - 2026-12-25 · [Differential effects of AMPA receptor inhibition on seizure-like events in murine and human brain slices](https://www.biorxiv.org/content/10.64898/2026.11.10.765159v2)
-- 2026-12-24 · [Neurons in the medial prefrontal cortex that are not modulated by hippocampal sharp-wave ripples show stronger spatial tuning and choice-related activity](https://www.biorxiv.org/content/10.1101/2024.09.09.610935v3)
-- 2026-12-24 · [The time course of co-speech gesture production: An MEG study](https://www.biorxiv.org/content/10.64898/2026.05.04.722691v2)
-- 2026-12-24 · [A model of schema and compositional learning based on biological dimensionality reduction during sleep](https://www.biorxiv.org/content/10.64898/2026.05.27.728344v2)
+- 2026-12-25 · [The Ingestive Response Reflects Neural Dynamics in Gustatory Cortex](https://www.biorxiv.org/content/10.1101/2025.10.01.679845v3)
+- 2026-12-25 · [Dopaminergic Modulation of Mushroom Body Output Neurons Mediates Nociception-Induced Escape in Drosophila](https://www.biorxiv.org/content/10.64898/2026.01.04.697536v4)
+- 2026-12-25 · [The time course of co-speech gesture production: An MEG study](https://www.biorxiv.org/content/10.64898/2026.05.04.722691v3)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
-- 2026-12-24 · [Magnesium and multivalent metals drive chaperone failure](https://www.biorxiv.org/content/10.64898/2026.12.12.773520v2)
-- 2026-12-24 · [Structures of podovirus DNA-injection proteins provide insights into the assembly mechanism of the molecular apparatus responsible for translocation of viral DNA into host cells](https://www.biorxiv.org/content/10.64898/2026.12.21.775670v2)
-- 2026-12-24 · [PySTARC: GPU-accelerated Brownian dynamics for bimolecular association rate constants](https://www.biorxiv.org/content/10.64898/2026.09.28.754770v2)
-- 2026-12-24 · [The mechanical response of talin-2](https://www.biorxiv.org/content/10.64898/2026.11.05.764451v3)
+- 2026-12-25 · [SIMUV: A Mass Spectrometry Workflow to Detect de novo Protein Proximity Networks in Heart Tissue](https://www.biorxiv.org/content/10.64898/2026.12.18.775033v1)
+- 2026-12-25 · [A consensus kinetic model for yeast alcohol dehydrogenase ADH1](https://www.biorxiv.org/content/10.64898/2026.12.17.775023v1)
+- 2026-12-25 · [Dual-modified mRNAs with streamlined production and attenuated host response](https://www.biorxiv.org/content/10.64898/2026.12.24.776711v1)
+- 2026-12-25 · [Morphology, Slow Dynamics, and Composition-Controlled Phase Behavior in a Minimal Model of Dps:DNA Co-Condensation](https://www.biorxiv.org/content/10.64898/2025.11.28.691232v3)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
-- 2026-12-24 · [Site-Specific Fluorescent Labeling via SpyTag-SpyCatcher for Rapid Hybridoma Screening in Semi-Solid Medium](https://www.biorxiv.org/content/10.64898/2026.08.21.746134v3)
-- 2026-12-24 · [Collapsing retroviruses for efficient delivery of viro-toxic cargoes](https://www.biorxiv.org/content/10.64898/2026.06.28.735095v2)
-- 2026-12-24 · [Co-abundant microbial guilds define five gut microbiome types across two Japanese cohorts: associations with microbial metabolism and host physiology](https://www.biorxiv.org/content/10.64898/2026.09.07.749831v2)
-- 2026-12-24 · [Naphthalene exposure mobilizes aromatic-hydrocarbon catabolic enzyme homologs in distal gut commensals](https://www.biorxiv.org/content/10.64898/2026.10.09.758022v2)
+- 2026-12-26 · [Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic cat](https://www.biorxiv.org/content/10.64898/2026.12.23.776514v1)
+- 2026-12-25 · [Lineage-specific DNA demethylation by Ten-Eleven Translocation proteins orchestrates definitive hematopoiesis](https://www.biorxiv.org/content/10.64898/2026.04.29.721744v2)
+- 2026-12-25 · [Site-Specific Fluorescent Labeling via SpyTag-SpyCatcher for Rapid Hybridoma Screening in Semi-Solid Medium](https://www.biorxiv.org/content/10.64898/2026.08.21.746134v4)
+- 2026-12-25 · [Higher endothelial GSDMD, a lower capillary endothelial fraction and fibrosis in systemic sclerosis skin: layer and cell-class organisation](https://www.biorxiv.org/content/10.64898/2026.05.03.722547v3)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
+- 2026-12-25 · [Regulatory hypermethylation and DNMT3B-linked venetoclax resistance in CBFA2T3-GLIS2 pediatric AML](https://www.biorxiv.org/content/10.64898/2026.10.01.756000v2)
+- 2026-12-25 · [Resolving the phosphoproteome across scales directly from transcriptomes](https://www.biorxiv.org/content/10.64898/2026.11.29.769864v2)
 - 2026-12-24 · [KaryoTap-based scDNA seq assessment of aneuploidy induction by hydroquinone in hematopoietic stem cells](https://www.biorxiv.org/content/10.64898/2026.11.02.763824v2)
 - 2026-12-24 · [Endogenous PROM1 activation redistributes liver cancer cells along a preexisting differentiation axis](https://www.biorxiv.org/content/10.64898/2026.11.01.763386v2)
-- 2026-12-24 · [CD40 agonism and epigenetic reprogramming enhance immunotherapy response in high-risk neuroblastoma](https://www.biorxiv.org/content/10.64898/2026.12.07.772100v3)
-- 2026-12-23 · [NAD+ metabolism confers targetable vulnerability to Hodgkin lymphoma.](https://www.biorxiv.org/content/10.64898/2026.12.22.775982v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
+- 2026-12-25 · [Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae](https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1)
+- 2026-12-25 · [Holotomographic estimation of doxorubicin sensitivity from summed nuclear volume in living colorectal cancer organoids](https://www.biorxiv.org/content/10.64898/2026.12.06.767049v2)
 - 2026-12-24 · [Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates phenotype of chondrocytes](https://www.biorxiv.org/content/10.64898/2026.10.19.760217v2)
 - 2026-12-24 · [From Fabrication to Flow: Impact of Print Orientation on Surface Qualities and Capillary-Driven Flow in SLA-based Open Microchannels](https://www.biorxiv.org/content/10.64898/2026.04.10.717746v2)
-- 2026-12-23 · [A phylogeny-aware sequence model captures site-specific conservation and dependencies in bacterial codon choice](https://www.biorxiv.org/content/10.64898/2026.12.06.771670v2)
-- 2026-12-23 · [Producing an ethanol-acetate mixture in the syngas-fermenting first stage reduces the pH-control requirements in the yeast-producing second stage of a CO-to-Protein system](https://www.biorxiv.org/content/10.64898/2026.12.22.776063v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
-- 2026-12-24 · [Stochastic failure accumulation as a foundation for exponential mortality and selective disappearance](https://www.biorxiv.org/content/10.64898/2026.05.25.727614v3)
-- 2026-12-24 · [Mutualistic rhizobia harbor genetic variation for traits related to parasite infection](https://www.biorxiv.org/content/10.64898/2026.01.20.700730v3)
-- 2026-12-24 · [Adaptive tracking contributes to the invasion success of a global pest insect](https://www.biorxiv.org/content/10.64898/2026.02.26.708249v4)
-- 2026-12-24 · [Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs](https://www.biorxiv.org/content/10.64898/2026.11.28.769910v2)
+- 2026-12-25 · [A molecular glue in plants: The lectin domain of LecRK-I.9 creates persistent plasma membrane - cell wall connections](https://www.biorxiv.org/content/10.1101/2025.08.14.670329v3)
+- 2026-12-25 · [Anionic lipids stabilize etioplast prolamellar bodies and facilitate thylakoid biogenesis during etioplast-to-chloroplast differentiation](https://www.biorxiv.org/content/10.64898/2026.10.31.763292v2)
+- 2026-12-25 · [Distinct roles of qE and PGR5 in protecting the photosynthetic machinery under submergence in Arabidopsis thaliana](https://www.biorxiv.org/content/10.64898/2026.12.20.775686v2)
+- 2026-12-25 · [Non-viability of YY genotypes in Cannabis sativa: the X chromosome is essential for female gametophyte function](https://www.biorxiv.org/content/10.64898/2026.12.22.776177v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
