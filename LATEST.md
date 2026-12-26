@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 25 December 2026
+# 🛰️ Research digest — 26 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -8,11 +8,12 @@
 
 - **Nature** · [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) — _Mallick A et al._
 - **Nature** · [Versatile photonic integration of modulation-free stabilized lasers](https://doi.org/10.1038/s41586-026-11487-3) — _Heim DAS et al._
+- **Science** · [Remote entanglement of solid-state spin qubits integrated in broadband waveguides](https://doi.org/10.1126/science.aej9605) — _Waas C et al._
+- **Science** · [Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction](https://doi.org/10.1126/science.aeh3926) — _Li X et al._
+- **Cell** · [Molecular dissection of protein complexes isolated from sections of human brain](https://doi.org/10.1016/j.cell.2026.11.037) — _El-Baba TJ et al._
 - **Cell** · [Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses](https://doi.org/10.1016/j.cell.2026.11.035) — _Kathuria KR et al._
-- **Cell** · [RNA-templated gene synthesis converges on membrane depolarization for antiviral defense](https://doi.org/10.1016/j.cell.2026.11.034) — _Buyukyoruk M et al._
-- **The Lancet** · [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) — _Radtke AV et al._
-- **PNAS** · [Structural mechanism of prestin-membrane mechanotransduction](https://doi.org/10.1073/pnas.2614181123) — _Bavi N et al._
-- **PNAS** · [Time-resolved metagenomics reveals microbiome-resistome crosstalk and population-genomic turnover in a One Health ecosystem](https://doi.org/10.1073/pnas.2619915123) — _Xing J et al._
+- **PNAS** · [A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation](https://doi.org/10.1073/pnas.2635738123) — _Li DQ et al._
+- **PNAS** · [Bioengineered algal lipids enriched in medium- and long-chain triglycerides, linoleate and sn-2 palmitate for human milk fat substitutes](https://doi.org/10.1073/pnas.2635030123) — _Lin JY et al._
 
 ## 🤖 AI & Computing
 
@@ -106,10 +107,10 @@
 
 ## 🧠 Neuroscience
 
+- 2026-12-25 · [Differential effects of AMPA receptor inhibition on seizure-like events in murine and human brain slices](https://www.biorxiv.org/content/10.64898/2026.11.10.765159v2)
 - 2026-12-24 · [Neurons in the medial prefrontal cortex that are not modulated by hippocampal sharp-wave ripples show stronger spatial tuning and choice-related activity](https://www.biorxiv.org/content/10.1101/2024.09.09.610935v3)
 - 2026-12-24 · [The time course of co-speech gesture production: An MEG study](https://www.biorxiv.org/content/10.64898/2026.05.04.722691v2)
 - 2026-12-24 · [A model of schema and compositional learning based on biological dimensionality reduction during sleep](https://www.biorxiv.org/content/10.64898/2026.05.27.728344v2)
-- 2026-12-24 · [Masking Strategies for FastSurfer Integration into the HCP Pipeline at Standard Resolution](https://www.biorxiv.org/content/10.64898/2026.05.29.728714v2)
 
 [More Neuroscience →](fields/neuroscience.md)
 
@@ -160,10 +161,10 @@
 
 ## 🩺 Medicine & Public Health
 
-- 2026-12-24 · [Genomic wastewater surveillance of human and animal influenza A viruses in California during the flu season](https://www.medrxiv.org/content/10.64898/2026.06.10.26355323v2)
-- 2026-12-24 · [Improving evidence-based practice across professional boundaries: Pilot implementation evaluation of an interprofessional journal club toolkit in a hospice setting](https://www.medrxiv.org/content/10.64898/2026.12.23.26371342v2)
-- 2026-12-24 · [Electronic health data exploring cardiorespiratory responses of transfusions in preterm infants: An international multicenter cohort study](https://www.medrxiv.org/content/10.64898/2026.09.01.26361418v2)
-- 2026-12-24 · [Systematic artifacts from Illumina two-color chemistry confound variant identification and actionability in clinical panels](https://www.medrxiv.org/content/10.1101/2025.10.17.25338254v2)
+- 2026-12-25 · [Tracking Depression Recovery after Deep Brain Stimulation with Generalizable Electrophysiology Biomarkers Collected at Home](https://www.medrxiv.org/content/10.64898/2026.04.13.26350107v3)
+- 2026-12-25 · [Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA](https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v2)
+- 2026-12-25 · [Evaluation of the evolution of SARS-CoV-2 Omicron variant and the spreading of LP.8.1 and NB.1.8.1](https://www.medrxiv.org/content/10.1101/2025.06.16.25329694v2)
+- 2026-12-25 · [From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria](https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

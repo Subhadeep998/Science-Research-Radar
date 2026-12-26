@@ -29,9 +29,9 @@
 | Journal | Paper | Published |
 |:--|:--|:--|
 | **Nature** | [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) | 2026-12-23 |
-| **Cell** | [Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses](https://doi.org/10.1016/j.cell.2026.11.035) | 2026-12-23 |
-| **The Lancet** | [Rapidly progressive dementia and intractable insomnia in a 31-year-old woman](https://doi.org/10.1016/s0140-6736(26)01648-x) | 2026-12-18 |
-| **PNAS** | [Structural mechanism of prestin-membrane mechanotransduction](https://doi.org/10.1073/pnas.2614181123) | 2026-12-23 |
+| **Science** | [Remote entanglement of solid-state spin qubits integrated in broadband waveguides](https://doi.org/10.1126/science.aej9605) | 2026-12-24 |
+| **Cell** | [Molecular dissection of protein complexes isolated from sections of human brain](https://doi.org/10.1016/j.cell.2026.11.037) | 2026-12-24 |
+| **PNAS** | [A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation](https://doi.org/10.1073/pnas.2635738123) | 2026-12-24 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

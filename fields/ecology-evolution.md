@@ -1,6 +1,6 @@
 # 🌿 Ecology & Evolution
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-25
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-26
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -16,6 +16,6 @@
 | 2026-12-23 | [Plastic and evolutionary responses of plants to sea level rise alter marsh ecosystem processes: Lessons from an eco-evolutionary model](https://www.biorxiv.org/content/10.64898/2026.12.22.776075v1) | Vahsen, M. L. et al. |
 | 2026-12-23 | [Eggs surviving heat stress carry developmental costs in an insect facing near-lethal microclimates](https://www.biorxiv.org/content/10.64898/2026.12.22.776068v1) | Page, E. et al. |
 | 2026-12-23 | [Using stationary and short-distance traveling eBird checklists to plan repeat waterbird surveys in a tropical mangrove reserve](https://www.biorxiv.org/content/10.64898/2026.12.10.772917v3) | Huynh, D.-H. et al. |
-| 2026-12-22 | [Reciprocal sign epistasis and incomplete specificity transfer in apicomplexan lactate dehydrogenases](https://www.biorxiv.org/content/10.1101/2023.06.21.545977v2) | Wirth, J. D. et al. |
-| 2026-12-22 | [ProtFinder: An efficient machine learning framework for protein model selection on real data](https://www.biorxiv.org/content/10.64898/2026.08.04.742760v2) | Nguyen Huy, T. et al. |
-| 2026-12-22 | [Biocompatible secondary metabolites from the endophytic fungus Alternaria alstroemeriae promote in vitro rhizogenesis without tissue browning in Oryza sativa L](https://www.biorxiv.org/content/10.64898/2026.12.20.775666v2) | DB, B. et al. |
+| 2026-12-23 | [Constitutive expression of the OsNAS2 gene in wheat enhances arbuscular mycorrhizal colonisation, with trade-offs in grain zinc bioaccessibility](https://www.biorxiv.org/content/10.64898/2026.12.22.776035v1) | Patil, R. et al. |
+| 2026-12-23 | [Fluoride Exporter (FEX) is a fluoride-selective ion channel operating at both plasma membrane and tonoplast in Arabidopsis thaliana](https://www.biorxiv.org/content/10.64898/2026.12.22.775781v1) | Gradogna, A. et al. |
+| 2026-12-23 | [Transfer mulching modifies soil-plant water relations and crop resource-use efficiency](https://www.biorxiv.org/content/10.64898/2026.12.22.776095v1) | George, L. et al. |

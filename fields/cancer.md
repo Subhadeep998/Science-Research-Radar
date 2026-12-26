@@ -1,6 +1,6 @@
 # 🎯 Cancer Research
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-25
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-26
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -18,4 +18,3 @@
 | 2026-12-23 | [T-cell inflammation promotes malignant transition in colon precancer](https://www.biorxiv.org/content/10.64898/2026.12.16.774588v1) | Qin, Y. et al. |
 | 2026-12-23 | [Role of IFNγ-STAT1 Signaling in Microenvironment-Induced Proliferation and Venetoclax Resistance of CLL Cells](https://www.biorxiv.org/content/10.64898/2026.12.16.771846v1) | Boudny, M. et al. |
 | 2026-12-23 | [KDM4 upregulation does not confer a therapeutic vulnerability in IDH1/2-mutant acute myeloid leukemia](https://www.biorxiv.org/content/10.64898/2026.12.21.775970v1) | Sternadt, D. et al. |
-| 2026-12-22 | [A harmonized single-cell RNA-seq atlas of human localized and metastatic prostate cancers and benign tissues](https://www.biorxiv.org/content/10.64898/2026.05.18.725966v2) | Cho, H. et al. |
