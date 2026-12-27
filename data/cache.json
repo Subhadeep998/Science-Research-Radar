@@ -904,6 +904,12 @@
     "who": "Cimermancic, P. et al."
    },
    {
+    "date": "2026-12-26",
+    "title": "Population-level analyses of clinical Coccidioides species from New Mexico causing coccidioidomycosis",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774932v1",
+    "who": "Salazar-Hamm, P. S. et al."
+   },
+   {
     "date": "2026-12-25",
     "title": "CryoForge: a high-fidelity cryo-EM modeling agent that knows when to act and stop",
     "link": "https://www.biorxiv.org/content/10.64898/2026.08.15.745007v2",
@@ -914,12 +920,6 @@
     "title": "Improved global accuracy in RNA structure prediction with Nucleo",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771142v2",
     "who": "Joshi, C. K. et al."
-   },
-   {
-    "date": "2026-12-25",
-    "title": "scFair: Geometry-Aware Gene Selection with Cell-Type Marker Coverage",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.08.08.743679v2",
-    "who": "Li, Z. et al."
    }
   ],
   "neuroscience": [
@@ -1102,6 +1102,12 @@
     "who": "Xue, N. et al."
    },
    {
+    "date": "2026-12-26",
+    "title": "Self-reactive TCRs recognizing diverse antigen-presenting molecules drive differentiation along the human unconventional PD-1+ CD8αα+ TCRαβ+ lineage",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774902v1",
+    "who": "Zhang, K. et al."
+   },
+   {
     "date": "2026-12-25",
     "title": "Lineage-specific DNA demethylation by Ten-Eleven Translocation proteins orchestrates definitive hematopoiesis",
     "link": "https://www.biorxiv.org/content/10.64898/2026.04.29.721744v2",
@@ -1136,12 +1142,6 @@
     "title": "ReproMB Atlas: a web-based tool for mining the female reproductive tract and the gut microbiomes",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.23.776308v1",
     "who": "Garach Velez, I. et al."
-   },
-   {
-    "date": "2026-12-25",
-    "title": "Prebiotic substrate prioritization in Segatella copri, a therapeutic target for gut microbiome repair in undernourished Bangladeshi children",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.23.776195v1",
-    "who": "Kiehn, E. et al."
    }
   ],
   "cancer": [

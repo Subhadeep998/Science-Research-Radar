@@ -16,6 +16,6 @@
 | 2026-12-26 | [MOCKDOCK: A Practical Evaluation of Chemical Language Models in Structure-Based Drug Discovery](https://www.biorxiv.org/content/10.64898/2026.12.17.774895v1) | Lin, S.-H. et al. |
 | 2026-12-26 | [Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform](https://www.biorxiv.org/content/10.64898/2026.12.17.774302v1) | Osman, W. et al. |
 | 2026-12-26 | [DART Reveals Reproducible Associations Across Discordant Parkinson's Disease Proteomics Studies](https://www.biorxiv.org/content/10.64898/2026.12.17.774723v1) | Cimermancic, P. et al. |
+| 2026-12-26 | [Population-level analyses of clinical Coccidioides species from New Mexico causing coccidioidomycosis](https://www.biorxiv.org/content/10.64898/2026.12.17.774932v1) | Salazar-Hamm, P. S. et al. |
 | 2026-12-25 | [CryoForge: a high-fidelity cryo-EM modeling agent that knows when to act and stop](https://www.biorxiv.org/content/10.64898/2026.08.15.745007v2) | Feng, W. et al. |
 | 2026-12-25 | [Improved global accuracy in RNA structure prediction with Nucleo](https://www.biorxiv.org/content/10.64898/2026.12.07.771142v2) | Joshi, C. K. et al. |
-| 2026-12-25 | [scFair: Geometry-Aware Gene Selection with Cell-Type Marker Coverage](https://www.biorxiv.org/content/10.64898/2026.08.08.743679v2) | Li, Z. et al. |
