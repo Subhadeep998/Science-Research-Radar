@@ -1,6 +1,6 @@
 # 🌿 Ecology & Evolution
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-26
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-27
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -18,4 +18,3 @@
 | 2026-12-24 | [Adaptive tracking contributes to the invasion success of a global pest insect](https://www.biorxiv.org/content/10.64898/2026.02.26.708249v4) | McCabe, E. et al. |
 | 2026-12-24 | [Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs](https://www.biorxiv.org/content/10.64898/2026.11.28.769910v2) | Dyer et al. |
 | 2026-12-24 | [Exploring the accessibility of adaptive pathways of the SARS-CoV-2 spike protein](https://www.biorxiv.org/content/10.64898/2026.12.22.776043v1) | Marques, M. C. et al. |
-| 2026-12-23 | [Endogenous and environmentally modulated leaf shape plasticity in glasshouse-grown Boquila trifoliolata](https://www.biorxiv.org/content/10.64898/2026.09.03.749126v2) | Cvrckova, F. et al. |

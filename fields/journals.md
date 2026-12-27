@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-26
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-27
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 

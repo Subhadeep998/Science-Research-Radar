@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 26 December 2026
+# 🛰️ Research digest — 27 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -100,53 +100,53 @@
 
 - 2026-12-26 · [Sex chromosome variation across 500 million years of vertebrate evolution](https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1)
 - 2026-12-26 · [ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays](https://www.biorxiv.org/content/10.64898/2026.01.29.702677v2)
-- 2026-12-25 · [CryoForge: a high-fidelity cryo-EM modeling agent that knows when to act and stop](https://www.biorxiv.org/content/10.64898/2026.08.15.745007v2)
-- 2026-12-25 · [Improved global accuracy in RNA structure prediction with Nucleo](https://www.biorxiv.org/content/10.64898/2026.12.07.771142v2)
+- 2026-12-26 · [SpliceVarMech: A causal generative framework for mechanistic interpretation of non-canonical splicing variants](https://www.biorxiv.org/content/10.64898/2026.11.19.767866v2)
+- 2026-12-26 · [Shared binding sites for the chromosomal architectural protein Su(Hw) mediate physical interactions between Drosophila TAD boundaries](https://www.biorxiv.org/content/10.64898/2026.05.28.727987v3)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
-- 2026-12-25 · [Differential effects of AMPA receptor inhibition on seizure-like events in murine and human brain slices](https://www.biorxiv.org/content/10.64898/2026.11.10.765159v2)
-- 2026-12-25 · [The Ingestive Response Reflects Neural Dynamics in Gustatory Cortex](https://www.biorxiv.org/content/10.1101/2025.10.01.679845v3)
-- 2026-12-25 · [Dopaminergic Modulation of Mushroom Body Output Neurons Mediates Nociception-Induced Escape in Drosophila](https://www.biorxiv.org/content/10.64898/2026.01.04.697536v4)
-- 2026-12-25 · [The time course of co-speech gesture production: An MEG study](https://www.biorxiv.org/content/10.64898/2026.05.04.722691v3)
+- 2026-12-26 · [Dose-specific acute effects of ketamine injection on functional brain network organization in mice](https://www.biorxiv.org/content/10.64898/2026.09.03.749142v2)
+- 2026-12-26 · [MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward](https://www.biorxiv.org/content/10.64898/2026.12.21.775750v1)
+- 2026-12-26 · [Distinct cardiac influences on visual and somatosensory detection in humans](https://www.biorxiv.org/content/10.64898/2026.12.22.775806v1)
+- 2026-12-26 · [Sex-Biased Development of Postsynaptic Scaffolds and Receptors in Human Visual Cortex](https://www.biorxiv.org/content/10.64898/2026.12.17.774876v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
-- 2026-12-25 · [SIMUV: A Mass Spectrometry Workflow to Detect de novo Protein Proximity Networks in Heart Tissue](https://www.biorxiv.org/content/10.64898/2026.12.18.775033v1)
-- 2026-12-25 · [A consensus kinetic model for yeast alcohol dehydrogenase ADH1](https://www.biorxiv.org/content/10.64898/2026.12.17.775023v1)
-- 2026-12-25 · [Dual-modified mRNAs with streamlined production and attenuated host response](https://www.biorxiv.org/content/10.64898/2026.12.24.776711v1)
-- 2026-12-25 · [Morphology, Slow Dynamics, and Composition-Controlled Phase Behavior in a Minimal Model of Dps:DNA Co-Condensation](https://www.biorxiv.org/content/10.64898/2025.11.28.691232v3)
+- 2026-12-26 · [Bisphosphonates lack direct in vitro activity against SARS-CoV-2](https://www.biorxiv.org/content/10.64898/2026.09.07.749793v2)
+- 2026-12-26 · [Autoregulatory splicing of the SAFB homolog PHM-2 couples exon choice to organismal function in C. elegans](https://www.biorxiv.org/content/10.64898/2026.12.22.776025v1)
+- 2026-12-26 · [The stress-activated MAP kinase Mpk1 regulates the assembly and composition of heat-induced stress granules](https://www.biorxiv.org/content/10.64898/2026.12.18.775319v1)
+- 2026-12-26 · [Divergent SYCP2/3 homologs promote kinetochore loading of KKT3 in Trypanosoma brucei](https://www.biorxiv.org/content/10.64898/2026.12.22.776010v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
 - 2026-12-26 · [Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic cat](https://www.biorxiv.org/content/10.64898/2026.12.23.776514v1)
-- 2026-12-25 · [Lineage-specific DNA demethylation by Ten-Eleven Translocation proteins orchestrates definitive hematopoiesis](https://www.biorxiv.org/content/10.64898/2026.04.29.721744v2)
-- 2026-12-25 · [Site-Specific Fluorescent Labeling via SpyTag-SpyCatcher for Rapid Hybridoma Screening in Semi-Solid Medium](https://www.biorxiv.org/content/10.64898/2026.08.21.746134v4)
-- 2026-12-25 · [Higher endothelial GSDMD, a lower capillary endothelial fraction and fibrosis in systemic sclerosis skin: layer and cell-class organisation](https://www.biorxiv.org/content/10.64898/2026.05.03.722547v3)
+- 2026-12-26 · [SpoT couples glutamate homeostasis to acid resistance in Escherichia coli](https://www.biorxiv.org/content/10.64898/2026.01.26.700336v3)
+- 2026-12-26 · [Four decades of virulence phenotypes and genomes reveal the evolutionary processes that shape resistance-breaking variants of the lettuce downy mildew pathogen Bremia lactucae](https://www.biorxiv.org/content/10.64898/2026.12.25.776141v1)
+- 2026-12-26 · [Environmental exposure and colony history jointly shape the skin microbiome of rewilded laboratory mice](https://www.biorxiv.org/content/10.64898/2026.12.25.776502v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
+- 2026-12-26 · [Characterization of the Tumor Immune Microenvironment in the Subcutaneous MOC2 Model of Head and Neck Squamous Cell Carcinoma](https://www.biorxiv.org/content/10.64898/2026.12.17.774897v1)
+- 2026-12-26 · [Fusion genes are common, ctDNA-detectable drivers of resistance, and n-of-1 amplification-related CRISPR dependencies in breast cancer](https://www.biorxiv.org/content/10.64898/2026.12.17.772930v1)
 - 2026-12-25 · [Regulatory hypermethylation and DNMT3B-linked venetoclax resistance in CBFA2T3-GLIS2 pediatric AML](https://www.biorxiv.org/content/10.64898/2026.10.01.756000v2)
 - 2026-12-25 · [Resolving the phosphoproteome across scales directly from transcriptomes](https://www.biorxiv.org/content/10.64898/2026.11.29.769864v2)
-- 2026-12-24 · [KaryoTap-based scDNA seq assessment of aneuploidy induction by hydroquinone in hematopoietic stem cells](https://www.biorxiv.org/content/10.64898/2026.11.02.763824v2)
-- 2026-12-24 · [Endogenous PROM1 activation redistributes liver cancer cells along a preexisting differentiation axis](https://www.biorxiv.org/content/10.64898/2026.11.01.763386v2)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
+- 2026-12-26 · [Machine-learning-guided enzyme discovery and fusion engineering of a multicomponent alkane oxidation system for methyl 12-aminododecanoate production](https://www.biorxiv.org/content/10.64898/2026.09.10.749670v2)
+- 2026-12-26 · [Efficacy of Platelet-Derived Extracellular Vesicles and Heat-Treated Platelet Lysate Against Rotenone-Induced Mitochondrial Injury: Relevance to Parkinson's Disease](https://www.biorxiv.org/content/10.1101/2025.09.11.675564v3)
+- 2026-12-26 · [DeepRoot: Deep learning reveals 3D root architecture and environmental signatures in soil using low-field MRI](https://www.biorxiv.org/content/10.64898/2026.12.17.774796v1)
 - 2026-12-25 · [Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae](https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1)
-- 2026-12-25 · [Holotomographic estimation of doxorubicin sensitivity from summed nuclear volume in living colorectal cancer organoids](https://www.biorxiv.org/content/10.64898/2026.12.06.767049v2)
-- 2026-12-24 · [Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates phenotype of chondrocytes](https://www.biorxiv.org/content/10.64898/2026.10.19.760217v2)
-- 2026-12-24 · [From Fabrication to Flow: Impact of Print Orientation on Surface Qualities and Capillary-Driven Flow in SLA-based Open Microchannels](https://www.biorxiv.org/content/10.64898/2026.04.10.717746v2)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
@@ -161,10 +161,10 @@
 
 ## 🩺 Medicine & Public Health
 
+- 2026-12-26 · [From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench](https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v2)
+- 2026-12-26 · [Learning-by-Doing to Adapt a Digital Community Engagement Strategy for Reaching Zero-Dose Children in Kano State, Nigeria: A Program Case Study](https://www.medrxiv.org/content/10.64898/2026.10.08.26365040v2)
 - 2026-12-25 · [Tracking Depression Recovery after Deep Brain Stimulation with Generalizable Electrophysiology Biomarkers Collected at Home](https://www.medrxiv.org/content/10.64898/2026.04.13.26350107v3)
 - 2026-12-25 · [Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA](https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v2)
-- 2026-12-25 · [Evaluation of the evolution of SARS-CoV-2 Omicron variant and the spreading of LP.8.1 and NB.1.8.1](https://www.medrxiv.org/content/10.1101/2025.06.16.25329694v2)
-- 2026-12-25 · [From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria](https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 
