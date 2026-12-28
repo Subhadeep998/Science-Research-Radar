@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-28 | [Charting normative brain dynamics across the human lifespan](https://www.biorxiv.org/content/10.64898/2026.03.06.710057v2) | Yang, Y. et al. |
 | 2026-12-27 | [SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons](https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1) | Nakamura, K. et al. |
 | 2026-12-27 | [What do neuronal engulfment sites reveal about individual microglia in the developing brain?](https://www.biorxiv.org/content/10.64898/2026.12.26.776855v1) | Navarro Quiroz, R. et al. |
 | 2026-12-27 | [Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation](https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1) | Pesti, B. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-27 | [Bottom-up input robustly drives cortical burst firing](https://www.biorxiv.org/content/10.64898/2026.12.21.775914v1) | Tang, V. D. et al. |
 | 2026-12-27 | [A generative neocortical-hippocampal network model of memory replay](https://www.biorxiv.org/content/10.64898/2026.12.22.776030v1) | Fontaine, L. et al. |
 | 2026-12-27 | [Dense core vesicles map neuropeptide signaling across the fly brain-and-cord](https://www.biorxiv.org/content/10.64898/2026.11.30.770294v2) | Azatian, Y. et al. |
-| 2026-12-27 | [KLF4 redirects late retinal progenitor fate by coordinating transcriptional and chromatin accessibility changes](https://www.biorxiv.org/content/10.64898/2026.06.28.734840v3) | Oliveira-Valenca, V. M. et al. |

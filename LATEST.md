@@ -98,28 +98,28 @@
 
 ## 🧬 Genomics & Genetics
 
+- 2026-12-28 · [MalusSage 1.0: a large language model for evidence-grounded apple research](https://www.biorxiv.org/content/10.64898/2026.12.11.772858v2)
+- 2026-12-28 · [Probabilistic coupling of cellular and microenvironmental heterogeneity by masked conditional density-ratio learning](https://www.biorxiv.org/content/10.64898/2026.04.21.719876v2)
 - 2026-12-27 · [BRPF1 haploinsufficiency disrupts Wnt signaling during human neurodevelopment](https://www.biorxiv.org/content/10.64898/2026.12.22.775853v1)
 - 2026-12-27 · [ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data](https://www.biorxiv.org/content/10.64898/2026.12.17.771069v1)
-- 2026-12-27 · [Functional mapping of noncoding regulatory variants prioritizes candidate genes associated with chronic obstructive pulmonary disease](https://www.biorxiv.org/content/10.64898/2026.12.17.773522v1)
-- 2026-12-27 · [Gene function and expression profiling in yeast spores, killifish diapause embryos, and their offspring cells reveal common regulatory patterns of dormancy](https://www.biorxiv.org/content/10.64898/2026.05.08.723705v3)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
+- 2026-12-28 · [Charting normative brain dynamics across the human lifespan](https://www.biorxiv.org/content/10.64898/2026.03.06.710057v2)
 - 2026-12-27 · [SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons](https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1)
 - 2026-12-27 · [What do neuronal engulfment sites reveal about individual microglia in the developing brain?](https://www.biorxiv.org/content/10.64898/2026.12.26.776855v1)
 - 2026-12-27 · [Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation](https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1)
-- 2026-12-27 · [The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster](https://www.biorxiv.org/content/10.64898/2026.12.22.776101v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
+- 2026-12-28 · [NLRP3 links mitochondrial metabolic adaptation to endometrial decidualization and is dysregulated in recurrent implantation failure](https://www.biorxiv.org/content/10.64898/2026.12.18.775070v1)
+- 2026-12-28 · [Computationally designed RNA aptamers reveal pathological FUS assemblies](https://www.biorxiv.org/content/10.1101/2025.04.30.651570v3)
 - 2026-12-27 · [Competing scaffold proteins direct the shared kinase GSK3 to alternative developmental signaling outputs](https://www.biorxiv.org/content/10.64898/2026.12.18.775365v1)
 - 2026-12-27 · [Trafficking protein TMED5 regulates plasma cholesterol and triglycerides by promoting the intracellular glycomaturation of LPL and LIPC](https://www.biorxiv.org/content/10.64898/2026.12.17.774884v1)
-- 2026-12-27 · [Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search](https://www.biorxiv.org/content/10.1101/2025.04.21.649820v2)
-- 2026-12-26 · [Bisphosphonates lack direct in vitro activity against SARS-CoV-2](https://www.biorxiv.org/content/10.64898/2026.09.07.749793v2)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
@@ -145,17 +145,17 @@
 
 - 2026-12-27 · [Function of encapsulated rat islets in sulfated and intermediate G alginate in diabetic immunocompetent and immunodeficient mice](https://www.biorxiv.org/content/10.64898/2026.12.17.774789v1)
 - 2026-12-27 · [An ultrashort DNA fluorogenic aptamer as a reporter for diverse sensing applications](https://www.biorxiv.org/content/10.64898/2026.12.17.774966v1)
-- 2026-12-26 · [Machine-learning-guided enzyme discovery and fusion engineering of a multicomponent alkane oxidation system for methyl 12-aminododecanoate production](https://www.biorxiv.org/content/10.64898/2026.09.10.749670v2)
-- 2026-12-26 · [Efficacy of Platelet-Derived Extracellular Vesicles and Heat-Treated Platelet Lysate Against Rotenone-Induced Mitochondrial Injury: Relevance to Parkinson's Disease](https://www.biorxiv.org/content/10.1101/2025.09.11.675564v3)
+- 2026-12-27 · [A lumbar spine-inspired multibody framework for sequential motion and passive dynamic stability: the stability-spot and buckling hypotheses](https://www.biorxiv.org/content/10.64898/2026.12.08.772351v3)
+- 2026-12-27 · [AAV delivered lysosome-targeting chimeras mediate sustained antibody depletion in vivo](https://www.biorxiv.org/content/10.64898/2026.07.05.736665v5)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
+- 2026-12-28 · [Impacts of intrinsic, extrinsic, and timing factors on size and growth rates in three sympatric salmonids](https://www.biorxiv.org/content/10.64898/2026.12.22.776038v1)
 - 2026-12-27 · [Genome size predicts biological invasion success and impacts in the reptile-bird tetrapod lineage](https://www.biorxiv.org/content/10.64898/2026.12.18.775106v1)
 - 2026-12-27 · [Beyond Visual Diagnosis: A Knowledge-Grounded Multimodal Framework for Multi-Crop Disease Diagnosis and Advisory](https://www.biorxiv.org/content/10.64898/2026.12.17.775039v1)
-- 2026-12-25 · [A molecular glue in plants: The lectin domain of LecRK-I.9 creates persistent plasma membrane - cell wall connections](https://www.biorxiv.org/content/10.1101/2025.08.14.670329v3)
-- 2026-12-25 · [Anionic lipids stabilize etioplast prolamellar bodies and facilitate thylakoid biogenesis during etioplast-to-chloroplast differentiation](https://www.biorxiv.org/content/10.64898/2026.10.31.763292v2)
+- 2026-12-27 · [Stable Equilibria under Random Fitness and Recombination Rates](https://www.biorxiv.org/content/10.1101/2023.11.10.566601v2)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
