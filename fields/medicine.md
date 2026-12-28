@@ -1,21 +1,21 @@
 # 🩺 Medicine & Public Health
 
-> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-27
+> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-28
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-26 | [From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench](https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v2) | Ravichandran, S. et al. |
-| 2026-12-26 | [Learning-by-Doing to Adapt a Digital Community Engagement Strategy for Reaching Zero-Dose Children in Kano State, Nigeria: A Program Case Study](https://www.medrxiv.org/content/10.64898/2026.10.08.26365040v2) | Ahmad K.U Nagogo, A. et al. |
-| 2026-12-25 | [Tracking Depression Recovery after Deep Brain Stimulation with Generalizable Electrophysiology Biomarkers Collected at Home](https://www.medrxiv.org/content/10.64898/2026.04.13.26350107v3) | Fitoz, E. C. et al. |
-| 2026-12-25 | [Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA](https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v2) | Suvhanov, D. et al. |
-| 2026-12-25 | [Evaluation of the evolution of SARS-CoV-2 Omicron variant and the spreading of LP.8.1 and NB.1.8.1](https://www.medrxiv.org/content/10.1101/2025.06.16.25329694v2) | Yi et al. |
-| 2026-12-25 | [From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria](https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v2) | Khacha, K. et al. |
-| 2026-12-25 | [Comparative Immunotherapeutic Strategies in Advanced Melanoma: A Systematic Review and Bayesian Meta-analysis of TIL and Engineered Viral Vector Therapies](https://www.medrxiv.org/content/10.64898/2026.05.26.26353583v3) | Anyachor et al. |
-| 2026-12-25 | [Where Does the Time Go? A mixed-methods study of acute stroke care before telestroke implementation](https://www.medrxiv.org/content/10.64898/2026.12.23.26370940v1) | Jurd, C. et al. |
-| 2026-12-25 | [Developing and harmonising codelists for multi-database studies: A scalable application of the VAC4EU CodeMapper platform](https://www.medrxiv.org/content/10.64898/2026.12.24.26371415v1) | mohammadi, s. et al. |
-| 2026-12-25 | [Boosted Spatial Regression for County-Level COVID-19 Case and Mortality Rates: Predictive Gains and the Role of Neighborhood Information](https://www.medrxiv.org/content/10.64898/2026.12.23.26371374v1) | Bao, Y. et al. |
-| 2026-12-25 | [Opposing modulation of top-down attention control by oromucosal oxytocin and atosiban in an antisaccade task](https://www.medrxiv.org/content/10.64898/2026.12.23.26371395v1) | Zhang, Y. et al. |
-| 2026-12-25 | [Subgenual Anterior Cingulate Gamma Power and the Placebo-Adjusted Antidepressant Response to Ketamine in Treatment-Resistant Depression](https://www.medrxiv.org/content/10.64898/2026.12.23.26371379v1) | Gilbert, J. R. et al. |
+| 2026-12-27 | [Learned or fixed distance metrics for patient retrieval in ICU prediction models: a pre-registered factorial study reconciling discordant findings](https://www.medrxiv.org/content/10.64898/2026.12.21.26368375v2) | Cayuela, R. et al. |
+| 2026-12-27 | [Dengue serotype shifts and lineage dynamics at two hospitals in Bangladesh, 2019-2025: a retrospective genomic study](https://www.medrxiv.org/content/10.64898/2026.12.24.26371404v2) | Nath, S. D. et al. |
+| 2026-12-27 | [Early Prediction of Decisions on Freedom of Movement in Psychiatric Hospitalization](https://www.medrxiv.org/content/10.64898/2026.12.24.26371444v1) | Uziel, S. et al. |
+| 2026-12-27 | [Feasibility, Acceptability and Safety of Cognitive Bias Modification Utilised to Rectify Errors for Depression (CURED): A Double-Blind Randomised Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.12.24.26371424v1) | Karamanlı, K. A. et al. |
+| 2026-12-27 | [Long-term Outcomes of New Yorkers with COVID-19 Study: Prevalence and functional outcomes of long COVID in a probability-based cohort of New York City residents](https://www.medrxiv.org/content/10.64898/2026.12.24.26371434v1) | Lans, A. et al. |
+| 2026-12-27 | [Two in five women who lacked privacy to wash and change at home used pads, tampons or menstrual cups: evidence from the 2024 Nigeria Demographic and Health Survey](https://www.medrxiv.org/content/10.64898/2026.12.24.26371421v1) | Ibidoja, O. J. et al. |
+| 2026-12-27 | [Prior infarcts in the left or right hemisphere and recovery from aphasia after a new left-hemisphere stroke](https://www.medrxiv.org/content/10.64898/2026.12.24.26371445v1) | Marte, M. J. et al. |
+| 2026-12-27 | [Distinct Lexical-Semantic and Spoken-Fluency Dimensions of Cognitive Performance](https://www.medrxiv.org/content/10.64898/2026.12.24.26371447v1) | Woods, D. L. et al. |
+| 2026-12-27 | [A Longitudinal Analysis: Rising Creatinine Levels and Alzheimer's Disease and its Biomarkers](https://www.medrxiv.org/content/10.64898/2026.12.24.26371394v1) | Kalia, V. et al. |
+| 2026-12-27 | [Facility childbirth and the quality of the facility stay in Bangladesh, 2019 to 2025: a repeated cross-sectional analysis of two nationally representative surveys](https://www.medrxiv.org/content/10.64898/2026.12.24.26371427v1) | Hasan, M. K. et al. |
+| 2026-12-27 | [Survival and predictors of mortality among men with prostate cancer at a tertiary oncology centre in Lagos, Nigeria: a six-year retrospective cohort study](https://www.medrxiv.org/content/10.64898/2026.12.25.26371472v1) | Ovueferie, L. O. et al. |
+| 2026-12-27 | [Identification of a Cerebral Neurophysiological Signature Preceding Vaso-Occlusive Crises in Sickle Cell Disease](https://www.medrxiv.org/content/10.64898/2026.12.23.26371396v1) | Joo, P. et al. |

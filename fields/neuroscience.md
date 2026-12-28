@@ -1,21 +1,21 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-27
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-28
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-26 | [Dose-specific acute effects of ketamine injection on functional brain network organization in mice](https://www.biorxiv.org/content/10.64898/2026.09.03.749142v2) | Tsurugizawa, T. et al. |
-| 2026-12-26 | [MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward](https://www.biorxiv.org/content/10.64898/2026.12.21.775750v1) | Casey, A. B. et al. |
-| 2026-12-26 | [Distinct cardiac influences on visual and somatosensory detection in humans](https://www.biorxiv.org/content/10.64898/2026.12.22.775806v1) | Kingir, E. et al. |
-| 2026-12-26 | [Sex-Biased Development of Postsynaptic Scaffolds and Receptors in Human Visual Cortex](https://www.biorxiv.org/content/10.64898/2026.12.17.774876v1) | Monteiro, L. et al. |
-| 2026-12-26 | [A 3D transcriptomic atlas of the queen and worker bumble bee brain](https://www.biorxiv.org/content/10.64898/2026.12.22.775911v1) | Wolf, S. W. et al. |
-| 2026-12-26 | [Personalised olfactory stimulation during sleep modulates slow-wave activity during non-rapid eye movement sleep](https://www.biorxiv.org/content/10.64898/2026.12.17.774875v1) | Jaramillo, V. et al. |
-| 2026-12-26 | [Age-Dependent Nuclear to cytoplasmic Redistribution of RNA-Binding Proteins Links Aging to ALS Pathogenesis](https://www.biorxiv.org/content/10.64898/2026.12.25.776744v1) | Juers, A. V. et al. |
-| 2026-12-26 | [The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation](https://www.biorxiv.org/content/10.64898/2026.12.22.775989v1) | Ruffini, G. et al. |
-| 2026-12-26 | [Methodological considerations for heartbeat-evoked potential analysis in mice](https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1) | Drevet, M. et al. |
-| 2026-12-26 | [TDP-43 and ELAVL3 Loss-of-function forms a Feed-forward Cascade Amplifying Neurodegeneration](https://www.biorxiv.org/content/10.64898/2026.12.18.775255v1) | Chen, X. et al. |
-| 2026-12-26 | [Decision criterion coding in rat medial frontal cortex links reward and punishment history to perceptual choice](https://www.biorxiv.org/content/10.64898/2026.12.22.776047v1) | Stoilova Eckert, V. V. et al. |
-| 2026-12-26 | [Anterior Cingulate Cortex Glutamate and GABA levels combined with Default-Mode Effective Connectivity: A Spectral Dynamic Causal Modelling Study](https://www.biorxiv.org/content/10.64898/2026.09.01.748001v3) | Asadpour, A. et al. |
+| 2026-12-27 | [SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons](https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1) | Nakamura, K. et al. |
+| 2026-12-27 | [What do neuronal engulfment sites reveal about individual microglia in the developing brain?](https://www.biorxiv.org/content/10.64898/2026.12.26.776855v1) | Navarro Quiroz, R. et al. |
+| 2026-12-27 | [Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation](https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1) | Pesti, B. et al. |
+| 2026-12-27 | [The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster](https://www.biorxiv.org/content/10.64898/2026.12.22.776101v1) | Buczynski, B. et al. |
+| 2026-12-27 | [Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice](https://www.biorxiv.org/content/10.64898/2026.12.22.776228v1) | Jones, E. F. et al. |
+| 2026-12-27 | [Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain](https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1) | Alves, C. L. et al. |
+| 2026-12-27 | [Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice](https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1) | Gong, N. N. et al. |
+| 2026-12-27 | [A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons](https://www.biorxiv.org/content/10.64898/2026.12.22.775802v1) | Gao et al. |
+| 2026-12-27 | [Bottom-up input robustly drives cortical burst firing](https://www.biorxiv.org/content/10.64898/2026.12.21.775914v1) | Tang, V. D. et al. |
+| 2026-12-27 | [A generative neocortical-hippocampal network model of memory replay](https://www.biorxiv.org/content/10.64898/2026.12.22.776030v1) | Fontaine, L. et al. |
+| 2026-12-27 | [Dense core vesicles map neuropeptide signaling across the fly brain-and-cord](https://www.biorxiv.org/content/10.64898/2026.11.30.770294v2) | Azatian, Y. et al. |
+| 2026-12-27 | [KLF4 redirects late retinal progenitor fate by coordinating transcriptional and chromatin accessibility changes](https://www.biorxiv.org/content/10.64898/2026.06.28.734840v3) | Oliveira-Valenca, V. M. et al. |

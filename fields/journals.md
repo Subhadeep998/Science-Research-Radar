@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-27
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-28
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -10,22 +10,22 @@
 |:--|:--|:--|
 | 2026-12-23 | [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) | Mallick A et al. |
 | 2026-12-23 | [Versatile photonic integration of modulation-free stabilized lasers](https://doi.org/10.1038/s41586-026-11487-3) | Heim DAS et al. |
+| 2026-12-23 | [Creating spin-squeezed states of molecules trapped in optical tweezers](https://doi.org/10.1038/s41586-026-11481-9) | Holland CM et al. |
+| 2026-12-23 | [Bottromycin inhibits translation by trapping EF-Tu-Gly-tRNA on the ribosome](https://doi.org/10.1038/s41586-026-11429-z) | Travin DY et al. |
 | 2026-12-23 | [Large language model use distorts the scientific record with hallucinated citations](https://doi.org/10.1038/s41586-026-11457-9) | Zhao Z et al. |
 | 2026-12-23 | [A neural clock underlying an auditory memory](https://doi.org/10.1038/s41586-026-11469-5) | Bahle AH et al. |
 | 2026-12-23 | [Stabilizing low work function by basic phenoxides for organic photovoltaics](https://doi.org/10.1038/s41586-026-11569-2) | Lu X et al. |
-| 2026-12-23 | [Creating spin-squeezed states of molecules trapped in optical tweezers](https://doi.org/10.1038/s41586-026-11481-9) | Holland CM et al. |
-| 2026-12-23 | [Bottromycin inhibits translation by trapping EF-Tu-Gly-tRNA on the ribosome](https://doi.org/10.1038/s41586-026-11429-z) | Travin DY et al. |
 | 2026-12-23 | [Rapid neocortical network changes via dendritic plateau-induced plasticity](https://doi.org/10.1038/s41586-026-11435-1) | Xiao K et al. |
 
 ## Science
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-24 | [2026 AAAS Kavli Science Journalism Award winners named](https://doi.org/10.1126/science.aep2567) | — |
+| 2026-12-24 | [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) | Villa V et al. |
 | 2026-12-24 | [Remote entanglement of solid-state spin qubits integrated in broadband waveguides](https://doi.org/10.1126/science.aej9605) | Waas C et al. |
 | 2026-12-24 | [Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction](https://doi.org/10.1126/science.aeh3926) | Li X et al. |
 | 2026-12-24 | [A bestiary of our new familiarsFabrications Zachary Mason Grove Press, 2026. 224 pp](https://doi.org/10.1126/science.aek9760) | Ackerman D. |
-| 2026-12-24 | [2026 AAAS Kavli Science Journalism Award winners named](https://doi.org/10.1126/science.aep2567) | — |
-| 2026-12-24 | [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) | Villa V et al. |
 | 2026-12-24 | [Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense](https://doi.org/10.1126/science.aeg3532) | Zhang Z et al. |
 | 2026-12-24 | [Templating and confining calcium phosphate mineralization within designed protein assemblies](https://doi.org/10.1126/science.aef2946) | Yu LT et al. |
 | 2026-12-24 | [The rise of Latin American development theoryPoverty of the Imagination Patrick Iber University of Chicago Press 2026. 320 pp](https://doi.org/10.1126/science.ael5829) | Atwood R. |
