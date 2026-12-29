@@ -1,6 +1,6 @@
 # 🔬 Cell & Molecular Biology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -9,13 +9,13 @@
 |:--|:--|:--|
 | 2026-12-28 | [NLRP3 links mitochondrial metabolic adaptation to endometrial decidualization and is dysregulated in recurrent implantation failure](https://www.biorxiv.org/content/10.64898/2026.12.18.775070v1) | Negi, B. et al. |
 | 2026-12-28 | [Computationally designed RNA aptamers reveal pathological FUS assemblies](https://www.biorxiv.org/content/10.1101/2025.04.30.651570v3) | Zacco, E. et al. |
-| 2026-12-27 | [Competing scaffold proteins direct the shared kinase GSK3 to alternative developmental signaling outputs](https://www.biorxiv.org/content/10.64898/2026.12.18.775365v1) | Jameson, N. et al. |
-| 2026-12-27 | [Trafficking protein TMED5 regulates plasma cholesterol and triglycerides by promoting the intracellular glycomaturation of LPL and LIPC](https://www.biorxiv.org/content/10.64898/2026.12.17.774884v1) | Deng, M. et al. |
-| 2026-12-27 | [Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search](https://www.biorxiv.org/content/10.1101/2025.04.21.649820v2) | Mäeots, M.-E. et al. |
-| 2026-12-27 | [In situ hybridization and immunofluorescence reimagined for precise proximity proteomics](https://www.biorxiv.org/content/10.64898/2026.04.30.721698v3) | Biletch, E. B. et al. |
-| 2026-12-27 | [HPLC-DAD Polyphenolic Profiling, Antioxidant, Anti-Inflammatory, and Analgesic Activities of Praxelis clematidea Ethanolic Extract with Molecular Docking and ADMET Evaluation](https://www.biorxiv.org/content/10.64898/2026.12.17.774938v1) | Ferdousy, T. J. et al. |
-| 2026-12-27 | [Cell-resolved spatial transcriptomics localizes differentiation and stemness programs and reveals keratin 12/13 co-expression in healthy corneal epithelium](https://www.biorxiv.org/content/10.64898/2026.05.08.723186v3) | Javidjam, D. et al. |
-| 2026-12-26 | [Bisphosphonates lack direct in vitro activity against SARS-CoV-2](https://www.biorxiv.org/content/10.64898/2026.09.07.749793v2) | Rehman, M. M.-U.- et al. |
-| 2026-12-26 | [Autoregulatory splicing of the SAFB homolog PHM-2 couples exon choice to organismal function in C. elegans](https://www.biorxiv.org/content/10.64898/2026.12.22.776025v1) | Ferdousy, S. et al. |
-| 2026-12-26 | [The stress-activated MAP kinase Mpk1 regulates the assembly and composition of heat-induced stress granules](https://www.biorxiv.org/content/10.64898/2026.12.18.775319v1) | TRUMAN, A. W. et al. |
-| 2026-12-26 | [Divergent SYCP2/3 homologs promote kinetochore loading of KKT3 in Trypanosoma brucei](https://www.biorxiv.org/content/10.64898/2026.12.22.776010v1) | Ishii, M. et al. |
+| 2026-12-28 | [Mechanistic basis for the dual hydrolysis of ester and urethane bonds by a newly identified cutinase in polyurethane depolymerization](https://www.biorxiv.org/content/10.64898/2026.12.22.776267v1) | chen, x. et al. |
+| 2026-12-28 | [Elevated taurine reprograms glucose metabolism in ovarian cancer precursor cells](https://www.biorxiv.org/content/10.64898/2026.12.22.776189v1) | Hyde, E. et al. |
+| 2026-12-28 | [Intragenic suppression of a dominant zinc finger mutant transcription factor](https://www.biorxiv.org/content/10.64898/2026.12.22.776160v1) | Mukherjee, K. et al. |
+| 2026-12-28 | [Agentic control of cryo-FIB-SEM for autonomous lamella preparation](https://www.biorxiv.org/content/10.64898/2026.12.22.776183v1) | Cleeve, P. et al. |
+| 2026-12-28 | [TERRA expression varies across zebrafish development and aging and triggers MDA5-dependent inflammation](https://www.biorxiv.org/content/10.64898/2026.12.22.776208v1) | Andolfato, M. et al. |
+| 2026-12-28 | [Phlpp2 Deletion Enhances Long Bone Osteoclastogenesis and Cortical Bone in Female Mice](https://www.biorxiv.org/content/10.64898/2026.12.22.776123v1) | Karkache, I. Y. et al. |
+| 2026-12-28 | [Ultrahigh-throughput screening and Low-N Machine Learning Deliver Comparable but Distinct Biocatalysts for Conjugation](https://www.biorxiv.org/content/10.64898/2026.12.22.776246v1) | Wardman, J. F. et al. |
+| 2026-12-28 | [Designing broad and ultrapotent antiviral therapeutics via multivalency](https://www.biorxiv.org/content/10.64898/2026.12.22.772676v1) | Pang, Y. et al. |
+| 2026-12-28 | [Reversible and covalent Bromo-dTAG heterodimerizers for chemical genetic exploration of induced proximity concepts](https://www.biorxiv.org/content/10.64898/2026.12.22.776187v1) | Spallek, R. et al. |
+| 2026-12-28 | [Enveloped delivery vehicles enable efficient genome editing of human pancreatic islets](https://www.biorxiv.org/content/10.64898/2026.12.23.776146v1) | Tikkakoski, S. et al. |

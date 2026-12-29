@@ -1,12 +1,13 @@
 # 🌍 Earth & Climate
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-25 | [Improving tropical cyclone representation in training data for global machine-learning weather prediction](https://arxiv.org/abs/2612.41805v1) | Zeyi Niu et al. |
 | 2026-12-24 | [Learning to Predict Subsurface Quantities of Interest from Their Own Histories](https://arxiv.org/abs/2612.41216v1) | Xuqi Zhang et al. |
 | 2026-12-24 | [Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network](https://arxiv.org/abs/2612.41069v1) | J. L. Chau et al. |
 | 2026-12-24 | [Transport closures for charged porous materials](https://arxiv.org/abs/2612.41062v1) | Ankur Gupta et al. |
@@ -18,4 +19,3 @@
 | 2026-12-23 | [Testing Circulation-Based Emergent Constraints on Projections of Northern Hemisphere Tropical Cyclone Activity](https://arxiv.org/abs/2612.39490v1) | Megha Rao et al. |
 | 2026-12-23 | [Complete causal Green's tensor for an elastic half-space under a moving surface point load: Cagniard--de Hoop formulation and benchmark](https://arxiv.org/abs/2612.39438v1) | Shaoqian Hu et al. |
 | 2026-12-23 | [A harmonised multiscale dataset of human and Earth systems across political jurisdictions](https://arxiv.org/abs/2612.38928v1) | Carlos Rodriguez-Pardo et al. |
-| 2026-12-23 | [Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather](https://arxiv.org/abs/2612.38912v1) | Shijin Yuan et al. |

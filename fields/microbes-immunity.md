@@ -1,21 +1,21 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-27 | [Developmental plasticity of lymphoid progenitors in dendritic cell ontogeny during antiviral inflammation](https://www.biorxiv.org/content/10.64898/2026.12.18.775125v1) | Hsiao, Y.-L. et al. |
-| 2026-12-27 | [Phenotypic and spatial mapping of macrophage populations in thyroid cancer identify an association between MARCO expression and outcome](https://www.biorxiv.org/content/10.64898/2026.12.17.774864v1) | Tigue, M. L. et al. |
-| 2026-12-26 | [Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic cat](https://www.biorxiv.org/content/10.64898/2026.12.23.776514v1) | Wilson, H. et al. |
-| 2026-12-26 | [SpoT couples glutamate homeostasis to acid resistance in Escherichia coli](https://www.biorxiv.org/content/10.64898/2026.01.26.700336v3) | Liu, Y. et al. |
-| 2026-12-26 | [Four decades of virulence phenotypes and genomes reveal the evolutionary processes that shape resistance-breaking variants of the lettuce downy mildew pathogen Bremia lactucae](https://www.biorxiv.org/content/10.64898/2026.12.25.776141v1) | Seong, K. et al. |
-| 2026-12-26 | [Environmental exposure and colony history jointly shape the skin microbiome of rewilded laboratory mice](https://www.biorxiv.org/content/10.64898/2026.12.25.776502v1) | Chang, S. et al. |
-| 2026-12-26 | [Finding the sweet spot: Controlled gradient chamber reveals physiological mechanisms of fungal nutrient chemotropism](https://www.biorxiv.org/content/10.64898/2026.12.25.776796v1) | Xue, N. et al. |
-| 2026-12-26 | [Self-reactive TCRs recognizing diverse antigen-presenting molecules drive differentiation along the human unconventional PD-1+ CD8αα+ TCRαβ+ lineage](https://www.biorxiv.org/content/10.64898/2026.12.17.774902v1) | Zhang, K. et al. |
-| 2026-12-25 | [Lineage-specific DNA demethylation by Ten-Eleven Translocation proteins orchestrates definitive hematopoiesis](https://www.biorxiv.org/content/10.64898/2026.04.29.721744v2) | Dvoriantchikova, G. et al. |
-| 2026-12-25 | [Site-Specific Fluorescent Labeling via SpyTag-SpyCatcher for Rapid Hybridoma Screening in Semi-Solid Medium](https://www.biorxiv.org/content/10.64898/2026.08.21.746134v4) | Guo, A. et al. |
-| 2026-12-25 | [Higher endothelial GSDMD, a lower capillary endothelial fraction and fibrosis in systemic sclerosis skin: layer and cell-class organisation](https://www.biorxiv.org/content/10.64898/2026.05.03.722547v3) | Oryoji, D. et al. |
-| 2026-12-25 | [Durable human CD8+ 1 T cell memory emerges from distinct differentiation trajectories](https://www.biorxiv.org/content/10.64898/2026.12.17.774925v1) | Adamo, S. et al. |
+| 2026-12-28 | [ISG15 is secreted through gasdermin D pores after NLRP3 inflammasome activation](https://www.biorxiv.org/content/10.64898/2026.12.23.775859v1) | Ali, M. S. et al. |
+| 2026-12-28 | [Reconstruction of Innate Lymphoid cell development Informed by an In Vitro Diffeerentiation Model](https://www.biorxiv.org/content/10.64898/2026.12.23.776297v1) | Turchinovich, G. et al. |
+| 2026-12-28 | [Neutrophil-platelet clusters in endometriotic lesions and integrin-defined extracellular vesicle subpopulations in peritoneal fluid: a pilot study](https://www.biorxiv.org/content/10.64898/2026.12.23.776339v1) | Di Florio, R. et al. |
+| 2026-12-28 | [Fatal toxoplasmosis in geographically distinct North American porcupines (Erethizon dorsatum) mediated by avirulent Toxoplasma gondii strains](https://www.biorxiv.org/content/10.64898/2026.12.23.776433v1) | Gordon, L. W. et al. |
+| 2026-12-28 | [Self-amplifying RNA vaccination expands plasma cell-like memory B cells associated with durable antibody responses](https://www.biorxiv.org/content/10.64898/2026.12.28.777067v1) | Onodera, T. et al. |
+| 2026-12-28 | [Diurnal variation in neonatal endotoxemic mortality and the effects of early-life circadian disruption](https://www.biorxiv.org/content/10.64898/2026.12.23.776369v1) | Mukherjee, D. et al. |
+| 2026-12-28 | [Disruption of macrophage antimicrobial nitric oxide production by palmitate via impaired nicotinamide nucleotide metabolism](https://www.biorxiv.org/content/10.64898/2026.12.22.776143v1) | Clair, G. et al. |
+| 2026-12-28 | [Coronavirus infection of myeloid cells leads to gasdermin D-dependent secretion of ISG15](https://www.biorxiv.org/content/10.64898/2026.12.23.776373v1) | Ali, M. S. et al. |
+| 2026-12-28 | [Release of SARS-CoV-2 Spike-containing Extracellular Vesicles upon Comirnaty mRNA Vaccine treatment and during COVID-19](https://www.biorxiv.org/content/10.64898/2026.12.23.776363v1) | Hagelauer, E. et al. |
+| 2026-12-28 | [Nitrate availability mediates protein interactions at the Rnf complex and energy metabolism in Clostridium ljungdahlii](https://www.biorxiv.org/content/10.64898/2026.12.28.777103v1) | Rennhack, K. E. et al. |
+| 2026-12-28 | [ITS2 ribotyping and bioprospecting of fungal endophytes from horticultural plants (Lantana camara, Mangifera indica and Manilkara zapota)](https://www.biorxiv.org/content/10.64898/2026.12.22.775572v1) | Jagan, E. G. et al. |
+| 2026-12-28 | [In Vitro Activity of N4-Hydroxycytidine Conjugates Against Multiple Influenza Strains and Protective Efficacy of SN_9 in Mice](https://www.biorxiv.org/content/10.64898/2026.12.27.776943v1) | Siniavin, A. et al. |

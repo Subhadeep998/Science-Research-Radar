@@ -1,21 +1,21 @@
 # 🩺 Medicine & Public Health
 
-> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-27 | [Learned or fixed distance metrics for patient retrieval in ICU prediction models: a pre-registered factorial study reconciling discordant findings](https://www.medrxiv.org/content/10.64898/2026.12.21.26368375v2) | Cayuela, R. et al. |
-| 2026-12-27 | [Dengue serotype shifts and lineage dynamics at two hospitals in Bangladesh, 2019-2025: a retrospective genomic study](https://www.medrxiv.org/content/10.64898/2026.12.24.26371404v2) | Nath, S. D. et al. |
-| 2026-12-27 | [Early Prediction of Decisions on Freedom of Movement in Psychiatric Hospitalization](https://www.medrxiv.org/content/10.64898/2026.12.24.26371444v1) | Uziel, S. et al. |
-| 2026-12-27 | [Feasibility, Acceptability and Safety of Cognitive Bias Modification Utilised to Rectify Errors for Depression (CURED): A Double-Blind Randomised Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.12.24.26371424v1) | Karamanlı, K. A. et al. |
-| 2026-12-27 | [Long-term Outcomes of New Yorkers with COVID-19 Study: Prevalence and functional outcomes of long COVID in a probability-based cohort of New York City residents](https://www.medrxiv.org/content/10.64898/2026.12.24.26371434v1) | Lans, A. et al. |
-| 2026-12-27 | [Two in five women who lacked privacy to wash and change at home used pads, tampons or menstrual cups: evidence from the 2024 Nigeria Demographic and Health Survey](https://www.medrxiv.org/content/10.64898/2026.12.24.26371421v1) | Ibidoja, O. J. et al. |
-| 2026-12-27 | [Prior infarcts in the left or right hemisphere and recovery from aphasia after a new left-hemisphere stroke](https://www.medrxiv.org/content/10.64898/2026.12.24.26371445v1) | Marte, M. J. et al. |
-| 2026-12-27 | [Distinct Lexical-Semantic and Spoken-Fluency Dimensions of Cognitive Performance](https://www.medrxiv.org/content/10.64898/2026.12.24.26371447v1) | Woods, D. L. et al. |
-| 2026-12-27 | [A Longitudinal Analysis: Rising Creatinine Levels and Alzheimer's Disease and its Biomarkers](https://www.medrxiv.org/content/10.64898/2026.12.24.26371394v1) | Kalia, V. et al. |
-| 2026-12-27 | [Facility childbirth and the quality of the facility stay in Bangladesh, 2019 to 2025: a repeated cross-sectional analysis of two nationally representative surveys](https://www.medrxiv.org/content/10.64898/2026.12.24.26371427v1) | Hasan, M. K. et al. |
-| 2026-12-27 | [Survival and predictors of mortality among men with prostate cancer at a tertiary oncology centre in Lagos, Nigeria: a six-year retrospective cohort study](https://www.medrxiv.org/content/10.64898/2026.12.25.26371472v1) | Ovueferie, L. O. et al. |
-| 2026-12-27 | [Identification of a Cerebral Neurophysiological Signature Preceding Vaso-Occlusive Crises in Sickle Cell Disease](https://www.medrxiv.org/content/10.64898/2026.12.23.26371396v1) | Joo, P. et al. |
+| 2026-12-28 | [Menstrual Cycle Exacerbation of Attention-Deficit/Hyperactivity Disorder Symptoms in Adults](https://www.medrxiv.org/content/10.64898/2026.11.09.26367690v2) | Eisenlohr-Moul, T. A. et al. |
+| 2026-12-28 | [Separating target biology from assay limitations in large-scale plasma proteomics](https://www.medrxiv.org/content/10.64898/2026.08.10.26360077v2) | Gräf, J. F. et al. |
+| 2026-12-28 | [Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA](https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v3) | Suvhanov, D. et al. |
+| 2026-12-28 | [Preliminary investigation of between-network connectivity and craving during early alcohol abstinence](https://www.medrxiv.org/content/10.64898/2026.03.16.26348531v2) | Salavrakos, M. et al. |
+| 2026-12-28 | [Bias in phenotype refinement: Revisiting super-normal controls in the era of predicted phenotypes](https://www.medrxiv.org/content/10.64898/2025.12.14.25342213v2) | Eick, L. et al. |
+| 2026-12-28 | [Quantitative interferon gamma responses to Mycobacterium tuberculosis in a community-based survey of adolescents and adults in Blantyre, Malawi](https://www.medrxiv.org/content/10.64898/2026.04.02.26349931v2) | Phiri, M. D. et al. |
+| 2026-12-28 | [Predicting epilepsy surgery outcomes using dynamic tractography and intracortical propagation models](https://www.medrxiv.org/content/10.64898/2026.12.25.26371481v1) | Uda, H. et al. |
+| 2026-12-28 | [Optical pulse morphology across the adult lifespan at the head and fingertip](https://www.medrxiv.org/content/10.64898/2026.12.26.26371519v1) | Dutta et al. |
+| 2026-12-28 | [Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages](https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1) | Lutz, M. C. et al. |
+| 2026-12-28 | [Perceiving and Navigating Visual Contrast in the Built Environment: A Qualitative Focus Group of Older Adults with and without Contrast Sensitivity Impairment](https://www.medrxiv.org/content/10.64898/2026.12.16.26370669v2) | Harper, S. A. et al. |
+| 2026-12-28 | [Estimating the Potential Impact of Shigella Vaccines on Moderate-to-Severe Diarrhea and Linear Growth Among Children Under Five in Kenya, Mali, and The Gambia: A Multi-Cohort Counterfactual Simulation Study](https://www.medrxiv.org/content/10.64898/2026.12.26.26371505v1) | Ogwel, B. et al. |
+| 2026-12-28 | [Photoplethysmography indices of vascular function and their cardiometabolic correlates in the context of vascular aging](https://www.medrxiv.org/content/10.64898/2026.12.27.26371536v1) | Provotorov, D. S. et al. |

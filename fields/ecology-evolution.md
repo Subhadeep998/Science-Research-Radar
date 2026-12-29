@@ -1,6 +1,6 @@
 # 🌿 Ecology & Evolution
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -8,14 +8,14 @@
 | Date | Paper | First author |
 |:--|:--|:--|
 | 2026-12-28 | [Impacts of intrinsic, extrinsic, and timing factors on size and growth rates in three sympatric salmonids](https://www.biorxiv.org/content/10.64898/2026.12.22.776038v1) | Penney, H. D. et al. |
-| 2026-12-27 | [Genome size predicts biological invasion success and impacts in the reptile-bird tetrapod lineage](https://www.biorxiv.org/content/10.64898/2026.12.18.775106v1) | Miall, A. et al. |
-| 2026-12-27 | [Beyond Visual Diagnosis: A Knowledge-Grounded Multimodal Framework for Multi-Crop Disease Diagnosis and Advisory](https://www.biorxiv.org/content/10.64898/2026.12.17.775039v1) | Draz, H. U. et al. |
-| 2026-12-27 | [Stable Equilibria under Random Fitness and Recombination Rates](https://www.biorxiv.org/content/10.1101/2023.11.10.566601v2) | Babel et al. |
-| 2026-12-27 | [The carbon-nitrogen metabolism gene E1OGDH1 influences maize root system architecture and nitrogen plasticity](https://www.biorxiv.org/content/10.64898/2026.07.21.739812v2) | Cho, M. et al. |
-| 2026-12-27 | [Which species characterise visitors' nature experiences? Insights from biodiversity observation data](https://www.biorxiv.org/content/10.1101/2025.05.26.656219v3) | Atsumi, K. et al. |
-| 2026-12-27 | [Deconstruction of Saccharomyces hybrids reveals multiple genomic regions required for thermotolerance](https://www.biorxiv.org/content/10.64898/2026.09.29.755322v2) | Walunjkar, N. et al. |
-| 2026-12-25 | [A molecular glue in plants: The lectin domain of LecRK-I.9 creates persistent plasma membrane - cell wall connections](https://www.biorxiv.org/content/10.1101/2025.08.14.670329v3) | Arico, D. S. et al. |
-| 2026-12-25 | [Anionic lipids stabilize etioplast prolamellar bodies and facilitate thylakoid biogenesis during etioplast-to-chloroplast differentiation](https://www.biorxiv.org/content/10.64898/2026.10.31.763292v2) | Yoshihara, A. et al. |
-| 2026-12-25 | [Distinct roles of qE and PGR5 in protecting the photosynthetic machinery under submergence in Arabidopsis thaliana](https://www.biorxiv.org/content/10.64898/2026.12.20.775686v2) | Bekki, S. et al. |
-| 2026-12-25 | [Non-viability of YY genotypes in Cannabis sativa: the X chromosome is essential for female gametophyte function](https://www.biorxiv.org/content/10.64898/2026.12.22.776177v1) | Riera-Begue, A. et al. |
-| 2026-12-25 | [Looking for antibiosis resistance to Phthorimaea absoluta in wild and cultivated tomato accessions](https://www.biorxiv.org/content/10.64898/2026.07.11.737942v2) | Amegan, K. E. et al. |
+| 2026-12-28 | [Genetic variation in root crown traits and selection potential for white lupin as a dual purpose grain and cover crop](https://www.biorxiv.org/content/10.64898/2026.12.23.776465v1) | Oyebode, O. G. et al. |
+| 2026-12-28 | [Plasma-generated N2O promotes rice seed germination and alters protein modification and turnover](https://www.biorxiv.org/content/10.64898/2026.12.23.776320v1) | Sekerci, K. et al. |
+| 2026-12-28 | [Genomic epidemiology of Tomato spotted wilt virus in North Carolina reveals frequent reassortment, limited host adaptation and a rapid segment-specific expansion](https://www.biorxiv.org/content/10.64898/2026.12.23.776376v1) | Wang, X. M. et al. |
+| 2026-12-28 | [Molecular farming of bioactive lactoferrin in soybean seeds.](https://www.biorxiv.org/content/10.64898/2026.12.22.774673v1) | Lanquar, V. et al. |
+| 2026-12-28 | [Expression profiling and preliminary functional screening reveal candidate LBD genes for downy mildew susceptibility in grapevine](https://www.biorxiv.org/content/10.64898/2026.12.23.776333v1) | Ricciardi, V. et al. |
+| 2026-12-28 | [Intertrophic and intratrophic timescales of community variability](https://www.biorxiv.org/content/10.64898/2026.12.22.776117v1) | Britten et al. |
+| 2026-12-28 | [How graph cycles shape ecosystem stability](https://www.biorxiv.org/content/10.64898/2026.12.22.775339v1) | Thibault, F. et al. |
+| 2026-12-28 | [Neighbors Matter: Congeneric Solanum species co-occurrence reshapes the eggplant pest complex and reveals (-)-β-caryophyllene as a Leucinodes orbonalis oviposition deterrent](https://www.biorxiv.org/content/10.64898/2026.12.27.776949v1) | Ghosh, R. et al. |
+| 2026-12-28 | [Wolbachia-mediated tolerance against heat exposure in Nasonia vitripennis](https://www.biorxiv.org/content/10.64898/2026.12.22.776211v1) | TIWARY, A. et al. |
+| 2026-12-28 | [A field test of song as a pre-mating behavioural barrier in early population divergence of the Canary Islands Chaffinch](https://www.biorxiv.org/content/10.64898/2026.03.12.711316v2) | Freitas, B. et al. |
+| 2026-12-28 | [Reduced catalase activity suppresses the consequences of GSNOR deficiency in Arabidopsis and Drosophila](https://www.biorxiv.org/content/10.64898/2026.12.27.776994v1) | Li, Y. et al. |

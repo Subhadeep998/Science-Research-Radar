@@ -1,21 +1,21 @@
 # 🌀 Quantum Science
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [Quantum optics with native excitations of a quantum magnet](https://arxiv.org/abs/2612.41438v1) | Evgeny Pyshkin et al. |
-| 2026-12-24 | [Automating Coherent-Error Compensation with a Learned Quantum Compiler](https://arxiv.org/abs/2612.41425v1) | Zian Wang et al. |
-| 2026-12-24 | [Classical Obfuscation of Quantum Channels](https://arxiv.org/abs/2612.41419v1) | Atul Mantri |
-| 2026-12-24 | [Continuous Symmetry Breaking and Multi-partite Entanglement Witness](https://arxiv.org/abs/2612.41417v1) | Fang Xie et al. |
-| 2026-12-24 | [Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies](https://arxiv.org/abs/2612.41411v1) | Po-Shen Hsin et al. |
-| 2026-12-24 | [Particle-based partial transpose and negativity for indistinguishable particles](https://arxiv.org/abs/2612.41374v1) | Federico Petrovich et al. |
-| 2026-12-24 | [Trading qubit count for runtime in fermionic quantum computation and simulation](https://arxiv.org/abs/2612.41324v1) | Marc Langer et al. |
-| 2026-12-24 | [No Liouvillian Formula for the Relative Entropy of Entanglement of Two Qubits](https://arxiv.org/abs/2612.41314v1) | Xiao-Lan Zong et al. |
-| 2026-12-24 | [Conditional Entanglement of Mutual Information is Dimension-Independent Faithful](https://arxiv.org/abs/2612.41308v1) | Dong Yang |
-| 2026-12-24 | [A Superquadratic Quantum Speedup in the Random Oracle Model](https://arxiv.org/abs/2612.41299v1) | Andrew M. Childs et al. |
-| 2026-12-24 | [There is silence in the primes](https://arxiv.org/abs/2612.41296v1) | Germán Sierra |
-| 2026-12-24 | [Exact Locality Bound for Two-Qubit Werner States](https://arxiv.org/abs/2612.41286v1) | Yujie Zhang et al. |
+| 2026-12-26 | [Uniqueness of the complex SIC in dimension four](https://arxiv.org/abs/2612.42474v1) | Xuan Li |
+| 2026-12-26 | [Least-squeezing reference vacua: instability, canonical charts and cosmological perturbations](https://arxiv.org/abs/2612.42456v1) | Alejandro Corichi et al. |
+| 2026-12-25 | [Repeat-until-success for arbitrary single-qubit unitary synthesis with Clifford$+T$](https://arxiv.org/abs/2612.42357v1) | Christoph Fleckenstein et al. |
+| 2026-12-25 | [Universal Dephasing Crossover in Qubit Detector Calibration](https://arxiv.org/abs/2612.42337v1) | Tariq Aziz et al. |
+| 2026-12-25 | [A matrix potential from coherent qubit transport](https://arxiv.org/abs/2612.42335v1) | A. M. Silva |
+| 2026-12-25 | [Absolutely PPT states have Schmidt number at most two](https://arxiv.org/abs/2612.42279v1) | Nathan Regular et al. |
+| 2026-12-25 | [Magnetic confinement, spectral structure, and axial transport of Dirac fermions on helicoidal surfaces](https://arxiv.org/abs/2612.42269v1) | A. Guvendi et al. |
+| 2026-12-25 | [Magic Gives SYK Its Spacetime](https://arxiv.org/abs/2612.42261v1) | Kanato Goto et al. |
+| 2026-12-25 | [A Resource Theory Induced by the Reduction Constraint for Bipartite States](https://arxiv.org/abs/2612.42255v1) | Xian Shi |
+| 2026-12-25 | [Inter-Module Surface-Code Communication at Full Distance with $\boldsymbol{d}$ Noisy Links and $\boldsymbol{d/2}$ Rounds](https://arxiv.org/abs/2612.42235v1) | Yuga Hirai et al. |
+| 2026-12-25 | [Experimentally Detecting Noisy Entanglement without Full State Tomography](https://arxiv.org/abs/2612.42229v1) | Yan-Han Yang et al. |
+| 2026-12-25 | [Quantum Antennas beyond the Chu Limit](https://arxiv.org/abs/2612.42218v1) | Alex Krasnok |

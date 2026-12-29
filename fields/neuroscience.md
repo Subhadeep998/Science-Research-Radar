@@ -1,6 +1,6 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -8,14 +8,14 @@
 | Date | Paper | First author |
 |:--|:--|:--|
 | 2026-12-28 | [Charting normative brain dynamics across the human lifespan](https://www.biorxiv.org/content/10.64898/2026.03.06.710057v2) | Yang, Y. et al. |
-| 2026-12-27 | [SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons](https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1) | Nakamura, K. et al. |
-| 2026-12-27 | [What do neuronal engulfment sites reveal about individual microglia in the developing brain?](https://www.biorxiv.org/content/10.64898/2026.12.26.776855v1) | Navarro Quiroz, R. et al. |
-| 2026-12-27 | [Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation](https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1) | Pesti, B. et al. |
-| 2026-12-27 | [The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster](https://www.biorxiv.org/content/10.64898/2026.12.22.776101v1) | Buczynski, B. et al. |
-| 2026-12-27 | [Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice](https://www.biorxiv.org/content/10.64898/2026.12.22.776228v1) | Jones, E. F. et al. |
-| 2026-12-27 | [Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain](https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1) | Alves, C. L. et al. |
-| 2026-12-27 | [Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice](https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1) | Gong, N. N. et al. |
-| 2026-12-27 | [A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons](https://www.biorxiv.org/content/10.64898/2026.12.22.775802v1) | Gao et al. |
-| 2026-12-27 | [Bottom-up input robustly drives cortical burst firing](https://www.biorxiv.org/content/10.64898/2026.12.21.775914v1) | Tang, V. D. et al. |
-| 2026-12-27 | [A generative neocortical-hippocampal network model of memory replay](https://www.biorxiv.org/content/10.64898/2026.12.22.776030v1) | Fontaine, L. et al. |
-| 2026-12-27 | [Dense core vesicles map neuropeptide signaling across the fly brain-and-cord](https://www.biorxiv.org/content/10.64898/2026.11.30.770294v2) | Azatian, Y. et al. |
+| 2026-12-28 | [Beyond Aging: Regional Radiomic Divergence of Alzheimer's Disease on MRI](https://www.biorxiv.org/content/10.64898/2026.06.17.732875v3) | Sharma, M. S. et al. |
+| 2026-12-28 | [Reliable 3-D Head Pose from Multi-View Keypoint Detections](https://www.biorxiv.org/content/10.64898/2026.12.22.776288v1) | Nyema, N. T. et al. |
+| 2026-12-28 | [Stochastic clustered protocadherin diversity modulates engram formation and memory function](https://www.biorxiv.org/content/10.64898/2026.12.22.776227v1) | Ortega-de San Luis, C. et al. |
+| 2026-12-28 | [Flexible computation of reward proximity during foraging competition](https://www.biorxiv.org/content/10.64898/2026.12.22.776001v1) | Wang, R. et al. |
+| 2026-12-28 | [Social pain cues drive opposing influences on nociceptive and evaluative brain systems](https://www.biorxiv.org/content/10.64898/2026.12.22.776277v1) | Jung, H. et al. |
+| 2026-12-28 | [Facilitation and adaptation during odor repetition on the seconds timescale](https://www.biorxiv.org/content/10.64898/2026.12.22.776147v1) | Fioriello, M. G. et al. |
+| 2026-12-28 | [An insular stress ensemble and its basolateral amygdala afferents in stress encoding](https://www.biorxiv.org/content/10.64898/2026.12.23.775284v1) | Buch, A. B. et al. |
+| 2026-12-28 | [Aperiodic cortical responses associated with auditory-evoked K-complexes predict subjective experience during NREM sleep](https://www.biorxiv.org/content/10.64898/2026.12.22.776132v1) | Salvesen, L. et al. |
+| 2026-12-28 | [Parvalbumin-positive interneurons mediate social recognition memory and social place preference through distinct hippocampal and delta opioid receptor mechanisms](https://www.biorxiv.org/content/10.64898/2026.12.23.776016v1) | Clein, R. S. et al. |
+| 2026-12-28 | [Cortical Organization of Evoked Behavior Reflects Intrinsic Network Architecture](https://www.biorxiv.org/content/10.64898/2026.12.22.776261v1) | Padawer-Curry, J. A. et al. |
+| 2026-12-28 | [Working memory is intermittently represented in human neurons across tasks and brain regions](https://www.biorxiv.org/content/10.64898/2026.12.23.776450v1) | Yu, Z. et al. |

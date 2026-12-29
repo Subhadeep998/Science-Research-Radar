@@ -1,21 +1,21 @@
 # 🔋 Materials & Energy
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models](https://arxiv.org/abs/2612.41290v1) | Luiz Eduardo F. C. Lopes et al. |
-| 2026-12-24 | [Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes](https://arxiv.org/abs/2612.41289v1) | Md Majharul Islam et al. |
-| 2026-12-24 | [A hidden stage of magnetic recovery revealed by the transition profile](https://arxiv.org/abs/2612.41281v1) | Danilo Comini et al. |
-| 2026-12-24 | [The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer](https://arxiv.org/abs/2612.41265v1) | Armando Genco et al. |
-| 2026-12-24 | [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](https://arxiv.org/abs/2612.41232v1) | Yomn Alkabakibi et al. |
-| 2026-12-24 | [Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell](https://arxiv.org/abs/2612.41179v1) | Hanglong Wu et al. |
-| 2026-12-24 | [Nanoscale imaging of the domain wall strain tensor in a uniaxial ferroelectric](https://arxiv.org/abs/2612.41167v1) | Edoardo M. Zatterin et al. |
-| 2026-12-24 | [Ubiquitous domain-wall magnetization in altermagnets](https://arxiv.org/abs/2612.41159v1) | Jannik Gondolf et al. |
-| 2026-12-24 | [Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding](https://arxiv.org/abs/2612.41092v1) | Rong-Hao Shi |
-| 2026-12-24 | [DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion](https://arxiv.org/abs/2612.41067v1) | Hanyu Gao et al. |
-| 2026-12-24 | [Transport closures for charged porous materials](https://arxiv.org/abs/2612.41062v1) | Ankur Gupta et al. |
-| 2026-12-24 | [Computationally Efficient Metal-Oxide Interface Modeling for Multiphysics Phase Field Analysis of Memristive Thin Films](https://arxiv.org/abs/2612.41058v1) | John F. Sevic |
+| 2026-12-26 | [Vibration-Based Condition Monitoring of Rotating Blades in Aero-Engines: A Review](https://arxiv.org/abs/2612.42989v1) | Gabriele Dessena |
+| 2026-12-26 | [Size-dependent hydrogen trapping in mechanism-based strain gradient plasticity: analytical and semi-analytical solutions](https://arxiv.org/abs/2612.42982v1) | Hanfeng Zhai |
+| 2026-12-26 | [Correlated electronic structure and high-temperature $d$-wave pairing in pressurized infinite-layer LaNiO$_2$ single crystals](https://arxiv.org/abs/2612.42948v1) | Zhongshan Yang et al. |
+| 2026-12-26 | [Heavy-Element-Induced Band Convergence and Lattice Softening for Enhanced Thermoelectric Performance in Polar TaRhX (X = Si, Ge, Sn) Half-Heusler Alloys](https://arxiv.org/abs/2612.42941v1) | Suman Mahaka et al. |
+| 2026-12-26 | [Strain-Driven Phase Transitions and Morphotropic Phases in CuInP2Se6 Thin Films](https://arxiv.org/abs/2612.42924v1) | Anna N. Morozovska et al. |
+| 2026-12-26 | [Building a Sustainable Research Data Management Infrastructure: Lessons Learned from a Large Interdisciplinary Materials Science Consortium](https://arxiv.org/abs/2612.42873v1) | Victor Dudarev et al. |
+| 2026-12-26 | [Why Better Forces Can Mean Worse Structures in Fine-Tuned Interatomic Potentials](https://arxiv.org/abs/2612.42744v1) | Shrish Goel et al. |
+| 2026-12-26 | [Metal-Semiconductor-Metal DUV Photodetectors Based on MOCVD-Grown Rutile GeO$_2$ (111) Films](https://arxiv.org/abs/2612.42688v1) | Imteaz Rahaman et al. |
+| 2026-12-26 | [Large chiral magnon splitting and exchange-driven thermal spin transport in the insulating altermagnet CsCr$_2$S$_2$O](https://arxiv.org/abs/2612.42638v1) | Nafise Rezaei et al. |
+| 2026-12-26 | [Competing Pathways for Electric-Field-Driven Chirality Switching in NbOCl$_2$ at Finite Temperature](https://arxiv.org/abs/2612.42576v1) | Zhengyu Tu et al. |
+| 2026-12-26 | [Heterogeneous Precipitation Hardening to Enhance Strength-Ductility Synergy in an Al-Cu Alloy with 1 at% of Copper](https://arxiv.org/abs/2612.42513v1) | Runchen Zhou et al. |
+| 2026-12-26 | [Experimentally Calibrated Agentic TCAD Simulation for Field-Plate Geometric Optimization in Vertical $β$-$\mathrm{Ga}_{2}\mathrm{O}_{3}$ Schottky Barrier Diodes](https://arxiv.org/abs/2612.42509v1) | Ke Zeng et al. |

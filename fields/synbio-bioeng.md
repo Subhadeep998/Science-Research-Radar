@@ -1,18 +1,21 @@
 # 🛠️ Synthetic Biology & Bioengineering
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-28
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-29
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-27 | [Function of encapsulated rat islets in sulfated and intermediate G alginate in diabetic immunocompetent and immunodeficient mice](https://www.biorxiv.org/content/10.64898/2026.12.17.774789v1) | Strand, B. L. et al. |
-| 2026-12-27 | [An ultrashort DNA fluorogenic aptamer as a reporter for diverse sensing applications](https://www.biorxiv.org/content/10.64898/2026.12.17.774966v1) | He, Y. et al. |
-| 2026-12-27 | [A lumbar spine-inspired multibody framework for sequential motion and passive dynamic stability: the stability-spot and buckling hypotheses](https://www.biorxiv.org/content/10.64898/2026.12.08.772351v3) | Nematimoez, M. et al. |
-| 2026-12-27 | [AAV delivered lysosome-targeting chimeras mediate sustained antibody depletion in vivo](https://www.biorxiv.org/content/10.64898/2026.07.05.736665v5) | Yang, J. L. et al. |
-| 2026-12-26 | [Machine-learning-guided enzyme discovery and fusion engineering of a multicomponent alkane oxidation system for methyl 12-aminododecanoate production](https://www.biorxiv.org/content/10.64898/2026.09.10.749670v2) | Umemura, M. et al. |
-| 2026-12-26 | [Efficacy of Platelet-Derived Extracellular Vesicles and Heat-Treated Platelet Lysate Against Rotenone-Induced Mitochondrial Injury: Relevance to Parkinson's Disease](https://www.biorxiv.org/content/10.1101/2025.09.11.675564v3) | Gupta, K. et al. |
-| 2026-12-26 | [DeepRoot: Deep learning reveals 3D root architecture and environmental signatures in soil using low-field MRI](https://www.biorxiv.org/content/10.64898/2026.12.17.774796v1) | Li, H. B. et al. |
-| 2026-12-25 | [Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae](https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1) | Sharma, A. et al. |
-| 2026-12-25 | [Holotomographic estimation of doxorubicin sensitivity from summed nuclear volume in living colorectal cancer organoids](https://www.biorxiv.org/content/10.64898/2026.12.06.767049v2) | Hong, S.-H. et al. |
+| 2026-12-28 | [PtNP/GOx-Functionalized on Organic Electrochemical Transistor for Glucose Sensing](https://www.biorxiv.org/content/10.64898/2026.12.22.776231v1) | Mahmud, F. et al. |
+| 2026-12-28 | [Microglia Data Refinement (MDR): An automated MATLAB pipeline for high dimensional microglia morphological analysis](https://www.biorxiv.org/content/10.64898/2026.12.22.776218v1) | Narayanan, S. L. et al. |
+| 2026-12-28 | [A Dual Stress Strategy for Stabilizing Microalgae - Bacteria Consortia in Onsite Wastewater Treatment](https://www.biorxiv.org/content/10.64898/2026.12.22.776269v1) | Alipouratmianlu, P. et al. |
+| 2026-12-28 | [NIR-based direct wavefront sensing adaptive optics for deep tissue three-photon microscopy](https://www.biorxiv.org/content/10.64898/2026.12.23.776353v1) | Ferrer Ortas, J. et al. |
+| 2026-12-28 | [Static Storage at 10C Improves Early Graft Function and Alters Extracellular Matrix Programs in Porcine Kidneys](https://www.biorxiv.org/content/10.64898/2026.12.23.776342v1) | Petrovic, M. et al. |
+| 2026-12-28 | [Organic Solvent Extraction Recovers Over 90% of Amphiphilic Diblock Elastin-Like Polypeptides from Waste Fractions Generated during Inverse Transition Cycling](https://www.biorxiv.org/content/10.64898/2026.12.22.776252v1) | Volpe, C. et al. |
+| 2026-12-28 | [Advancing microbial protein production: screening for a high-efficiency acetate-assimilating yeast strain](https://www.biorxiv.org/content/10.64898/2026.12.22.776118v1) | Kim, H. et al. |
+| 2026-12-28 | [Disentangling Information Sharing in Multiple-Output Systems with a Common Input: A Backward Partial Information Decomposition Approach to Cardiovascular and Cerebrovascular Variability](https://www.biorxiv.org/content/10.64898/2026.12.23.776045v1) | Saputo, R. et al. |
+| 2026-12-28 | [Engineered Bacteria Program Persistent Electronic States in Nanowires for Sensing and Computation](https://www.biorxiv.org/content/10.64898/2026.12.23.776344v1) | Zoaby, N. et al. |
+| 2026-12-28 | [Material-Intrinsic Osteo-Immunomodulation by Redirecting Innate Immune Recognition of a Sulfated Polysaccharide](https://www.biorxiv.org/content/10.64898/2026.12.23.776452v1) | Gupta, T. et al. |
+| 2026-12-28 | [Engineering a self-regulating butyrate-producing consortium for diagnostics and therapy](https://www.biorxiv.org/content/10.64898/2026.12.23.776386v1) | Kravchik, V. et al. |
+| 2026-12-28 | [Magnetic actuation drives cartilage tissue maturation and assembly](https://www.biorxiv.org/content/10.64898/2026.12.27.776995v1) | Demri, N. S. et al. |
