@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-26 | [On solutions to the linearised Einstein equations on the Schwarzschild exterior with no incoming radiation from the past event horizon](https://arxiv.org/abs/2612.43011v1) | Hamed Masaood |
-| 2026-12-26 | [Lattice criteria for negative transverse charge in the $Ω_{cc}^{+}$](https://arxiv.org/abs/2612.42988v1) | Sanghoon Kim |
-| 2026-12-26 | [Probing confinement geometry in doubly heavy baryons with directional light-quark densities](https://arxiv.org/abs/2612.42980v1) | Sanghoon Kim |
-| 2026-12-26 | [The Momentum Operator and Space Translation in 3D Euclidean Space Spanned by General Curvilinear Coordinates](https://arxiv.org/abs/2612.42919v1) | M. S. Shikakhwa |
-| 2026-12-26 | [The Aharonov Bohm phase of an exactly solvable quantum solenoid, ring by ring](https://arxiv.org/abs/2612.42916v1) | M. S. Shikakhwa |
-| 2026-12-26 | [Rare top-quark decays at future linear colliders](https://arxiv.org/abs/2612.42906v1) | Adil Jueid |
-| 2026-12-26 | [Rotating Unruh-DeWitt detectors in Melvin spacetime: a sharp no-click threshold from geometric confinement](https://arxiv.org/abs/2612.42883v1) | Ricardo A. Mosna et al. |
-| 2026-12-26 | [Could the LZ event be from an astrophysical transient?](https://arxiv.org/abs/2612.42879v1) | Kate Scholberg |
-| 2026-12-26 | [Mixing of conformal spins by the running coupling in the six-gluon Mandelstam cut of planar QCD](https://arxiv.org/abs/2612.42878v1) | Alex Prygarin et al. |
-| 2026-12-26 | [Conditions for quantization of the Gauss-Bonnet coupling in four-dimensional gravity](https://arxiv.org/abs/2612.42843v1) | Stylianos A. Tsilioukas et al. |
-| 2026-12-26 | [Supersymmetric QCD$_2$ with massless quarks in the Veneziano limit](https://arxiv.org/abs/2612.42727v1) | Wenrong Sun |
-| 2026-12-26 | [Novel Exact Solutions to the Klein Gordon Equation in Kiselev Black Hole with Three Matter Components](https://arxiv.org/abs/2612.42725v1) | David Senjaya |
+| 2026-12-28 | [Resummed Power Corrections in Deeply Virtual Compton Scattering with Nuclei](https://arxiv.org/abs/2612.45394v1) | John Terry et al. |
+| 2026-12-28 | [$α'$-Bootstrap II: The bosonic and heterotic string at eight derivatives](https://arxiv.org/abs/2612.45383v1) | Falk Hassler et al. |
+| 2026-12-28 | [Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory](https://arxiv.org/abs/2612.45367v1) | Hyungrok Kim |
+| 2026-12-28 | [A Neutrino Mass Spectrum Pointing to Gauge-Flavor Unification](https://arxiv.org/abs/2612.45352v1) | Ibragim Alikhanov |
+| 2026-12-28 | [Pure spinor tree-level amplitudes without pure spinors](https://arxiv.org/abs/2612.45333v1) | Sitender Pratap Kashyap |
+| 2026-12-28 | [Radiation reaction in locally-constant, locally-monochromatic, locally-local and locally-general fields](https://arxiv.org/abs/2612.45324v1) | Greger Torgrimsson |
+| 2026-12-28 | [Three-Loop Tripole Contribution to the Massive Soft Anomalous Dimension from d'Alembertian Localization](https://arxiv.org/abs/2612.45305v1) | Einan Gardi et al. |
+| 2026-12-28 | [Clifford(11,1) String Theory I: Geometry](https://arxiv.org/abs/2612.45301v1) | Andrew J. S. Hamilton et al. |
+| 2026-12-28 | [The Single-Trace Structure of the Strongly Coupled Infinite-$N$ BMN Ground State](https://arxiv.org/abs/2612.45289v1) | Alexander Frenkel |
+| 2026-12-28 | [Sensitivity of transverse-momentum-differential radial-flow fluctuations to partonic scattering dynamics](https://arxiv.org/abs/2612.45287v1) | Bappaditya Mondal et al. |
+| 2026-12-28 | [Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution](https://arxiv.org/abs/2612.45285v1) | Chen Bai et al. |
+| 2026-12-28 | [Search for a Gravitational-Wave Background with Gaia DR4 Quasar Epoch Astrometry](https://arxiv.org/abs/2612.45278v1) | Pedro Bautista Navarro et al. |

@@ -10,11 +10,11 @@
 |:--|:--|:--|
 | 2026-12-23 | [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) | Mallick A et al. |
 | 2026-12-23 | [Versatile photonic integration of modulation-free stabilized lasers](https://doi.org/10.1038/s41586-026-11487-3) | Heim DAS et al. |
+| 2026-12-23 | [Creating spin-squeezed states of molecules trapped in optical tweezers](https://doi.org/10.1038/s41586-026-11481-9) | Holland CM et al. |
+| 2026-12-23 | [Bottromycin inhibits translation by trapping EF-Tu-Gly-tRNA on the ribosome](https://doi.org/10.1038/s41586-026-11429-z) | Travin DY et al. |
 | 2026-12-23 | [Large language model use distorts the scientific record with hallucinated citations](https://doi.org/10.1038/s41586-026-11457-9) | Zhao Z et al. |
 | 2026-12-23 | [A neural clock underlying an auditory memory](https://doi.org/10.1038/s41586-026-11469-5) | Bahle AH et al. |
 | 2026-12-23 | [Stabilizing low work function by basic phenoxides for organic photovoltaics](https://doi.org/10.1038/s41586-026-11569-2) | Lu X et al. |
-| 2026-12-23 | [Creating spin-squeezed states of molecules trapped in optical tweezers](https://doi.org/10.1038/s41586-026-11481-9) | Holland CM et al. |
-| 2026-12-23 | [Bottromycin inhibits translation by trapping EF-Tu-Gly-tRNA on the ribosome](https://doi.org/10.1038/s41586-026-11429-z) | Travin DY et al. |
 | 2026-12-23 | [Rapid neocortical network changes via dendritic plateau-induced plasticity](https://doi.org/10.1038/s41586-026-11435-1) | Xiao K et al. |
 
 ## Science

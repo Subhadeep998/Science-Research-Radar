@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-26 | [Contact of rough solids beyond the hard wall: pressure, gap and adhesion from a Burgers equation](https://arxiv.org/abs/2612.42990v1) | M. Ciavarella |
-| 2026-12-26 | [Constant-Potential Machine Learning Force Field with Explicit Charging Response](https://arxiv.org/abs/2612.42846v1) | Tao Luo et al. |
-| 2026-12-26 | [Reaction-dependent performance of bimodal catalyst supports](https://arxiv.org/abs/2612.42784v1) | Sebastian Mühlbauer et al. |
-| 2026-12-26 | [Correlation energy lost by fixing the Hartree-Fock density in a resonant three-center ion](https://arxiv.org/abs/2612.42783v1) | Myunglae Jo |
-| 2026-12-26 | [Charge Fluctuations and the Kohn-Sham Gap in a Breaking Bond](https://arxiv.org/abs/2612.42765v1) | Myunglae Jo |
-| 2026-12-26 | [High-Density Asymptotics of the Variational Two-Electron Reduced-Density-Matrix Method with PQG and $T_2'$ Conditions](https://arxiv.org/abs/2612.42590v1) | Maho Nakata |
-| 2026-12-25 | [Design of de Laval nozzles for gas-phase molecular studies in uniform supersonic flow](https://arxiv.org/abs/2612.42421v1) | Olivier Durif |
-| 2026-12-25 | [Probabilistic inference of air-carbon ablation model parameters using conditional flow matching](https://arxiv.org/abs/2612.42399v1) | Vijay B. Mohan Ramu et al. |
-| 2026-12-25 | [Excited-State Structural Relaxation of Point Defects from Analytic Particle-Particle Random Phase Approximation Gradients](https://arxiv.org/abs/2612.42352v1) | Chaoqun Zhang et al. |
-| 2026-12-25 | [Elasticity-mediated Phase Separation in Fluid-Saturated Soft Materials: A Sharp-Interface Theory](https://arxiv.org/abs/2612.42251v1) | Mrityunjay Kothari |
-| 2026-12-25 | [Bead-based Matsubara instanton theory for efficient tunneling-rate calculations](https://arxiv.org/abs/2612.42168v1) | Ziyan Ye et al. |
-| 2026-12-25 | [Accelerating Self-Consistent-Field Convergence with a Minimal-Auxiliary Response Hessian](https://arxiv.org/abs/2612.42158v1) | Zehao Zhou et al. |
+| 2026-12-28 | [Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space](https://arxiv.org/abs/2612.45361v1) | Winfried Ripken et al. |
+| 2026-12-28 | [Revealing inertial effects with variational committor learning in phase space](https://arxiv.org/abs/2612.45273v1) | Radu A. Talmazan et al. |
+| 2026-12-28 | [Persistence-controlled giant diffusion of active particles](https://arxiv.org/abs/2612.45157v1) | Jérémy Vachier |
+| 2026-12-28 | [Coupled Lateral and Transversal Subdiffusion of Nanoparticles in Confined Bilayer Membranes](https://arxiv.org/abs/2612.45118v1) | Wei Zhang et al. |
+| 2026-12-28 | [Ferroelectric nematic microdroplets](https://arxiv.org/abs/2612.45086v1) | M. M. Majewska et al. |
+| 2026-12-28 | [Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator](https://arxiv.org/abs/2612.44902v1) | Jeheon Woo |
+| 2026-12-28 | [Falling grains feel the local order of obstacles, not their hyperuniformity](https://arxiv.org/abs/2612.44895v1) | C. Manuel Carlevaro |
+| 2026-12-28 | [A Generalized Rouse Model for Semiflexible Gaussian Chains with Nonreciprocal Interactions](https://arxiv.org/abs/2612.44857v1) | Tian Wen-de |
+| 2026-12-28 | [Critical Amplification of Viscoelastic Response near Yielding in Amorphous Solids: A Single-Mode Origin](https://arxiv.org/abs/2612.44831v1) | Fumiaki Nakai et al. |
+| 2026-12-28 | [Nuclear-scale metric captures multiscale bonding and spin-selective core-hole relaxation in many-electron wavefunctions](https://arxiv.org/abs/2612.44818v1) | Yuhao Chen et al. |
+| 2026-12-28 | [Solvent composition effects on curcumin aggregation in water--ethanol mixtures: A molecular dynamics study](https://arxiv.org/abs/2612.44692v1) | T. Patsahan et al. |
+| 2026-12-28 | [Charge-Based Collective Variables for Enhanced Sampling of Reactive Processes](https://arxiv.org/abs/2612.44689v1) | Simone Perego et al. |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-26 | [Uniqueness of the complex SIC in dimension four](https://arxiv.org/abs/2612.42474v1) | Xuan Li |
-| 2026-12-26 | [Least-squeezing reference vacua: instability, canonical charts and cosmological perturbations](https://arxiv.org/abs/2612.42456v1) | Alejandro Corichi et al. |
-| 2026-12-25 | [Repeat-until-success for arbitrary single-qubit unitary synthesis with Clifford$+T$](https://arxiv.org/abs/2612.42357v1) | Christoph Fleckenstein et al. |
-| 2026-12-25 | [Universal Dephasing Crossover in Qubit Detector Calibration](https://arxiv.org/abs/2612.42337v1) | Tariq Aziz et al. |
-| 2026-12-25 | [A matrix potential from coherent qubit transport](https://arxiv.org/abs/2612.42335v1) | A. M. Silva |
-| 2026-12-25 | [Absolutely PPT states have Schmidt number at most two](https://arxiv.org/abs/2612.42279v1) | Nathan Regular et al. |
-| 2026-12-25 | [Magnetic confinement, spectral structure, and axial transport of Dirac fermions on helicoidal surfaces](https://arxiv.org/abs/2612.42269v1) | A. Guvendi et al. |
-| 2026-12-25 | [Magic Gives SYK Its Spacetime](https://arxiv.org/abs/2612.42261v1) | Kanato Goto et al. |
-| 2026-12-25 | [A Resource Theory Induced by the Reduction Constraint for Bipartite States](https://arxiv.org/abs/2612.42255v1) | Xian Shi |
-| 2026-12-25 | [Inter-Module Surface-Code Communication at Full Distance with $\boldsymbol{d}$ Noisy Links and $\boldsymbol{d/2}$ Rounds](https://arxiv.org/abs/2612.42235v1) | Yuga Hirai et al. |
-| 2026-12-25 | [Experimentally Detecting Noisy Entanglement without Full State Tomography](https://arxiv.org/abs/2612.42229v1) | Yan-Han Yang et al. |
-| 2026-12-25 | [Quantum Antennas beyond the Chu Limit](https://arxiv.org/abs/2612.42218v1) | Alex Krasnok |
+| 2026-12-28 | [Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States](https://arxiv.org/abs/2612.45393v1) | Arjun D. Shettigar et al. |
+| 2026-12-28 | [Arbitrated quantum digital signature based on a secret sharing protocol](https://arxiv.org/abs/2612.45379v1) | Hristo Tonchev et al. |
+| 2026-12-28 | [A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials](https://arxiv.org/abs/2612.45378v1) | Shakir M. Nagiyev et al. |
+| 2026-12-28 | [Emergence of Programmable Hydrodynamics from Qubit Decoherence](https://arxiv.org/abs/2612.45360v1) | Xiantao Li |
+| 2026-12-28 | [Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](https://arxiv.org/abs/2612.45339v1) | Yassine Hamoudi et al. |
+| 2026-12-28 | [The Maximum Purity Conjecture for Absolutely PPT States](https://arxiv.org/abs/2612.45321v1) | Anh T. Tran |
+| 2026-12-28 | [Geometric Resummation, Coherent Krylov Return, and Non-Gaussian Correlations in a Gauge-Invariant Chiral-Current Ensemble](https://arxiv.org/abs/2612.45311v1) | Chen-Huan Wu |
+| 2026-12-28 | [MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware](https://arxiv.org/abs/2612.45283v1) | Christian Mabasa Pestano et al. |
+| 2026-12-28 | [Quantum thermometry, geometric quantum speed limits, and nonlinear qubits](https://arxiv.org/abs/2612.45264v1) | Lucas Lucena da Silva et al. |
+| 2026-12-28 | [Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems](https://arxiv.org/abs/2612.45257v1) | Arkaprava Sil et al. |
+| 2026-12-28 | [Every pair of non-classical systems is entangleable: Barker's conjecture in infinite dimensions](https://arxiv.org/abs/2612.45218v1) | Shun Umekawa et al. |
+| 2026-12-28 | [Time-dependent Fock state probabilities of decaying particles in finite and infinite volumes](https://arxiv.org/abs/2612.45190v1) | Christian Käding |

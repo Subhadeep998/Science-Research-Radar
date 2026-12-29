@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-29 | [Insights into the production of human Solute Carrier (SLC) proteins through a systematic expression and purification screen](https://www.biorxiv.org/content/10.64898/2026.12.23.775313v1) | Shrestha, L. et al. |
+| 2026-12-29 | [DOT1L Maintains the Adult Cardiomyocyte Maturation Phenotype and Its Loss Improves Remodeling After Myocardial Infarction](https://www.biorxiv.org/content/10.64898/2026.12.26.776831v1) | Facchi, C. et al. |
+| 2026-12-29 | [The C-terminal region of Dbp9 promotes nucleolar localization and pre-60S particle engagement](https://www.biorxiv.org/content/10.64898/2026.12.23.776162v1) | Weidner, F. et al. |
+| 2026-12-29 | [Impaired light-induced proteostasis underlies photoreceptor protein trafficking defects in BBS6-deficient human retinal organoids](https://www.biorxiv.org/content/10.64898/2026.12.23.776468v1) | Gambin, F. M. et al. |
+| 2026-12-29 | [Combining tRNA-binding and Active-site Engineering Improves Incorporation of Secondary Amine Noncanonical Amino Acids](https://www.biorxiv.org/content/10.64898/2026.12.24.776623v1) | Illies, J. H. et al. |
+| 2026-12-29 | [Integrated CryoEM and Solid-State NMR Structure of a Disease-Relevant Alpha-Synuclein Fibril](https://www.biorxiv.org/content/10.64898/2026.12.23.772711v1) | Warmuth, O. A. et al. |
+| 2026-12-29 | [i-Motif versus Hairpin: The Fold of C9orf72 Antisense Repeat DNA Decides the Material State of Its Assemblies with Poly-L-lysine](https://www.biorxiv.org/content/10.64898/2026.12.23.776584v1) | Pradhan, S. et al. |
+| 2026-12-29 | [The Dynamic and Reconfigurable Architecture of the Nuclear Basket](https://www.biorxiv.org/content/10.64898/2026.12.23.776480v1) | Soni, N. et al. |
+| 2026-12-29 | [Preparatory antagonist muscle action scales with fall height in Guinea fowl](https://www.biorxiv.org/content/10.64898/2026.12.23.776506v1) | Reder, B. P. et al. |
+| 2026-12-29 | [A genomic reference for the human gut virome reveals viral signatures with broad disease associations](https://www.biorxiv.org/content/10.64898/2026.12.23.776574v1) | Lee, I. et al. |
+| 2026-12-29 | [TractionNet: Pretrained Visual Representations for Cellular Traction Force Inference](https://www.biorxiv.org/content/10.64898/2026.12.23.776589v1) | Lou, H. et al. |
 | 2026-12-28 | [NLRP3 links mitochondrial metabolic adaptation to endometrial decidualization and is dysregulated in recurrent implantation failure](https://www.biorxiv.org/content/10.64898/2026.12.18.775070v1) | Negi, B. et al. |
-| 2026-12-28 | [Computationally designed RNA aptamers reveal pathological FUS assemblies](https://www.biorxiv.org/content/10.1101/2025.04.30.651570v3) | Zacco, E. et al. |
-| 2026-12-28 | [Mechanistic basis for the dual hydrolysis of ester and urethane bonds by a newly identified cutinase in polyurethane depolymerization](https://www.biorxiv.org/content/10.64898/2026.12.22.776267v1) | chen, x. et al. |
-| 2026-12-28 | [Elevated taurine reprograms glucose metabolism in ovarian cancer precursor cells](https://www.biorxiv.org/content/10.64898/2026.12.22.776189v1) | Hyde, E. et al. |
-| 2026-12-28 | [Intragenic suppression of a dominant zinc finger mutant transcription factor](https://www.biorxiv.org/content/10.64898/2026.12.22.776160v1) | Mukherjee, K. et al. |
-| 2026-12-28 | [Agentic control of cryo-FIB-SEM for autonomous lamella preparation](https://www.biorxiv.org/content/10.64898/2026.12.22.776183v1) | Cleeve, P. et al. |
-| 2026-12-28 | [TERRA expression varies across zebrafish development and aging and triggers MDA5-dependent inflammation](https://www.biorxiv.org/content/10.64898/2026.12.22.776208v1) | Andolfato, M. et al. |
-| 2026-12-28 | [Phlpp2 Deletion Enhances Long Bone Osteoclastogenesis and Cortical Bone in Female Mice](https://www.biorxiv.org/content/10.64898/2026.12.22.776123v1) | Karkache, I. Y. et al. |
-| 2026-12-28 | [Ultrahigh-throughput screening and Low-N Machine Learning Deliver Comparable but Distinct Biocatalysts for Conjugation](https://www.biorxiv.org/content/10.64898/2026.12.22.776246v1) | Wardman, J. F. et al. |
-| 2026-12-28 | [Designing broad and ultrapotent antiviral therapeutics via multivalency](https://www.biorxiv.org/content/10.64898/2026.12.22.772676v1) | Pang, Y. et al. |
-| 2026-12-28 | [Reversible and covalent Bromo-dTAG heterodimerizers for chemical genetic exploration of induced proximity concepts](https://www.biorxiv.org/content/10.64898/2026.12.22.776187v1) | Spallek, R. et al. |
-| 2026-12-28 | [Enveloped delivery vehicles enable efficient genome editing of human pancreatic islets](https://www.biorxiv.org/content/10.64898/2026.12.23.776146v1) | Tikkakoski, S. et al. |

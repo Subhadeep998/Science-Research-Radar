@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-26 | [Backward evolution: a method to infer natal kicks from isolated pulsars, double neutron stars and X-ray binaries](https://arxiv.org/abs/2612.42903v1) | R. O'Shaughnessy |
-| 2026-12-26 | [Could the LZ event be from an astrophysical transient?](https://arxiv.org/abs/2612.42879v1) | Kate Scholberg |
-| 2026-12-26 | [How Does Radiative Cooling Modify Jet Efficiency in Magnetically Arrested Disks?](https://arxiv.org/abs/2612.42849v1) | Akshay Singh et al. |
-| 2026-12-26 | [From the Magnetosheath to L1: Identifying Magnetosonic Solitary Structures in the Solar Wind](https://arxiv.org/abs/2612.42803v1) | Murchana Khusroo et al. |
-| 2026-12-26 | [Robustness of cislunar transfers using sequences of lobe dynamics](https://arxiv.org/abs/2612.42777v1) | Shunta Oi et al. |
-| 2026-12-26 | [Negative spectral lags in gamma-ray bursts: spectral evolution versus pair opacity](https://arxiv.org/abs/2612.42767v1) | C. Maraventano et al. |
-| 2026-12-26 | [Water Cherenkov Radiation Detectors: Principles, Instrumentation, Simulation, and Applications](https://arxiv.org/abs/2612.42753v1) | Luiz Augusto Stuani Pereira |
-| 2026-12-26 | [Late-time parity violation in tracer clustering](https://arxiv.org/abs/2612.42703v1) | Matthew Lewandowski |
-| 2026-12-26 | [LISA beam alignment mechanism: design, analysis, calibration and next steps](https://arxiv.org/abs/2612.42689v1) | Nils Frederik Hasselmann et al. |
-| 2026-12-26 | [LNEM: Lunar Neural Elevation Model](https://arxiv.org/abs/2612.42683v1) | Suwan Lee et al. |
-| 2026-12-26 | [A Machine-Learning View of Gamma-Ray Blazars: BCU Classification and the Blazar Sequence](https://arxiv.org/abs/2612.42645v1) | Yingzhi Ye et al. |
-| 2026-12-26 | [CosmoEBL: Self-Consistent Joint Modeling of Cosmological Distances, BL Lac SEDs, and EBL Absorption](https://arxiv.org/abs/2612.42633v1) | Yunchuan Xiang et al. |
+| 2026-12-28 | [Alert-Driven Triggering in Multiplexed Spectroscopic Surveys for Type Ia Supernova Cosmology](https://arxiv.org/abs/2612.45389v1) | Jannik Truong et al. |
+| 2026-12-28 | [Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging](https://arxiv.org/abs/2612.45362v1) | Arnesh Batra et al. |
+| 2026-12-28 | [Euclid and Hubble Recover the Missing Size Gradient of Globular Clusters in Fornax](https://arxiv.org/abs/2612.45308v1) | Sayantan Bhattacharya et al. |
+| 2026-12-28 | [A standard candle two billion years after the Big Bang](https://arxiv.org/abs/2612.45302v1) | Ming-Yang Zhuang et al. |
+| 2026-12-28 | [A Gravitationally Lensed Gamma-Ray Burst Pair Observed with Fermi and Swift](https://arxiv.org/abs/2612.45298v1) | Péter Veres et al. |
+| 2026-12-28 | [Search for a Gravitational-Wave Background with Gaia DR4 Quasar Epoch Astrometry](https://arxiv.org/abs/2612.45278v1) | Pedro Bautista Navarro et al. |
+| 2026-12-28 | [A Universal Cutoff in the Exoplanet Mass-Ratio Distribution from Gaia DR4](https://arxiv.org/abs/2612.45131v1) | Keming Zhang |
+| 2026-12-28 | [A century of orbital decay points to strong tides in a red giant](https://arxiv.org/abs/2612.45095v1) | Karan Akbari et al. |
+| 2026-12-28 | [GCT0737, a Nearly Coplanar Trans-Neptunian Object with a ~ 1100 au, and the Reach of the Galactic Tide](https://arxiv.org/abs/2612.45093v1) | Gioele Cerati |
+| 2026-12-28 | [The pulsar PSR J0614+2229 was born with a tiny natal kick](https://arxiv.org/abs/2612.45066v1) | Geoffrey Mo et al. |
+| 2026-12-28 | [Quantum-inspired tensor networks reveal hidden anomalies across incomplete multi-band astronomical surveys](https://arxiv.org/abs/2612.45019v1) | Bin Yang et al. |
+| 2026-12-28 | [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](https://arxiv.org/abs/2612.45008v1) | Duo Xu et al. |
