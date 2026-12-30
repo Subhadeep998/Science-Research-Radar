@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 29 December 2026
+# 🛰️ Research digest — 30 December 2026
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -8,93 +8,93 @@
 
 - **Nature** · [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) — _Mallick A et al._
 - **Nature** · [Versatile photonic integration of modulation-free stabilized lasers](https://doi.org/10.1038/s41586-026-11487-3) — _Heim DAS et al._
-- **Science** · [Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense](https://doi.org/10.1126/science.aeg3532) — _Zhang Z et al._
+- **Science** · [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) — _Villa V et al._
 - **Science** · [Remote entanglement of solid-state spin qubits integrated in broadband waveguides](https://doi.org/10.1126/science.aej9605) — _Waas C et al._
+- **Cell** · [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) — _Fang H et al._
 - **Cell** · [Molecular dissection of protein complexes isolated from sections of human brain](https://doi.org/10.1016/j.cell.2026.11.037) — _El-Baba TJ et al._
-- **Cell** · [Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses](https://doi.org/10.1016/j.cell.2026.11.035) — _Kathuria KR et al._
 - **The New England Journal of Medicine** · [Surrogacy and Abortion in the United States - What's in the Contract?](https://doi.org/10.1056/nejmp2613404) — _Watson K._
 - **The New England Journal of Medicine** · [International Physicians and the U.S. Medical Workforce - A Vulnerable Pipeline](https://doi.org/10.1056/nejmp2612756) — _McElvaney OJ et al._
-- **PNAS** · [A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation](https://doi.org/10.1073/pnas.2635738123) — _Li DQ et al._
-- **PNAS** · [Fine-tuning of tetrapyrrole biosynthesis through the FRS5-FRS9-HEMC axis coordinates light-dependent growth and defense in plants](https://doi.org/10.1073/pnas.2622301123) — _Xu C et al._
+- **PNAS** · [Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma](https://doi.org/10.1073/pnas.2619445124) — _Cao Y et al._
+- **PNAS** · [Testing Darwin's conundrum and the assembly of urban faunal communities](https://doi.org/10.1073/pnas.2632806124) — _Richardson J et al._
 
 ## 🤖 AI & Computing
 
-- 2026-12-28 · [Reelvolve: Recursively Self-Evolving Code-Video Agents](https://arxiv.org/abs/2612.45391v1)
-- 2026-12-28 · [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387v1)
-- 2026-12-28 · [LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385v1)
-- 2026-12-28 · [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](https://arxiv.org/abs/2612.45380v1)
+- 2026-12-29 · [Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates](https://arxiv.org/abs/2612.45945v1)
+- 2026-12-29 · [Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting](https://arxiv.org/abs/2612.45944v1)
+- 2026-12-29 · [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943v1)
+- 2026-12-29 · [Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors](https://arxiv.org/abs/2612.45942v1)
 
 [More AI & Computing →](fields/ai-computing.md)
 
 ## 🦾 Robotics
 
-- 2026-12-28 · [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387v1)
-- 2026-12-28 · [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377v1)
-- 2026-12-28 · [Inferring Purpose from Visual Gaze](https://arxiv.org/abs/2612.45369v1)
-- 2026-12-28 · [MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes](https://arxiv.org/abs/2612.45358v1)
+- 2026-12-29 · [Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation](https://arxiv.org/abs/2612.45925v1)
+- 2026-12-29 · [3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery](https://arxiv.org/abs/2612.45884v1)
+- 2026-12-29 · [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878v1)
+- 2026-12-29 · [Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies](https://arxiv.org/abs/2612.45862v1)
 
 [More Robotics →](fields/robotics.md)
 
 ## ⚛️ Physics
 
-- 2026-12-28 · [Resummed Power Corrections in Deeply Virtual Compton Scattering with Nuclei](https://arxiv.org/abs/2612.45394v1)
-- 2026-12-28 · [$α'$-Bootstrap II: The bosonic and heterotic string at eight derivatives](https://arxiv.org/abs/2612.45383v1)
-- 2026-12-28 · [Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory](https://arxiv.org/abs/2612.45367v1)
-- 2026-12-28 · [A Neutrino Mass Spectrum Pointing to Gauge-Flavor Unification](https://arxiv.org/abs/2612.45352v1)
+- 2026-12-29 · [Semileptonic $B_{(s)}$ decays to light axial-vector mesons: form factors, mixing, and interference](https://arxiv.org/abs/2612.45935v1)
+- 2026-12-29 · [Damping and growth times of the $f$-mode of rapidly rotating neutron stars in full general relativity](https://arxiv.org/abs/2612.45933v1)
+- 2026-12-29 · [Multipartite entanglement in holographic quenches: formation, saturation and history dependence](https://arxiv.org/abs/2612.45886v1)
+- 2026-12-29 · [From CFT to the Standard Model](https://arxiv.org/abs/2612.45815v1)
 
 [More Physics →](fields/physics.md)
 
 ## 🌀 Quantum Science
 
-- 2026-12-28 · [Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States](https://arxiv.org/abs/2612.45393v1)
-- 2026-12-28 · [Arbitrated quantum digital signature based on a secret sharing protocol](https://arxiv.org/abs/2612.45379v1)
-- 2026-12-28 · [A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials](https://arxiv.org/abs/2612.45378v1)
-- 2026-12-28 · [Emergence of Programmable Hydrodynamics from Qubit Decoherence](https://arxiv.org/abs/2612.45360v1)
+- 2026-12-29 · [A Dark Optical Frequency Ruler Based on Coherence de Broglie Waves](https://arxiv.org/abs/2612.45927v1)
+- 2026-12-29 · [Bell inequality violation with locality in nonperturbative Everett quantum field theory](https://arxiv.org/abs/2612.45892v1)
+- 2026-12-29 · [Multipartite entanglement in holographic quenches: formation, saturation and history dependence](https://arxiv.org/abs/2612.45886v1)
+- 2026-12-29 · [Classical-Quantum Hybrid Support Vector Regression Based on Quantum Regression Loss Function](https://arxiv.org/abs/2612.45881v1)
 
 [More Quantum Science →](fields/quantum.md)
 
 ## 🔭 Astronomy & Space
 
-- 2026-12-28 · [Alert-Driven Triggering in Multiplexed Spectroscopic Surveys for Type Ia Supernova Cosmology](https://arxiv.org/abs/2612.45389v1)
-- 2026-12-28 · [Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging](https://arxiv.org/abs/2612.45362v1)
-- 2026-12-28 · [Euclid and Hubble Recover the Missing Size Gradient of Globular Clusters in Fornax](https://arxiv.org/abs/2612.45308v1)
-- 2026-12-28 · [A standard candle two billion years after the Big Bang](https://arxiv.org/abs/2612.45302v1)
+- 2026-12-29 · [Damping and growth times of the $f$-mode of rapidly rotating neutron stars in full general relativity](https://arxiv.org/abs/2612.45933v1)
+- 2026-12-29 · [Accurate extended modified-gradient methods for meshless magnetohydrodynamics](https://arxiv.org/abs/2612.45909v1)
+- 2026-12-29 · [Periodically modulated thermal convection associated with Stokes layer instability](https://arxiv.org/abs/2612.45864v1)
+- 2026-12-29 · [On the Interpretation of Gaussian Separation for Solar Magnetic Fields](https://arxiv.org/abs/2612.45771v1)
 
 [More Astronomy & Space →](fields/astronomy-space.md)
 
 ## 🔋 Materials & Energy
 
-- 2026-12-28 · [Resolving ferroelectric domains in epitaxial hafnia](https://arxiv.org/abs/2612.45284v1)
-- 2026-12-28 · [Multiscale First-Principles Framework for Superconductivity at Finite Temperature](https://arxiv.org/abs/2612.45240v1)
-- 2026-12-28 · [A Reconfigurable Adaptive-Threshold Analog Winner-Take-All Architecture for Generalized Potts Optimization](https://arxiv.org/abs/2612.45233v1)
-- 2026-12-28 · [Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks](https://arxiv.org/abs/2612.45200v1)
+- 2026-12-29 · [A thermally activated Josephson junction probabilistic bit and its computational applications](https://arxiv.org/abs/2612.45834v1)
+- 2026-12-29 · [Glassy polaron dynamics in quasi-one-dimensional LixFe2Cl8](https://arxiv.org/abs/2612.45781v1)
+- 2026-12-29 · [Hierarchical Assembly of Chiral Porous Molecular Superlattices through Coordination-Modulated Steric Interactions](https://arxiv.org/abs/2612.45744v1)
+- 2026-12-29 · [Additive-Solvent Cross-Reactivity Alters Gas Evolution and Interphase Formation as Revealed by Electrochemical Reaction Networks](https://arxiv.org/abs/2612.45725v1)
 
 [More Materials & Energy →](fields/materials-energy.md)
 
 ## 🧪 Chemistry
 
-- 2026-12-28 · [Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space](https://arxiv.org/abs/2612.45361v1)
-- 2026-12-28 · [Revealing inertial effects with variational committor learning in phase space](https://arxiv.org/abs/2612.45273v1)
-- 2026-12-28 · [Persistence-controlled giant diffusion of active particles](https://arxiv.org/abs/2612.45157v1)
-- 2026-12-28 · [Coupled Lateral and Transversal Subdiffusion of Nanoparticles in Confined Bilayer Membranes](https://arxiv.org/abs/2612.45118v1)
+- 2026-12-29 · [Hierarchical Assembly of Chiral Porous Molecular Superlattices through Coordination-Modulated Steric Interactions](https://arxiv.org/abs/2612.45744v1)
+- 2026-12-29 · [Theory of Finite Vicsek Flocks: Underdamped Shape Oscillations and Boundary Fluctuations](https://arxiv.org/abs/2612.45741v1)
+- 2026-12-29 · [Additive-Solvent Cross-Reactivity Alters Gas Evolution and Interphase Formation as Revealed by Electrochemical Reaction Networks](https://arxiv.org/abs/2612.45725v1)
+- 2026-12-28 · [Hydroelastic retardation of ultrafast impacts on soft floating films](https://arxiv.org/abs/2612.45555v1)
 
 [More Chemistry →](fields/chemistry.md)
 
 ## 🌍 Earth & Climate
 
+- 2026-12-28 · [Monitoring and forecasting Super El Ninos with operator-theoretic techniques](https://arxiv.org/abs/2612.45659v1)
+- 2026-12-28 · [Does Kelvin circulation production flatten the kinetic energy spectrum?](https://arxiv.org/abs/2612.45620v1)
 - 2026-12-28 · [Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG](https://arxiv.org/abs/2612.45247v1)
 - 2026-12-28 · [RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation](https://arxiv.org/abs/2612.45243v1)
-- 2026-12-28 · [Physics-Guided Machine Learning for Grid-Scale Prediction of Indian Summer Monsoon Rainfall](https://arxiv.org/abs/2612.44662v1)
-- 2026-12-28 · [Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Springtime Mesoscale Convective Systems in a Data-Driven Model](https://arxiv.org/abs/2612.44136v1)
 
 [More Earth & Climate →](fields/earth-climate.md)
 
 ## ➗ Mathematics
 
-- 2026-12-28 · [The distribution of Julia Robinson numbers](https://arxiv.org/abs/2612.45390v1)
-- 2026-12-28 · [Symplectic isotopy of nodal plane curves and fillings of transverse links](https://arxiv.org/abs/2612.45384v1)
-- 2026-12-28 · [On the Cubic Moment of Hardy's Function](https://arxiv.org/abs/2612.45375v1)
-- 2026-12-28 · [Motion of primitive coherent configurations](https://arxiv.org/abs/2612.45366v1)
+- 2026-12-29 · [The minimum density of binary covering codes](https://arxiv.org/abs/2612.45940v1)
+- 2026-12-29 · [Boundedness of Fano fibration germs](https://arxiv.org/abs/2612.45932v1)
+- 2026-12-29 · [Crossing Sums in Planar and Great-Circle Thrackles](https://arxiv.org/abs/2612.45921v1)
+- 2026-12-29 · [The Gaussian Rogers--Shephard--Spingarn inequality](https://arxiv.org/abs/2612.45918v1)
 
 [More Mathematics →](fields/mathematics.md)
 
@@ -127,10 +127,10 @@
 
 ## 🦠 Microbiology & Immunology
 
-- 2026-12-28 · [ISG15 is secreted through gasdermin D pores after NLRP3 inflammasome activation](https://www.biorxiv.org/content/10.64898/2026.12.23.775859v1)
-- 2026-12-28 · [Reconstruction of Innate Lymphoid cell development Informed by an In Vitro Diffeerentiation Model](https://www.biorxiv.org/content/10.64898/2026.12.23.776297v1)
-- 2026-12-28 · [Neutrophil-platelet clusters in endometriotic lesions and integrin-defined extracellular vesicle subpopulations in peritoneal fluid: a pilot study](https://www.biorxiv.org/content/10.64898/2026.12.23.776339v1)
-- 2026-12-28 · [Fatal toxoplasmosis in geographically distinct North American porcupines (Erethizon dorsatum) mediated by avirulent Toxoplasma gondii strains](https://www.biorxiv.org/content/10.64898/2026.12.23.776433v1)
+- 2026-12-29 · [Enhancing influenza vaccine-specific T-cell responses in aged mice with the immunostimulatory cationic lipid R-DOTAP.](https://www.biorxiv.org/content/10.64898/2026.12.23.776397v1)
+- 2026-12-29 · [Systems immunology reveals cellular and molecular remodeling of the circulating interactome in inflammatory bowel disease](https://www.biorxiv.org/content/10.64898/2026.12.24.776661v1)
+- 2026-12-29 · [Methane mitigation using oxygen-releasing additives: Effect of grass composition and frequency of additive application](https://www.biorxiv.org/content/10.64898/2026.12.23.776548v1)
+- 2026-12-29 · [Poor reproducibility of rodent gut microbiota response to dietary interventions across experiments in the same lab: a challenge for the field](https://www.biorxiv.org/content/10.64898/2026.12.23.776508v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
@@ -138,8 +138,8 @@
 
 - 2026-12-29 · [Expression variation analysis of STAT3 signalling pathway in blood plasma of triple-negative breast cancer patients](https://www.biorxiv.org/content/10.64898/2026.12.28.777066v1)
 - 2026-12-29 · [Profilin1 depletion promotes epithelial-to-mesenchymal-like morphological transition and invasive progression of ductal carcinoma in situ](https://www.biorxiv.org/content/10.64898/2026.12.23.776406v1)
-- 2026-12-28 · [Integrative transcriptomic profiling reveals ADAMTS2-associated collagen remodeling as a marker of myofibroblastic cancer-associated fibroblasts in aggressive prostate cancer](https://www.biorxiv.org/content/10.64898/2026.12.22.776289v1)
-- 2026-12-28 · [Therapeutically Targetable IFN- And EMT-Associated Genes Are Induced in Residual Triple-Negative Breast Cancer Xenografts Following Combination Carboplatin/Docetaxel Treatment.](https://www.biorxiv.org/content/10.64898/2026.12.22.776153v1)
+- 2026-12-29 · [Lysosome Exocytosis Inhibition Impairs Triple-Negative Breast Cancer Cell Invasion](https://www.biorxiv.org/content/10.64898/2026.11.20.765315v2)
+- 2026-12-29 · [N-Acetyl-Cysteine supplementation improves intestinal health but fails to ameliorate skeletal muscle wasting in a murine model of PDAC](https://www.biorxiv.org/content/10.64898/2026.12.23.775276v1)
 
 [More Cancer Research →](fields/cancer.md)
 
@@ -163,10 +163,10 @@
 
 ## 🩺 Medicine & Public Health
 
-- 2026-12-28 · [Menstrual Cycle Exacerbation of Attention-Deficit/Hyperactivity Disorder Symptoms in Adults](https://www.medrxiv.org/content/10.64898/2026.11.09.26367690v2)
-- 2026-12-28 · [Separating target biology from assay limitations in large-scale plasma proteomics](https://www.medrxiv.org/content/10.64898/2026.08.10.26360077v2)
-- 2026-12-28 · [Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA](https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v3)
-- 2026-12-28 · [Preliminary investigation of between-network connectivity and craving during early alcohol abstinence](https://www.medrxiv.org/content/10.64898/2026.03.16.26348531v2)
+- 2026-12-29 · [Preoperative social connection and postoperative outcomes in adults undergoing surgery: systematic review and meta-analysis](https://www.medrxiv.org/content/10.64898/2026.09.15.26363083v2)
+- 2026-12-29 · [Predicting Motor Outcome After Stroke: Utility and Limits of Corticospinal Tract Biomarkers](https://www.medrxiv.org/content/10.64898/2026.06.16.26355795v2)
+- 2026-12-29 · [Epiflow: Human-Artificial Intelligence Collaboration for Observational Study Design and Analysis](https://www.medrxiv.org/content/10.64898/2026.12.22.26371120v2)
+- 2026-12-29 · [Serum Vitamin D Status and Dental Implant Failure: A Systematic Review with Exploratory Implant-Level Meta-analysis of Human Studies](https://www.medrxiv.org/content/10.64898/2026.01.05.26343458v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

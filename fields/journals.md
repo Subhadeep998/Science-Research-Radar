@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-29
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-30
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -21,10 +21,10 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense](https://doi.org/10.1126/science.aeg3532) | Zhang Z et al. |
+| 2026-12-24 | [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) | Villa V et al. |
 | 2026-12-24 | [Remote entanglement of solid-state spin qubits integrated in broadband waveguides](https://doi.org/10.1126/science.aej9605) | Waas C et al. |
 | 2026-12-24 | [Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction](https://doi.org/10.1126/science.aeh3926) | Li X et al. |
-| 2026-12-24 | [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) | Villa V et al. |
+| 2026-12-24 | [Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense](https://doi.org/10.1126/science.aeg3532) | Zhang Z et al. |
 | 2026-12-24 | [Templating and confining calcium phosphate mineralization within designed protein assemblies](https://doi.org/10.1126/science.aef2946) | Yu LT et al. |
 | 2026-12-24 | [High-resolution nerve bioelectronics for monitoring and control of pelvic organ function](https://doi.org/10.1126/science.aee0655) | Carnicer-Lombarte A et al. |
 | 2026-12-24 | [Programmed mineralization of metal oxides by de novo-designed protein templates](https://doi.org/10.1126/science.aef4193) | Saragovi A et al. |
@@ -34,6 +34,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-28 | [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) | Fang H et al. |
 | 2026-12-24 | [Molecular dissection of protein complexes isolated from sections of human brain](https://doi.org/10.1016/j.cell.2026.11.037) | El-Baba TJ et al. |
 | 2026-12-23 | [Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses](https://doi.org/10.1016/j.cell.2026.11.035) | Kathuria KR et al. |
 | 2026-12-23 | [Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling](https://doi.org/10.1016/j.cell.2026.11.036) | Wang K et al. |
@@ -62,11 +63,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-24 | [A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation](https://doi.org/10.1073/pnas.2635738123) | Li DQ et al. |
-| 2026-12-24 | [Fine-tuning of tetrapyrrole biosynthesis through the FRS5-FRS9-HEMC axis coordinates light-dependent growth and defense in plants](https://doi.org/10.1073/pnas.2622301123) | Xu C et al. |
-| 2026-12-24 | [Bioengineered algal lipids enriched in medium- and long-chain triglycerides, linoleate and sn-2 palmitate for human milk fat substitutes](https://doi.org/10.1073/pnas.2635030123) | Lin JY et al. |
-| 2026-12-24 | [Early Fc-effector antibody signatures impact COVID-19 disease trajectory](https://doi.org/10.1073/pnas.2613533123) | Escalera A et al. |
-| 2026-12-24 | [Reply to Paul Bertin: The problem with overmatching and sample selection bias](https://doi.org/10.1073/pnas.2637743123) | Danús L et al. |
-| 2026-12-24 | [An underlying bistability sets amplitude and explains temperature compensation in the cyanobacterial circadian clock](https://doi.org/10.1073/pnas.2617605123) | Liu Y et al. |
-| 2026-12-24 | [Bacteriophage tailspike depolymerases function as exogenously derived opsonins](https://doi.org/10.1073/pnas.2611568123) | Kreuk LSM et al. |
-| 2026-12-23 | [SHFL orchestrates antiviral immunity by targeting PTPA for degradation to sustain IRF3 phosphorylation](https://doi.org/10.1073/pnas.2616432123) | Jin Z et al. |
+| 2026-12-28 | [Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma](https://doi.org/10.1073/pnas.2619445124) | Cao Y et al. |
+| 2026-12-28 | [Testing Darwin's conundrum and the assembly of urban faunal communities](https://doi.org/10.1073/pnas.2632806124) | Richardson J et al. |
+| 2026-12-28 | [Ending the NIH embargo accelerated public access to funded research, but substantial delays remain](https://doi.org/10.1073/pnas.2632834124) | Wang H. |
+| 2026-12-28 | [Nitrate-derived arginine turnover sustains early seedling establishment](https://doi.org/10.1073/pnas.2634192124) | Moreno-Ramírez S et al. |
+| 2026-12-28 | [Low-noise flexible organic photodetector array based on an inhomogeneous hole interlayer for vein and pulse waveform imaging](https://doi.org/10.1073/pnas.2609107123) | Chen H et al. |
+| 2026-12-28 | [Myosin binding protein-C tunes force responses to rapid stretch in cardiac and skeletal muscles](https://doi.org/10.1073/pnas.2603467124) | Engels NM et al. |
+| 2026-12-28 | [Future soil NOx emissions partially offset the efforts on tropospheric O3 control](https://doi.org/10.1073/pnas.2619422124) | Luo J et al. |
+| 2026-12-28 | [A structural basis for T cell costimulation by the CD7 immunoreceptor and stimulatory ligand K12](https://doi.org/10.1073/pnas.2624093124) | Miles UZ et al. |

@@ -1,6 +1,6 @@
 # 🔬 Cell & Molecular Biology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-29
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-30
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -18,4 +18,4 @@
 | 2026-12-29 | [Preparatory antagonist muscle action scales with fall height in Guinea fowl](https://www.biorxiv.org/content/10.64898/2026.12.23.776506v1) | Reder, B. P. et al. |
 | 2026-12-29 | [A genomic reference for the human gut virome reveals viral signatures with broad disease associations](https://www.biorxiv.org/content/10.64898/2026.12.23.776574v1) | Lee, I. et al. |
 | 2026-12-29 | [TractionNet: Pretrained Visual Representations for Cellular Traction Force Inference](https://www.biorxiv.org/content/10.64898/2026.12.23.776589v1) | Lou, H. et al. |
-| 2026-12-28 | [NLRP3 links mitochondrial metabolic adaptation to endometrial decidualization and is dysregulated in recurrent implantation failure](https://www.biorxiv.org/content/10.64898/2026.12.18.775070v1) | Negi, B. et al. |
+| 2026-12-29 | [Targeted direct RNA sequencing reveals transcriptional and post-transcriptional remodeling of HIV-1 RNAs during infection](https://www.biorxiv.org/content/10.64898/2026.12.24.776151v1) | Myerkina, U. et al. |

@@ -1,21 +1,21 @@
 # 🤖 AI & Computing
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-29
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-30
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-28 | [Reelvolve: Recursively Self-Evolving Code-Video Agents](https://arxiv.org/abs/2612.45391v1) | Merrick Lei et al. |
-| 2026-12-28 | [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387v1) | Yu-Yang Sheng et al. |
-| 2026-12-28 | [LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385v1) | Woomin Song et al. |
-| 2026-12-28 | [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](https://arxiv.org/abs/2612.45380v1) | Kinga Tshering et al. |
-| 2026-12-28 | [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](https://arxiv.org/abs/2612.45376v1) | Ely Sheikh |
-| 2026-12-28 | [Trading Off Autonomy and Learning with Adaptive LLM Cascades](https://arxiv.org/abs/2612.45373v1) | Yilun Hua et al. |
-| 2026-12-28 | [Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space](https://arxiv.org/abs/2612.45361v1) | Winfried Ripken et al. |
-| 2026-12-28 | [A predictive framework for non-stationary change-point detection](https://arxiv.org/abs/2612.45359v1) | Alex Huang et al. |
-| 2026-12-28 | [RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction](https://arxiv.org/abs/2612.45357v1) | Jeremias Shadbolt et al. |
-| 2026-12-28 | [DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding](https://arxiv.org/abs/2612.45354v1) | Jiakun Fan et al. |
-| 2026-12-28 | [Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles](https://arxiv.org/abs/2612.45350v1) | Alex Saraev et al. |
-| 2026-12-28 | [SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs](https://arxiv.org/abs/2612.45349v1) | Li Weigang et al. |
+| 2026-12-29 | [Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates](https://arxiv.org/abs/2612.45945v1) | Guilherme Dallmann Lima et al. |
+| 2026-12-29 | [Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting](https://arxiv.org/abs/2612.45944v1) | Shuang Chen et al. |
+| 2026-12-29 | [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943v1) | Kaining Liu et al. |
+| 2026-12-29 | [Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors](https://arxiv.org/abs/2612.45942v1) | Lijia Lv et al. |
+| 2026-12-29 | [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939v1) | Xiaoyang Chen et al. |
+| 2026-12-29 | [The Closed-World Fallacy in User Simulation: What Chat-Only Evaluation Misses](https://arxiv.org/abs/2612.45938v1) | Michael Iannelli et al. |
+| 2026-12-29 | [Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation](https://arxiv.org/abs/2612.45937v1) | Lingli Ge et al. |
+| 2026-12-29 | [Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.45930v1) | Zhaoyu Zhu et al. |
+| 2026-12-29 | [Self-Editing of Small Open-Weight Language Models with Trial Forward Passes](https://arxiv.org/abs/2612.45929v1) | Navapat Nananukul et al. |
+| 2026-12-29 | [Scalable photonic neural processing on networking chiplets](https://arxiv.org/abs/2612.45924v1) | Mitsumasa Nakajima et al. |
+| 2026-12-29 | [Evaluating Fluency and Knowledge Transfer in LLM Weight Editing](https://arxiv.org/abs/2612.45923v1) | Navapat Nananukul et al. |
+| 2026-12-29 | [PREVENT: Preventing Premature Handoff in Service Agents](https://arxiv.org/abs/2612.45922v1) | Minseong Hwang et al. |

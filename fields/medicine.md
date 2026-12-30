@@ -1,21 +1,21 @@
 # 🩺 Medicine & Public Health
 
-> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-29
+> Newest research preprints from **medRxiv** · refreshed daily · last update 2026-12-30
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-28 | [Menstrual Cycle Exacerbation of Attention-Deficit/Hyperactivity Disorder Symptoms in Adults](https://www.medrxiv.org/content/10.64898/2026.11.09.26367690v2) | Eisenlohr-Moul, T. A. et al. |
-| 2026-12-28 | [Separating target biology from assay limitations in large-scale plasma proteomics](https://www.medrxiv.org/content/10.64898/2026.08.10.26360077v2) | Gräf, J. F. et al. |
-| 2026-12-28 | [Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA](https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v3) | Suvhanov, D. et al. |
-| 2026-12-28 | [Preliminary investigation of between-network connectivity and craving during early alcohol abstinence](https://www.medrxiv.org/content/10.64898/2026.03.16.26348531v2) | Salavrakos, M. et al. |
-| 2026-12-28 | [Bias in phenotype refinement: Revisiting super-normal controls in the era of predicted phenotypes](https://www.medrxiv.org/content/10.64898/2025.12.14.25342213v2) | Eick, L. et al. |
-| 2026-12-28 | [Quantitative interferon gamma responses to Mycobacterium tuberculosis in a community-based survey of adolescents and adults in Blantyre, Malawi](https://www.medrxiv.org/content/10.64898/2026.04.02.26349931v2) | Phiri, M. D. et al. |
-| 2026-12-28 | [Predicting epilepsy surgery outcomes using dynamic tractography and intracortical propagation models](https://www.medrxiv.org/content/10.64898/2026.12.25.26371481v1) | Uda, H. et al. |
-| 2026-12-28 | [Optical pulse morphology across the adult lifespan at the head and fingertip](https://www.medrxiv.org/content/10.64898/2026.12.26.26371519v1) | Dutta et al. |
-| 2026-12-28 | [Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages](https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1) | Lutz, M. C. et al. |
-| 2026-12-28 | [Perceiving and Navigating Visual Contrast in the Built Environment: A Qualitative Focus Group of Older Adults with and without Contrast Sensitivity Impairment](https://www.medrxiv.org/content/10.64898/2026.12.16.26370669v2) | Harper, S. A. et al. |
-| 2026-12-28 | [Estimating the Potential Impact of Shigella Vaccines on Moderate-to-Severe Diarrhea and Linear Growth Among Children Under Five in Kenya, Mali, and The Gambia: A Multi-Cohort Counterfactual Simulation Study](https://www.medrxiv.org/content/10.64898/2026.12.26.26371505v1) | Ogwel, B. et al. |
-| 2026-12-28 | [Photoplethysmography indices of vascular function and their cardiometabolic correlates in the context of vascular aging](https://www.medrxiv.org/content/10.64898/2026.12.27.26371536v1) | Provotorov, D. S. et al. |
+| 2026-12-29 | [Preoperative social connection and postoperative outcomes in adults undergoing surgery: systematic review and meta-analysis](https://www.medrxiv.org/content/10.64898/2026.09.15.26363083v2) | Yin, C. et al. |
+| 2026-12-29 | [Predicting Motor Outcome After Stroke: Utility and Limits of Corticospinal Tract Biomarkers](https://www.medrxiv.org/content/10.64898/2026.06.16.26355795v2) | Rickers, E. S. et al. |
+| 2026-12-29 | [Epiflow: Human-Artificial Intelligence Collaboration for Observational Study Design and Analysis](https://www.medrxiv.org/content/10.64898/2026.12.22.26371120v2) | Lee, J. et al. |
+| 2026-12-29 | [Serum Vitamin D Status and Dental Implant Failure: A Systematic Review with Exploratory Implant-Level Meta-analysis of Human Studies](https://www.medrxiv.org/content/10.64898/2026.01.05.26343458v2) | Pardal-Pelaez, B. et al. |
+| 2026-12-29 | [Heart rate at rest and during sleep after semaglutide initiation: a matched cohort study with a negative-control exposure](https://www.medrxiv.org/content/10.64898/2026.10.18.26365823v2) | Krongauz, D. et al. |
+| 2026-12-29 | [Methylphenidate Effects on Resting-State fMRI-EEG and Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Randomized Controlled Experiment](https://www.medrxiv.org/content/10.64898/2026.12.11.26370265v4) | Yu, C.-C. et al. |
+| 2026-12-29 | [Efficacy and Safety of Oral Gene III(R) L-Ergothioneine Capsules in Primary Dysmenorrhea: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial](https://www.medrxiv.org/content/10.64898/2026.03.26.26349375v3) | Guo, C. et al. |
+| 2026-12-29 | [Efficacy and Safety of Gene III L-ergothioneine Eye Care Solution in Dry Eye Syndrome: A Randomized, Self-Controlled Clinical Trial](https://www.medrxiv.org/content/10.64898/2025.12.30.25343188v2) | He, R. et al. |
+| 2026-12-29 | [Oral Gene III(R) L-Ergothioneine Capsules in Women with Suboptimal Ovarian Reserve: A Single-Center, Open-Label, Self-Controlled Pilot Study of Ovarian Reserve Markers, Endocrine Profiles, and Reproductive Aging-Related Symptoms](https://www.medrxiv.org/content/10.64898/2026.04.02.26350093v3) | Liu, W. et al. |
+| 2026-12-29 | [Efficacy of Gene III(R) L-Ergothioneine Capsules on Postpartum Fatigue, Sleep Quality, and Quality of Life: A Randomized, Double-Blind, Placebo-Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.06.08.26355132v3) | Liu, W. et al. |
+| 2026-12-29 | [Effects of Ergothioneine Supplementation on Glomerular Filtration and Patient-Reported Urological Symptoms in Adults with Early Renal Function Decline: A Single-Center, Open-Label, Self-Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.07.08.26356008v2) | Rong, F. et al. |
+| 2026-12-29 | [Treatment Response or Measurement Error? Certified False-Positive Limits for PHQ-9 Responder Criteria](https://www.medrxiv.org/content/10.64898/2026.12.27.26371553v2) | Kao et al. |

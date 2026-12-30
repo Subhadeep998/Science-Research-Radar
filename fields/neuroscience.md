@@ -1,6 +1,6 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-29
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-30
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -16,6 +16,6 @@
 | 2026-12-29 | [How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing](https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1) | Torrence, R. D. et al. |
 | 2026-12-29 | [Inhibitory Priming Enables Visual Feature Preference in Neural Networks](https://www.biorxiv.org/content/10.64898/2026.12.23.776466v1) | Chow, Y. et al. |
 | 2026-12-29 | [GINIP, a regulator of GPCR neuromodulation, protects against cognitive decline in aging and in Alzheimer's Disease](https://www.biorxiv.org/content/10.64898/2026.12.23.776469v1) | Philibert, C. E. et al. |
-| 2026-12-28 | [Charting normative brain dynamics across the human lifespan](https://www.biorxiv.org/content/10.64898/2026.03.06.710057v2) | Yang, Y. et al. |
-| 2026-12-28 | [Beyond Aging: Regional Radiomic Divergence of Alzheimer's Disease on MRI](https://www.biorxiv.org/content/10.64898/2026.06.17.732875v3) | Sharma, M. S. et al. |
-| 2026-12-28 | [Reliable 3-D Head Pose from Multi-View Keypoint Detections](https://www.biorxiv.org/content/10.64898/2026.12.22.776288v1) | Nyema, N. T. et al. |
+| 2026-12-29 | [Synaptic neuromodulation permits accurate low-dimensional control over neural dynamics that is unattainable by somatic modulation](https://www.biorxiv.org/content/10.64898/2026.12.23.776497v1) | Bulygin, I. et al. |
+| 2026-12-29 | [Reusable robotic microdrive for silicon neural probes](https://www.biorxiv.org/content/10.64898/2026.12.23.776513v1) | Paleologos, N. et al. |
+| 2026-12-29 | [The Role of ATP and Ion Activity in the Emergence of Epileptiform Activity](https://www.biorxiv.org/content/10.64898/2026.12.23.776382v1) | Girier, G. et al. |

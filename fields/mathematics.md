@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-29
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-30
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-28 | [The distribution of Julia Robinson numbers](https://arxiv.org/abs/2612.45390v1) | Masao Okazaki |
-| 2026-12-28 | [Symplectic isotopy of nodal plane curves and fillings of transverse links](https://arxiv.org/abs/2612.45384v1) | Jinzheng Li et al. |
-| 2026-12-28 | [On the Cubic Moment of Hardy's Function](https://arxiv.org/abs/2612.45375v1) | Jesse Jääsaari |
-| 2026-12-28 | [Motion of primitive coherent configurations](https://arxiv.org/abs/2612.45366v1) | Bohdan Kivva |
-| 2026-12-28 | [Higher weights of Line Polar Grassmann Codes of Orthogonal type](https://arxiv.org/abs/2612.45364v1) | Krishna Kaipa et al. |
-| 2026-12-28 | [A predictive framework for non-stationary change-point detection](https://arxiv.org/abs/2612.45359v1) | Alex Huang et al. |
-| 2026-12-28 | [Listing Graphlets from Degeneracy Orders](https://arxiv.org/abs/2612.45356v1) | David Eppstein et al. |
-| 2026-12-28 | [The $R$-matrix for Nazarov-Sklyanin Lax operators](https://arxiv.org/abs/2612.45347v1) | Ryan Mickler |
-| 2026-12-28 | [Whittaker coefficients of cuspidal representations of $G_2$](https://arxiv.org/abs/2612.45344v1) | Yuxuan Ge |
-| 2026-12-28 | [Mean-field feedback control on N-agent swarms: long-time local stabilization guarantees](https://arxiv.org/abs/2612.45336v1) | Dante Kalise et al. |
-| 2026-12-28 | [Local Refinements of Spectral Bounds for $K_{2,t}$-Free and Induced $K_{1,t}$-Free Graphs](https://arxiv.org/abs/2612.45332v1) | Rajat Adak et al. |
-| 2026-12-28 | [Trimming Return Words of Irrational Rotations](https://arxiv.org/abs/2612.45330v1) | Jason Cheng et al. |
+| 2026-12-29 | [The minimum density of binary covering codes](https://arxiv.org/abs/2612.45940v1) | Miao Liu |
+| 2026-12-29 | [Boundedness of Fano fibration germs](https://arxiv.org/abs/2612.45932v1) | Zhixiu Fan et al. |
+| 2026-12-29 | [Crossing Sums in Planar and Great-Circle Thrackles](https://arxiv.org/abs/2612.45921v1) | Seth Fey |
+| 2026-12-29 | [The Gaussian Rogers--Shephard--Spingarn inequality](https://arxiv.org/abs/2612.45918v1) | Omar Al-Ghattas et al. |
+| 2026-12-29 | [Normal forms, sharp recovery, and finite presentability for Berele actions](https://arxiv.org/abs/2612.45900v1) | Shaolong Han |
+| 2026-12-29 | [Auditing Rank and Leading-Coefficient Evidence for Selected Elliptic Curves of Conductor at Most 250 Billion](https://arxiv.org/abs/2612.45898v1) | Toni Mladenovski et al. |
+| 2026-12-29 | [Distribution Dependent Backward Stochastic Differential Equations Driven by $G$-Brownian Motion](https://arxiv.org/abs/2612.45893v1) | Hao Jiang et al. |
+| 2026-12-29 | [Exact Isogeny-Quotient Rigidity and a Marked Mordell--Weil Atlas for Selected Rank-Two Elliptic Curves ($N \leq 250{,}000{,}000{,}000$)](https://arxiv.org/abs/2612.45885v1) | Toni Mladenovski et al. |
+| 2026-12-29 | [Three approaches to pointed and ramified Hurwitz-Prym-Brill-Noether Theory](https://arxiv.org/abs/2612.45882v1) | Andrei Bud |
+| 2026-12-29 | [Square-triangle tilings, Knutson-Tao puzzles and a generalized saturation theorem](https://arxiv.org/abs/2612.45863v1) | Igor Pak |
+| 2026-12-29 | [Large residual images of six-dimensional essentially self-dual automorphic Galois representations of level one](https://arxiv.org/abs/2612.45858v1) | M. Bocardo-Gaspar et al. |
+| 2026-12-29 | [Prime numbers and numerical semigroups of arithmetic progressions](https://arxiv.org/abs/2612.45856v1) | Takao Komatsu et al. |

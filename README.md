@@ -29,10 +29,10 @@
 | Journal | Paper | Published |
 |:--|:--|:--|
 | **Nature** | [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) | 2026-12-23 |
-| **Science** | [Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense](https://doi.org/10.1126/science.aeg3532) | 2026-12-24 |
-| **Cell** | [Molecular dissection of protein complexes isolated from sections of human brain](https://doi.org/10.1016/j.cell.2026.11.037) | 2026-12-24 |
+| **Science** | [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) | 2026-12-24 |
+| **Cell** | [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) | 2026-12-28 |
 | **The New England Journal of Medicine** | [Surrogacy and Abortion in the United States - What's in the Contract?](https://doi.org/10.1056/nejmp2613404) | 2026-12-26 |
-| **PNAS** | [A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation](https://doi.org/10.1073/pnas.2635738123) | 2026-12-24 |
+| **PNAS** | [Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma](https://doi.org/10.1073/pnas.2619445124) | 2026-12-28 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

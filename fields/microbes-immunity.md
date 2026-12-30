@@ -1,21 +1,21 @@
 # 🦠 Microbiology & Immunology
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-29
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-30
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-28 | [ISG15 is secreted through gasdermin D pores after NLRP3 inflammasome activation](https://www.biorxiv.org/content/10.64898/2026.12.23.775859v1) | Ali, M. S. et al. |
-| 2026-12-28 | [Reconstruction of Innate Lymphoid cell development Informed by an In Vitro Diffeerentiation Model](https://www.biorxiv.org/content/10.64898/2026.12.23.776297v1) | Turchinovich, G. et al. |
-| 2026-12-28 | [Neutrophil-platelet clusters in endometriotic lesions and integrin-defined extracellular vesicle subpopulations in peritoneal fluid: a pilot study](https://www.biorxiv.org/content/10.64898/2026.12.23.776339v1) | Di Florio, R. et al. |
-| 2026-12-28 | [Fatal toxoplasmosis in geographically distinct North American porcupines (Erethizon dorsatum) mediated by avirulent Toxoplasma gondii strains](https://www.biorxiv.org/content/10.64898/2026.12.23.776433v1) | Gordon, L. W. et al. |
-| 2026-12-28 | [Self-amplifying RNA vaccination expands plasma cell-like memory B cells associated with durable antibody responses](https://www.biorxiv.org/content/10.64898/2026.12.28.777067v1) | Onodera, T. et al. |
-| 2026-12-28 | [Diurnal variation in neonatal endotoxemic mortality and the effects of early-life circadian disruption](https://www.biorxiv.org/content/10.64898/2026.12.23.776369v1) | Mukherjee, D. et al. |
-| 2026-12-28 | [Disruption of macrophage antimicrobial nitric oxide production by palmitate via impaired nicotinamide nucleotide metabolism](https://www.biorxiv.org/content/10.64898/2026.12.22.776143v1) | Clair, G. et al. |
-| 2026-12-28 | [Coronavirus infection of myeloid cells leads to gasdermin D-dependent secretion of ISG15](https://www.biorxiv.org/content/10.64898/2026.12.23.776373v1) | Ali, M. S. et al. |
-| 2026-12-28 | [Release of SARS-CoV-2 Spike-containing Extracellular Vesicles upon Comirnaty mRNA Vaccine treatment and during COVID-19](https://www.biorxiv.org/content/10.64898/2026.12.23.776363v1) | Hagelauer, E. et al. |
-| 2026-12-28 | [Nitrate availability mediates protein interactions at the Rnf complex and energy metabolism in Clostridium ljungdahlii](https://www.biorxiv.org/content/10.64898/2026.12.28.777103v1) | Rennhack, K. E. et al. |
-| 2026-12-28 | [ITS2 ribotyping and bioprospecting of fungal endophytes from horticultural plants (Lantana camara, Mangifera indica and Manilkara zapota)](https://www.biorxiv.org/content/10.64898/2026.12.22.775572v1) | Jagan, E. G. et al. |
-| 2026-12-28 | [In Vitro Activity of N4-Hydroxycytidine Conjugates Against Multiple Influenza Strains and Protective Efficacy of SN_9 in Mice](https://www.biorxiv.org/content/10.64898/2026.12.27.776943v1) | Siniavin, A. et al. |
+| 2026-12-29 | [Enhancing influenza vaccine-specific T-cell responses in aged mice with the immunostimulatory cationic lipid R-DOTAP.](https://www.biorxiv.org/content/10.64898/2026.12.23.776397v1) | Ward, M. R. et al. |
+| 2026-12-29 | [Systems immunology reveals cellular and molecular remodeling of the circulating interactome in inflammatory bowel disease](https://www.biorxiv.org/content/10.64898/2026.12.24.776661v1) | Canas, J. et al. |
+| 2026-12-29 | [Methane mitigation using oxygen-releasing additives: Effect of grass composition and frequency of additive application](https://www.biorxiv.org/content/10.64898/2026.12.23.776548v1) | Villa Montoya, A. C. et al. |
+| 2026-12-29 | [Poor reproducibility of rodent gut microbiota response to dietary interventions across experiments in the same lab: a challenge for the field](https://www.biorxiv.org/content/10.64898/2026.12.23.776508v1) | Shallangwa, S. et al. |
+| 2026-12-29 | [The distribution and diversity of plasmid-encoded defense systems vary with plasmid taxonomy and ecology](https://www.biorxiv.org/content/10.64898/2026.12.23.776395v1) | Jamora, A. et al. |
+| 2026-12-29 | [Diagnostic performance and exploratory longitudinal applications of a patient-side faecal calprotectin lateral flow test in dogs and cats](https://www.biorxiv.org/content/10.64898/2026.12.27.776957v2) | Howshall, H. et al. |
+| 2026-12-29 | [Expanded T-cell clones in atopic dermatitis lack the malignant program of cutaneous T-cell lymphoma](https://www.biorxiv.org/content/10.64898/2026.12.23.776551v1) | Gniadecki, R. et al. |
+| 2026-12-29 | [A Lotka-Volterra model of the tuberculous lesion reveals a fragile early equilibrium set by the Th1/Th17 balance and regulatory T cells](https://www.biorxiv.org/content/10.64898/2026.12.18.775210v2) | Cardona et al. |
+| 2026-12-29 | [XIAP deficiency and a sulfidogenic ecotype limit butyrate availability in the ileum](https://www.biorxiv.org/content/10.64898/2026.12.23.776358v1) | Joshipura, A. et al. |
+| 2026-12-29 | [Interplay between co-resident prophages shapes prophage replication programs and promotes host genome reorganization](https://www.biorxiv.org/content/10.64898/2026.12.29.777263v1) | Ponndara, S. et al. |
+| 2026-12-29 | [Treponema pedicariei sp. nov., a spirochete isolated from bovine digital dermatitis](https://www.biorxiv.org/content/10.64898/2026.12.28.777222v1) | Espiritu, H. et al. |
+| 2026-12-29 | [Bacterial Cell Age and Antimicrobial Persistence](https://www.biorxiv.org/content/10.64898/2026.12.24.776603v1) | Murphy, R. A. et al. |
