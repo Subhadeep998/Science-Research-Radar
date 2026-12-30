@@ -7,6 +7,8 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-30 | [OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families](https://www.biorxiv.org/content/10.64898/2026.12.21.775736v2) | Rahimi, A. et al. |
+| 2026-12-30 | [Zero-shot perturbation forecasting with a biophysical virtual regulatory network](https://www.biorxiv.org/content/10.64898/2026.06.05.729520v2) | Yang, Z. et al. |
 | 2026-12-29 | [Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich's Ataxia](https://www.biorxiv.org/content/10.64898/2026.12.23.776486v1) | Malachowski, T. et al. |
 | 2026-12-29 | [SODA: Spatial Omics Data Annex, a browser-based platform for multimodal visualization of spatial omics data](https://www.biorxiv.org/content/10.64898/2026.12.23.770282v1) | Helms, J. et al. |
 | 2026-12-29 | [Systematic collateral repression challenges gene-level interpretation of CRISPRi screens](https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1) | Schoeber, M. A. et al. |
@@ -17,5 +19,3 @@
 | 2026-12-29 | [PepLocus: direct, splice-aware, and error-tolerant peptide-to-genome mapping at scale](https://www.biorxiv.org/content/10.64898/2026.12.21.775766v1) | Abbas, Q. et al. |
 | 2026-12-29 | [How should sub-cellular spatial transcriptomics be quality controlled? A guideline from a benchmark with injected damage](https://www.biorxiv.org/content/10.64898/2026.12.23.776539v1) | Lin, C. T. et al. |
 | 2026-12-29 | [Control-supported structural-functional annotation of human CWH43 D3/core nominates a membrane-associated module for functional validation](https://www.biorxiv.org/content/10.64898/2026.12.23.776530v1) | Wang, J. et al. |
-| 2026-12-29 | [Treeline: losslessly compressing genetic variation datasets with minimal memory overhead](https://www.biorxiv.org/content/10.64898/2026.12.23.773984v1) | Feng, D. W. et al. |
-| 2026-12-29 | [Unbiased simulations capture low-pH opening and sodium permeation in human ASIC1a](https://www.biorxiv.org/content/10.64898/2026.12.23.776488v1) | Bignucolo, O. et al. |

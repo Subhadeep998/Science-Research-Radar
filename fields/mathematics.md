@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [The minimum density of binary covering codes](https://arxiv.org/abs/2612.45940v1) | Miao Liu |
-| 2026-12-29 | [Boundedness of Fano fibration germs](https://arxiv.org/abs/2612.45932v1) | Zhixiu Fan et al. |
-| 2026-12-29 | [Crossing Sums in Planar and Great-Circle Thrackles](https://arxiv.org/abs/2612.45921v1) | Seth Fey |
-| 2026-12-29 | [The Gaussian Rogers--Shephard--Spingarn inequality](https://arxiv.org/abs/2612.45918v1) | Omar Al-Ghattas et al. |
-| 2026-12-29 | [Normal forms, sharp recovery, and finite presentability for Berele actions](https://arxiv.org/abs/2612.45900v1) | Shaolong Han |
-| 2026-12-29 | [Auditing Rank and Leading-Coefficient Evidence for Selected Elliptic Curves of Conductor at Most 250 Billion](https://arxiv.org/abs/2612.45898v1) | Toni Mladenovski et al. |
-| 2026-12-29 | [Distribution Dependent Backward Stochastic Differential Equations Driven by $G$-Brownian Motion](https://arxiv.org/abs/2612.45893v1) | Hao Jiang et al. |
-| 2026-12-29 | [Exact Isogeny-Quotient Rigidity and a Marked Mordell--Weil Atlas for Selected Rank-Two Elliptic Curves ($N \leq 250{,}000{,}000{,}000$)](https://arxiv.org/abs/2612.45885v1) | Toni Mladenovski et al. |
-| 2026-12-29 | [Three approaches to pointed and ramified Hurwitz-Prym-Brill-Noether Theory](https://arxiv.org/abs/2612.45882v1) | Andrei Bud |
-| 2026-12-29 | [Square-triangle tilings, Knutson-Tao puzzles and a generalized saturation theorem](https://arxiv.org/abs/2612.45863v1) | Igor Pak |
-| 2026-12-29 | [Large residual images of six-dimensional essentially self-dual automorphic Galois representations of level one](https://arxiv.org/abs/2612.45858v1) | M. Bocardo-Gaspar et al. |
-| 2026-12-29 | [Prime numbers and numerical semigroups of arithmetic progressions](https://arxiv.org/abs/2612.45856v1) | Takao Komatsu et al. |
+| 2026-12-29 | [Achieving fairness with hard constraints in scheduling, matching, and matroid intersection](https://arxiv.org/abs/2612.47190v1) | Shankar Balasubramanian et al. |
+| 2026-12-29 | [Products of Rectangular Macdonald Polynomials](https://arxiv.org/abs/2612.47180v1) | Nikita Safonkin |
+| 2026-12-29 | [Full-path overlap for directed polymers in strong disorder](https://arxiv.org/abs/2612.47175v1) | Zi'an Li et al. |
+| 2026-12-29 | [On the First Return Time of the Linearly Edge Reinforced Random Walk](https://arxiv.org/abs/2612.47168v1) | Riddhipratim Basu et al. |
+| 2026-12-29 | [Exact optimal inference for normal covariance matrices](https://arxiv.org/abs/2612.47163v1) | José E. Chacón |
+| 2026-12-29 | [Full support conjecture for certain Beauville-Mukai systems](https://arxiv.org/abs/2612.47161v1) | Michele Tamagnone |
+| 2026-12-29 | [Coloring 3-Colorable Graphs Online](https://arxiv.org/abs/2612.47160v1) | Ken-ichi Kawarabayashi et al. |
+| 2026-12-29 | [The generic splitting type and Terao's conjecture for arrangements of at most twenty lines](https://arxiv.org/abs/2612.47159v1) | Cristian Anghel et al. |
+| 2026-12-29 | [Optimal widths of simultaneous confidence intervals for high-dimensional means](https://arxiv.org/abs/2612.47154v1) | Zi-Yao Su |
+| 2026-12-29 | [Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities](https://arxiv.org/abs/2612.47148v1) | Yi Han et al. |
+| 2026-12-29 | [Counting elliptic curves over $\mathbb{Q}$ with prescribed torsion by discriminant and conductor](https://arxiv.org/abs/2612.47143v1) | Adrian Barquero-Sanchez |
+| 2026-12-29 | [Uniform functional inequalities, Wasserstein and entropic contraction for Langevin diffusion without global dissipativity](https://arxiv.org/abs/2612.47142v1) | Yulong Lu |

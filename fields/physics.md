@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [Semileptonic $B_{(s)}$ decays to light axial-vector mesons: form factors, mixing, and interference](https://arxiv.org/abs/2612.45935v1) | Dafei Hao et al. |
-| 2026-12-29 | [Damping and growth times of the $f$-mode of rapidly rotating neutron stars in full general relativity](https://arxiv.org/abs/2612.45933v1) | Prashant Thakur |
-| 2026-12-29 | [Multipartite entanglement in holographic quenches: formation, saturation and history dependence](https://arxiv.org/abs/2612.45886v1) | Yan Liu et al. |
-| 2026-12-29 | [From CFT to the Standard Model](https://arxiv.org/abs/2612.45815v1) | Albert Schwarz |
-| 2026-12-29 | [Partonic entanglement within the proton](https://arxiv.org/abs/2612.45810v1) | Wenyu Zhang et al. |
-| 2026-12-29 | [Symplectic quantization of the Reduced Podolsky Model on the null-plane](https://arxiv.org/abs/2612.45796v1) | M. C. Bertin et al. |
-| 2026-12-29 | [DSSYK at infinite Temperature is Dual to the `T Hooft Model: A Proof](https://arxiv.org/abs/2612.45765v1) | Leonard Susskind |
-| 2026-12-29 | [The missing vertices of Higher-Spin Gravity](https://arxiv.org/abs/2612.45761v1) | Jin Kozaki et al. |
-| 2026-12-29 | [Cohomological Hall algebra of affine four-space](https://arxiv.org/abs/2612.45757v1) | Yalong Cao |
-| 2026-12-29 | [Hardy-Sobolev Theory via Double-Layer Cutoff Constructions and Applications in Geometry](https://arxiv.org/abs/2612.45737v1) | Lingzhong Zeng |
-| 2026-12-29 | [Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?](https://arxiv.org/abs/2612.45733v1) | Donghui Jeong et al. |
-| 2026-12-29 | [Parametrized isospectral black hole spectroscopy with the Einstein Telescope](https://arxiv.org/abs/2612.45720v1) | Eve Dones et al. |
+| 2026-12-29 | [Wall Crossing and Refined Kontsevich-Soibelman Operator](https://arxiv.org/abs/2612.47189v1) | Anindya Banerjee et al. |
+| 2026-12-29 | [Higher-Spin Holography from $n$-gon Triangulation](https://arxiv.org/abs/2612.47181v1) | Yu-tin Huang et al. |
+| 2026-12-29 | [Elliptic cohomology at the M2-M5 intersection](https://arxiv.org/abs/2612.47171v1) | Hisham Sati |
+| 2026-12-29 | [Ultraviolet divergences of a local action canceled by a nonlocal measure](https://arxiv.org/abs/2612.47158v1) | Alfio Bonanno et al. |
+| 2026-12-29 | [Landau singularities of celestial amplitudes](https://arxiv.org/abs/2612.47129v1) | Yang Li |
+| 2026-12-29 | [Revisiting the LHC limits on doubly charged scalar masses in the realistic Type-II seesaw model](https://arxiv.org/abs/2612.47116v1) | Kirtiman Ghosh et al. |
+| 2026-12-29 | [Revealing the Cronin effect through Drell-Yan in p-A collisions](https://arxiv.org/abs/2612.47114v1) | Ritoban Datta et al. |
+| 2026-12-29 | [The Five-Loop Cusp Anomalous Dimension in Planar N=4 Super Yang-Mills Theory](https://arxiv.org/abs/2612.47112v1) | Giulio Salvatori |
+| 2026-12-29 | [Finite-distance overlap reduction functions for astrometry and pulsar timing in an isotropic gravitational-wave background](https://arxiv.org/abs/2612.47074v1) | Kun Zhou et al. |
+| 2026-12-29 | [From broken to exact symmetry: Path-dependent multiplet assignments of hadron resonances](https://arxiv.org/abs/2612.47073v1) | Teng Ji et al. |
+| 2026-12-29 | [Polymer dynamics of a modified Bianchi-I universe with polymer matter](https://arxiv.org/abs/2612.47062v1) | Aleena Zulfiqar et al. |
+| 2026-12-29 | [Higgsless Argyres-Douglas SCFTs and non-rational VOAs](https://arxiv.org/abs/2612.47014v1) | Hongliang Jiang |

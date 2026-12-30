@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates](https://arxiv.org/abs/2612.45945v1) | Guilherme Dallmann Lima et al. |
-| 2026-12-29 | [Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting](https://arxiv.org/abs/2612.45944v1) | Shuang Chen et al. |
-| 2026-12-29 | [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943v1) | Kaining Liu et al. |
-| 2026-12-29 | [Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors](https://arxiv.org/abs/2612.45942v1) | Lijia Lv et al. |
-| 2026-12-29 | [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://arxiv.org/abs/2612.45939v1) | Xiaoyang Chen et al. |
-| 2026-12-29 | [The Closed-World Fallacy in User Simulation: What Chat-Only Evaluation Misses](https://arxiv.org/abs/2612.45938v1) | Michael Iannelli et al. |
-| 2026-12-29 | [Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation](https://arxiv.org/abs/2612.45937v1) | Lingli Ge et al. |
-| 2026-12-29 | [Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.45930v1) | Zhaoyu Zhu et al. |
-| 2026-12-29 | [Self-Editing of Small Open-Weight Language Models with Trial Forward Passes](https://arxiv.org/abs/2612.45929v1) | Navapat Nananukul et al. |
-| 2026-12-29 | [Scalable photonic neural processing on networking chiplets](https://arxiv.org/abs/2612.45924v1) | Mitsumasa Nakajima et al. |
-| 2026-12-29 | [Evaluating Fluency and Knowledge Transfer in LLM Weight Editing](https://arxiv.org/abs/2612.45923v1) | Navapat Nananukul et al. |
-| 2026-12-29 | [PREVENT: Preventing Premature Handoff in Service Agents](https://arxiv.org/abs/2612.45922v1) | Minseong Hwang et al. |
+| 2026-12-29 | [Bridging Perceptual and Analytic Dynamics via Function Alignment](https://arxiv.org/abs/2612.47187v1) | Yuxuan Wu et al. |
+| 2026-12-29 | [Toner: Improving Muon and AdamW with Input Geometry](https://arxiv.org/abs/2612.47176v1) | Mohamad Amin Mohamadi et al. |
+| 2026-12-29 | [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](https://arxiv.org/abs/2612.47173v1) | Khoi Tran et al. |
+| 2026-12-29 | [Selection Regret: Validating Automatic Evaluators for Robot Policies](https://arxiv.org/abs/2612.47170v1) | Dongda Li et al. |
+| 2026-12-29 | [Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](https://arxiv.org/abs/2612.47169v1) | Egor Surkov et al. |
+| 2026-12-29 | [Poisson Limits of Bernoulli Bandits](https://arxiv.org/abs/2612.47167v1) | Wenjia Ba et al. |
+| 2026-12-29 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164v1) | Suhwan Choi et al. |
+| 2026-12-29 | [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](https://arxiv.org/abs/2612.47157v1) | Deepti Gupta et al. |
+| 2026-12-29 | [Trojan Workers in Decentralized LLM Inference](https://arxiv.org/abs/2612.47153v1) | Niccolò Ronchetti |
+| 2026-12-29 | [Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities](https://arxiv.org/abs/2612.47148v1) | Yi Han et al. |
+| 2026-12-29 | [PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147v1) | Siyuan Ma et al. |
+| 2026-12-29 | [uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](https://arxiv.org/abs/2612.47137v1) | Yohannis Kifle Telila et al. |

@@ -7,6 +7,7 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-30 | [Simultaneous characterization of enzyme binding and activity on cellulose and polyethylene terephthalate thin films](https://www.biorxiv.org/content/10.64898/2026.12.18.775069v1) | Trooyen, S. H. et al. |
 | 2026-12-29 | [Insights into the production of human Solute Carrier (SLC) proteins through a systematic expression and purification screen](https://www.biorxiv.org/content/10.64898/2026.12.23.775313v1) | Shrestha, L. et al. |
 | 2026-12-29 | [DOT1L Maintains the Adult Cardiomyocyte Maturation Phenotype and Its Loss Improves Remodeling After Myocardial Infarction](https://www.biorxiv.org/content/10.64898/2026.12.26.776831v1) | Facchi, C. et al. |
 | 2026-12-29 | [The C-terminal region of Dbp9 promotes nucleolar localization and pre-60S particle engagement](https://www.biorxiv.org/content/10.64898/2026.12.23.776162v1) | Weidner, F. et al. |
@@ -18,4 +19,3 @@
 | 2026-12-29 | [Preparatory antagonist muscle action scales with fall height in Guinea fowl](https://www.biorxiv.org/content/10.64898/2026.12.23.776506v1) | Reder, B. P. et al. |
 | 2026-12-29 | [A genomic reference for the human gut virome reveals viral signatures with broad disease associations](https://www.biorxiv.org/content/10.64898/2026.12.23.776574v1) | Lee, I. et al. |
 | 2026-12-29 | [TractionNet: Pretrained Visual Representations for Cellular Traction Force Inference](https://www.biorxiv.org/content/10.64898/2026.12.23.776589v1) | Lou, H. et al. |
-| 2026-12-29 | [Targeted direct RNA sequencing reveals transcriptional and post-transcriptional remodeling of HIV-1 RNAs during infection](https://www.biorxiv.org/content/10.64898/2026.12.24.776151v1) | Myerkina, U. et al. |

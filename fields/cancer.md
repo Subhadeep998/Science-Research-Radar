@@ -18,4 +18,4 @@
 | 2026-12-29 | [Modelling passive targeting in nanoparticle-mediated drug delivery](https://www.biorxiv.org/content/10.64898/2026.12.24.776604v1) | Karakhim, S. O. et al. |
 | 2026-12-29 | [NDCP is a novel suppressor of DNA damage and apoptosis in T-cell lymphomas](https://www.biorxiv.org/content/10.64898/2026.12.18.775246v1) | Koptides, D. et al. |
 | 2026-12-29 | [A computational framework for identifying cancer patients genomically predisposed to acquire specific actionable events](https://www.biorxiv.org/content/10.64898/2026.12.18.775209v1) | Lösch, A. et al. |
-| 2026-12-28 | [Integrative transcriptomic profiling reveals ADAMTS2-associated collagen remodeling as a marker of myofibroblastic cancer-associated fibroblasts in aggressive prostate cancer](https://www.biorxiv.org/content/10.64898/2026.12.22.776289v1) | Fardous, J. et al. |
+| 2026-12-29 | [Quinolinic acid phosphoribosyl transferase moonlights as an apoptosis regulator to empower lung cancer progression](https://www.biorxiv.org/content/10.64898/2026.04.01.715697v2) | Kashfi, H. et al. |

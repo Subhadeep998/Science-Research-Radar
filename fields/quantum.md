@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [A Dark Optical Frequency Ruler Based on Coherence de Broglie Waves](https://arxiv.org/abs/2612.45927v1) | Byoung S. Ham |
-| 2026-12-29 | [Bell inequality violation with locality in nonperturbative Everett quantum field theory](https://arxiv.org/abs/2612.45892v1) | Mark A. Rubin |
-| 2026-12-29 | [Multipartite entanglement in holographic quenches: formation, saturation and history dependence](https://arxiv.org/abs/2612.45886v1) | Yan Liu et al. |
-| 2026-12-29 | [Classical-Quantum Hybrid Support Vector Regression Based on Quantum Regression Loss Function](https://arxiv.org/abs/2612.45881v1) | Lu An et al. |
-| 2026-12-29 | [Contact-induced dark states and photon-assisted transport in a driven quasiperiodic Su-Schrieffer-Heeger ring](https://arxiv.org/abs/2612.45880v1) | Aaitijhya Goswami et al. |
-| 2026-12-29 | [Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations](https://arxiv.org/abs/2612.45847v1) | Chuwen Ma et al. |
-| 2026-12-29 | [Beyond LXEB: Likelihood-Based Tests for Certified Randomness from Random Circuit Sampling](https://arxiv.org/abs/2612.45841v1) | Dongwei Shi et al. |
-| 2026-12-29 | [Demonstrating three-copy activation of genuine multipartite entanglement from a two-copy biseparable state: Climbing the activation hierarchy](https://arxiv.org/abs/2612.45826v1) | Robert Stárek et al. |
-| 2026-12-29 | [Learning the quantum information geometry of QAOA](https://arxiv.org/abs/2612.45824v1) | Cong Luo |
-| 2026-12-29 | [Pathological Examples of Quantum Phase Estimation Ringing Error](https://arxiv.org/abs/2612.45821v1) | Elijah Pelofske et al. |
-| 2026-12-29 | [Distcert: certified bounds on the distance of quantum CSS codes](https://arxiv.org/abs/2612.45820v1) | Dongheng Qian et al. |
-| 2026-12-29 | [Observational entropy and optimal logical recovery with compressed syndromes](https://arxiv.org/abs/2612.45816v1) | Xiang Zhou et al. |
+| 2026-12-29 | [Bound states and non-Hermitian skin effects on ordinary lattice defects](https://arxiv.org/abs/2612.47185v1) | Aiden J. Mains et al. |
+| 2026-12-29 | [Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian](https://arxiv.org/abs/2612.47183v1) | Rishabh Bhardwaj et al. |
+| 2026-12-29 | [New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes](https://arxiv.org/abs/2612.47182v1) | Meng Cao et al. |
+| 2026-12-29 | [Page entanglement without ergodicity: exact results for sparse and multifractal random states](https://arxiv.org/abs/2612.47155v1) | Giuseppe De Tomasi et al. |
+| 2026-12-29 | [Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback](https://arxiv.org/abs/2612.47144v1) | Xiantao Li |
+| 2026-12-29 | [Exact multiplicativity under conjugate pairing: $\mathsf{QMA}(k)$ parallel repetition, channel norms, and entanglement](https://arxiv.org/abs/2612.47141v1) | Naixu Guo et al. |
+| 2026-12-29 | [Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost](https://arxiv.org/abs/2612.47138v1) | Hussain Ali Razvi et al. |
+| 2026-12-29 | [Phase-space description of Landau levels in an elastic medium with a disclination](https://arxiv.org/abs/2612.47104v1) | Claudio Furtado |
+| 2026-12-29 | [Small sublogarithmic magic-state distillation codes in prime dimension](https://arxiv.org/abs/2612.47101v1) | Aanha Islam et al. |
+| 2026-12-29 | [Exponential Predictive Advantage of Qubits over Bits](https://arxiv.org/abs/2612.47071v1) | Anubhav Chaturvedi |
+| 2026-12-29 | [Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates](https://arxiv.org/abs/2612.47042v1) | Taiqi Zhou et al. |
+| 2026-12-29 | [Parallel Entanglement Buffering with Staged Purification for Quantum Networks](https://arxiv.org/abs/2612.47008v1) | Tanay Kale et al. |

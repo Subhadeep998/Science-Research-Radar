@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation](https://arxiv.org/abs/2612.45925v1) | Jiahao Zhao et al. |
-| 2026-12-29 | [3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery](https://arxiv.org/abs/2612.45884v1) | Tendai Chimuka et al. |
-| 2026-12-29 | [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878v1) | Dongze He et al. |
-| 2026-12-29 | [Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies](https://arxiv.org/abs/2612.45862v1) | Tong Wang et al. |
-| 2026-12-29 | [A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation](https://arxiv.org/abs/2612.45861v1) | Tinghua Zhang et al. |
-| 2026-12-29 | [LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining](https://arxiv.org/abs/2612.45830v1) | Guozhong Luo et al. |
-| 2026-12-29 | [When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models](https://arxiv.org/abs/2612.45801v1) | Shrish Choudhary |
-| 2026-12-29 | [SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing](https://arxiv.org/abs/2612.45777v1) | Zhenzhong Cao et al. |
-| 2026-12-29 | [Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing](https://arxiv.org/abs/2612.45721v1) | Zheng Pan et al. |
-| 2026-12-28 | [Can Large Language Models Directly Construct Neural Robot Policies?](https://arxiv.org/abs/2612.45610v1) | Qian Ye et al. |
-| 2026-12-28 | [EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots](https://arxiv.org/abs/2612.45594v1) | Masato Kobayashi |
-| 2026-12-28 | [MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps](https://arxiv.org/abs/2612.45578v1) | Muxin Zhou et al. |
+| 2026-12-29 | [Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories](https://arxiv.org/abs/2612.47174v1) | Tim Sziburis et al. |
+| 2026-12-29 | [Selection Regret: Validating Automatic Evaluators for Robot Policies](https://arxiv.org/abs/2612.47170v1) | Dongda Li et al. |
+| 2026-12-29 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164v1) | Suhwan Choi et al. |
+| 2026-12-29 | [Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels](https://arxiv.org/abs/2612.47123v1) | Ahmet Ertuğrul Arık |
+| 2026-12-29 | [Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles](https://arxiv.org/abs/2612.47115v1) | Batbaina Guikoura et al. |
+| 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093v1) | Lei Huang et al. |
+| 2026-12-29 | [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](https://arxiv.org/abs/2612.47051v1) | Longyan Wu et al. |
+| 2026-12-29 | [Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles](https://arxiv.org/abs/2612.47032v1) | Trishit Mondal et al. |
+| 2026-12-29 | [Towards Free-Breathing 3D Ultrasound Imaging: A Respiratory Motion-Aware Robotic Framework](https://arxiv.org/abs/2612.46984v1) | Feng Li et al. |
+| 2026-12-29 | [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953v1) | Shubin Chen et al. |
+| 2026-12-29 | [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933v1) | Mohan Liu |
+| 2026-12-29 | [RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents](https://arxiv.org/abs/2612.46910v1) | Zixing Lei et al. |

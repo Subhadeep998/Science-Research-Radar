@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-29 | [Three Ways to Afford 3D Implicit FWI: Source-Receiver Reciprocity, Frequency-Selection Encoding, and Domain Decomposition on a Field Ocean-Bottom-Node Dataset](https://arxiv.org/abs/2612.46604v1) | Shaowen Wang et al. |
+| 2026-12-29 | [Axis-aware spatiotemporal foundation modeling for distributed acoustic sensing](https://arxiv.org/abs/2612.46518v1) | Jintao Li et al. |
+| 2026-12-29 | [Learning Optimal Drifter Release Locations for Surface Current Estimation in the Levantine Mediterranean](https://arxiv.org/abs/2612.46401v1) | Anis Hammoud et al. |
+| 2026-12-29 | [MadaAgent: Towards Agentic Workflows for Seismic Processing in Madagascar](https://arxiv.org/abs/2612.46223v1) | Yufeng Wang et al. |
+| 2026-12-29 | [Acoustic impedance inversion method based on quantum neural networks and tree tensor networks on superconducting quantum computers](https://arxiv.org/abs/2612.46149v1) | Zhen Liu et al. |
+| 2026-12-29 | [Impact of giant CCN on warm rain formation in marine shallow cumuli suppressed by counteracting processes](https://arxiv.org/abs/2612.45980v1) | Xiang-Yu Li et al. |
 | 2026-12-28 | [Monitoring and forecasting Super El Ninos with operator-theoretic techniques](https://arxiv.org/abs/2612.45659v1) | Gary Froyland et al. |
 | 2026-12-28 | [Does Kelvin circulation production flatten the kinetic energy spectrum?](https://arxiv.org/abs/2612.45620v1) | F. J. Beron-Vera |
 | 2026-12-28 | [Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG](https://arxiv.org/abs/2612.45247v1) | Marawan Yakout et al. |
 | 2026-12-28 | [RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation](https://arxiv.org/abs/2612.45243v1) | John O. "Femi" Abe |
 | 2026-12-28 | [Physics-Guided Machine Learning for Grid-Scale Prediction of Indian Summer Monsoon Rainfall](https://arxiv.org/abs/2612.44662v1) | Naimish Mani B et al. |
 | 2026-12-28 | [Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Springtime Mesoscale Convective Systems in a Data-Driven Model](https://arxiv.org/abs/2612.44136v1) | Bo Qin et al. |
-| 2026-12-27 | [Energy-Containing Boundary-Layer Turbulence Across the Sea-Land Transition in Landfalling Hurricanes. Part I: Characteristics and Spatial Organization](https://arxiv.org/abs/2612.43842v1) | Michael Igbinoba |
-| 2026-12-27 | [Classification and Structure of Synoptic Systems During the Indian Northeast Monsoon](https://arxiv.org/abs/2612.43748v1) | Shrutee Jalan et al. |
-| 2026-12-27 | [When Memory Matters in Mode Reduction: Data-Free Prediction of Isochrons and Noise-Driven Chaos in Delay Equations](https://arxiv.org/abs/2612.43658v1) | Mickaël D. Chekroun et al. |
-| 2026-12-27 | [Critical exponents, topological transitions, and physics-informed prediction in a low-order atmospheric circulation model](https://arxiv.org/abs/2612.43468v1) | Ju Kang |
-| 2026-12-25 | [Improving tropical cyclone representation in training data for global machine-learning weather prediction](https://arxiv.org/abs/2612.41805v1) | Zeyi Niu et al. |
-| 2026-12-24 | [Learning to Predict Subsurface Quantities of Interest from Their Own Histories](https://arxiv.org/abs/2612.41216v1) | Xuqi Zhang et al. |
