@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-30
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-31
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories](https://arxiv.org/abs/2612.47174v1) | Tim Sziburis et al. |
-| 2026-12-29 | [Selection Regret: Validating Automatic Evaluators for Robot Policies](https://arxiv.org/abs/2612.47170v1) | Dongda Li et al. |
-| 2026-12-29 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164v1) | Suhwan Choi et al. |
-| 2026-12-29 | [Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels](https://arxiv.org/abs/2612.47123v1) | Ahmet Ertuğrul Arık |
-| 2026-12-29 | [Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles](https://arxiv.org/abs/2612.47115v1) | Batbaina Guikoura et al. |
-| 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093v1) | Lei Huang et al. |
-| 2026-12-29 | [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](https://arxiv.org/abs/2612.47051v1) | Longyan Wu et al. |
-| 2026-12-29 | [Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles](https://arxiv.org/abs/2612.47032v1) | Trishit Mondal et al. |
-| 2026-12-29 | [Towards Free-Breathing 3D Ultrasound Imaging: A Respiratory Motion-Aware Robotic Framework](https://arxiv.org/abs/2612.46984v1) | Feng Li et al. |
-| 2026-12-29 | [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953v1) | Shubin Chen et al. |
-| 2026-12-29 | [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933v1) | Mohan Liu |
-| 2026-12-29 | [RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents](https://arxiv.org/abs/2612.46910v1) | Zixing Lei et al. |
+| 2026-12-30 | [A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot](https://arxiv.org/abs/2612.47760v1) | Yichen Jiang et al. |
+| 2026-12-30 | [AirDive: Selective Corrections for Frozen Robot Policies](https://arxiv.org/abs/2612.47757v1) | Ziying Song et al. |
+| 2026-12-30 | [Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory](https://arxiv.org/abs/2612.47753v1) | Qing Su et al. |
+| 2026-12-30 | [CellRUA: A shared runtime for industrial robot-use agents](https://arxiv.org/abs/2612.47752v1) | Fan Mo et al. |
+| 2026-12-30 | [IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner](https://arxiv.org/abs/2612.47745v1) | Lei Huang et al. |
+| 2026-12-30 | [ChainSDP: A GPU Interior-Point Solver for Certifiable Trajectory Optimization](https://arxiv.org/abs/2612.47725v1) | Yicheng Huang et al. |
+| 2026-12-30 | [TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation](https://arxiv.org/abs/2612.47704v1) | Wanruo Zhang et al. |
+| 2026-12-30 | [Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent](https://arxiv.org/abs/2612.47702v1) | Lijie Wang et al. |
+| 2026-12-30 | [Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces](https://arxiv.org/abs/2612.47689v1) | Liding Zhang et al. |
+| 2026-12-30 | [Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations](https://arxiv.org/abs/2612.47680v1) | Zijian Yang et al. |
+| 2026-12-30 | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.47654v1) | Jingsheng Shi et al. |
+| 2026-12-30 | [Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients](https://arxiv.org/abs/2612.47591v1) | Jianghan Zhang et al. |

@@ -1,21 +1,21 @@
 # 🧪 Chemistry
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-30
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-31
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [Transport of a droplet enclosing active particles](https://arxiv.org/abs/2612.47090v1) | Javier Diaz et al. |
-| 2026-12-29 | [Benchmark calculations for the ground state of the boron anion](https://arxiv.org/abs/2612.47087v1) | Krzysztof Strasburger |
-| 2026-12-29 | [On-site pair corrections for atoms and molecules in gausslet bases](https://arxiv.org/abs/2612.47018v1) | Steven R. White |
-| 2026-12-29 | [What single-cell mechanics can constriction rheometry read? Identifiability theory and pore-geometry design](https://arxiv.org/abs/2612.47011v1) | Mengren Wu et al. |
-| 2026-12-29 | [Efficient Generalized Kohn-Sham Density Functional Theory within an Orthogonalized Projector Augmented Wave Framework](https://arxiv.org/abs/2612.46955v1) | Dimitri Bazile et al. |
-| 2026-12-29 | [Thermoelastic Mayer's Relation: Exact Isobaric-to-Isochoric Transformation in Rubber Elasticity](https://arxiv.org/abs/2612.46891v1) | Mitsuki Nagaura et al. |
-| 2026-12-29 | [A liquid-crystal defect reference decodes confinement, activity, and chirality in living cell layers](https://arxiv.org/abs/2612.46807v1) | Ryo Ienaga et al. |
-| 2026-12-29 | [High-Resolution Estimation of Optical Spectra from Short-Time RT-TDDFT Data Using SVD-ESPRIT](https://arxiv.org/abs/2612.46742v1) | Yasunari Zempo et al. |
-| 2026-12-29 | [Spectrum Analysis of Real-Time TDDFT Time-Series Data Using Dynamic Mode Decomposition](https://arxiv.org/abs/2612.46712v1) | Naoki Tani et al. |
-| 2026-12-29 | [A theory of signal-to-background optimization in surface-enhanced Raman spectroscopy configurations](https://arxiv.org/abs/2612.46462v1) | Aurelian Loirette-Pelous et al. |
-| 2026-12-29 | [Active Learning of Macromolecular Free-Energy Landscapes](https://arxiv.org/abs/2612.46449v1) | Pietro Faccioli |
-| 2026-12-29 | [Local Well-Posedness of Kohn-Sham Inversion on Closed Manifolds](https://arxiv.org/abs/2612.46419v1) | Yuanming Su et al. |
+| 2026-12-30 | [Sparse photonic glasses rival the colour saturation of opals without iridescence](https://arxiv.org/abs/2612.48227v1) | Ullrich Steiner |
+| 2026-12-30 | [Structural and thermodynamic origins of the residual multiparticle entropy minimum in fractional-dimensional hard-sphere fluids](https://arxiv.org/abs/2612.48207v1) | S. Zhou |
+| 2026-12-30 | [Controlling disorder in monolayers of self-assembled block copolymer micelles](https://arxiv.org/abs/2612.48199v1) | Arash Pirouz et al. |
+| 2026-12-30 | [Making Fluids Odd](https://arxiv.org/abs/2612.48146v1) | Ziqi Wang et al. |
+| 2026-12-30 | [Quantum Grand-Canonical Optimal Transport](https://arxiv.org/abs/2612.48058v1) | Mihály A. Csirik |
+| 2026-12-30 | [Finite-size thermodynamics distinguishes multivalent binding architectures with identical liquid-liquid coexistence curves](https://arxiv.org/abs/2612.48053v1) | Jose M. G. Vilar et al. |
+| 2026-12-30 | [Flow Distorted Plane Waves](https://arxiv.org/abs/2612.47930v1) | Zekun Shi et al. |
+| 2026-12-30 | [Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation](https://arxiv.org/abs/2612.47895v1) | Yang Zhang |
+| 2026-12-30 | [Rotational Effects and Alignment Control of a Spectator Bond in the D$_2$+OH$\rightarrow$D+DOH Reaction](https://arxiv.org/abs/2612.47834v1) | Chengdong Yang et al. |
+| 2026-12-30 | [Stability of Nonorthogonal Multiconfiguration Self-Consistent Field Wavefunctions](https://arxiv.org/abs/2612.47750v1) | Zihui Song et al. |
+| 2026-12-30 | [Analytic Gradients for Noncollinear Tensor TDA](https://arxiv.org/abs/2612.47673v1) | Yu Jing et al. |
+| 2026-12-30 | [An engine that derives its own scientific questions](https://arxiv.org/abs/2612.47516v1) | Vladimir A. Baulin |

@@ -28,11 +28,10 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Nature** | [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) | 2026-12-23 |
 | **Science** | [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) | 2026-12-24 |
 | **Cell** | [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) | 2026-12-28 |
 | **The New England Journal of Medicine** | [Surrogacy and Abortion in the United States - What's in the Contract?](https://doi.org/10.1056/nejmp2613404) | 2026-12-26 |
-| **PNAS** | [Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma](https://doi.org/10.1073/pnas.2619445124) | 2026-12-28 |
+| **PNAS** | [Virtual macroscopic currents reveal how protein kinase A exploits dual mechanisms to tune CFTR activation from graded to maximal](https://doi.org/10.1073/pnas.2621833124) | 2026-12-29 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

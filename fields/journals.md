@@ -1,21 +1,12 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-30
+> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-31
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
 ## Nature
 
-| Date | Paper | First author |
-|:--|:--|:--|
-| 2026-12-23 | [ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis](https://doi.org/10.1038/s41586-026-11451-1) | Mallick A et al. |
-| 2026-12-23 | [Versatile photonic integration of modulation-free stabilized lasers](https://doi.org/10.1038/s41586-026-11487-3) | Heim DAS et al. |
-| 2026-12-23 | [Large language model use distorts the scientific record with hallucinated citations](https://doi.org/10.1038/s41586-026-11457-9) | Zhao Z et al. |
-| 2026-12-23 | [A neural clock underlying an auditory memory](https://doi.org/10.1038/s41586-026-11469-5) | Bahle AH et al. |
-| 2026-12-23 | [Stabilizing low work function by basic phenoxides for organic photovoltaics](https://doi.org/10.1038/s41586-026-11569-2) | Lu X et al. |
-| 2026-12-23 | [Rapid neocortical network changes via dendritic plateau-induced plasticity](https://doi.org/10.1038/s41586-026-11435-1) | Xiao K et al. |
-| 2026-12-23 | [On-chip training and planning with cognitive maps on a memristive chip](https://doi.org/10.1038/s41586-026-11456-w) | Wang T et al. |
-| 2026-12-23 | [Defective human somitogenesis in the absence of HOX genes](https://doi.org/10.1038/s41586-026-11564-7) | Zhu K et al. |
+_The feed fills on the next daily run._
 
 ## Science
 
@@ -36,9 +27,6 @@
 |:--|:--|:--|
 | 2026-12-28 | [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) | Fang H et al. |
 | 2026-12-24 | [Molecular dissection of protein complexes isolated from sections of human brain](https://doi.org/10.1016/j.cell.2026.11.037) | El-Baba TJ et al. |
-| 2026-12-23 | [Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses](https://doi.org/10.1016/j.cell.2026.11.035) | Kathuria KR et al. |
-| 2026-12-23 | [Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling](https://doi.org/10.1016/j.cell.2026.11.036) | Wang K et al. |
-| 2026-12-23 | [RNA-templated gene synthesis converges on membrane depolarization for antiviral defense](https://doi.org/10.1016/j.cell.2026.11.034) | Buyukyoruk M et al. |
 
 ## The New England Journal of Medicine
 
@@ -63,11 +51,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-28 | [Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma](https://doi.org/10.1073/pnas.2619445124) | Cao Y et al. |
-| 2026-12-28 | [Testing Darwin's conundrum and the assembly of urban faunal communities](https://doi.org/10.1073/pnas.2632806124) | Richardson J et al. |
-| 2026-12-28 | [Ending the NIH embargo accelerated public access to funded research, but substantial delays remain](https://doi.org/10.1073/pnas.2632834124) | Wang H. |
-| 2026-12-28 | [Nitrate-derived arginine turnover sustains early seedling establishment](https://doi.org/10.1073/pnas.2634192124) | Moreno-Ramírez S et al. |
-| 2026-12-28 | [Low-noise flexible organic photodetector array based on an inhomogeneous hole interlayer for vein and pulse waveform imaging](https://doi.org/10.1073/pnas.2609107123) | Chen H et al. |
-| 2026-12-28 | [Myosin binding protein-C tunes force responses to rapid stretch in cardiac and skeletal muscles](https://doi.org/10.1073/pnas.2603467124) | Engels NM et al. |
-| 2026-12-28 | [Future soil NOx emissions partially offset the efforts on tropospheric O3 control](https://doi.org/10.1073/pnas.2619422124) | Luo J et al. |
-| 2026-12-28 | [A structural basis for T cell costimulation by the CD7 immunoreceptor and stimulatory ligand K12](https://doi.org/10.1073/pnas.2624093124) | Miles UZ et al. |
+| 2026-12-29 | [Virtual macroscopic currents reveal how protein kinase A exploits dual mechanisms to tune CFTR activation from graded to maximal](https://doi.org/10.1073/pnas.2621833124) | Mihályi C et al. |
+| 2026-12-29 | [PD-L1 drives cystine uptake to block ferroptosis by stabilizing SLC3A2](https://doi.org/10.1073/pnas.2615729124) | Zhang N et al. |
+| 2026-12-29 | [Surface electrostatic networks control hydrophobic core remodeling in a pH-dependent switching protein](https://doi.org/10.1073/pnas.2625210124) | McDonald IMH et al. |
+| 2026-12-29 | [A base-modifying enzyme extends the range of anti-phage defense provided by DNA glycosylases](https://doi.org/10.1073/pnas.2611709124) | Mejía-Pitta A et al. |
+| 2026-12-29 | [Self-amplifying transport-structure feedback in evolving porous media](https://doi.org/10.1073/pnas.2626042124) | Nooraiepour M et al. |
+| 2026-12-29 | [Respiratory supercomplex assembly factor COX7RP transcriptionally regulated by ERRα and PGC-1α contributes to prostate cancer growth](https://doi.org/10.1073/pnas.2627165124) | Ikeda K et al. |
+| 2026-12-29 | [Molecular integration-induced excited-state synergism promotes precision biofilm photoimmunotherapy](https://doi.org/10.1073/pnas.2625775124) | Ding Q et al. |
+| 2026-12-29 | [Polynucleotide phosphorylase stops replication restart by degrading the RNA within R-loops during replication-transcription conflicts](https://doi.org/10.1073/pnas.2619419124) | Carvajal-Garcia J et al. |

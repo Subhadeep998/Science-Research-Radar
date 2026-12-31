@@ -1,21 +1,21 @@
 # ⚛️ Physics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-30
+> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-31
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [Wall Crossing and Refined Kontsevich-Soibelman Operator](https://arxiv.org/abs/2612.47189v1) | Anindya Banerjee et al. |
-| 2026-12-29 | [Higher-Spin Holography from $n$-gon Triangulation](https://arxiv.org/abs/2612.47181v1) | Yu-tin Huang et al. |
-| 2026-12-29 | [Elliptic cohomology at the M2-M5 intersection](https://arxiv.org/abs/2612.47171v1) | Hisham Sati |
-| 2026-12-29 | [Ultraviolet divergences of a local action canceled by a nonlocal measure](https://arxiv.org/abs/2612.47158v1) | Alfio Bonanno et al. |
-| 2026-12-29 | [Landau singularities of celestial amplitudes](https://arxiv.org/abs/2612.47129v1) | Yang Li |
-| 2026-12-29 | [Revisiting the LHC limits on doubly charged scalar masses in the realistic Type-II seesaw model](https://arxiv.org/abs/2612.47116v1) | Kirtiman Ghosh et al. |
-| 2026-12-29 | [Revealing the Cronin effect through Drell-Yan in p-A collisions](https://arxiv.org/abs/2612.47114v1) | Ritoban Datta et al. |
-| 2026-12-29 | [The Five-Loop Cusp Anomalous Dimension in Planar N=4 Super Yang-Mills Theory](https://arxiv.org/abs/2612.47112v1) | Giulio Salvatori |
-| 2026-12-29 | [Finite-distance overlap reduction functions for astrometry and pulsar timing in an isotropic gravitational-wave background](https://arxiv.org/abs/2612.47074v1) | Kun Zhou et al. |
-| 2026-12-29 | [From broken to exact symmetry: Path-dependent multiplet assignments of hadron resonances](https://arxiv.org/abs/2612.47073v1) | Teng Ji et al. |
-| 2026-12-29 | [Polymer dynamics of a modified Bianchi-I universe with polymer matter](https://arxiv.org/abs/2612.47062v1) | Aleena Zulfiqar et al. |
-| 2026-12-29 | [Higgsless Argyres-Douglas SCFTs and non-rational VOAs](https://arxiv.org/abs/2612.47014v1) | Hongliang Jiang |
+| 2026-12-30 | [Impact of electromagnetic interaction on spectra of charged pions generated in thermal model of few-GeV heavy-ion collisions](https://arxiv.org/abs/2612.48305v1) | Szymon Harabasz |
+| 2026-12-30 | [Combined bosonic and fermionic T-duality of type II superstring with $θ,\barθ$-dependent Rarita-Schwinger fields: a Swampland perspective](https://arxiv.org/abs/2612.48286v1) | S. Dedić et al. |
+| 2026-12-30 | [Second moments of the nucleon helicity PDF from lattice QCD in the continuum limit](https://arxiv.org/abs/2612.48279v1) | C. Alexandrou et al. |
+| 2026-12-30 | [Energy dependence of particle production, flow dynamics, and particle-number fluctuations in Au+Au collisions at RHIC](https://arxiv.org/abs/2612.48232v1) | Gauri Devi et al. |
+| 2026-12-30 | [Background-level correspondence between gravitational particle production and regularized-big-bang-singularity models](https://arxiv.org/abs/2612.48231v1) | Mustapha Azreg-Aïnou |
+| 2026-12-30 | [Probing $C$-odd, $P$-even interference in $η\toπ^+π^-γ$](https://arxiv.org/abs/2612.48230v1) | Chao-Qiang Geng et al. |
+| 2026-12-30 | [Lyapunov exponent and chaos bound for a regular AdS black hole in quasi-topological gravity](https://arxiv.org/abs/2612.48224v1) | Jing Zeng et al. |
+| 2026-12-30 | [Propagation of supernova neutrinos in a dark medium](https://arxiv.org/abs/2612.48220v1) | Ki-Young Choi et al. |
+| 2026-12-30 | [Xenon Recoil Spectra from Anapole Dark Matter: Mass and Halo Dependence](https://arxiv.org/abs/2612.48187v1) | Jorge Gamboa et al. |
+| 2026-12-30 | [A three-Higgs-doublet model for the 95 GeV excesses](https://arxiv.org/abs/2612.48181v1) | Duong Van Loi et al. |
+| 2026-12-30 | [Neutron star within chiral SU(3) hadronic mean field model: Impact of scalar-cut potential and anisotropic pressure](https://arxiv.org/abs/2612.48178v1) | Priyanshi et al. |
+| 2026-12-30 | [Black-Hole Solutions from Gauss--Bonnet Synergy with Higgs-like Vacua](https://arxiv.org/abs/2612.48165v1) | Theodoros Katsoulas et al. |

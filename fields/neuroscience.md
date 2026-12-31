@@ -1,6 +1,6 @@
 # 🧠 Neuroscience
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-30
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-31
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -10,12 +10,12 @@
 | 2026-12-30 | [Shared neural geometries for bilingual semantic representations in human hippocampal neurons](https://www.biorxiv.org/content/10.1101/2025.11.16.688726v3) | Yan, X. et al. |
 | 2026-12-30 | [ASD-FER: An Annotated Multi-Class Benchmark and Comparative Study for Facial Emotion Recognition in Children with Autism Spectrum Disorder](https://www.biorxiv.org/content/10.64898/2026.10.14.754143v2) | Chowdhury, S. Y. et al. |
 | 2026-12-30 | [An SPP1-enriched microglial state and reduced astrocytic synaptic gene expression in schizophrenia](https://www.biorxiv.org/content/10.64898/2026.12.07.772110v2) | Iino et al. |
-| 2026-12-29 | [Age-Related Changes in Functional Connectivity During Audiovisual Narrative Speech Perception in Typical Development and Autism Spectrum Disorder](https://www.biorxiv.org/content/10.64898/2026.12.23.775332v1) | Guo, T. et al. |
-| 2026-12-29 | [Homeostatic scaling of cortical inhibition and disinhibition confers functional resiliency against acute alcohol effects](https://www.biorxiv.org/content/10.64898/2026.12.23.776284v1) | Ko, Y. E. et al. |
-| 2026-12-29 | [Modulation of regional gains reduces sensory attenuation and switches action policy to update an ongoing movement](https://www.biorxiv.org/content/10.64898/2026.12.23.776427v1) | Tani, M. et al. |
-| 2026-12-29 | [Coordinated locomotor asymmetries and body mechanics shape steady-state quadrupedal turning](https://www.biorxiv.org/content/10.64898/2026.12.23.776474v1) | Lockhart, A. B. et al. |
-| 2026-12-29 | [Plasticity across multiple synapses on individual neurons in the visual cortex of mice reared with and without visual experience](https://www.biorxiv.org/content/10.64898/2026.12.23.776463v1) | Fitch, O. M. et al. |
-| 2026-12-29 | [Psilocybin reshapes the brain's dynamical landscape across functional networks and task contexts](https://www.biorxiv.org/content/10.64898/2026.12.23.776408v1) | Del Mauro, G. et al. |
-| 2026-12-29 | [How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing](https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1) | Torrence, R. D. et al. |
-| 2026-12-29 | [Inhibitory Priming Enables Visual Feature Preference in Neural Networks](https://www.biorxiv.org/content/10.64898/2026.12.23.776466v1) | Chow, Y. et al. |
-| 2026-12-29 | [GINIP, a regulator of GPCR neuromodulation, protects against cognitive decline in aging and in Alzheimer's Disease](https://www.biorxiv.org/content/10.64898/2026.12.23.776469v1) | Philibert, C. E. et al. |
+| 2026-12-30 | [Binding affinities inform whole-brain drug distribution profiles in antipsychotics](https://www.biorxiv.org/content/10.64898/2026.12.24.776621v1) | Hänisch, B. et al. |
+| 2026-12-30 | [APOE4 and alpha-synuclein fibrils drive epigenomic and transcriptomic dysregulation of neuron-astrocyte metabolic and synaptic coupling in the hippocampus](https://www.biorxiv.org/content/10.64898/2026.12.26.776901v1) | Grgurina, I. et al. |
+| 2026-12-30 | [Strong long-range connections mark earlier cortical responses beyond surface geometry in humans](https://www.biorxiv.org/content/10.64898/2026.12.25.776788v1) | Yu, Z. et al. |
+| 2026-12-30 | [A large-scale paired comparison of signal-space projection and GEDAI for resting-state MEG denoising](https://www.biorxiv.org/content/10.64898/2026.12.24.776657v1) | Duma, G. M. et al. |
+| 2026-12-30 | [Temporally Dissociated Neuronal Addition and Astrocyte Population Expansion Drive Regeneration of an Adult Sensorimotor Circuit](https://www.biorxiv.org/content/10.64898/2026.12.15.774360v1) | Yates, M. R. et al. |
+| 2026-12-30 | [Spatial-frequency transitions across saccades shape visual processing during natural viewing](https://www.biorxiv.org/content/10.64898/2026.12.24.776612v1) | Vasto, M. et al. |
+| 2026-12-30 | [AnAct-Cell: an integrated framework fusing anatomy and activity for neural signal extraction across imaging modalities.](https://www.biorxiv.org/content/10.64898/2026.12.24.774063v1) | Lozevski, A. Y. et al. |
+| 2026-12-30 | [AI-Based Early Detection of Alzheimer's Disease in Mice Using Auditory-Evoked Cortical Potentials](https://www.biorxiv.org/content/10.64898/2026.12.24.776669v1) | Iqbal, I. et al. |
+| 2026-12-30 | [In vivo base editing rescues visual function in a Wolfram syndrome mouse model](https://www.biorxiv.org/content/10.64898/2026.12.24.776675v1) | Bergmans, S. et al. |
