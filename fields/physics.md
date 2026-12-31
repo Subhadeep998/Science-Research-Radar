@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-30 | [Impact of electromagnetic interaction on spectra of charged pions generated in thermal model of few-GeV heavy-ion collisions](https://arxiv.org/abs/2612.48305v1) | Szymon Harabasz |
-| 2026-12-30 | [Combined bosonic and fermionic T-duality of type II superstring with $θ,\barθ$-dependent Rarita-Schwinger fields: a Swampland perspective](https://arxiv.org/abs/2612.48286v1) | S. Dedić et al. |
-| 2026-12-30 | [Second moments of the nucleon helicity PDF from lattice QCD in the continuum limit](https://arxiv.org/abs/2612.48279v1) | C. Alexandrou et al. |
-| 2026-12-30 | [Energy dependence of particle production, flow dynamics, and particle-number fluctuations in Au+Au collisions at RHIC](https://arxiv.org/abs/2612.48232v1) | Gauri Devi et al. |
-| 2026-12-30 | [Background-level correspondence between gravitational particle production and regularized-big-bang-singularity models](https://arxiv.org/abs/2612.48231v1) | Mustapha Azreg-Aïnou |
-| 2026-12-30 | [Probing $C$-odd, $P$-even interference in $η\toπ^+π^-γ$](https://arxiv.org/abs/2612.48230v1) | Chao-Qiang Geng et al. |
-| 2026-12-30 | [Lyapunov exponent and chaos bound for a regular AdS black hole in quasi-topological gravity](https://arxiv.org/abs/2612.48224v1) | Jing Zeng et al. |
-| 2026-12-30 | [Propagation of supernova neutrinos in a dark medium](https://arxiv.org/abs/2612.48220v1) | Ki-Young Choi et al. |
-| 2026-12-30 | [Xenon Recoil Spectra from Anapole Dark Matter: Mass and Halo Dependence](https://arxiv.org/abs/2612.48187v1) | Jorge Gamboa et al. |
-| 2026-12-30 | [A three-Higgs-doublet model for the 95 GeV excesses](https://arxiv.org/abs/2612.48181v1) | Duong Van Loi et al. |
-| 2026-12-30 | [Neutron star within chiral SU(3) hadronic mean field model: Impact of scalar-cut potential and anisotropic pressure](https://arxiv.org/abs/2612.48178v1) | Priyanshi et al. |
-| 2026-12-30 | [Black-Hole Solutions from Gauss--Bonnet Synergy with Higgs-like Vacua](https://arxiv.org/abs/2612.48165v1) | Theodoros Katsoulas et al. |
+| 2026-12-30 | [Spacetime states, temporal entanglement and the Unruh effect](https://arxiv.org/abs/2612.49144v1) | L. Manzo et al. |
+| 2026-12-30 | [UNICA: Bootstrapping Feynman Integrals from Differential Equations](https://arxiv.org/abs/2612.49138v1) | Johannes M. Henn |
+| 2026-12-30 | [Twin Stars at 1.4 $M_\odot$ from Medium-Dependent Diquark Pairing](https://arxiv.org/abs/2612.49136v1) | Dhrubajyoti Rakshit et al. |
+| 2026-12-30 | [Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges](https://arxiv.org/abs/2612.49135v1) | Hewei Frederic Jia |
+| 2026-12-30 | [Accelerating Neural Quantum States learning with Hamiltonian geometry](https://arxiv.org/abs/2612.49122v1) | M. Drissi et al. |
+| 2026-12-30 | [Precision cosmological inference with the one-loop galaxy bispectrum in redshift space](https://arxiv.org/abs/2612.49115v1) | Guido D'Amico et al. |
+| 2026-12-30 | [Cosmological constant expansion of (A)dS gravity](https://arxiv.org/abs/2612.49113v1) | Arpit Maurya et al. |
+| 2026-12-30 | [More Natural Heavy Axion from Enlarged Color](https://arxiv.org/abs/2612.49101v1) | Giacomo Cacciapaglia et al. |
+| 2026-12-30 | [The AdS$_3$ Mixed-Flux Quantum Spectral Curve](https://arxiv.org/abs/2612.49092v1) | Andrea Cavaglià et al. |
+| 2026-12-30 | [Nonrenormalization from degeneracy in scalar-tensor theories---Consistency of two-scale quadratic DHOST](https://arxiv.org/abs/2612.49091v1) | Leonardo G. Trombetta |
+| 2026-12-30 | [Impacts of the Eddington Ratio Distribution on High-Energy Neutrino and Gamma-Ray Emission from Coronae of Active Galactic Nuclei](https://arxiv.org/abs/2612.49088v1) | Yu-Jia Wei et al. |
+| 2026-12-30 | [Heavy Axions from Enlarged Color with Reduced Higgs Tuning](https://arxiv.org/abs/2612.49081v1) | Giacomo Cacciapaglia et al. |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-30 | [Shared neural geometries for bilingual semantic representations in human hippocampal neurons](https://www.biorxiv.org/content/10.1101/2025.11.16.688726v3) | Yan, X. et al. |
-| 2026-12-30 | [ASD-FER: An Annotated Multi-Class Benchmark and Comparative Study for Facial Emotion Recognition in Children with Autism Spectrum Disorder](https://www.biorxiv.org/content/10.64898/2026.10.14.754143v2) | Chowdhury, S. Y. et al. |
-| 2026-12-30 | [An SPP1-enriched microglial state and reduced astrocytic synaptic gene expression in schizophrenia](https://www.biorxiv.org/content/10.64898/2026.12.07.772110v2) | Iino et al. |
-| 2026-12-30 | [Binding affinities inform whole-brain drug distribution profiles in antipsychotics](https://www.biorxiv.org/content/10.64898/2026.12.24.776621v1) | Hänisch, B. et al. |
-| 2026-12-30 | [APOE4 and alpha-synuclein fibrils drive epigenomic and transcriptomic dysregulation of neuron-astrocyte metabolic and synaptic coupling in the hippocampus](https://www.biorxiv.org/content/10.64898/2026.12.26.776901v1) | Grgurina, I. et al. |
-| 2026-12-30 | [Strong long-range connections mark earlier cortical responses beyond surface geometry in humans](https://www.biorxiv.org/content/10.64898/2026.12.25.776788v1) | Yu, Z. et al. |
-| 2026-12-30 | [A large-scale paired comparison of signal-space projection and GEDAI for resting-state MEG denoising](https://www.biorxiv.org/content/10.64898/2026.12.24.776657v1) | Duma, G. M. et al. |
-| 2026-12-30 | [Temporally Dissociated Neuronal Addition and Astrocyte Population Expansion Drive Regeneration of an Adult Sensorimotor Circuit](https://www.biorxiv.org/content/10.64898/2026.12.15.774360v1) | Yates, M. R. et al. |
-| 2026-12-30 | [Spatial-frequency transitions across saccades shape visual processing during natural viewing](https://www.biorxiv.org/content/10.64898/2026.12.24.776612v1) | Vasto, M. et al. |
-| 2026-12-30 | [AnAct-Cell: an integrated framework fusing anatomy and activity for neural signal extraction across imaging modalities.](https://www.biorxiv.org/content/10.64898/2026.12.24.774063v1) | Lozevski, A. Y. et al. |
-| 2026-12-30 | [AI-Based Early Detection of Alzheimer's Disease in Mice Using Auditory-Evoked Cortical Potentials](https://www.biorxiv.org/content/10.64898/2026.12.24.776669v1) | Iqbal, I. et al. |
-| 2026-12-30 | [In vivo base editing rescues visual function in a Wolfram syndrome mouse model](https://www.biorxiv.org/content/10.64898/2026.12.24.776675v1) | Bergmans, S. et al. |
+| 2026-12-31 | [Human commitment to goals and subgoals is supported by distinct progress momentum signals in the brain](https://www.biorxiv.org/content/10.64898/2026.12.19.775509v1) | Aenugu, S. et al. |
+| 2026-12-31 | [Topological Inference of Gamma Oscillation Mechanisms](https://www.biorxiv.org/content/10.64898/2026.12.30.777524v1) | Akingbade, S. W. et al. |
+| 2026-12-31 | [Interoceptive perturbations reshape visual exploration and pupillary responses to affective images](https://www.biorxiv.org/content/10.64898/2026.07.17.739163v3) | Petrizzo, I. et al. |
+| 2026-12-31 | [Recall confidence gates hippocampal valuation during planning](https://www.biorxiv.org/content/10.64898/2026.12.30.777531v1) | Kim, T. et al. |
+| 2026-12-31 | [Validation of a three-dimensional Cellpose-SAM workflow for automated retinal ganglion cell counting](https://www.biorxiv.org/content/10.64898/2026.12.29.777352v1) | Martinez, C. C. et al. |
+| 2026-12-31 | [Cochlear nucleus provides dynamic gain control across sound intensities in central auditory processing](https://www.biorxiv.org/content/10.64898/2026.12.29.777411v1) | Lin, S. et al. |
+| 2026-12-31 | [Complement-driven chronic inflammation exacerbates progressive cochlear damage and hearing decline following noise injury](https://www.biorxiv.org/content/10.64898/2026.12.29.777408v1) | Guo, Z. et al. |
+| 2026-12-31 | [A gray eminence in gray matter? Anterior insular connectivity with executive and default mode systems is linked to general intelligence (g)](https://www.biorxiv.org/content/10.64898/2026.12.29.777293v1) | Bruton, O. J. et al. |
+| 2026-12-31 | [Multidimensional behavioral profiles converge across structural and functional network patterns in patients with focal brain lesions](https://www.biorxiv.org/content/10.64898/2026.12.29.777378v1) | Jiao, Y. et al. |
+| 2026-12-31 | [Seeing social interaction differently: Attachment avoidance and idiosyncratic neural representations during naturalistic viewing](https://www.biorxiv.org/content/10.64898/2026.12.29.775115v1) | Fujisaki, K. et al. |
+| 2026-12-31 | [Kappa opioid receptor knockdown in CeA alters binge drinking and calcium dynamics in a cell-type-dependent manner](https://www.biorxiv.org/content/10.64898/2026.12.29.777354v1) | Ritchie, J. L. et al. |
+| 2026-12-31 | [Molecular diversity and maturation of inferior colliculus neurons across hearing onset](https://www.biorxiv.org/content/10.64898/2026.12.29.777068v1) | Huez, E. D. M. et al. |

@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-30 | [Sparse photonic glasses rival the colour saturation of opals without iridescence](https://arxiv.org/abs/2612.48227v1) | Ullrich Steiner |
-| 2026-12-30 | [Structural and thermodynamic origins of the residual multiparticle entropy minimum in fractional-dimensional hard-sphere fluids](https://arxiv.org/abs/2612.48207v1) | S. Zhou |
-| 2026-12-30 | [Controlling disorder in monolayers of self-assembled block copolymer micelles](https://arxiv.org/abs/2612.48199v1) | Arash Pirouz et al. |
-| 2026-12-30 | [Making Fluids Odd](https://arxiv.org/abs/2612.48146v1) | Ziqi Wang et al. |
-| 2026-12-30 | [Quantum Grand-Canonical Optimal Transport](https://arxiv.org/abs/2612.48058v1) | Mihály A. Csirik |
-| 2026-12-30 | [Finite-size thermodynamics distinguishes multivalent binding architectures with identical liquid-liquid coexistence curves](https://arxiv.org/abs/2612.48053v1) | Jose M. G. Vilar et al. |
-| 2026-12-30 | [Flow Distorted Plane Waves](https://arxiv.org/abs/2612.47930v1) | Zekun Shi et al. |
-| 2026-12-30 | [Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation](https://arxiv.org/abs/2612.47895v1) | Yang Zhang |
-| 2026-12-30 | [Rotational Effects and Alignment Control of a Spectator Bond in the D$_2$+OH$\rightarrow$D+DOH Reaction](https://arxiv.org/abs/2612.47834v1) | Chengdong Yang et al. |
-| 2026-12-30 | [Stability of Nonorthogonal Multiconfiguration Self-Consistent Field Wavefunctions](https://arxiv.org/abs/2612.47750v1) | Zihui Song et al. |
-| 2026-12-30 | [Analytic Gradients for Noncollinear Tensor TDA](https://arxiv.org/abs/2612.47673v1) | Yu Jing et al. |
-| 2026-12-30 | [An engine that derives its own scientific questions](https://arxiv.org/abs/2612.47516v1) | Vladimir A. Baulin |
+| 2026-12-30 | [Considering the Contracted Schrödinger Equation for modeling the Probability Density Function. Application to the H and He atoms based on a mathematical methodology which involves the Laguerre functions](https://arxiv.org/abs/2612.49024v1) | J. E. Pérez et al. |
+| 2026-12-30 | [Slender Diffusion Theory for Reactive Fibres II: Kinetic Regimes and Analytical Reductions](https://arxiv.org/abs/2612.49022v1) | Christos Marangos et al. |
+| 2026-12-30 | [Scanning Thermopower as a Quantum Transport Interferogram](https://arxiv.org/abs/2612.49021v1) | Helen Jilek et al. |
+| 2026-12-30 | [Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics](https://arxiv.org/abs/2612.48980v1) | Christos Marangos et al. |
+| 2026-12-30 | [ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure](https://arxiv.org/abs/2612.48838v1) | Ruixiang Lin et al. |
+| 2026-12-30 | [Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments](https://arxiv.org/abs/2612.48764v1) | Florin Teleanu et al. |
+| 2026-12-30 | [Pressure-induced deformation of leaf-inspired cellular bilayers](https://arxiv.org/abs/2612.48694v1) | Morten Opstrup Andersen et al. |
+| 2026-12-30 | [Directional attenuation of mechanism fields in quadrilateral kirigami](https://arxiv.org/abs/2612.48470v1) | Xuwei Sun et al. |
+| 2026-12-30 | [Quantum virial coefficients of atoms and molecules from a diagrammatic expansion](https://arxiv.org/abs/2612.48450v1) | Giovanni Garberoglio et al. |
+| 2026-12-30 | [Conformation and Dynamics of Semiflexible Gaussian Chains with Finite-Range Nonreciprocal Interactions](https://arxiv.org/abs/2612.48415v1) | Wen-de Tian |
+| 2026-12-30 | [Theory of the triboelectric series and thermoelectric charging in conductors and insulators at a finite contact](https://arxiv.org/abs/2612.48383v1) | Ji-Ho Mun et al. |
+| 2026-12-30 | [A multiwavelet-based charge redistribution analysis of (H$_2$O)$_2$ and (HF)$_2$ at the Hartree-Fock level: settling the role of basis set superposition error](https://arxiv.org/abs/2612.48354v1) | Niklas Göllmann et al. |

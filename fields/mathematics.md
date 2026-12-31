@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-30 | [The maximum size of 1-planar graphs with bounded degree and matching number](https://arxiv.org/abs/2612.48308v1) | Sai Chen et al. |
-| 2026-12-30 | [Stochastic differential equations with coupled boundary conditions: solution paths, conditioned laws and their simulation](https://arxiv.org/abs/2612.48303v1) | Hamza Ruzayqat et al. |
-| 2026-12-30 | [Existence of $q$-analogs of Steiner triple systems](https://arxiv.org/abs/2612.48301v1) | Fengzhu Cui et al. |
-| 2026-12-30 | [Box dimension of fractal percolation on self-affine sponges](https://arxiv.org/abs/2612.48296v1) | Julien Barral et al. |
-| 2026-12-30 | [Square length of words and periodicity](https://arxiv.org/abs/2612.48291v1) | Anuran Maity |
-| 2026-12-30 | [The Rédei property for finite abelian groups with Hajós maximal subgroups](https://arxiv.org/abs/2612.48289v1) | Xiaomeng Wang |
-| 2026-12-30 | [Filling functions of $S$-arithmetic groups over global fields: The Bux-Wortman conjecture](https://arxiv.org/abs/2612.48275v1) | Ralf Köhl |
-| 2026-12-30 | [Formal large deviation principle for sub-Gaussian Wigner matrices](https://arxiv.org/abs/2612.48245v1) | Thomas Buc-d'Alché et al. |
-| 2026-12-30 | [Exact Rational Representations of Catalan Triangle Moments](https://arxiv.org/abs/2612.48243v1) | Pedro J. Miana et al. |
-| 2026-12-30 | [Three-barrier optimal strategies for dividend-injection problem for spectrally negative Lévy processes](https://arxiv.org/abs/2612.48233v1) | Ronnie Loeffen et al. |
-| 2026-12-30 | [Entropy tensorisation from random restrictions: One influence criterion for colourings and mutual choices](https://arxiv.org/abs/2612.48223v1) | Magnús M. Halldórsson et al. |
-| 2026-12-30 | [The maximum number of edges of decomposable geometric graphs and polytopes](https://arxiv.org/abs/2612.48201v1) | Jie Wang et al. |
+| 2026-12-30 | [An individual bound towards the Ramanujan conjecture](https://arxiv.org/abs/2612.49154v1) | Yujiao Jiang et al. |
+| 2026-12-30 | [The John-Nirenberg inequality is dimension-free](https://arxiv.org/abs/2612.49131v1) | Xinyuan Xie |
+| 2026-12-30 | [Optimal Concentration for the Directed Landscape](https://arxiv.org/abs/2612.49129v1) | Zoe Himwich |
+| 2026-12-30 | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](https://arxiv.org/abs/2612.49124v1) | M. Amin Rahimian et al. |
+| 2026-12-30 | [Asymptotic Equivalence of Resolvent Statistics with Data-Dependent Probes](https://arxiv.org/abs/2612.49118v1) | Ethan Young et al. |
+| 2026-12-30 | [Multiplicity one for Harish-Chandra modules and automatic continuity](https://arxiv.org/abs/2612.49099v1) | Fabian Januszewski |
+| 2026-12-30 | [Extension of twisted pluricanonical sections on smooth Kähler families](https://arxiv.org/abs/2612.49095v1) | Chenghao Qing et al. |
+| 2026-12-30 | [Convexity and Schur positivity](https://arxiv.org/abs/2612.49094v1) | Jike Liu |
+| 2026-12-30 | [An elliptic curve over $\mathbb{C}(t)$ of Mordell-Weil rank 76](https://arxiv.org/abs/2612.49086v1) | Kyu-Hwan Lee et al. |
+| 2026-12-30 | [Sharp Rates for the Asymptotic Independence of Subsamples Under Network Dependence](https://arxiv.org/abs/2612.49079v1) | Robert Lunde |
+| 2026-12-30 | [On the Aleksandrov--Bakelman--Pucci estimate for non-local operators](https://arxiv.org/abs/2612.49074v1) | Mohammud Foondun |
+| 2026-12-30 | [Effective detection of stably permutation modules over finite groups](https://arxiv.org/abs/2612.49039v1) | Andrew Kresch et al. |

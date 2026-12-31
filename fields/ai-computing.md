@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-30 | [From $\mathcal{A}$ to $(\mathcal{A} \mid \boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models](https://arxiv.org/abs/2612.47763v1) | Hao Guo et al. |
-| 2026-12-30 | [SQLAct: SQL as the Action Space for Web Agents](https://arxiv.org/abs/2612.47759v1) | Renjie Liu et al. |
-| 2026-12-30 | [AirDive: Selective Corrections for Frozen Robot Policies](https://arxiv.org/abs/2612.47757v1) | Ziying Song et al. |
-| 2026-12-30 | [Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory](https://arxiv.org/abs/2612.47753v1) | Qing Su et al. |
-| 2026-12-30 | [Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747v1) | Zakaria Elghazzali et al. |
-| 2026-12-30 | [PATCH: Patch Attacks, Transfer, Controls, and Hardening](https://arxiv.org/abs/2612.47746v1) | Nathanael Ren et al. |
-| 2026-12-30 | [IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner](https://arxiv.org/abs/2612.47745v1) | Lei Huang et al. |
-| 2026-12-30 | [Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE](https://arxiv.org/abs/2612.47740v1) | Mădălina Andreea Mitran-Ene et al. |
-| 2026-12-30 | [Lightweight Deep Learning for Wind Power Forecasting: An Efficient Decoupled Spatio-Temporal Adaptive Network](https://arxiv.org/abs/2612.47737v1) | Junyu Ke et al. |
-| 2026-12-30 | [SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference](https://arxiv.org/abs/2612.47735v1) | SingVL Team |
-| 2026-12-30 | [How Much Speedup Is Left for Speculative Decoding on MoE Models?](https://arxiv.org/abs/2612.47734v1) | Hongyu Li et al. |
-| 2026-12-30 | [Predicting Missing Link Weights in Dynamically Weighted Directed Networks via Bilinear-Coupled Nonlinear Tensor Factorization](https://arxiv.org/abs/2612.47728v1) | Dengqi Huang et al. |
+| 2026-12-30 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157v1) | Xuchuan Chen et al. |
+| 2026-12-30 | [In-context calibration enables universal motor decoding across individuals, tasks and species](https://arxiv.org/abs/2612.49156v1) | Mu Nan et al. |
+| 2026-12-30 | [Threat Protection Configuration for AI-Assisted Programming](https://arxiv.org/abs/2612.49152v1) | Chao Zhang et al. |
+| 2026-12-30 | [Weight-Space 3D Object Localization on Real-World NeRFs](https://arxiv.org/abs/2612.49149v1) | Azeez Abdikarim et al. |
+| 2026-12-30 | [Steering and certified editing with nearest prototypes](https://arxiv.org/abs/2612.49148v1) | Akshay Balsubramani |
+| 2026-12-30 | [Loocas: a skillful small looped neural network for global weather forecasting](https://arxiv.org/abs/2612.49145v1) | Zhanxiang Hua et al. |
+| 2026-12-30 | [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](https://arxiv.org/abs/2612.49141v1) | Jhojan Asdrubal Orozco Mompotes et al. |
+| 2026-12-30 | [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](https://arxiv.org/abs/2612.49125v1) | Renwei Deng et al. |
+| 2026-12-30 | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](https://arxiv.org/abs/2612.49124v1) | M. Amin Rahimian et al. |
+| 2026-12-30 | [An Optimal Memory Lower Bound for Learning Parity with Noise](https://arxiv.org/abs/2612.49123v1) | Alexander A. Sherstov et al. |
+| 2026-12-30 | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](https://arxiv.org/abs/2612.49119v1) | Zongyao Yi et al. |
+| 2026-12-30 | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114v1) | Thomas Bi et al. |
