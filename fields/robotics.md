@@ -1,21 +1,21 @@
 # 🦾 Robotics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-31
+> Newest research preprints from **arXiv** · refreshed daily · last update 2027-01-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-30 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157v1) | Xuchuan Chen et al. |
-| 2026-12-30 | [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2612.49133v1) | Liwei Zhu et al. |
-| 2026-12-30 | [Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue](https://arxiv.org/abs/2612.49120v1) | Nicholas Cheng |
-| 2026-12-30 | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](https://arxiv.org/abs/2612.49119v1) | Zongyao Yi et al. |
-| 2026-12-30 | [Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception](https://arxiv.org/abs/2612.49116v1) | Arya Rachman et al. |
-| 2026-12-30 | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114v1) | Thomas Bi et al. |
-| 2026-12-30 | [Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective](https://arxiv.org/abs/2612.49009v1) | Sheikh Waqas Akhtar |
-| 2026-12-30 | [Weighted Multi-Robot Patrolling: Constant-Factor Approximations on Trees](https://arxiv.org/abs/2612.48944v1) | Soroush Sahraei et al. |
-| 2026-12-30 | [HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.48879v1) | Thomas Bi et al. |
-| 2026-12-30 | [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](https://arxiv.org/abs/2612.48877v1) | Jinghong Xu et al. |
-| 2026-12-30 | [When does a drive-off reveal a loss of traversability? A simulation study of wheeled robots](https://arxiv.org/abs/2612.48846v1) | Mohamed Gallai et al. |
-| 2026-12-30 | [More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion](https://arxiv.org/abs/2612.48841v1) | Jackson Habala et al. |
+| 2026-12-31 | [RoGE: Benchmarking Robot Adaptation in a Changing World](https://arxiv.org/abs/2612.49708v1) | Xuanya Zhu et al. |
+| 2026-12-31 | [A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](https://arxiv.org/abs/2612.49644v1) | Seongjin Yun et al. |
+| 2026-12-31 | [FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning](https://arxiv.org/abs/2612.49636v1) | Yiqian Liang |
+| 2026-12-31 | [DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.49599v1) | Zhaoyan Qian et al. |
+| 2026-12-31 | [Towards the Design and Modeling of a Portable Robotically Steerable Guidewire](https://arxiv.org/abs/2612.49597v1) | Ismail A. Auta et al. |
+| 2026-12-31 | [RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents](https://arxiv.org/abs/2612.49571v1) | Jiaqi Fan et al. |
+| 2026-12-31 | [Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation](https://arxiv.org/abs/2612.49549v1) | Azwad Raza Chowdhury |
+| 2026-12-31 | [Data-Driven Approach to Detecting Operator Distractions in VR-Based Teleoperation](https://arxiv.org/abs/2612.49546v1) | Simon Johansson et al. |
+| 2026-12-31 | [Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions](https://arxiv.org/abs/2612.49521v1) | Xianyue Peng et al. |
+| 2026-12-30 | [Implicit Port-Hamiltonian Dirac Structures and Lie-Algebraic Controllability of Foldable Mechanisms in Viscous Fluids](https://arxiv.org/abs/2612.49499v1) | Pilhwa Lee |
+| 2026-12-30 | [Design, Modeling, and Experimental Characterization of a Robotic Transcatheter Delivery System for Aortic Valve Replacement](https://arxiv.org/abs/2612.49455v1) | Harith S. Gallage et al. |
+| 2026-12-30 | [Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control](https://arxiv.org/abs/2612.49425v1) | Zakaria Lemhaouri |

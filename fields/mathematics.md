@@ -1,21 +1,21 @@
 # ➗ Mathematics
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2026-12-31
+> Newest research preprints from **arXiv** · refreshed daily · last update 2027-01-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-30 | [An individual bound towards the Ramanujan conjecture](https://arxiv.org/abs/2612.49154v1) | Yujiao Jiang et al. |
-| 2026-12-30 | [The John-Nirenberg inequality is dimension-free](https://arxiv.org/abs/2612.49131v1) | Xinyuan Xie |
-| 2026-12-30 | [Optimal Concentration for the Directed Landscape](https://arxiv.org/abs/2612.49129v1) | Zoe Himwich |
-| 2026-12-30 | [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](https://arxiv.org/abs/2612.49124v1) | M. Amin Rahimian et al. |
-| 2026-12-30 | [Asymptotic Equivalence of Resolvent Statistics with Data-Dependent Probes](https://arxiv.org/abs/2612.49118v1) | Ethan Young et al. |
-| 2026-12-30 | [Multiplicity one for Harish-Chandra modules and automatic continuity](https://arxiv.org/abs/2612.49099v1) | Fabian Januszewski |
-| 2026-12-30 | [Extension of twisted pluricanonical sections on smooth Kähler families](https://arxiv.org/abs/2612.49095v1) | Chenghao Qing et al. |
-| 2026-12-30 | [Convexity and Schur positivity](https://arxiv.org/abs/2612.49094v1) | Jike Liu |
-| 2026-12-30 | [An elliptic curve over $\mathbb{C}(t)$ of Mordell-Weil rank 76](https://arxiv.org/abs/2612.49086v1) | Kyu-Hwan Lee et al. |
-| 2026-12-30 | [Sharp Rates for the Asymptotic Independence of Subsamples Under Network Dependence](https://arxiv.org/abs/2612.49079v1) | Robert Lunde |
-| 2026-12-30 | [On the Aleksandrov--Bakelman--Pucci estimate for non-local operators](https://arxiv.org/abs/2612.49074v1) | Mohammud Foondun |
-| 2026-12-30 | [Effective detection of stably permutation modules over finite groups](https://arxiv.org/abs/2612.49039v1) | Andrew Kresch et al. |
+| 2026-12-31 | [Inflating divisible design graphs of Kabanov type by balanced generalized weighing matrices](https://arxiv.org/abs/2612.50272v1) | Keita Ishizuka et al. |
+| 2026-12-31 | [Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach](https://arxiv.org/abs/2612.50269v1) | Ali Mohades et al. |
+| 2026-12-31 | [A new theory of projection for Cylindrical Algebraic Decomposition](https://arxiv.org/abs/2612.50248v1) | Lucas Michel et al. |
+| 2026-12-31 | [A lower bound for the number of level-one self-dual cusp forms with trivial infinitesimal character](https://arxiv.org/abs/2612.50246v1) | Taiwang Deng et al. |
+| 2026-12-31 | [Gaussian approximation for covariance-mixture posteriors](https://arxiv.org/abs/2612.50244v1) | Emilio Porcu et al. |
+| 2026-12-31 | [The coordinate ring of the invariant anti-commuting variety of $6\times 6$ matrices](https://arxiv.org/abs/2612.50239v1) | Rustam Turdibaev et al. |
+| 2026-12-31 | [Dynamical Mordell-Lang Conjecture for Endomorphisms of $\mathbb G_m\times \mathbb A^1$](https://arxiv.org/abs/2612.50237v1) | Han Hu |
+| 2026-12-31 | [Decomposition tableaux and square root queer crystals revisited](https://arxiv.org/abs/2612.50224v1) | Eric Marberg |
+| 2026-12-31 | [The joint spectrum of three exponents in degree two](https://arxiv.org/abs/2612.50223v1) | Nurdaulet Shynarbek et al. |
+| 2026-12-31 | [Ridge Canonical Correlation Analysis in High Dimensions: Optimality and Tuning](https://arxiv.org/abs/2612.50207v1) | Pratik Patil |
+| 2026-12-31 | [Extremal Type II $\mathbb{Z}_{2k}$-codes of length $72$](https://arxiv.org/abs/2612.50203v1) | Masaaki Harada |
+| 2026-12-31 | [Bogomolov--Tian--Todorov theorems via crystalline periods of differential forms](https://arxiv.org/abs/2612.50199v1) | Haitao Zou |

@@ -1,6 +1,6 @@
 # 🛠️ Synthetic Biology & Bioengineering
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-31
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2027-01-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -14,8 +14,8 @@
 | 2026-12-31 | [Trastuzumab-Loaded Nano-Contrast Agent Advances HER2+ Breast Cancer Detection](https://www.biorxiv.org/content/10.64898/2026.12.29.777331v1) | Biswas, A. et al. |
 | 2026-12-31 | [Photothermal Nano-Neuromodulation Enables Distinguishable Network States in Human Cerebral Organoids](https://www.biorxiv.org/content/10.64898/2026.12.29.776888v1) | Debnath, A. et al. |
 | 2026-12-31 | [Personalization versus Model Complexity in Wearable Stress Detection: A Four-Dataset Evaluation of Label-Free Adaptation](https://www.biorxiv.org/content/10.64898/2026.12.30.777655v1) | YILDIZ, O. et al. |
-| 2026-12-30 | [Reusable Biosampler Cartridge for Open-Filter and Closed-Cartridge Environmental DNA Extraction](https://www.biorxiv.org/content/10.64898/2026.12.24.776682v1) | Zarouri, A. et al. |
-| 2026-12-30 | [Design of biomolecular condensates to partition enzymes and metabolites for acetoin bioproduction](https://www.biorxiv.org/content/10.64898/2026.12.24.776658v1) | Jiang, V. et al. |
-| 2026-12-30 | [A synthetic cis-regulatory grammar](https://www.biorxiv.org/content/10.64898/2026.12.24.776527v1) | Mun, E. et al. |
-| 2026-12-30 | [Spatial Reprogramming of Intrahepatic Drug Trafficking by Ferritin Nanocarriers Mitigates Tacrine-Induced Hepatotoxicity](https://www.biorxiv.org/content/10.64898/2026.12.26.776830v1) | Zhao, H. et al. |
-| 2026-12-30 | [Effects of Hydrogel Properties on Human iPSC-Derived Macrophage Phenotype](https://www.biorxiv.org/content/10.64898/2026.12.28.774883v1) | Sung, S. et al. |
+| 2026-12-31 | [Quantitative Susceptibility Mapping of Cerebral Cavernous Malformations Exposed to Focused Ultrasound and Microbubbles](https://www.biorxiv.org/content/10.64898/2026.12.30.777558v1) | Hoch, M. R. et al. |
+| 2026-12-31 | [Efficient and scarless CRISPR/Cas9-based gene editing in Pantoea ananatis](https://www.biorxiv.org/content/10.64898/2026.12.29.777423v1) | Teng, Y. et al. |
+| 2026-12-31 | [Modular Protein Design for Filament Assembly with Tunable Conformations](https://www.biorxiv.org/content/10.64898/2026.12.30.777639v1) | Noh, Y. H. et al. |
+| 2026-12-31 | [A Neural Temporal Point Process for Real-Time Detection and Correction of Erroneous and Ectopic Heartbeats](https://www.biorxiv.org/content/10.64898/2026.12.29.777416v1) | Dua, A. et al. |
+| 2026-12-31 | [Reconstruction of a Deep Vein Thrombus from Flow Rate and Lumen Area with Physics-Informed Neural Networks: Accuracy and DetectionLimits](https://www.biorxiv.org/content/10.64898/2026.12.29.777438v1) | Nguyen, H. G. et al. |

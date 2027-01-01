@@ -1,6 +1,6 @@
 # 📚 Flagship peer-reviewed journals
 
-> Research articles published in the last 7 days, via Europe PMC · last update 2026-12-31
+> Research articles published in the last 7 days, via Europe PMC · last update 2027-01-01
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md)
 
@@ -10,28 +10,20 @@ _The feed fills on the next daily run._
 
 ## Science
 
-| Date | Paper | First author |
-|:--|:--|:--|
-| 2026-12-24 | [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) | Villa V et al. |
-| 2026-12-24 | [Remote entanglement of solid-state spin qubits integrated in broadband waveguides](https://doi.org/10.1126/science.aej9605) | Waas C et al. |
-| 2026-12-24 | [Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction](https://doi.org/10.1126/science.aeh3926) | Li X et al. |
-| 2026-12-24 | [Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense](https://doi.org/10.1126/science.aeg3532) | Zhang Z et al. |
-| 2026-12-24 | [Templating and confining calcium phosphate mineralization within designed protein assemblies](https://doi.org/10.1126/science.aef2946) | Yu LT et al. |
-| 2026-12-24 | [High-resolution nerve bioelectronics for monitoring and control of pelvic organ function](https://doi.org/10.1126/science.aee0655) | Carnicer-Lombarte A et al. |
-| 2026-12-24 | [Programmed mineralization of metal oxides by de novo-designed protein templates](https://doi.org/10.1126/science.aef4193) | Saragovi A et al. |
-| 2026-12-24 | [Governance constructs for space diplomacy](https://doi.org/10.1126/science.aei8981) | Pekkanen SM. |
+_The feed fills on the next daily run._
 
 ## Cell
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-30 | [A multi-tissue genomic resource for amyotrophic lateral sclerosis](https://doi.org/10.1016/j.cell.2026.11.039) | Humphrey J et al. |
 | 2026-12-28 | [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) | Fang H et al. |
-| 2026-12-24 | [Molecular dissection of protein complexes isolated from sections of human brain](https://doi.org/10.1016/j.cell.2026.11.037) | El-Baba TJ et al. |
 
 ## The New England Journal of Medicine
 
 | Date | Paper | First author |
 |:--|:--|:--|
+| 2026-12-30 | [Medicare and Multicancer Screening Tests - Coverage before Proof?](https://doi.org/10.1056/nejmp2613930) | Tibau A et al. |
 | 2026-12-26 | [Surrogacy and Abortion in the United States - What's in the Contract?](https://doi.org/10.1056/nejmp2613404) | Watson K. |
 | 2026-12-26 | [International Physicians and the U.S. Medical Workforce - A Vulnerable Pipeline](https://doi.org/10.1056/nejmp2612756) | McElvaney OJ et al. |
 
@@ -51,11 +43,11 @@ _The feed fills on the next daily run._
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-29 | [Virtual macroscopic currents reveal how protein kinase A exploits dual mechanisms to tune CFTR activation from graded to maximal](https://doi.org/10.1073/pnas.2621833124) | Mihályi C et al. |
-| 2026-12-29 | [PD-L1 drives cystine uptake to block ferroptosis by stabilizing SLC3A2](https://doi.org/10.1073/pnas.2615729124) | Zhang N et al. |
-| 2026-12-29 | [Surface electrostatic networks control hydrophobic core remodeling in a pH-dependent switching protein](https://doi.org/10.1073/pnas.2625210124) | McDonald IMH et al. |
-| 2026-12-29 | [A base-modifying enzyme extends the range of anti-phage defense provided by DNA glycosylases](https://doi.org/10.1073/pnas.2611709124) | Mejía-Pitta A et al. |
-| 2026-12-29 | [Self-amplifying transport-structure feedback in evolving porous media](https://doi.org/10.1073/pnas.2626042124) | Nooraiepour M et al. |
-| 2026-12-29 | [Respiratory supercomplex assembly factor COX7RP transcriptionally regulated by ERRα and PGC-1α contributes to prostate cancer growth](https://doi.org/10.1073/pnas.2627165124) | Ikeda K et al. |
-| 2026-12-29 | [Molecular integration-induced excited-state synergism promotes precision biofilm photoimmunotherapy](https://doi.org/10.1073/pnas.2625775124) | Ding Q et al. |
-| 2026-12-29 | [Polynucleotide phosphorylase stops replication restart by degrading the RNA within R-loops during replication-transcription conflicts](https://doi.org/10.1073/pnas.2619419124) | Carvajal-Garcia J et al. |
+| 2026-12-30 | [ApTag: Aptamer-driven ultraspecific tagging for deciphering membrane receptors in living cells](https://doi.org/10.1073/pnas.2613792124) | Zheng L et al. |
+| 2026-12-30 | [The analytical solution to multiscale geographically weighted regression](https://doi.org/10.1073/pnas.2636385124) | Yu H et al. |
+| 2026-12-30 | [Ability to mediate essential dynamics and resilience to mechanical stress define the selection of interfaces](https://doi.org/10.1073/pnas.2633277124) | Kwan I et al. |
+| 2026-12-30 | [Low-rank structures make forgetting adversarial, hence catastrophic](https://doi.org/10.1073/pnas.2609957124) | Peng Z et al. |
+| 2026-12-30 | [Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data](https://doi.org/10.1073/pnas.2617707123) | Das B et al. |
+| 2026-12-30 | [Limb state accounts for differences between motor imagery and action in the motor cortex](https://doi.org/10.1073/pnas.2613739124) | Johnson SN et al. |
+| 2026-12-30 | [Nucleus accumbens transcriptional networks converge on a shared program associated with stress resilience in male and female mice](https://doi.org/10.1073/pnas.2632830124) | Gyles TM et al. |
+| 2026-12-30 | [A three-factor model can explain symmetry breaking and the n - 1 rule during X chromosome inactivation](https://doi.org/10.1073/pnas.2530706124) | Guan K et al. |

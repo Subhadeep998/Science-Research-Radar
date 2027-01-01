@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 31 December 2026
+# 🛰️ Research digest — 01 January 2027
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -6,93 +6,91 @@
 
 ## 📚 Peer-reviewed highlights (last 7 days)
 
-- **Science** · [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) — _Villa V et al._
-- **Science** · [Remote entanglement of solid-state spin qubits integrated in broadband waveguides](https://doi.org/10.1126/science.aej9605) — _Waas C et al._
+- **Cell** · [A multi-tissue genomic resource for amyotrophic lateral sclerosis](https://doi.org/10.1016/j.cell.2026.11.039) — _Humphrey J et al._
 - **Cell** · [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) — _Fang H et al._
-- **Cell** · [Molecular dissection of protein complexes isolated from sections of human brain](https://doi.org/10.1016/j.cell.2026.11.037) — _El-Baba TJ et al._
+- **The New England Journal of Medicine** · [Medicare and Multicancer Screening Tests - Coverage before Proof?](https://doi.org/10.1056/nejmp2613930) — _Tibau A et al._
 - **The New England Journal of Medicine** · [Surrogacy and Abortion in the United States - What's in the Contract?](https://doi.org/10.1056/nejmp2613404) — _Watson K._
-- **The New England Journal of Medicine** · [International Physicians and the U.S. Medical Workforce - A Vulnerable Pipeline](https://doi.org/10.1056/nejmp2612756) — _McElvaney OJ et al._
-- **PNAS** · [Virtual macroscopic currents reveal how protein kinase A exploits dual mechanisms to tune CFTR activation from graded to maximal](https://doi.org/10.1073/pnas.2621833124) — _Mihályi C et al._
-- **PNAS** · [PD-L1 drives cystine uptake to block ferroptosis by stabilizing SLC3A2](https://doi.org/10.1073/pnas.2615729124) — _Zhang N et al._
+- **PNAS** · [ApTag: Aptamer-driven ultraspecific tagging for deciphering membrane receptors in living cells](https://doi.org/10.1073/pnas.2613792124) — _Zheng L et al._
+- **PNAS** · [The analytical solution to multiscale geographically weighted regression](https://doi.org/10.1073/pnas.2636385124) — _Yu H et al._
 
 ## 🤖 AI & Computing
 
-- 2026-12-30 · [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157v1)
-- 2026-12-30 · [In-context calibration enables universal motor decoding across individuals, tasks and species](https://arxiv.org/abs/2612.49156v1)
-- 2026-12-30 · [Threat Protection Configuration for AI-Assisted Programming](https://arxiv.org/abs/2612.49152v1)
-- 2026-12-30 · [Weight-Space 3D Object Localization on Real-World NeRFs](https://arxiv.org/abs/2612.49149v1)
+- 2026-12-31 · [RoGE: Benchmarking Robot Adaptation in a Changing World](https://arxiv.org/abs/2612.49708v1)
+- 2026-12-31 · [Two Histograms Can Match a Full Adaptive Log](https://arxiv.org/abs/2612.49703v1)
+- 2026-12-31 · [When Membership Queries Match the Cost of Coding](https://arxiv.org/abs/2612.49698v1)
+- 2026-12-31 · [Effective climate simulations underpin AI-based ENSO prediction](https://arxiv.org/abs/2612.49687v1)
 
 [More AI & Computing →](fields/ai-computing.md)
 
 ## 🦾 Robotics
 
-- 2026-12-30 · [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157v1)
-- 2026-12-30 · [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2612.49133v1)
-- 2026-12-30 · [Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue](https://arxiv.org/abs/2612.49120v1)
-- 2026-12-30 · [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](https://arxiv.org/abs/2612.49119v1)
+- 2026-12-31 · [RoGE: Benchmarking Robot Adaptation in a Changing World](https://arxiv.org/abs/2612.49708v1)
+- 2026-12-31 · [A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](https://arxiv.org/abs/2612.49644v1)
+- 2026-12-31 · [FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning](https://arxiv.org/abs/2612.49636v1)
+- 2026-12-31 · [DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.49599v1)
 
 [More Robotics →](fields/robotics.md)
 
 ## ⚛️ Physics
 
-- 2026-12-30 · [Spacetime states, temporal entanglement and the Unruh effect](https://arxiv.org/abs/2612.49144v1)
-- 2026-12-30 · [UNICA: Bootstrapping Feynman Integrals from Differential Equations](https://arxiv.org/abs/2612.49138v1)
-- 2026-12-30 · [Twin Stars at 1.4 $M_\odot$ from Medium-Dependent Diquark Pairing](https://arxiv.org/abs/2612.49136v1)
-- 2026-12-30 · [Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges](https://arxiv.org/abs/2612.49135v1)
+- 2026-12-31 · [The Elliptic Beta Integral, the Bethe Ansatz, and Q4](https://arxiv.org/abs/2612.50275v1)
+- 2026-12-31 · [Critical relaxation and the source history of inflationary tracking](https://arxiv.org/abs/2612.50273v1)
+- 2026-12-31 · [Static gravitational potential in scalar-tensor theory to twelfth order in Newton's constant](https://arxiv.org/abs/2612.50261v1)
+- 2026-12-31 · [M2-branes from algebras](https://arxiv.org/abs/2612.50255v1)
 
 [More Physics →](fields/physics.md)
 
 ## 🌀 Quantum Science
 
-- 2026-12-30 · [Azimuthal Hanbury Brown--Twiss effect](https://arxiv.org/abs/2612.49158v1)
-- 2026-12-30 · [The Full Diagonal Clifford Hierarchy for Any Prime-Dimensional Qudit from Cyclotomic Quantum Double Codes](https://arxiv.org/abs/2612.49147v1)
-- 2026-12-30 · [Agentic exploration of topological quantum matter](https://arxiv.org/abs/2612.49146v1)
-- 2026-12-30 · [Spacetime states, temporal entanglement and the Unruh effect](https://arxiv.org/abs/2612.49144v1)
+- 2026-12-31 · [The Schwarzian limit of the hyperbolic quantum rotor](https://arxiv.org/abs/2612.49697v1)
+- 2026-12-31 · [Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations](https://arxiv.org/abs/2612.49666v1)
+- 2026-12-31 · [Separability probability of two-qubit states with a fixed spectrum](https://arxiv.org/abs/2612.49649v1)
+- 2026-12-31 · [Coupled Tensor Networks for Dynamical Phase Transitions](https://arxiv.org/abs/2612.49611v1)
 
 [More Quantum Science →](fields/quantum.md)
 
 ## 🔭 Astronomy & Space
 
-- 2026-12-30 · [The Discovery and Characterization of the Active Asteroid 311P/PANSTARRS (P/2013 P5)](https://arxiv.org/abs/2612.49143v1)
-- 2026-12-30 · [Predictions and Constraints for the First Roman Coronagraph Target Planets in Reflected-Light: Implications for Detections and Non-Detections](https://arxiv.org/abs/2612.49142v1)
-- 2026-12-30 · [From Orbits to Observations: Predicting Planet Positions for Roman Coronagraph Reflected Light Imaging Using Gaia DR4 Astrometry](https://arxiv.org/abs/2612.49139v1)
-- 2026-12-30 · [Twin Stars at 1.4 $M_\odot$ from Medium-Dependent Diquark Pairing](https://arxiv.org/abs/2612.49136v1)
+- 2026-12-31 · [Critical relaxation and the source history of inflationary tracking](https://arxiv.org/abs/2612.50273v1)
+- 2026-12-31 · [A Maxwell-Like Hydrodynamic Description of Rotation-Velocity Patterns in Spiral Galaxies](https://arxiv.org/abs/2612.50268v1)
+- 2026-12-31 · [A harder gamma-ray spectrum at the maxima of a candidate quasi-periodic oscillation in the quasar S5 1044+71](https://arxiv.org/abs/2612.50240v1)
+- 2026-12-31 · [Asteroids in full color: a unified SDSS-SkyMapper catalog and taxonomy](https://arxiv.org/abs/2612.50200v1)
 
 [More Astronomy & Space →](fields/astronomy-space.md)
 
 ## 🔋 Materials & Energy
 
-- 2026-12-30 · [First-Principles Spin Hamiltonians from Maximally Localized Magnon Wannier Functions](https://arxiv.org/abs/2612.49107v1)
-- 2026-12-30 · [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](https://arxiv.org/abs/2612.48995v1)
-- 2026-12-30 · [Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics](https://arxiv.org/abs/2612.48980v1)
-- 2026-12-30 · [Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis](https://arxiv.org/abs/2612.48872v1)
+- 2026-12-31 · [A honeycomb with rotating disks that approaches its constituent's full shear modulus at zero bulk modulus](https://arxiv.org/abs/2612.50202v1)
+- 2026-12-31 · [Magneto-Oscillations of Phonon Thermal Conductivity due to Interaction with Landau-Quantized Electrons](https://arxiv.org/abs/2612.50150v1)
+- 2026-12-31 · [Revised crystal structure, disordered spin dynamics, and dichotomous magnetic excitations in a field-induced intermediate state of the honeycomb Kitaev magnet Na$_2$Co$_2$TeO$_6$](https://arxiv.org/abs/2612.49970v1)
+- 2026-12-31 · [Transcranial Ultrasound Focus Localization Using the Parametric Array Effect](https://arxiv.org/abs/2612.49962v1)
 
 [More Materials & Energy →](fields/materials-energy.md)
 
 ## 🧪 Chemistry
 
-- 2026-12-30 · [Considering the Contracted Schrödinger Equation for modeling the Probability Density Function. Application to the H and He atoms based on a mathematical methodology which involves the Laguerre functions](https://arxiv.org/abs/2612.49024v1)
-- 2026-12-30 · [Slender Diffusion Theory for Reactive Fibres II: Kinetic Regimes and Analytical Reductions](https://arxiv.org/abs/2612.49022v1)
-- 2026-12-30 · [Scanning Thermopower as a Quantum Transport Interferogram](https://arxiv.org/abs/2612.49021v1)
-- 2026-12-30 · [Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics](https://arxiv.org/abs/2612.48980v1)
+- 2026-12-31 · [A honeycomb with rotating disks that approaches its constituent's full shear modulus at zero bulk modulus](https://arxiv.org/abs/2612.50202v1)
+- 2026-12-31 · [Phase Separation of Active Particle Systems in the Presence of Static and Dynamic Obstacles](https://arxiv.org/abs/2612.50138v1)
+- 2026-12-31 · [Condensation and order of nucleosome core particles are set by different contacts: a lattice model with histone-mark mixtures](https://arxiv.org/abs/2612.50132v1)
+- 2026-12-31 · [Scale-to-scale alignment of vorticity and strain rate in turbulence of dilute polymer solutions at high Deborah number](https://arxiv.org/abs/2612.50081v1)
 
 [More Chemistry →](fields/chemistry.md)
 
 ## 🌍 Earth & Climate
 
-- 2026-12-30 · [Loocas: a skillful small looped neural network for global weather forecasting](https://arxiv.org/abs/2612.49145v1)
-- 2026-12-30 · [Swift Tsunami Arrival Time Estimation (STATE)](https://arxiv.org/abs/2612.48897v1)
-- 2026-12-30 · [Intermittency in rainfall: insights from stochastic resetting](https://arxiv.org/abs/2612.48547v1)
-- 2026-12-30 · [An AI Emulator of State-of-the-Art Climate Models with Increased Agilities](https://arxiv.org/abs/2612.48496v1)
+- 2026-12-31 · [Effective climate simulations underpin AI-based ENSO prediction](https://arxiv.org/abs/2612.49687v1)
+- 2026-12-31 · [On the Meaning of Uncertainty in Machine-Learning-Based Full-Waveform Inversion](https://arxiv.org/abs/2612.49659v1)
+- 2026-12-31 · [An end-to-end framework for physical climate risk assessment](https://arxiv.org/abs/2612.49627v1)
+- 2026-12-30 · [Loocas: a skillful small looped neural network for global weather forecasting](https://arxiv.org/abs/2612.49145v2)
 
 [More Earth & Climate →](fields/earth-climate.md)
 
 ## ➗ Mathematics
 
-- 2026-12-30 · [An individual bound towards the Ramanujan conjecture](https://arxiv.org/abs/2612.49154v1)
-- 2026-12-30 · [The John-Nirenberg inequality is dimension-free](https://arxiv.org/abs/2612.49131v1)
-- 2026-12-30 · [Optimal Concentration for the Directed Landscape](https://arxiv.org/abs/2612.49129v1)
-- 2026-12-30 · [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](https://arxiv.org/abs/2612.49124v1)
+- 2026-12-31 · [Inflating divisible design graphs of Kabanov type by balanced generalized weighing matrices](https://arxiv.org/abs/2612.50272v1)
+- 2026-12-31 · [Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach](https://arxiv.org/abs/2612.50269v1)
+- 2026-12-31 · [A new theory of projection for Cylindrical Algebraic Decomposition](https://arxiv.org/abs/2612.50248v1)
+- 2026-12-31 · [A lower bound for the number of level-one self-dual cusp forms with trivial infinitesimal character](https://arxiv.org/abs/2612.50246v1)
 
 [More Mathematics →](fields/mathematics.md)
 
@@ -107,10 +105,10 @@
 
 ## 🧠 Neuroscience
 
+- 2026-8-19 · [Correlative light–electron microscopy reveals fundamentally different axonal architectures for fast and modulatory transmission](https://www.biorxiv.org/content/10.64898/2026.08.11.744243v1)
+- 2026-8-19 · [Hippocampal information topology breaks down in a mouse model of Alzheimer's disease](https://www.biorxiv.org/content/10.64898/2026.08.14.744888v1)
+- 2026-8-17 · [The Effects of Teaching Emotion Words on Emotional Granularity, Emotion Regulation/Dysregulation, and Satisfaction with Life](https://www.biorxiv.org/content/10.64898/2026.08.12.744382v1)
 - 2026-12-31 · [Human commitment to goals and subgoals is supported by distinct progress momentum signals in the brain](https://www.biorxiv.org/content/10.64898/2026.12.19.775509v1)
-- 2026-12-31 · [Topological Inference of Gamma Oscillation Mechanisms](https://www.biorxiv.org/content/10.64898/2026.12.30.777524v1)
-- 2026-12-31 · [Interoceptive perturbations reshape visual exploration and pupillary responses to affective images](https://www.biorxiv.org/content/10.64898/2026.07.17.739163v3)
-- 2026-12-31 · [Recall confidence gates hippocampal valuation during planning](https://www.biorxiv.org/content/10.64898/2026.12.30.777531v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
@@ -137,7 +135,7 @@
 - 2026-12-31 · [Human pancreatic cancer-derived stromal cells as a mechanical cause of tumor interpatient heterogeneity](https://www.biorxiv.org/content/10.64898/2026.12.30.777566v1)
 - 2026-12-31 · [A branching-process analysis of cancer relapse risk across treatment schedules](https://www.biorxiv.org/content/10.64898/2026.12.30.777463v1)
 - 2026-12-31 · [Multidimensional profiling reveals source dependent extracellular vesicle heterogeneity across cancer cell lines](https://www.biorxiv.org/content/10.64898/2026.12.29.776956v1)
-- 2026-12-30 · [PSMD7 Couples c-Myc Stabilization to Telomerase Activation in Breast Cancer](https://www.biorxiv.org/content/10.64898/2026.12.26.776834v1)
+- 2026-12-31 · [A UUGGAAU RNA motif within DRAIC engages a defined amino acid interface in IKKα to suppress NF-kB signaling in cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.30.777628v1)
 
 [More Cancer Research →](fields/cancer.md)
 
@@ -161,10 +159,10 @@
 
 ## 🩺 Medicine & Public Health
 
-- 2026-12-30 · [Daytime near-infrared-to-visible light ratio at home and contrast sensitivity](https://www.medrxiv.org/content/10.64898/2026.12.28.26371621v1)
-- 2026-12-30 · [CGB 2.0: an interactive framework for ultra-large mutation-annotated time trees](https://www.medrxiv.org/content/10.64898/2026.12.29.26371662v1)
-- 2026-12-30 · [Thalamus-targeted temporal interference stimulation during wake elicits frontal gamma increases that track recognition memory performance in humans](https://www.medrxiv.org/content/10.64898/2026.12.28.26371627v1)
-- 2026-12-30 · [Racial and Ethnic Differences in the Performance of Six Popular Brain Age Algorithms](https://www.medrxiv.org/content/10.1101/2025.09.18.25336117v2)
+- 2026-12-31 · [Balancing Offloading and Comfort: The Effect of Forefoot Rocker Curvature on In-Shoe Plantar Pressure and Gait Kinematics](https://www.medrxiv.org/content/10.64898/2026.09.05.26362321v2)
+- 2026-12-31 · [Healthcare Big Data Platform for Linking National Databases in Korea: System Development and Research Applications](https://www.medrxiv.org/content/10.64898/2026.07.09.26357705v2)
+- 2026-12-31 · [Discordance between the EAS 2025 SMD and AHA CKM staging systems in US adults](https://www.medrxiv.org/content/10.64898/2026.12.26.26371431v2)
+- 2026-12-31 · [Metabolic determinants of insulin clearance and of its change over time: An IMI DIRECT study](https://www.medrxiv.org/content/10.64898/2026.12.29.26371609v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

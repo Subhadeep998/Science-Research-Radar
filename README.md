@@ -28,10 +28,9 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Science** | [Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California](https://doi.org/10.1126/science.aeh5191) | 2026-12-24 |
-| **Cell** | [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) | 2026-12-28 |
-| **The New England Journal of Medicine** | [Surrogacy and Abortion in the United States - What's in the Contract?](https://doi.org/10.1056/nejmp2613404) | 2026-12-26 |
-| **PNAS** | [Virtual macroscopic currents reveal how protein kinase A exploits dual mechanisms to tune CFTR activation from graded to maximal](https://doi.org/10.1073/pnas.2621833124) | 2026-12-29 |
+| **Cell** | [A multi-tissue genomic resource for amyotrophic lateral sclerosis](https://doi.org/10.1016/j.cell.2026.11.039) | 2026-12-30 |
+| **The New England Journal of Medicine** | [Medicare and Multicancer Screening Tests - Coverage before Proof?](https://doi.org/10.1056/nejmp2613930) | 2026-12-30 |
+| **PNAS** | [ApTag: Aptamer-driven ultraspecific tagging for deciphering membrane receptors in living cells](https://doi.org/10.1073/pnas.2613792124) | 2026-12-30 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 

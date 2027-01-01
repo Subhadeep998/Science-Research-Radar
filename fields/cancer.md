@@ -1,6 +1,6 @@
 # 🎯 Cancer Research
 
-> Newest research preprints from **bioRxiv** · refreshed daily · last update 2026-12-31
+> Newest research preprints from **bioRxiv** · refreshed daily · last update 2027-01-01
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)
@@ -10,12 +10,12 @@
 | 2026-12-31 | [Human pancreatic cancer-derived stromal cells as a mechanical cause of tumor interpatient heterogeneity](https://www.biorxiv.org/content/10.64898/2026.12.30.777566v1) | Acimovic, I. et al. |
 | 2026-12-31 | [A branching-process analysis of cancer relapse risk across treatment schedules](https://www.biorxiv.org/content/10.64898/2026.12.30.777463v1) | Peru, R. D. et al. |
 | 2026-12-31 | [Multidimensional profiling reveals source dependent extracellular vesicle heterogeneity across cancer cell lines](https://www.biorxiv.org/content/10.64898/2026.12.29.776956v1) | MAMAND, D. R. et al. |
-| 2026-12-30 | [PSMD7 Couples c-Myc Stabilization to Telomerase Activation in Breast Cancer](https://www.biorxiv.org/content/10.64898/2026.12.26.776834v1) | Bandyopadhyaya, S. et al. |
-| 2026-12-30 | [KRAS allelic imbalance defines recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in pancreatic ductal adenocarcinoma](https://www.biorxiv.org/content/10.64898/2026.12.24.776637v1) | Chauvin, A. et al. |
-| 2026-12-30 | [Combined intratumoral poly(I:C) and resiquimod treatment reduces tumor growth and mitigates cancer-associated cachexia through tissue immune reprogramming](https://www.biorxiv.org/content/10.64898/2026.12.26.776842v1) | Gonzalez-Alvarez, V. et al. |
-| 2026-12-30 | [Genetic barcoding of individual cells links cancer evolutionary trajectories and prognostic outcomes](https://www.biorxiv.org/content/10.64898/2025.12.01.691488v2) | Merle, C. et al. |
-| 2026-12-30 | [Coexisting genomic phenotypes resolve divergent cancer treatment outcomes](https://www.biorxiv.org/content/10.64898/2026.12.23.776425v1) | Funingana, I.-G. et al. |
-| 2026-12-30 | [Epigenetic dynamics regulate the transition and activation of pancreatic cancer-associated fibroblasts](https://www.biorxiv.org/content/10.64898/2026.12.18.775249v1) | Pham, M. D. et al. |
-| 2026-12-30 | [A Rare Nestin-Expressing Granule Cell Precursor Subpopulation Underlies SHH Medulloblastoma Formation](https://www.biorxiv.org/content/10.64898/2026.05.26.727818v2) | El Nagar, S. et al. |
-| 2026-12-30 | [Inhibition of Super Enhancer-Associated Cofactors BRD4 and CDK7 Suppresses Cutaneous Squamous Cell Carcinoma Growth and Promotes Cellular Senescence and Apoptosis](https://www.biorxiv.org/content/10.64898/2026.12.27.777026v1) | Haalisto, J. et al. |
-| 2026-12-30 | [A revised, PCR-based MacScore to predict venetoclax sensitivity in AML](https://www.biorxiv.org/content/10.64898/2026.12.20.775585v1) | Ferrando, A. et al. |
+| 2026-12-31 | [A UUGGAAU RNA motif within DRAIC engages a defined amino acid interface in IKKα to suppress NF-kB signaling in cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.30.777628v1) | Hao, X. et al. |
+| 2026-12-31 | [APR-246 and DNA polymerase theta inhibitor Novobiocin synergize to eliminate TP53 mutant AML cells](https://www.biorxiv.org/content/10.64898/2026.10.30.763043v2) | Tuval, A. et al. |
+| 2026-12-31 | [Single-Cell Functional Precision Profiling Identifies Small Molecule SYK Inhibitors as Dual Modulators of Leukemic and Immune Responses in Acute Myeloid Leukemia](https://www.biorxiv.org/content/10.64898/2026.12.30.777380v1) | Robinson, B. A. et al. |
+| 2026-12-31 | [TRPML1-Dependent Lysosomal Acidification Maintains Genome Integrity And Limits PARP Inhibitor Response In Homologous Recombination-Proficient Prostate Cancer](https://www.biorxiv.org/content/10.64898/2026.12.29.777376v1) | Syeda, A. K. R. et al. |
+| 2026-12-31 | [Reactive aldehyde detoxification enables efficient colonization of the lung and liver by melanoma cells](https://www.biorxiv.org/content/10.64898/2026.12.30.777496v1) | Balsa Martinez, E. et al. |
+| 2026-12-31 | [Translational Regulation of Programmed Death-Ligand 1 by the RNA-Binding Protein RBM38 and its role in chemoresistance](https://www.biorxiv.org/content/10.64898/2026.12.30.777586v1) | Nakajima, K.-i. et al. |
+| 2026-12-31 | [Integrated Bulk and Single-Cell Analyses of Mesenchymal and Neuronal Phenotypes in Recurrent Glioblastoma](https://www.biorxiv.org/content/10.64898/2026.12.30.777644v1) | Xu, J.-y. et al. |
+| 2026-12-31 | [UCHL1-Mediated Deubiquitination Stabilizes PRRX1 to Sustain Tumor-Supporting Programs in Cancer-Associated Fibroblasts](https://www.biorxiv.org/content/10.64898/2026.12.30.777616v1) | Park, S.-A. et al. |
+| 2026-12-31 | [Targeting clinically relevant tumor glycosylation enhances NK cell-mediated trastuzumab efficacy in breast cancer](https://www.biorxiv.org/content/10.64898/2026.12.30.777480v1) | Vincken, R. et al. |
