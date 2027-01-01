@@ -15,82 +15,82 @@
 
 ## 🤖 AI & Computing
 
-- 2026-12-31 · [RoGE: Benchmarking Robot Adaptation in a Changing World](https://arxiv.org/abs/2612.49708v1)
-- 2026-12-31 · [Two Histograms Can Match a Full Adaptive Log](https://arxiv.org/abs/2612.49703v1)
-- 2026-12-31 · [When Membership Queries Match the Cost of Coding](https://arxiv.org/abs/2612.49698v1)
-- 2026-12-31 · [Effective climate simulations underpin AI-based ENSO prediction](https://arxiv.org/abs/2612.49687v1)
+- 2026-12-31 · [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](https://arxiv.org/abs/2612.51184v1)
+- 2026-12-31 · [High-dimensional Bayesian Inversion with Black-box Simulators](https://arxiv.org/abs/2612.51164v1)
+- 2026-12-31 · [Supervised extrapolation of quantum many-body eigenstates with neural networks](https://arxiv.org/abs/2612.51148v1)
+- 2026-12-31 · [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](https://arxiv.org/abs/2612.51130v1)
 
 [More AI & Computing →](fields/ai-computing.md)
 
 ## 🦾 Robotics
 
-- 2026-12-31 · [RoGE: Benchmarking Robot Adaptation in a Changing World](https://arxiv.org/abs/2612.49708v1)
-- 2026-12-31 · [A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](https://arxiv.org/abs/2612.49644v1)
-- 2026-12-31 · [FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning](https://arxiv.org/abs/2612.49636v1)
-- 2026-12-31 · [DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.49599v1)
+- 2026-12-31 · [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192v1)
+- 2026-12-31 · [Cross-solver multibody modelling and verification with language-model agents](https://arxiv.org/abs/2612.51172v1)
+- 2026-12-31 · [Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization](https://arxiv.org/abs/2612.51133v1)
+- 2026-12-31 · [I-Init: IMU-Only Initialization for Learning Inertial Odometry](https://arxiv.org/abs/2612.51123v1)
 
 [More Robotics →](fields/robotics.md)
 
 ## ⚛️ Physics
 
-- 2026-12-31 · [The Elliptic Beta Integral, the Bethe Ansatz, and Q4](https://arxiv.org/abs/2612.50275v1)
-- 2026-12-31 · [Critical relaxation and the source history of inflationary tracking](https://arxiv.org/abs/2612.50273v1)
-- 2026-12-31 · [Static gravitational potential in scalar-tensor theory to twelfth order in Newton's constant](https://arxiv.org/abs/2612.50261v1)
-- 2026-12-31 · [M2-branes from algebras](https://arxiv.org/abs/2612.50255v1)
+- 2026-12-31 · [Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction](https://arxiv.org/abs/2612.51198v1)
+- 2026-12-31 · [Deformations of $\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects](https://arxiv.org/abs/2612.51188v1)
+- 2026-12-31 · [On the Weak Gravity Conjecture in AdS$_5$/CFT$_4$](https://arxiv.org/abs/2612.51186v1)
+- 2026-12-31 · [Electromagnetic Fields on Kerr Black Holes I: Gauge Field Reconstruction](https://arxiv.org/abs/2612.51178v1)
 
 [More Physics →](fields/physics.md)
 
 ## 🌀 Quantum Science
 
-- 2026-12-31 · [The Schwarzian limit of the hyperbolic quantum rotor](https://arxiv.org/abs/2612.49697v1)
-- 2026-12-31 · [Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations](https://arxiv.org/abs/2612.49666v1)
-- 2026-12-31 · [Separability probability of two-qubit states with a fixed spectrum](https://arxiv.org/abs/2612.49649v1)
-- 2026-12-31 · [Coupled Tensor Networks for Dynamical Phase Transitions](https://arxiv.org/abs/2612.49611v1)
+- 2026-12-31 · [Asymptotically optimal sequential unitary transposition](https://arxiv.org/abs/2612.51182v1)
+- 2026-12-31 · [Data analytics via quantum optimization algorithms](https://arxiv.org/abs/2612.51174v1)
+- 2026-12-31 · [Activation of Network Steering for Two Qubits](https://arxiv.org/abs/2612.51165v1)
+- 2026-12-31 · [Nonclassicality and noise-induced coherences in coordinate-resolved vibronic motion](https://arxiv.org/abs/2612.51159v1)
 
 [More Quantum Science →](fields/quantum.md)
 
 ## 🔭 Astronomy & Space
 
-- 2026-12-31 · [Critical relaxation and the source history of inflationary tracking](https://arxiv.org/abs/2612.50273v1)
-- 2026-12-31 · [A Maxwell-Like Hydrodynamic Description of Rotation-Velocity Patterns in Spiral Galaxies](https://arxiv.org/abs/2612.50268v1)
-- 2026-12-31 · [A harder gamma-ray spectrum at the maxima of a candidate quasi-periodic oscillation in the quasar S5 1044+71](https://arxiv.org/abs/2612.50240v1)
-- 2026-12-31 · [Asteroids in full color: a unified SDSS-SkyMapper catalog and taxonomy](https://arxiv.org/abs/2612.50200v1)
+- 2026-12-31 · [Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus](https://arxiv.org/abs/2612.51160v1)
+- 2026-12-31 · [A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data](https://arxiv.org/abs/2612.51144v1)
+- 2026-12-31 · [The Brightness Distribution of Faint Trans-Neptunian Object Candidates (F146 $\approx 28$ AB) from a Single Deep, Wide-Field Roman Space Telescope Visit](https://arxiv.org/abs/2612.51135v1)
+- 2026-12-31 · [Primordial magnetic fields through the Reheating conductivity gap](https://arxiv.org/abs/2612.51124v1)
 
 [More Astronomy & Space →](fields/astronomy-space.md)
 
 ## 🔋 Materials & Energy
 
-- 2026-12-31 · [A honeycomb with rotating disks that approaches its constituent's full shear modulus at zero bulk modulus](https://arxiv.org/abs/2612.50202v1)
-- 2026-12-31 · [Magneto-Oscillations of Phonon Thermal Conductivity due to Interaction with Landau-Quantized Electrons](https://arxiv.org/abs/2612.50150v1)
-- 2026-12-31 · [Revised crystal structure, disordered spin dynamics, and dichotomous magnetic excitations in a field-induced intermediate state of the honeycomb Kitaev magnet Na$_2$Co$_2$TeO$_6$](https://arxiv.org/abs/2612.49970v1)
-- 2026-12-31 · [Transcranial Ultrasound Focus Localization Using the Parametric Array Effect](https://arxiv.org/abs/2612.49962v1)
+- 2026-12-31 · [A generative algorithm for atomically heterogeneous materials](https://arxiv.org/abs/2612.51200v1)
+- 2026-12-31 · [Magnetic-order control of spin and anomalous Hall transport in the layered antiferromagnet EuMn2Bi2](https://arxiv.org/abs/2612.51151v1)
+- 2026-12-31 · [Chiral magnons in altermagnetic Co-doped FeSb$_2$](https://arxiv.org/abs/2612.51140v1)
+- 2026-12-31 · [Writing ferroelastic order with light](https://arxiv.org/abs/2612.51125v1)
 
 [More Materials & Energy →](fields/materials-energy.md)
 
 ## 🧪 Chemistry
 
-- 2026-12-31 · [A honeycomb with rotating disks that approaches its constituent's full shear modulus at zero bulk modulus](https://arxiv.org/abs/2612.50202v1)
-- 2026-12-31 · [Phase Separation of Active Particle Systems in the Presence of Static and Dynamic Obstacles](https://arxiv.org/abs/2612.50138v1)
-- 2026-12-31 · [Condensation and order of nucleosome core particles are set by different contacts: a lattice model with histone-mark mixtures](https://arxiv.org/abs/2612.50132v1)
-- 2026-12-31 · [Scale-to-scale alignment of vorticity and strain rate in turbulence of dilute polymer solutions at high Deborah number](https://arxiv.org/abs/2612.50081v1)
+- 2026-12-31 · [Brownian motion of an elliptical active particle in a narrow channel](https://arxiv.org/abs/2612.51012v1)
+- 2026-12-31 · [The mathematics of jamming: A tutorial](https://arxiv.org/abs/2612.50994v1)
+- 2026-12-31 · [The Tuning Of N$\rightarrow$B Dative Interactions With Hydrocarbon Cages - A Theoretical Study](https://arxiv.org/abs/2612.50855v1)
+- 2026-12-31 · [No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces](https://arxiv.org/abs/2612.50715v1)
 
 [More Chemistry →](fields/chemistry.md)
 
 ## 🌍 Earth & Climate
 
-- 2026-12-31 · [Effective climate simulations underpin AI-based ENSO prediction](https://arxiv.org/abs/2612.49687v1)
-- 2026-12-31 · [On the Meaning of Uncertainty in Machine-Learning-Based Full-Waveform Inversion](https://arxiv.org/abs/2612.49659v1)
-- 2026-12-31 · [An end-to-end framework for physical climate risk assessment](https://arxiv.org/abs/2612.49627v1)
-- 2026-12-30 · [Loocas: a skillful small looped neural network for global weather forecasting](https://arxiv.org/abs/2612.49145v2)
+- 2026-12-31 · [Escaping the haze state: droplet activation by fluctuation-driven barrier crossing in weakly forced clouds](https://arxiv.org/abs/2612.51016v1)
+- 2026-12-31 · [TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model](https://arxiv.org/abs/2612.50713v1)
+- 2026-12-31 · [MPAS-PartMC: A Global Particle-Resolved Aerosol Model With Flux-Matched Lagrangian Transport](https://arxiv.org/abs/2612.50409v1)
+- 2026-12-31 · [OROS-3D: Adapting a Forest Foundation Model to Sparse Airborne LiDAR on Steep Terrain](https://arxiv.org/abs/2612.50326v1)
 
 [More Earth & Climate →](fields/earth-climate.md)
 
 ## ➗ Mathematics
 
-- 2026-12-31 · [Inflating divisible design graphs of Kabanov type by balanced generalized weighing matrices](https://arxiv.org/abs/2612.50272v1)
-- 2026-12-31 · [Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach](https://arxiv.org/abs/2612.50269v1)
-- 2026-12-31 · [A new theory of projection for Cylindrical Algebraic Decomposition](https://arxiv.org/abs/2612.50248v1)
-- 2026-12-31 · [A lower bound for the number of level-one self-dual cusp forms with trivial infinitesimal character](https://arxiv.org/abs/2612.50246v1)
+- 2026-12-31 · [Infinitely many primes of basic reduction for some abelian six-folds](https://arxiv.org/abs/2612.51196v1)
+- 2026-12-31 · [(Don't) Mind the Gap II](https://arxiv.org/abs/2612.51194v1)
+- 2026-12-31 · [Strong fixed points of random permutations](https://arxiv.org/abs/2612.51193v1)
+- 2026-12-31 · [A counterexample to the Heppes-Lenz conjecture on coverings of the plane](https://arxiv.org/abs/2612.51190v1)
 
 [More Mathematics →](fields/mathematics.md)
 

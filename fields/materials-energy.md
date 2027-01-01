@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-31 | [A honeycomb with rotating disks that approaches its constituent's full shear modulus at zero bulk modulus](https://arxiv.org/abs/2612.50202v1) | Chun-Teh Chen |
-| 2026-12-31 | [Magneto-Oscillations of Phonon Thermal Conductivity due to Interaction with Landau-Quantized Electrons](https://arxiv.org/abs/2612.50150v1) | Yueh-Chen Lee et al. |
-| 2026-12-31 | [Revised crystal structure, disordered spin dynamics, and dichotomous magnetic excitations in a field-induced intermediate state of the honeycomb Kitaev magnet Na$_2$Co$_2$TeO$_6$](https://arxiv.org/abs/2612.49970v1) | Suheon Lee et al. |
-| 2026-12-31 | [Transcranial Ultrasound Focus Localization Using the Parametric Array Effect](https://arxiv.org/abs/2612.49962v1) | Pradosh Pritam Dash et al. |
-| 2026-12-31 | [Harmonic control of anharmonic thermal transport in cubic boron arsenide](https://arxiv.org/abs/2612.49935v1) | Shouhang Li et al. |
-| 2026-12-31 | [Relativistic dynamics of the sliding ferroelectric domain wall](https://arxiv.org/abs/2612.49917v1) | Yubai Shi et al. |
-| 2026-12-31 | [Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations](https://arxiv.org/abs/2612.49902v1) | Zeyu Wang et al. |
-| 2026-12-31 | [Nonlinear Optical Hallmarks of Layer-Stacking in MoS$_2$ Bilayers](https://arxiv.org/abs/2612.49901v1) | Aatif Ahmad et al. |
-| 2026-12-31 | [Flat optics-enabled miniaturized direct laser writing for sub-200 nm nanofabrication](https://arxiv.org/abs/2612.49887v1) | Shubham Meena et al. |
-| 2026-12-31 | [A New Framework for Derivative Structure Enumeration via Translation Quotient Structures](https://arxiv.org/abs/2612.49862v1) | Xueyuan Wang et al. |
-| 2026-12-31 | [Language models infer atomic structures from multimodal characterization data](https://arxiv.org/abs/2612.49797v1) | Charles Rhys Campbell et al. |
-| 2026-12-31 | [Electrical generation of phonon angular momentum in a chiral conductor](https://arxiv.org/abs/2612.49749v1) | Swagata Acharya et al. |
+| 2026-12-31 | [A generative algorithm for atomically heterogeneous materials](https://arxiv.org/abs/2612.51200v1) | Kamil Iwanowski et al. |
+| 2026-12-31 | [Magnetic-order control of spin and anomalous Hall transport in the layered antiferromagnet EuMn2Bi2](https://arxiv.org/abs/2612.51151v1) | Sundeep Kapila et al. |
+| 2026-12-31 | [Chiral magnons in altermagnetic Co-doped FeSb$_2$](https://arxiv.org/abs/2612.51140v1) | Alex Moorhouse et al. |
+| 2026-12-31 | [Writing ferroelastic order with light](https://arxiv.org/abs/2612.51125v1) | Alaska Subedi |
+| 2026-12-31 | [PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties](https://arxiv.org/abs/2612.51106v1) | Sundeep Kapila et al. |
+| 2026-12-31 | [Flexible PVDF-BaSn$_{0.05}$Ti$_{0.95}$O$_{3}$ composites for integrated energy Storage, harvesting, and sensing](https://arxiv.org/abs/2612.51056v1) | Subhasis Sarangi et al. |
+| 2026-12-31 | [Core-Level Binding Energies, Chemical States, and Electronic Structure of Metal Sulfide Thin Films of Eu$_3$S$_4$, EuS, HfS$_2$, MoS$_2$, and ReS$_2$ Studied by Depth-Resolved XPS](https://arxiv.org/abs/2612.50969v1) | Engin Ciftyurek et al. |
+| 2026-12-31 | [How material oscillators work: A tutorial on the hidden inductor](https://arxiv.org/abs/2612.50942v1) | Juan Bisquert |
+| 2026-12-31 | [A universal model for quasiparticle electronic structure](https://arxiv.org/abs/2612.50927v1) | Si-Yu Wang et al. |
+| 2026-12-31 | [Generalized Rayleigh high-frequency theory for the 2D Helmholtz equation in a half-space subject to a radiation condition at infinity and a Dirichlet condition on 1D periodically-uneven boundaries II. Numerical results](https://arxiv.org/abs/2612.50843v1) | Armand Wirgin |
+| 2026-12-31 | [Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials](https://arxiv.org/abs/2612.50794v1) | Ruixiang Lin et al. |
+| 2026-12-31 | [Phonon mean free path spectra of thermal conductivity of GaN and AlN measured by broad-band frequency-domain thermoreflectance](https://arxiv.org/abs/2612.50763v1) | Yan Li et al. |

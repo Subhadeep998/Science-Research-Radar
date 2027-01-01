@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-31 | [The Elliptic Beta Integral, the Bethe Ansatz, and Q4](https://arxiv.org/abs/2612.50275v1) | Ilmar Gahramanov et al. |
-| 2026-12-31 | [Critical relaxation and the source history of inflationary tracking](https://arxiv.org/abs/2612.50273v1) | Francisco Tello-Ortiz et al. |
-| 2026-12-31 | [Static gravitational potential in scalar-tensor theory to twelfth order in Newton's constant](https://arxiv.org/abs/2612.50261v1) | Gabriel Luz Almeida et al. |
-| 2026-12-31 | [M2-branes from algebras](https://arxiv.org/abs/2612.50255v1) | Mathew Bullimore |
-| 2026-12-31 | [Abelian and Non-Abelian Vacua of the Same Three Gauge Fields](https://arxiv.org/abs/2612.50252v1) | Thomas Strobl |
-| 2026-12-31 | [Out-of-time-order correlators, classical-quantum correspondence, and the pulsating string worldsheet](https://arxiv.org/abs/2612.50242v1) | Aritra Banerjee |
-| 2026-12-31 | [Lattice corrections and the determination of critical couplings in two- and three-dimensional $φ^4$ theories](https://arxiv.org/abs/2612.50183v1) | Takuya Okuda |
-| 2026-12-31 | [High-energy xenon recoils from thermal Majorana dark matter in the muon portal](https://arxiv.org/abs/2612.50169v1) | Da Huang et al. |
-| 2026-12-31 | [Caustic magnification and the identification of gravitational-wave lensing](https://arxiv.org/abs/2612.50154v1) | Yu Shi et al. |
-| 2026-12-31 | [Wall-crossing in $\mathcal{N}=2$ gauge theories and coproducts on shifted loop quantum group](https://arxiv.org/abs/2612.50151v1) | Yegor Zenkevich |
-| 2026-12-31 | [Integrable Horndeski Cosmological Models: Past-Incompleteness of General Bounce Solutions](https://arxiv.org/abs/2612.50147v1) | Maxim Kotenko et al. |
-| 2026-12-31 | [Relaxation-Driven Evolution of Gravitational-Wave Capture Kernels in Primordial Black Hole Clusters](https://arxiv.org/abs/2612.50136v1) | Shenghong Li et al. |
+| 2026-12-31 | [Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction](https://arxiv.org/abs/2612.51198v1) | Stefan Đorđ ević et al. |
+| 2026-12-31 | [Deformations of $\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects](https://arxiv.org/abs/2612.51188v1) | Matthew Heydeman |
+| 2026-12-31 | [On the Weak Gravity Conjecture in AdS$_5$/CFT$_4$](https://arxiv.org/abs/2612.51186v1) | Sunjin Choi et al. |
+| 2026-12-31 | [Electromagnetic Fields on Kerr Black Holes I: Gauge Field Reconstruction](https://arxiv.org/abs/2612.51178v1) | Roman Berens et al. |
+| 2026-12-31 | [de Sitter holography from a complex conjugate pair of CFTs](https://arxiv.org/abs/2612.51176v1) | Zixia Wei |
+| 2026-12-31 | [Flux through a Möbius strip revisited: electrodynamics in non-orientable space(time)](https://arxiv.org/abs/2612.51170v1) | Manuel Hohmann |
+| 2026-12-31 | [Neutrino Mass Sum Rules from Koide-Constrained Lepton Textures](https://arxiv.org/abs/2612.51154v1) | Ibragim Alikhanov |
+| 2026-12-31 | [Bootstrapping 2d unitary rational CFTs](https://arxiv.org/abs/2612.51149v1) | Ning Su |
+| 2026-12-31 | [Proof of the Belinski-Khalatnikov-Lifshitz conjecture](https://arxiv.org/abs/2612.51146v1) | Bruno Le Floch et al. |
+| 2026-12-31 | [Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes](https://arxiv.org/abs/2612.51138v1) | Hong-Xu Liu et al. |
+| 2026-12-31 | [A spacetime approach to string stars in AdS$_3$ with pure NS-NS flux](https://arxiv.org/abs/2612.51116v1) | Luis Apolo et al. |
+| 2026-12-31 | [The Higgs mass on the edge: the metastability bound near mass thresholds](https://arxiv.org/abs/2612.51115v1) | Patrick J. Fitzpatrick et al. |

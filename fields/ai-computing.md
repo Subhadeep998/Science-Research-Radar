@@ -7,15 +7,15 @@
 
 | Date | Paper | First author |
 |:--|:--|:--|
-| 2026-12-31 | [RoGE: Benchmarking Robot Adaptation in a Changing World](https://arxiv.org/abs/2612.49708v1) | Xuanya Zhu et al. |
-| 2026-12-31 | [Two Histograms Can Match a Full Adaptive Log](https://arxiv.org/abs/2612.49703v1) | Jianghong Zhou et al. |
-| 2026-12-31 | [When Membership Queries Match the Cost of Coding](https://arxiv.org/abs/2612.49698v1) | Jianghong Zhou et al. |
-| 2026-12-31 | [Effective climate simulations underpin AI-based ENSO prediction](https://arxiv.org/abs/2612.49687v1) | Jianan Wei et al. |
-| 2026-12-31 | [Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations](https://arxiv.org/abs/2612.49682v1) | Jorge Ramón Fonseca Cacho |
-| 2026-12-31 | [Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery](https://arxiv.org/abs/2612.49677v1) | Yuanshuo Wang et al. |
-| 2026-12-31 | [SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials](https://arxiv.org/abs/2612.49673v1) | Wangqian Miao et al. |
-| 2026-12-31 | [Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job](https://arxiv.org/abs/2612.49664v1) | Ali Rahbar et al. |
-| 2026-12-31 | [A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference](https://arxiv.org/abs/2612.49660v1) | Tahir Qasim Syed et al. |
-| 2026-12-31 | [On the Meaning of Uncertainty in Machine-Learning-Based Full-Waveform Inversion](https://arxiv.org/abs/2612.49659v1) | Sihong Wu et al. |
-| 2026-12-31 | [Progress-Aware Action Generation and Selection for Web Agents](https://arxiv.org/abs/2612.49652v1) | Joonhyun Jeong et al. |
-| 2026-12-31 | [How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R](https://arxiv.org/abs/2612.49651v1) | Jaskirat Sudan et al. |
+| 2026-12-31 | [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](https://arxiv.org/abs/2612.51184v1) | Samarth Raina et al. |
+| 2026-12-31 | [High-dimensional Bayesian Inversion with Black-box Simulators](https://arxiv.org/abs/2612.51164v1) | Dhruv V. Patel et al. |
+| 2026-12-31 | [Supervised extrapolation of quantum many-body eigenstates with neural networks](https://arxiv.org/abs/2612.51148v1) | Shouvik Sur et al. |
+| 2026-12-31 | [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](https://arxiv.org/abs/2612.51130v1) | Oliver Zahn |
+| 2026-12-31 | [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122v1) | Ciem Cornelissen et al. |
+| 2026-12-31 | [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](https://arxiv.org/abs/2612.51117v1) | Zixiang Xu et al. |
+| 2026-12-31 | [Modeling Longitudinal Patient States with an EHR World Model](https://arxiv.org/abs/2612.51114v1) | Zikun Wan et al. |
+| 2026-12-31 | [Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading](https://arxiv.org/abs/2612.51113v1) | Ziyang Xu et al. |
+| 2026-12-31 | [Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory](https://arxiv.org/abs/2612.51103v1) | Oliver Zahn |
+| 2026-12-31 | [Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer](https://arxiv.org/abs/2612.51096v1) | Shivesh Rane |
+| 2026-12-31 | [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](https://arxiv.org/abs/2612.51095v1) | Qingxiang Zhu et al. |
+| 2026-12-31 | [Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts](https://arxiv.org/abs/2612.51092v1) | Haozheng Du et al. |
