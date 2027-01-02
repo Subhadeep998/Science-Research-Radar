@@ -1,6 +1,6 @@
 # 🤖 AI & Computing
 
-> Newest research preprints from **arXiv** · refreshed daily · last update 2027-01-01
+> Newest research preprints from **arXiv** · refreshed daily · last update 2027-01-02
 > Preprints are **not yet peer-reviewed** — treat findings as preliminary.
 
 [← Radar home](../README.md) · [Today's digest](../LATEST.md) · [Peer-reviewed journals](journals.md)

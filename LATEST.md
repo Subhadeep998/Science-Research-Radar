@@ -1,4 +1,4 @@
-# 🛰️ Research digest — 01 January 2027
+# 🛰️ Research digest — 02 January 2027
 
 > The newest research across every field, in one page. Refreshed every morning (IST).
 
@@ -6,12 +6,14 @@
 
 ## 📚 Peer-reviewed highlights (last 7 days)
 
+- **Cell** · [Activation of the human sweet taste receptor by a sweet protein](https://doi.org/10.1016/j.cell.2026.12.019) — _Lu Z et al._
 - **Cell** · [A multi-tissue genomic resource for amyotrophic lateral sclerosis](https://doi.org/10.1016/j.cell.2026.11.039) — _Humphrey J et al._
-- **Cell** · [A multi-tissue map reveals shared and context-dependent associations with human protein abundance](https://doi.org/10.1016/j.cell.2026.12.001) — _Fang H et al._
 - **The New England Journal of Medicine** · [Medicare and Multicancer Screening Tests - Coverage before Proof?](https://doi.org/10.1056/nejmp2613930) — _Tibau A et al._
 - **The New England Journal of Medicine** · [Surrogacy and Abortion in the United States - What's in the Contract?](https://doi.org/10.1056/nejmp2613404) — _Watson K._
-- **PNAS** · [ApTag: Aptamer-driven ultraspecific tagging for deciphering membrane receptors in living cells](https://doi.org/10.1073/pnas.2613792124) — _Zheng L et al._
-- **PNAS** · [The analytical solution to multiscale geographically weighted regression](https://doi.org/10.1073/pnas.2636385124) — _Yu H et al._
+- **The Lancet** · [Narrative medicine and its intersubjective aims](https://doi.org/10.1016/s0140-6736(26)02602-4) — _Knio L et al._
+- **The Lancet** · [Anil Lalwani: an accidental visionary](https://doi.org/10.1016/s0140-6736(26)02600-0) — _Boyce N._
+- **PNAS** · [Spatiotemporal control of molecular delivery in the brain using photoactivable polymersomes](https://doi.org/10.1073/pnas.2622536124) — _Ruffier C et al._
+- **PNAS** · [Limb state accounts for differences between motor imagery and action in the motor cortex](https://doi.org/10.1073/pnas.2613739124) — _Johnson SN et al._
 
 ## 🤖 AI & Computing
 
@@ -96,73 +98,73 @@
 
 ## 🧬 Genomics & Genetics
 
-- 2026-12-31 · [A reference-calibrated snapshot framework for per-cell circadian amplitude reveals cell-type-resolved clock damping in human diabetic islets](https://www.biorxiv.org/content/10.64898/2026.12.29.776307v1)
-- 2026-12-31 · [AlphaGenome-Predicted Molecular Sensitivity Characterizes Human Gene Architecture Beyond Sequence Composition and Evolutionary Conservation](https://www.biorxiv.org/content/10.64898/2026.12.30.777617v1)
-- 2026-12-31 · [No consistent signature of selection at the ivermectin target GluCl in malaria vectors across sub-Saharan Africa](https://www.biorxiv.org/content/10.64898/2026.12.25.776749v1)
-- 2026-12-31 · [FishNALM: A Family of DNA Language Models for Economically Important Fish Genomics](https://www.biorxiv.org/content/10.64898/2026.12.30.777456v1)
+- 2027-01-01 · [Generating COL1A2 Protein Barcodes from Vertebrate Genome Data](https://www.biorxiv.org/content/10.64898/2026.12.22.775676v1)
+- 2027-01-01 · [Optimal transport uncovers sex-specific aging trajectories from scRNA-seq data](https://www.biorxiv.org/content/10.64898/2026.12.21.775844v1)
+- 2027-01-01 · [Metacell pretraining accelerates and improves representation learning from single-cell transcriptomes](https://www.biorxiv.org/content/10.64898/2026.12.21.775772v1)
+- 2027-01-01 · [EXTREME QTL MAPPING ISOLATES A CENTROMERIC QTL FOR RADIATION TOLERANCE IN DROSOPHILA MELANOGASTER](https://www.biorxiv.org/content/10.64898/2026.12.22.776176v1)
 
 [More Genomics & Genetics →](fields/genomics.md)
 
 ## 🧠 Neuroscience
 
+- 2027-01-01 · [Use-dependent regulation of the axonal action potential in parvalbumin-expressing interneurons](https://www.biorxiv.org/content/10.64898/2026.02.07.704588v2)
+- 2027-01-01 · [Low-Intensity Focused Ultrasound Excitation and Inhibition of Mesolimbic Dopamine Signaling](https://www.biorxiv.org/content/10.1101/2025.10.26.684693v2)
 - 2026-8-19 · [Correlative light–electron microscopy reveals fundamentally different axonal architectures for fast and modulatory transmission](https://www.biorxiv.org/content/10.64898/2026.08.11.744243v1)
 - 2026-8-19 · [Hippocampal information topology breaks down in a mouse model of Alzheimer's disease](https://www.biorxiv.org/content/10.64898/2026.08.14.744888v1)
-- 2026-8-17 · [The Effects of Teaching Emotion Words on Emotional Granularity, Emotion Regulation/Dysregulation, and Satisfaction with Life](https://www.biorxiv.org/content/10.64898/2026.08.12.744382v1)
-- 2026-12-31 · [Human commitment to goals and subgoals is supported by distinct progress momentum signals in the brain](https://www.biorxiv.org/content/10.64898/2026.12.19.775509v1)
 
 [More Neuroscience →](fields/neuroscience.md)
 
 ## 🔬 Cell & Molecular Biology
 
-- 2026-12-31 · [Key Interaction Networks for Structural and Hydration Influences in Proteins (KINSHIP): A Unified Graph-Theory Analysis Framework](https://www.biorxiv.org/content/10.64898/2026.12.19.775498v1)
-- 2026-12-31 · [BioCore: a Lean library that turns published biochemical data into checkable impossibility statements](https://www.biorxiv.org/content/10.64898/2026.12.27.777006v1)
-- 2026-12-31 · [Bacterial RNA polymerase exemplifies a general physical mechanism for accelerating protein-DNA association](https://www.biorxiv.org/content/10.64898/2026.07.21.739884v2)
-- 2026-12-31 · [Phase Behavior of TDP-43 and hnRNP H1: From Soluble and Aggregated States to Liquid-Like Droplets](https://www.biorxiv.org/content/10.1101/2025.11.12.687994v4)
+- 2027-01-01 · [A conserved labile calcium cluster in the C-terminal globe of thrombospondins revealed by microsecond CHARMM36m simulations with Ca2-carboxylate NBFIX corrections](https://www.biorxiv.org/content/10.64898/2026.12.23.776479v1)
+- 2027-01-01 · [cryoSNAAIL: A toolkit for focused cryoET alignment using small gold protein labels as fiducials](https://www.biorxiv.org/content/10.64898/2026.12.22.776142v1)
+- 2027-01-01 · [Artesunate and artemether-lumefantrine treatment failure with K13-independent artemisinin partial resistance in an imported malaria case from Angola](https://www.biorxiv.org/content/10.64898/2026.12.28.777123v1)
+- 2027-01-01 · [Engineering conformational states of a hyperstable monobody](https://www.biorxiv.org/content/10.64898/2026.12.22.775925v1)
 
 [More Cell & Molecular Biology →](fields/cell-molecular.md)
 
 ## 🦠 Microbiology & Immunology
 
-- 2026-12-31 · [Viral disruption of MOV10-LINE-1 complexes leads to MDA5 activation during hepatitis D virus infection](https://www.biorxiv.org/content/10.64898/2026.12.30.777548v1)
-- 2026-12-31 · [CISH Deficiency Alters Immunometabolic Homeostasis and Microbiota-Bile Acid Associations Along the Zebrafish Gut-Liver Axis](https://www.biorxiv.org/content/10.64898/2026.12.20.775527v1)
-- 2026-12-31 · [Spatially defined immune niches identify a subset of Treg producing FGF2 to support matrix-associated immune suppression in metastatic HNSCC](https://www.biorxiv.org/content/10.64898/2026.12.29.777249v1)
-- 2026-12-31 · [A Dual-Reporter Nipah Virus Minigenome Platform for Antiviral Screening and Studies of Viral RNA Synthesis](https://www.biorxiv.org/content/10.64898/2026.12.30.777557v1)
+- 2027-01-01 · [Pathogenic macrophages hijack tissue-adaptive metabolism to sustain neuroinflammation](https://www.biorxiv.org/content/10.64898/2026.12.21.774820v1)
+- 2027-01-01 · [Identification of circulating GZMKhi CD27hi double negative αβ T cells with self-renewal and longevity potential.](https://www.biorxiv.org/content/10.64898/2026.12.21.775774v1)
+- 2027-01-01 · [Bacterial profile, antimicrobial resistance, and factors associated with culture positivity among patients with clinically suspected sepsis at the emergency department of a tertiary hospital in eastern Ethiopia](https://www.biorxiv.org/content/10.64898/2026.12.30.777600v1)
+- 2027-01-01 · [Adaptive mutations in MERS-CoV nonstructural protein 6 induce resistance to the small-molecule inhibitor AM580](https://www.biorxiv.org/content/10.64898/2026.12.22.776026v1)
 
 [More Microbiology & Immunology →](fields/microbes-immunity.md)
 
 ## 🎯 Cancer Research
 
+- 2027-01-01 · [Extracellular vesicles bearing short macrophage colony-stimulating factor restrain tumor progression by skewing the immune microenvironment](https://www.biorxiv.org/content/10.64898/2026.12.21.775120v1)
+- 2027-01-01 · [The Lime Mouse: a new tool for whole body to single cell analysis of the TGFβ/activin signaling landscape in homeostasis and disease](https://www.biorxiv.org/content/10.64898/2026.12.21.775856v1)
 - 2026-12-31 · [Human pancreatic cancer-derived stromal cells as a mechanical cause of tumor interpatient heterogeneity](https://www.biorxiv.org/content/10.64898/2026.12.30.777566v1)
 - 2026-12-31 · [A branching-process analysis of cancer relapse risk across treatment schedules](https://www.biorxiv.org/content/10.64898/2026.12.30.777463v1)
-- 2026-12-31 · [Multidimensional profiling reveals source dependent extracellular vesicle heterogeneity across cancer cell lines](https://www.biorxiv.org/content/10.64898/2026.12.29.776956v1)
-- 2026-12-31 · [A UUGGAAU RNA motif within DRAIC engages a defined amino acid interface in IKKα to suppress NF-kB signaling in cancer cells](https://www.biorxiv.org/content/10.64898/2026.12.30.777628v1)
 
 [More Cancer Research →](fields/cancer.md)
 
 ## 🛠️ Synthetic Biology & Bioengineering
 
+- 2027-01-01 · [From Constitutive Somatic Markers to Embodied Parametric Modules: Biophysical Modeling, Information-Theoretic Auditing, and Conservative Distillation of Self-Referential Brain Organoid Evaluators](https://www.biorxiv.org/content/10.64898/2026.12.20.775561v1)
+- 2027-01-01 · [CLEM-GECI: a genetically encoded calcium indicator for correlative light and electron microscopy](https://www.biorxiv.org/content/10.64898/2026.12.21.775399v1)
 - 2026-12-31 · [Improvements in Drosophila melanogaster embryo cryopreservation methods for long-term storage and recovery](https://www.biorxiv.org/content/10.64898/2026.12.21.775842v1)
 - 2026-12-31 · [Generative protein design from diffusing Ramachandran basins with RamaSign](https://www.biorxiv.org/content/10.64898/2026.12.29.777144v1)
-- 2026-12-31 · [Maximum-entropy libraries of biological sequences under additive constraints](https://www.biorxiv.org/content/10.64898/2026.12.29.777360v1)
-- 2026-12-31 · [Can Tendon Indentation Replace Joint Rotation for Quantifying Muscle Stretch in Routine Clinical Tests? A Computational Analysis](https://www.biorxiv.org/content/10.64898/2026.12.29.777353v1)
 
 [More Synthetic Biology & Bioengineering →](fields/synbio-bioeng.md)
 
 ## 🌿 Ecology & Evolution
 
+- 2027-01-01 · [Seed-applied biostimulants improve crop performance and re-shape drought-associated transcriptional responses in soybean and corn](https://www.biorxiv.org/content/10.64898/2026.12.21.775743v1)
+- 2027-01-01 · [Generation of mutants to engineer low-rancidity pearl millet for improved flour storage stability.](https://www.biorxiv.org/content/10.64898/2026.12.21.775866v1)
+- 2027-01-01 · [Global delimitation of the genera Cyanoboletus, Cupreoboletus and Cacaoporus (Basidiomycota: Boletaceae)](https://www.biorxiv.org/content/10.64898/2026.05.12.724631v4)
 - 2026-12-31 · [From field reports to climate grids: verifying collection localities of ticks (Acari: Ixodida) in Algeria, Morocco and Tunisia](https://www.biorxiv.org/content/10.64898/2026.12.30.776738v1)
-- 2026-12-31 · [VevoTEC: A tool for Visualizing the evolutionary Transformation of Ecological Communities](https://www.biorxiv.org/content/10.64898/2026.12.27.776966v1)
-- 2026-12-31 · [Low-cost hyperspectral and RGB imaging for plant disease classification: an exploratory study of the Arabidopsis thaliana-Albugo candida pathosystem](https://www.biorxiv.org/content/10.64898/2026.03.02.709086v4)
-- 2026-12-31 · [Maize and sorghum transcriptomes reveal viral diversity and candidate vectors for genome editing](https://www.biorxiv.org/content/10.64898/2026.12.21.775829v1)
 
 [More Ecology & Evolution →](fields/ecology-evolution.md)
 
 ## 🩺 Medicine & Public Health
 
+- 2027-01-01 · [White Matter Integrity Correlates with Strength of Response to Deep Brain Stimulation in Treatment-Resistant Obsessive-Compulsive Disorder](https://www.medrxiv.org/content/10.64898/2026.05.11.26352565v2)
+- 2027-01-01 · [Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022-2026](https://www.medrxiv.org/content/10.64898/2026.12.25.26371482v2)
 - 2026-12-31 · [Balancing Offloading and Comfort: The Effect of Forefoot Rocker Curvature on In-Shoe Plantar Pressure and Gait Kinematics](https://www.medrxiv.org/content/10.64898/2026.09.05.26362321v2)
 - 2026-12-31 · [Healthcare Big Data Platform for Linking National Databases in Korea: System Development and Research Applications](https://www.medrxiv.org/content/10.64898/2026.07.09.26357705v2)
-- 2026-12-31 · [Discordance between the EAS 2025 SMD and AHA CKM staging systems in US adults](https://www.medrxiv.org/content/10.64898/2026.12.26.26371431v2)
-- 2026-12-31 · [Metabolic determinants of insulin clearance and of its change over time: An IMI DIRECT study](https://www.medrxiv.org/content/10.64898/2026.12.29.26371609v2)
 
 [More Medicine & Public Health →](fields/medicine.md)
 

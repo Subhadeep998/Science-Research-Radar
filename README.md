@@ -28,9 +28,10 @@
 
 | Journal | Paper | Published |
 |:--|:--|:--|
-| **Cell** | [A multi-tissue genomic resource for amyotrophic lateral sclerosis](https://doi.org/10.1016/j.cell.2026.11.039) | 2026-12-30 |
+| **Cell** | [Activation of the human sweet taste receptor by a sweet protein](https://doi.org/10.1016/j.cell.2026.12.019) | 2026-12-31 |
 | **The New England Journal of Medicine** | [Medicare and Multicancer Screening Tests - Coverage before Proof?](https://doi.org/10.1056/nejmp2613930) | 2026-12-30 |
-| **PNAS** | [ApTag: Aptamer-driven ultraspecific tagging for deciphering membrane receptors in living cells](https://doi.org/10.1073/pnas.2613792124) | 2026-12-30 |
+| **The Lancet** | [Narrative medicine and its intersubjective aims](https://doi.org/10.1016/s0140-6736(26)02602-4) | 2027-01-01 |
+| **PNAS** | [Spatiotemporal control of molecular delivery in the brain using photoactivable polymersomes](https://doi.org/10.1073/pnas.2622536124) | 2026-12-31 |
 
 <p align="right"><a href="LATEST.md"><b>Full research digest →</b></a></p>
 
