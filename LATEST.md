@@ -107,10 +107,10 @@
 
 ## 🧠 Neuroscience
 
+- 2027-01-02 · [Conspecific sociability is regulated by associative learning circuits](https://www.biorxiv.org/content/10.1101/2024.11.25.624845v2)
 - 2027-01-01 · [Use-dependent regulation of the axonal action potential in parvalbumin-expressing interneurons](https://www.biorxiv.org/content/10.64898/2026.02.07.704588v2)
 - 2027-01-01 · [Low-Intensity Focused Ultrasound Excitation and Inhibition of Mesolimbic Dopamine Signaling](https://www.biorxiv.org/content/10.1101/2025.10.26.684693v2)
-- 2026-8-19 · [Correlative light–electron microscopy reveals fundamentally different axonal architectures for fast and modulatory transmission](https://www.biorxiv.org/content/10.64898/2026.08.11.744243v1)
-- 2026-8-19 · [Hippocampal information topology breaks down in a mouse model of Alzheimer's disease](https://www.biorxiv.org/content/10.64898/2026.08.14.744888v1)
+- 2027-01-01 · [Sleep dynamically switches local information processing at human multimodal cortical crossroads](https://www.biorxiv.org/content/10.64898/2026.12.20.775649v3)
 
 [More Neuroscience →](fields/neuroscience.md)
 
